@@ -52,7 +52,7 @@ export const cs: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "cs",
-    company: "PetPrep (společnost ve vzniku)",
+    company: "PetPrep d.o.o.",
     title: "Tisková sada",
     tagline: "Připraveni na zvíře. Po jeho boku celý život.",
     what: {

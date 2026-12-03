@@ -781,6 +781,7 @@ const hr: Dictionary = {
               heading: "1. Usluga",
               paragraphs: [
                 "PetPrep pruža {company}, {address}; {companyIds} – ista tvrtka koja je voditelj obrade prema pravilima privatnosti. Ovi uvjeti vrijede za aplikaciju PetPrep i mrežnu stranicu petprep.si.",
+                "U trgovinama App Store i Google Play aplikaciju PetPrep u ime i za račun društva {company} distribuira {distributor}, {distributorAddress}; {distributorIds}, pa ga trgovina navodi kao prodavatelja. Plaćanja obrađuju Apple i Google. Za uslugu, njezin sadržaj i rad te za podršku korisnicima odgovara {company}.",
                 "PetPrep je simulacija brige o kućnom ljubimcu. Pomaže obiteljima i pojedincima saznati jesu li spremni brinuti se o pravom ljubimcu – djeci, ali i odraslima koji prije kupnje ili udomljavanja žele provjeriti odgovara li im pasmina. Riječ je o obrazovnom alatu, a ne o veterinarskom ili drugom stručnom savjetu.",
               ],
             },
@@ -1042,7 +1043,7 @@ const hr: Dictionary = {
           id: "company",
           heading: "Tvrtka",
           paragraphs: [
-            "PetPrep pruža Data Vallis David Tacer s.p., obrt za razvoj softvera (samostalni poduzetnik) sa sjedištem u Dravogradu u Sloveniji. Isti obrt vodi ovu mrežnu stranicu i aplikaciju PetPrep te je voditelj obrade osobnih podataka (vidi [pravila privatnosti](page:privacy)).",
+            "PetPrep pruža PetPrep d.o.o., društvo za razvoj i izdavanje softvera (društvo s ograničenom odgovornošću) sa sjedištem u Mariboru u Sloveniji. Isto društvo vodi ovu mrežnu stranicu i aplikaciju PetPrep te je voditelj obrade osobnih podataka (vidi [pravila privatnosti](page:privacy)).",
           ],
         },
         { type: "company" },

@@ -781,6 +781,7 @@ const fi: Dictionary = {
               heading: "1. Palvelu",
               paragraphs: [
                 "PetPrepiä tarjoaa {company}, {address}; {companyIds} – sama yritys, joka on tietosuojaselosteen mukainen rekisterinpitäjä. Nämä ehdot koskevat PetPrep-sovellusta ja petprep.si-verkkosivustoa.",
+                "App Storessa ja Google Playssa PetPrep-sovellusta jakelee yhtiön {company} puolesta ja lukuun {distributor}, {distributorAddress}; {distributorIds}, ja siksi kauppa ilmoittaa sen myyjäksi. Maksut käsittelevät Apple ja Google. Palvelusta, sen sisällöstä ja toiminnasta sekä käyttäjätuesta vastaa {company}.",
                 "PetPrep on lemmikinhoitosimulaatio. Se auttaa perheitä ja yksittäisiä ihmisiä selvittämään, ovatko he valmiita hoitamaan oikeaa lemmikkiä – lapsia sekä aikuisia, jotka haluavat testata ennen ostoa tai adoptiota, sopiiko rotu heille. Se on opetuksellinen työkalu, ei eläinlääkärin tai muun asiantuntijan neuvontaa.",
               ],
             },
@@ -1042,7 +1043,7 @@ const fi: Dictionary = {
           id: "company",
           heading: "Yritys",
           paragraphs: [
-            "PetPrepiä tarjoaa Data Vallis David Tacer s.p., ohjelmistokehitysyritys (toiminimi), jonka kotipaikka on Dravograd Sloveniassa. Sama yritys ylläpitää tätä verkkosivustoa ja PetPrep-sovellusta ja on henkilötietojen rekisterinpitäjä (ks. [tietosuojaseloste](page:privacy)).",
+            "PetPrepiä tarjoaa PetPrep d.o.o., ohjelmistoja kehittävä ja julkaiseva yritys (osakeyhtiö), jonka kotipaikka on Maribor Sloveniassa. Sama yritys ylläpitää tätä verkkosivustoa ja PetPrep-sovellusta ja on henkilötietojen rekisterinpitäjä (ks. [tietosuojaseloste](page:privacy)).",
           ],
         },
         { type: "company" },

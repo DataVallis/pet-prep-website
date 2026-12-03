@@ -781,6 +781,7 @@ const fr: Dictionary = {
               heading: "1. Le service",
               paragraphs: [
                 "PetPrep est fourni par {company}, {address} ; {companyIds} – la même entreprise que le responsable du traitement désigné dans la politique de confidentialité. Les présentes conditions s’appliquent à l’application PetPrep et au site web petprep.si.",
+                "Dans l’App Store et Google Play, l’application PetPrep est distribuée au nom et pour le compte de {company} par {distributor}, {distributorAddress} ; {distributorIds}, c’est pourquoi la boutique l’indique comme vendeur. Les paiements sont traités par Apple et Google. {company} est responsable du service, de son contenu, de son fonctionnement et de l’assistance aux utilisateurs.",
                 "PetPrep est une simulation de soins pour un animal de compagnie. Elle aide les familles et les particuliers à savoir s’ils sont prêts à s’occuper d’un vrai animal – les enfants, ainsi que les adultes qui veulent vérifier si une race leur convient avant de l’acheter ou de l’adopter. Il s’agit d’un outil éducatif, qui ne remplace ni l’avis d’un vétérinaire ni aucun autre conseil professionnel.",
               ],
             },
@@ -1042,7 +1043,7 @@ const fr: Dictionary = {
           id: "company",
           heading: "L’entreprise",
           paragraphs: [
-            "PetPrep est fourni par Data Vallis David Tacer s.p., une entreprise de développement de logiciels (entreprise individuelle) dont le siège est à Dravograd, en Slovénie. Cette même entreprise exploite ce site web et l’application PetPrep, et elle est responsable du traitement des données personnelles (voir la [politique de confidentialité](page:privacy)).",
+            "PetPrep est fourni par PetPrep d.o.o., une société de développement et d’édition de logiciels (société à responsabilité limitée) dont le siège est à Maribor, en Slovénie. Cette même entreprise exploite ce site web et l’application PetPrep, et elle est responsable du traitement des données personnelles (voir la [politique de confidentialité](page:privacy)).",
           ],
         },
         { type: "company" },

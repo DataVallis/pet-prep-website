@@ -781,6 +781,7 @@ const nl: Dictionary = {
               heading: "1. De dienst",
               paragraphs: [
                 "PetPrep wordt aangeboden door {company}, {address}; {companyIds} – hetzelfde bedrijf dat volgens het privacybeleid de verwerkingsverantwoordelijke is. Deze voorwaarden gelden voor de PetPrep-app en de website petprep.si.",
+                "In de App Store en Google Play wordt de PetPrep-app namens en voor rekening van {company} gedistribueerd door {distributor}, {distributorAddress}; {distributorIds}; daarom vermeldt de store dit bedrijf als verkoper. Betalingen worden verwerkt door Apple en Google. {company} is verantwoordelijk voor de dienst, de inhoud en werking ervan en voor de ondersteuning van gebruikers.",
                 "PetPrep is een simulatie van de verzorging van een huisdier. Het helpt gezinnen en individuele gebruikers te ontdekken of ze klaar zijn om voor een echt huisdier te zorgen – kinderen, maar ook volwassenen die willen testen of een ras bij hen past voordat ze een dier kopen of adopteren. Het is een educatief hulpmiddel en geen veterinair of ander professioneel advies.",
               ],
             },
@@ -1042,7 +1043,7 @@ const nl: Dictionary = {
           id: "company",
           heading: "Het bedrijf",
           paragraphs: [
-            "PetPrep wordt aangeboden door Data Vallis David Tacer s.p., een softwareontwikkelingsbedrijf (eenmanszaak) met statutaire zetel in Dravograd, Slovenië. Hetzelfde bedrijf beheert deze website en de PetPrep-app en is de verwerkingsverantwoordelijke voor persoonsgegevens (zie het [privacybeleid](page:privacy)).",
+            "PetPrep wordt aangeboden door PetPrep d.o.o., een bedrijf voor de ontwikkeling en uitgave van software (besloten vennootschap) met statutaire zetel in Maribor, Slovenië. Hetzelfde bedrijf beheert deze website en de PetPrep-app en is de verwerkingsverantwoordelijke voor persoonsgegevens (zie het [privacybeleid](page:privacy)).",
           ],
         },
         { type: "company" },

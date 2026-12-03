@@ -2,7 +2,7 @@ import Link from "next/link";
 import { englishOnlyPages, pathFor, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/content/types";
 import { site } from "@/lib/site";
-import { companyAddress, companyIdLabels } from "@/content";
+import { companyAddress, companyIdLabels, companyTaxId } from "@/content";
 import { registry } from "@/content/registry/registry";
 import { speciesHref } from "@/lib/registry/views";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -12,6 +12,7 @@ import { sales } from "@/content/promise-kit/sales.ts";
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
   const ids = companyIdLabels[locale];
+  const [taxLabel, taxValue] = companyTaxId(locale);
   return (
     <footer className="on-dark bg-graphite text-muted-dark">
       <div className="container-page flex flex-col gap-10 pb-10 pt-14">
@@ -105,7 +106,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           </a>
           {/* Operator identity (ZEPT / GDPR): legal name, registered address and identifiers. */}
           <p className="w-full text-[12px] leading-relaxed">
-            {dict.footer.company} {site.company.legalName}, {companyAddress(locale)} · {ids.vat} {site.company.vatId} · {ids.registration} {site.company.registrationNumber}
+            {dict.footer.company} {site.company.legalName}, {companyAddress(locale)} · {taxLabel} {taxValue} · {ids.registration} {site.company.registrationNumber}
           </p>
         </div>
       </div>

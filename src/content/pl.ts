@@ -781,6 +781,7 @@ const pl: Dictionary = {
               heading: "1. Usługa",
               paragraphs: [
                 "Usługodawcą PetPrep jest {company}, {address}; {companyIds} – ta sama firma, która jest administratorem danych zgodnie z polityką prywatności. Niniejszy regulamin dotyczy aplikacji PetPrep i strony internetowej petprep.si.",
+                "W App Store i Google Play aplikację PetPrep w imieniu i na rzecz {company} dystrybuuje {distributor}, {distributorAddress}; {distributorIds}, dlatego sklep wskazuje go jako sprzedawcę. Płatności obsługują Apple i Google. Za usługę, jej treść i działanie oraz wsparcie użytkowników odpowiada {company}.",
                 "PetPrep to symulacja opieki nad zwierzęciem. Pomaga rodzinom i osobom indywidualnym sprawdzić, czy są gotowe opiekować się prawdziwym zwierzęciem – dzieciom oraz dorosłym, którzy chcą sprawdzić, czy dana rasa im odpowiada, zanim ją kupią lub adoptują. To narzędzie edukacyjne, a nie porada weterynaryjna ani żadna inna porada profesjonalna.",
               ],
             },
@@ -1042,7 +1043,7 @@ const pl: Dictionary = {
           id: "company",
           heading: "Firma",
           paragraphs: [
-            "PetPrep świadczy Data Vallis David Tacer s.p., jednoosobowa działalność gospodarcza zajmująca się tworzeniem oprogramowania, z siedzibą w Dravogradzie w Słowenii. Ta sama działalność prowadzi tę stronę internetową i aplikację PetPrep oraz jest administratorem danych osobowych (zob. [politykę prywatności](page:privacy)).",
+            "PetPrep świadczy PetPrep d.o.o., spółka z ograniczoną odpowiedzialnością zajmująca się tworzeniem i wydawaniem oprogramowania, z siedzibą w Mariborze w Słowenii. Ta sama spółka prowadzi tę stronę internetową i aplikację PetPrep oraz jest administratorem danych osobowych (zob. [politykę prywatności](page:privacy)).",
           ],
         },
         { type: "company" },

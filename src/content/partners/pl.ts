@@ -52,7 +52,7 @@ export const pl: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "pl",
-    company: "PetPrep (firma w trakcie zakładania)",
+    company: "PetPrep d.o.o.",
     title: "Materiały prasowe",
     tagline: "Gotowi na zwierzę. Przy nim przez całe życie.",
     what: {

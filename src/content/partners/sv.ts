@@ -52,7 +52,7 @@ export const sv: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "sv",
-    company: "PetPrep (bolag under bildande)",
+    company: "PetPrep d.o.o.",
     title: "Pressmaterial",
     tagline: "Redo för ett husdjur. Med dig under hela djurets liv.",
     what: {
