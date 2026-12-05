@@ -33,7 +33,7 @@ const sl: Dictionary = {
     contactUs: "Pišite nam",
   },
   common: {
-    planned: "V razvoju",
+    planned: "V načrtu",
     plannedNote:
       "Ta stran opisuje, kaj gradimo naslednje. V aplikaciji še ni na voljo, podrobnosti se lahko še spremenijo.",
     legalDraft:
@@ -251,7 +251,7 @@ const sl: Dictionary = {
         { title: "Kartica za veterinarja", text: "Sestava pasem in izsledki genskega testa na enem mestu, pripravljeni za veterinarja." },
       ],
       link: "O AI asistentu",
-      planned: "V razvoju",
+      planned: "V načrtu",
     },
     species: {
       title: "Danes psi in mačke. Kmalu še druge živali.",
@@ -470,9 +470,9 @@ const sl: Dictionary = {
           id: "real-pet",
           heading: "Vprašanja o „Mojem pravem ljubljenčku“",
           items: [
-            { q: "Ali moramo najprej narediti 12-tedenski izziv?", a: "Ne. „Moj pravi ljubljenček“ bo samostojen izdelek z mesečno naročnino. Začnete lahko takoj, ko bo na voljo, tudi če ljubljenček že živi z vami in izziva niste nikoli naredili." },
+            { q: "Ali moramo najprej narediti 12-tedenski izziv?", a: "Ne. „Moj pravi ljubljenček“ bo samostojen izdelek z naročnino. Začeli boste lahko takoj, ko bo na voljo, tudi če ljubljenček že živi z vami in izziva niste nikoli naredili. Način plačevanja še ni določen." },
             { q: "Kaj se zgodi z virtualnim ljubljenčkom?", a: "Ostane. Virtualni ljubljenček in „Moj pravi ljubljenček“ sta dva ločena dela aplikacije, zato ima družina lahko oboje — na primer pravega psa, mlajši otrok pa še vadi z virtualnim." },
-            { q: "Kdaj bo na voljo in koliko bo stal?", a: "Je v razvoju; datuma in dokončne cene še ni. Prijavite se na zgodnji dostop in sporočili vam bomo, ko bo na voljo." },
+            { q: "Kdaj bo na voljo in koliko bo stal?", a: "Je v načrtu; datuma in cene še ni. Prijavite se na zgodnji dostop in sporočili vam bomo, ko bo na voljo." },
           ],
         },
       ],
@@ -507,13 +507,13 @@ const sl: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "Kmalu: nova poglavja",
+          heading: "V načrtu: nova poglavja",
           intro: "12-tedenski izziv je prvo poglavje zgodbe vašega ljubljenčka. Pripravljamo naslednja poglavja z istim ljubljenčkom — vsako s svojim ciljem, svojim koncem in novim certifikatom.",
           head: ["Poglavje", "Kaj se otrok nauči", "Stanje"],
           rows: [
-            ["1 — Mladiček (12-tedenski izziv)", "Vsakodnevna skrb: obroki, voda, čiščenje, pravi sprehodi, prvi ukazi", "49,99 €, enkratno"],
+            ["1 — 12-tedenski izziv", "Vsakodnevna skrb za mladička ali starejšega ljubljenčka: obroki, voda, čiščenje, pravi sprehodi, ukazi", "49,99 €, enkratno"],
             ["2 — Najstnik", "Trmasti dnevi in potrpežljivo šolanje, prvi dopust z varstvom, obisk pri veterinarju", "V načrtu"],
-            ["3 — Starost", "Skrb za starejšega ljubljenčka med boleznijo; slovo samo, če ga izberete vi kot starš", "V načrtu"],
+            ["3 — Starost", "Skrb za ljubljenčka v starosti: nežnejši sprehodi, več počitka, pogostejši pregledi pri veterinarju", "V načrtu"],
           ],
           note: "Vsako poglavje bo enkraten nakup, ne naročnina. Cene poglavij 2 in 3 še niso dokončne. Poglavja so za virtualnega ljubljenčka; „Moj pravi ljubljenček“ je ločen izdelek.",
         },
@@ -559,7 +559,7 @@ const sl: Dictionary = {
             { q: "Je za otroke strašljivo?", a: "Ne. Posledice so resnične, a nežne: ljubljenček gre k veterinarju ali v zavetišče, nikoli nič grafičnega, in vedno obstaja nov začetek." },
             { q: "Katere živali so na voljo?", a: "Danes [psi](species:dog) in [mačke](species:cat): brezplačni mešanček in domača mačka ter 12-tedenski izziv z njima ali s katero koli pasmo iz [registra živali](page:animals), kjer so navedene tudi njihove potrebe z viri. Druge vrste so v načrtu." },
             { q: "V katerih jezikih?", a: "Aplikacija je v angleščini in slovenščini, ta spletna stran pa v 15 jezikih. Novi jeziki aplikacije pridejo, ko bo PetPrep prišel v nove države." },
-            { q: "Kaj se zgodi, ko dobimo pravega ljubljenčka?", a: "„Moj pravi ljubljenček“ bo ločen del aplikacije za vašo pravo žival. Uporabite ga lahko brez 12-tedenskega izziva, virtualni ljubljenček pa ostane. Je v razvoju." },
+            { q: "Kaj se zgodi, ko dobimo pravega ljubljenčka?", a: "„Moj pravi ljubljenček“ bo ločen del aplikacije za vašo pravo žival. Uporabljali ga boste lahko brez 12-tedenskega izziva, virtualni ljubljenček pa ostane. Je v načrtu." },
             { q: "Ali se otrok lahko igra z ljubljenčkom?", a: "Da. V 12-tedenskem izzivu se otrok lahko z ljubljenčkom kadar koli igra z žogo ali ga crklja, muca pa lovi palico s peresom. Igra izboljša razpoloženje ljubljenčka, Care Score pa se zaradi nje ne spremeni." },
             { q: "Ali ima lahko ljubljenček ime?", a: "Da. Starš mu lahko da ime in ga kadar koli spremeni. Ime je na otrokovem zaslonu, v albumu in na certifikatu." },
             { q: "Ali si starš in otrok lahko delita en telefon?", a: "Da. V aplikaciji starša pri otroku tapnete Igraj kot in telefon preklopi v njegovo igro. Nazaj v pogled starša pridete s svojo prijavo. Na skupnem telefonu se koraki štejejo le, ko je odprt otrokov profil." },

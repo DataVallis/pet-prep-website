@@ -121,7 +121,7 @@ export const investorsCopy = {
           { name: "12-week challenge", price: "€49.99 per pet, one-time", status: "live" as Status, label: "Built" },
           { name: "Wishes (items for the pet)", price: "€2.99–€15.99, looks only", status: "live" as Status, label: "Built" },
           { name: "Chapters 2 and 3: teenager, senior years", price: "One-time per chapter, new certificate; price not final", status: "planned" as Status, label: "Planned" },
-          { name: "Partner handbook at the certificate", price: "Referrals: shelters, vetted breeders, puppy schools, starter kits", status: "planned" as Status, label: "Planned" },
+          { name: "Partner handbook at the certificate", price: "Referrals: shelters and adoption, puppy schools, starter kits", status: "planned" as Status, label: "Planned" },
           { name: "Series sponsorship", price: "Season packages", status: "building" as Status, label: "In progress" },
           { name: "Shop: colouring books, Curio plush, puzzles", price: "Physical and digital", status: "planned" as Status, label: "Planned" },
         ],
