@@ -1482,7 +1482,15 @@
       "slug": "venajanvinttikoira",
       "synonyms": [
         "Borzoi"
-      ]
+      ],
+      "colours": {
+        "white-red": "Valkoinen punaisin laikuin",
+        "white": "Valkoinen",
+        "sable": "Punasoopeli",
+        "brindle": "Tiikerijuovainen",
+        "black-tan": "Musta ja ruskea",
+        "black": "Musta"
+      }
     },
     "bouvier_des_flandres": {
       "name": "Flanderinkarjakoira",
@@ -1490,14 +1498,24 @@
       "synonyms": [
         "Bouvier des Flandres",
         "Bouvier"
-      ]
+      ],
+      "colours": {
+        "grey-brindle": "Tummanharmaa tiikerijuovainen",
+        "brindle": "Tiikerijuovainen",
+        "black-brindle": "Tiikerijuovainen mustalla peitinkarvalla",
+        "black": "Musta"
+      }
     },
     "japanese_chin": {
       "name": "Japaninpentu",
       "slug": "japaninpentu",
       "synonyms": [
         "Japanese chin"
-      ]
+      ],
+      "colours": {
+        "black-white": "Mustavalkoinen",
+        "red-white": "Punavalkoinen"
+      }
     },
     "leonberger": {
       "name": "Leonberginkoira",
@@ -1516,14 +1534,28 @@
       "slug": "kaapiobullterrieri",
       "synonyms": [
         "Miniature bull terrier"
-      ]
+      ],
+      "colours": {
+        "white": "Valkoinen",
+        "brindle": "Tiikerijuovainen",
+        "black-brindle": "Musta tiikerijuovainen",
+        "red": "Punainen",
+        "fawn": "Kellanruskea",
+        "tricolour": "Kolmivärinen"
+      }
     },
     "norwich_terrier": {
       "name": "Norwichinterrieri",
       "slug": "norwichinterrieri",
       "synonyms": [
         "Norwich terrier"
-      ]
+      ],
+      "colours": {
+        "red": "Punainen",
+        "wheaten": "Vehnänvärinen",
+        "black-tan": "Musta ja ruskea",
+        "grizzle": "Harmaa (grizzle)"
+      }
     },
     "schipperke": {
       "name": "Schipperke",
@@ -1537,7 +1569,11 @@
         "Tervueren",
         "Tervuren",
         "Belgian Tervuren"
-      ]
+      ],
+      "colours": {
+        "fawn": "Kellanruskea, musta naamio",
+        "grey": "Harmaa, musta naamio"
+      }
     },
     "belgian_sheepdog": {
       "name": "Belgianpaimenkoira groenendael",
@@ -1552,7 +1588,13 @@
     "toy_fox_terrier": {
       "name": "Toy Fox Terrier",
       "slug": "toy-fox-terrier",
-      "synonyms": []
+      "synonyms": [],
+      "colours": {
+        "tricolour": "Kolmivärinen (valkoinen, musta ja ruskea)",
+        "chocolate-tan-white": "Valkoinen, suklaanruskea ja ruskea",
+        "tan-white": "Valkoinen ja ruskea",
+        "black-white": "Valkoinen ja musta"
+      }
     },
     "gordon_setter": {
       "name": "Gordoninsetteri",
@@ -1568,7 +1610,15 @@
       "synonyms": [
         "Afghan Hound",
         "Afgaani"
-      ]
+      ],
+      "colours": {
+        "gold-black-mask": "Kultainen, musta naamio",
+        "cream": "Kerma",
+        "red-black-mask": "Punainen, musta naamio",
+        "black": "Musta",
+        "black-tan": "Musta ja ruskea",
+        "blue": "Sininen"
+      }
     },
     "australian_silky_terrier": {
       "name": "Australiansilkkiterrieri",
@@ -1585,7 +1635,12 @@
       "synonyms": [
         "Parson Russell Terrier",
         "Parson Russell"
-      ]
+      ],
+      "colours": {
+        "white-tan": "Valkoinen ja ruskea",
+        "tricolour": "Kolmivärinen",
+        "white-black": "Valkoinen ja musta"
+      }
     },
     "wire_fox_terrier": {
       "name": "Karkeakarvainen kettuterrieri",
@@ -1593,7 +1648,12 @@
       "synonyms": [
         "Kettuterrieri",
         "Wire Fox Terrier"
-      ]
+      ],
+      "colours": {
+        "tricolour": "Kolmivärinen",
+        "white-tan": "Valkoinen ja ruskea",
+        "white-black": "Valkoinen ja musta"
+      }
     },
     "manchester_terrier": {
       "name": "Manchesterinterrieri",
@@ -1941,6 +2001,41 @@
         "grizzle-tan": "Grizzle ja ruskea",
         "tricolour": "Kolmivärinen",
         "black-tan": "Musta ja ruskea"
+      }
+    },
+    "barbet": {
+      "name": "barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Musta",
+        "brown": "Ruskea",
+        "grey": "Harmaa",
+        "fawn": "Kellanruskea",
+        "black-white": "Mustavalkoinen",
+        "brown-white": "Ruskea ja valkoinen",
+        "pale-fawn": "Vaalea kellanruskea",
+        "white": "Valkoinen"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "islanninlammaskoira",
+      "slug": "islanninlammaskoira",
+      "synonyms": [
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Punavalkoinen",
+        "black-tan-white": "Kolmivärinen (musta, ruskea ja valkoinen)",
+        "cream-white": "Kerma ja valkoinen",
+        "sable-white": "Punasoopeli ja valkoinen",
+        "grey-white": "Harmaavalkoinen",
+        "chocolate-tan-white": "Suklaanruskea, ruskea ja valkoinen",
+        "white-red": "Valkoinen punaisin laikuin"
       }
     }
   },
