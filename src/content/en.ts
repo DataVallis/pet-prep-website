@@ -801,11 +801,19 @@ const en: Dictionary = {
               heading: "13. Changes",
               paragraphs: ["We will tell you about important changes in the app before they take effect. The date at the top shows the latest version."],
             },
+            {
+              heading: "14. YouTube API Services",
+              paragraphs: [
+                "PetPrep publishes its own short videos to its own YouTube channel (@petprep-si) with an internal tool that uses YouTube API Services. The tool signs in only to our own channel, with our own Google account. It never asks visitors of this website or users of the app to sign in with Google, and it does not access, collect, store or share any data of YouTube users.",
+                "When you watch our videos on YouTube or embedded on this website, the [YouTube Terms of Service](https://www.youtube.com/t/terms) apply, and Google processes data as described in the [Google Privacy Policy](https://policies.google.com/privacy).",
+                "The only data the tool keeps is about our own uploads: video ID, title and upload time. The authorization we gave the tool can be revoked at any time on the [Google security settings page](https://security.google.com/settings/security/permissions); after it is revoked, we delete the stored authorization tokens within 7 days.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Necessary cookies keep the website working and remember your consent choice. All other cookies are set only if you allow them in the banner, by category: functional (extra features), analytics (Google Analytics: which pages are visited) and advertising (YouTube videos embedded on some pages; we do not run ads on this website). Google Tag Manager itself sets no cookies, and every tag it loads follows your choice. You can change or withdraw your choice at any time.",
             "The table below is generated automatically by the consent banner from what it finds on this website, so it lists the cookies we actually use.",

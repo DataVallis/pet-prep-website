@@ -747,11 +747,19 @@ const it: Dictionary = {
               heading: "13. Modifiche",
               paragraphs: ["Ti informeremo nell’app delle modifiche importanti prima che entrino in vigore. La data in alto indica la versione più recente."],
             },
+            {
+              heading: "14. Servizi API di YouTube",
+              paragraphs: [
+                "PetPrep pubblica i propri video brevi sul proprio canale YouTube (@petprep-si) con uno strumento interno che utilizza i servizi API di YouTube. Lo strumento accede solo al nostro canale, con il nostro account Google. Non chiede mai ai visitatori di questo sito o agli utenti dell’app di accedere con Google e non accede ai dati degli utenti di YouTube, né li raccoglie, conserva o condivide.",
+                "Quando guardi i nostri video su YouTube o incorporati in questo sito, si applicano i [Termini di servizio di YouTube](https://www.youtube.com/t/terms) e Google tratta i dati come descritto nelle [Norme sulla privacy di Google](https://policies.google.com/privacy).",
+                "Gli unici dati che lo strumento conserva riguardano i nostri caricamenti: ID del video, titolo e ora del caricamento. L’autorizzazione data allo strumento può essere revocata in qualsiasi momento nella [pagina delle impostazioni di sicurezza di Google](https://security.google.com/settings/security/permissions); dopo la revoca eliminiamo i token di autorizzazione salvati entro 7 giorni.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookie",
+          heading: "15. Cookie",
           paragraphs: [
             "I cookie necessari fanno funzionare il sito web e ricordano la tua scelta di consenso. Tutti gli altri cookie vengono impostati solo se li consenti nel banner, per categoria: funzionali (funzioni aggiuntive), analitici (Google Analytics: quali pagine vengono visitate) e pubblicitari (video di YouTube incorporati in alcune pagine; su questo sito web non mostriamo pubblicità). Google Tag Manager di per sé non imposta cookie e ogni tag che carica rispetta la tua scelta. Puoi modificare o revocare la tua scelta in qualsiasi momento.",
             "La tabella qui sotto viene generata automaticamente dal banner del consenso in base a ciò che rileva su questo sito web, quindi elenca i cookie che usiamo davvero.",

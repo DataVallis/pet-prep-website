@@ -747,11 +747,19 @@ const nl: Dictionary = {
               heading: "13. Wijzigingen",
               paragraphs: ["Over belangrijke wijzigingen informeren we je in de app voordat ze ingaan. De datum bovenaan geeft de nieuwste versie aan."],
             },
+            {
+              heading: "14. YouTube API-diensten",
+              paragraphs: [
+                "PetPrep publiceert eigen korte video’s op het eigen YouTube-kanaal (@petprep-si) met een interne tool die YouTube API-diensten gebruikt. De tool meldt zich alleen aan bij ons eigen kanaal, met ons eigen Google-account. Hij vraagt bezoekers van deze website of gebruikers van de app nooit om in te loggen met Google en heeft geen toegang tot gegevens van YouTube-gebruikers; hij verzamelt, bewaart of deelt die ook niet.",
+                "Als je onze video’s op YouTube of ingesloten op deze website bekijkt, gelden de [Servicevoorwaarden van YouTube](https://www.youtube.com/t/terms) en verwerkt Google gegevens zoals beschreven in het [Privacybeleid van Google](https://policies.google.com/privacy).",
+                "De tool bewaart alleen gegevens over onze eigen uploads: video-ID, titel en uploadtijd. De toestemming die we de tool hebben gegeven, kan op elk moment worden ingetrokken op de [pagina met Google-beveiligingsinstellingen](https://security.google.com/settings/security/permissions); na intrekking verwijderen we de opgeslagen autorisatietokens binnen 7 dagen.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Noodzakelijke cookies zorgen ervoor dat de website werkt en onthouden je toestemmingskeuze. Alle andere cookies worden alleen geplaatst als je ze in de banner toestaat, per categorie: functioneel (extra functies), analytisch (Google Analytics: welke pagina’s bezocht worden) en advertenties (YouTube-video’s die op sommige pagina’s zijn ingesloten; op deze website tonen we geen advertenties). Google Tag Manager plaatst zelf geen cookies, en elke tag die hij laadt volgt jouw keuze. Je kunt je keuze op elk moment wijzigen of intrekken.",
             "De toestemmingsbanner stelt de tabel hieronder automatisch op aan de hand van wat hij op deze website vindt; je ziet hier dus de cookies die we echt gebruiken.",

@@ -747,11 +747,19 @@ const cs: Dictionary = {
               heading: "13. Změny",
               paragraphs: ["O důležitých změnách vás v aplikaci budeme informovat ještě před tím, než začnou platit. Datum nahoře ukazuje nejnovější verzi."],
             },
+            {
+              heading: "14. Služby YouTube API",
+              paragraphs: [
+                "PetPrep zveřejňuje vlastní krátká videa na vlastním kanálu YouTube (@petprep-si) pomocí interního nástroje, který využívá služby YouTube API. Nástroj se přihlašuje pouze k našemu kanálu, a to naším vlastním účtem Google. Návštěvníky tohoto webu ani uživatele aplikace nikdy nežádá o přihlášení přes Google a k údajům uživatelů YouTube nepřistupuje, neshromažďuje je, neukládá ani nesdílí.",
+                "Když sledujete naše videa na YouTube nebo vložená na tomto webu, platí [Smluvní podmínky YouTube](https://www.youtube.com/t/terms) a Google zpracovává údaje podle [Zásad ochrany soukromí Google](https://policies.google.com/privacy).",
+                "Nástroj uchovává pouze údaje o našich vlastních nahraných videích: ID videa, název a čas nahrání. Oprávnění, které jsme nástroji udělili, lze kdykoli odvolat na [stránce bezpečnostních nastavení Google](https://security.google.com/settings/security/permissions); po odvolání uložené autorizační tokeny smažeme do 7 dnů.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Nezbytné cookies zajišťují fungování webu a pamatují si vaši volbu souhlasu. Všechny ostatní cookies se nastavují jen tehdy, když je povolíte v liště, podle kategorií: funkční (další funkce), analytické (Google Analytics: které stránky lidé navštěvují) a reklamní (videa z YouTube vložená na některých stránkách; na tomto webu reklamy nezobrazujeme). Google Tag Manager sám cookies nenastavuje a každý tag, který načte, se řídí vaší volbou. Svou volbu můžete kdykoli změnit nebo odvolat.",
             "Tabulku níže automaticky vytváří lišta souhlasu podle toho, co na tomto webu zjistí, takže uvádí cookies, které skutečně používáme.",

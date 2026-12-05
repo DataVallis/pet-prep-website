@@ -747,11 +747,19 @@ const es: Dictionary = {
               heading: "13. Cambios",
               paragraphs: ["Te informaremos en la aplicación de los cambios importantes antes de que entren en vigor. La fecha que aparece arriba indica la versión más reciente."],
             },
+            {
+              heading: "14. Servicios de la API de YouTube",
+              paragraphs: [
+                "PetPrep publica sus propios vídeos cortos en su propio canal de YouTube (@petprep-si) con una herramienta interna que utiliza los servicios de la API de YouTube. La herramienta solo inicia sesión en nuestro propio canal, con nuestra propia cuenta de Google. Nunca pide a los visitantes de este sitio web ni a los usuarios de la app que inicien sesión con Google, y no accede a datos de usuarios de YouTube ni los recopila, guarda o comparte.",
+                "Cuando ves nuestros vídeos en YouTube o insertados en este sitio web, se aplican las [Condiciones del Servicio de YouTube](https://www.youtube.com/t/terms), y Google trata los datos como se describe en la [Política de Privacidad de Google](https://policies.google.com/privacy).",
+                "Los únicos datos que guarda la herramienta se refieren a nuestras propias publicaciones: el ID del vídeo, el título y la hora de publicación. La autorización que dimos a la herramienta puede revocarse en cualquier momento en la [página de configuración de seguridad de Google](https://security.google.com/settings/security/permissions); tras la revocación, eliminamos los tokens de autorización guardados en un plazo de 7 días.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Las cookies necesarias hacen que el sitio web funcione y recuerdan tu elección de consentimiento. Todas las demás cookies solo se instalan si las permites en el banner, por categoría: funcionales (funciones adicionales), analíticas (Google Analytics: qué páginas se visitan) y publicitarias (vídeos de YouTube insertados en algunas páginas; en este sitio web no mostramos anuncios). Google Tag Manager no instala cookies por sí mismo, y cada etiqueta que carga respeta tu elección. Puedes cambiar o retirar tu elección en cualquier momento.",
             "El banner de consentimiento genera automáticamente la tabla siguiente a partir de lo que detecta en este sitio web, por lo que muestra las cookies que utilizamos realmente.",

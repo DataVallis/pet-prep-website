@@ -313,9 +313,9 @@ export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Loca
                 {b.sections.map((s) => (
                   <section key={s.heading}>
                     <h2>{s.heading}</h2>
-                    {s.paragraphs?.map((p) => <p key={p}>{fillPlaceholders(p, locale)}</p>)}
+                    {s.paragraphs?.map((p) => <p key={p}><RichText text={fillPlaceholders(p, locale)} locale={locale} /></p>)}
                     {s.items ? (
-                      <ul>{s.items.map((it) => <li key={it}>{fillPlaceholders(it, locale)}</li>)}</ul>
+                      <ul>{s.items.map((it) => <li key={it}><RichText text={fillPlaceholders(it, locale)} locale={locale} /></li>)}</ul>
                     ) : null}
                   </section>
                 ))}

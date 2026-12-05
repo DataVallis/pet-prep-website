@@ -747,11 +747,19 @@ const hr: Dictionary = {
               heading: "13. Promjene",
               paragraphs: ["O važnim promjenama obavijestit ćemo te u aplikaciji prije nego što stupe na snagu. Datum na vrhu pokazuje najnoviju verziju."],
             },
+            {
+              heading: "14. Usluge YouTube API-ja",
+              paragraphs: [
+                "PetPrep objavljuje vlastite kratke videozapise na vlastitom YouTube kanalu (@petprep-si) pomoću internog alata koji koristi usluge YouTube API-ja. Alat se prijavljuje samo na naš kanal, našim vlastitim Google računom. Posjetitelje ove web-stranice ni korisnike aplikacije nikada ne traži da se prijave putem Googlea te ne pristupa podacima korisnika YouTubea, ne prikuplja ih, ne pohranjuje niti dijeli.",
+                "Kada gledaš naše videozapise na YouTubeu ili ugrađene na ovoj web-stranici, primjenjuju se [Uvjeti pružanja usluge YouTubea](https://www.youtube.com/t/terms), a Google obrađuje podatke kako je opisano u [Googleovim pravilima o privatnosti](https://policies.google.com/privacy).",
+                "Alat čuva samo podatke o našim vlastitim objavama: ID videozapisa, naslov i vrijeme objave. Ovlaštenje koje smo dali alatu može se u svakom trenutku opozvati na [stranici Googleovih sigurnosnih postavki](https://security.google.com/settings/security/permissions); nakon opoziva pohranjene tokene za autorizaciju brišemo u roku od 7 dana.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Kolačići",
+          heading: "15. Kolačići",
           paragraphs: [
             "Nužni kolačići omogućuju rad mrežne stranice i pamte tvoj izbor u vezi s privolom. Sve ostale kolačiće postavljamo samo ako ih dopustiš u prozoru za privolu, prema kategorijama: funkcionalni (dodatne funkcije), analitički (Google Analytics: koje se stranice posjećuju) i oglašivački (videozapisi s YouTubea ugrađeni na nekim stranicama; na ovoj mrežnoj stranici ne prikazujemo oglase). Google Tag Manager sam ne postavlja kolačiće, a svaka oznaka koju učita poštuje tvoj izbor. Izbor možeš promijeniti ili povući u svakom trenutku.",
             "Tablicu u nastavku automatski izrađuje traka za privolu prema onome što pronađe na ovoj mrežnoj stranici, pa navodi kolačiće koje stvarno koristimo.",
