@@ -105,13 +105,24 @@ jobs:
     needs: plan
     if: needs.plan.outputs.image == ''
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # ~16,000 static pages (15 languages): next build takes ~25–30 min, so 25 was too tight.
+    timeout-minutes: 45
     permissions:
       contents: read
       packages: write
     outputs:
       image: ${{ steps.push.outputs.image }}
     steps:
+      # ~16,000 prerendered pages: the build output, its staged copy and the image no longer fit the
+      # runner's free disk ("No space left on device" in »Package the image«, 2026-12-05). Remove
+      # preinstalled toolchains this job never uses (~25 GB); docker and node images stay.
+      - name: Free runner disk
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+            /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift
+          df -h /
+
       - uses: actions/checkout@v4
 
       - name: npm cache (alpine)
@@ -121,7 +132,7 @@ jobs:
           key: npm-alpine-${{ hashFiles('package-lock.json') }}
           restore-keys: npm-alpine-
 
-      # The one `next build` of this run (~7,600 prerendered pages), in the runtime's base image.
+      # The one `next build` of this run (~16,000 prerendered pages, ~25–30 min), in the runtime's base image.
       # /investors prerenders the "12 Weeks" counts at build time: the read-only YouTube key is passed
       # by name (-e YOUTUBE_API_KEY, never on the command line) and is not part of the image.
       - name: next build (node:22-alpine)
@@ -143,16 +154,19 @@ jobs:
           set -eu
           # Same result as the full-build Dockerfile: standalone, then .next/static, public and
           # src/og laid over it (standalone already holds the traced parts of public/ and src/).
-          rm -rf image && mkdir -p image/app
+          # Moves, not copies, where the build output is not needed again (disk: see »Free runner disk«).
+          rm -rf image && mkdir -p image
           mv .next/standalone/node_modules image/node_modules
-          cp -a .next/standalone/. image/app/
-          mkdir -p image/app/.next/static image/app/public image/app/src/og
-          cp -a .next/static/. image/app/.next/static/
+          mv .next/standalone image/app
+          mkdir -p image/app/.next image/app/public image/app/src/og
+          rm -rf image/app/.next/static && mv .next/static image/app/.next/static
           cp -a public/. image/app/public/
           cp -a src/og/. image/app/src/og/
           test -f image/app/server.js && test -d image/node_modules/next && test -f image/app/src/og/mark.png
+          rm -rf .next   # the rest (build cache, server output already in standalone) is not packaged
           find image -exec touch -h -d '@0' {} +
           du -sh image/node_modules image/app
+          df -h /
 
       - name: Package the image
         env:
