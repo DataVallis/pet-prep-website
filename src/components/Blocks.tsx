@@ -1,7 +1,7 @@
 import { pathFor, type Locale } from "@/i18n/config";
 import { KockicaCookieTable } from "@/components/KockicaCookieTable";
 import type { Block, Dictionary } from "@/content/types";
-import { companyAddress, companyIdLabels, fillPlaceholders } from "@/content";
+import { companyAddress, companyIdLabels, companyTaxId, fillPlaceholders } from "@/content";
 import { site } from "@/lib/site";
 import { ContactCards } from "./ContactCards";
 import { AnimalsHub } from "./registry/AnimalsHub";
@@ -41,7 +41,7 @@ export function CompanyDetails({ locale }: { locale: Locale }) {
   const rows: [string, React.ReactNode][] = [
     [l.legalName, c.legalName],
     [l.address, companyAddress(locale)],
-    [l.vat, `${c.vatId}${c.vatRegistered ? ` (${l.vatPayer})` : ""}`],
+    companyTaxId(locale),
     [l.registration, c.registrationNumber],
     [l.web, <a key="w" href={c.url} className="rich-link" target="_blank" rel="noopener noreferrer">{c.url.replace(/^https:\/\/(www\.)?/, "")}</a>],
   ];

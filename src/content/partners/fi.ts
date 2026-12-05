@@ -52,7 +52,7 @@ export const fi: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "fi",
-    company: "PetPrep (yritys perustamisvaiheessa)",
+    company: "PetPrep d.o.o.",
     title: "Lehdistöpaketti",
     tagline: "Valmis lemmikkiin. Mukana koko sen elämän.",
     what: {

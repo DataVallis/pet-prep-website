@@ -1,3 +1,23 @@
+const country = { en: "Slovenia", sl: "Slovenija", de: "Slowenien", fr: "Slovénie", es: "Eslovenia", it: "Slovenia", pt: "Eslovénia", nl: "Slovenië", pl: "Słowenia", cs: "Slovinsko", hr: "Slovenija", sv: "Slovenien", da: "Slovenien", fi: "Slovenia", nb: "Slovenia" };
+
+/** A business named in legal texts (operator or store distributor). */
+export type LegalEntity = {
+  legalName: string;
+  fullName?: string;
+  founder: string;
+  street: string;
+  postalCode: string;
+  city: string;
+  country: typeof country;
+  countryCode: string;
+  /** EU VAT ID; empty when the business is not registered for VAT. */
+  vatId: string;
+  taxNumber: string;
+  vatRegistered: boolean;
+  registrationNumber: string;
+  url: string;
+};
+
 /**
  * Site-wide settings. Values marked TODO must be confirmed by David before launch.
  */
@@ -6,30 +26,48 @@ export const site = {
   /** Canonical origin, no trailing slash. Override with NEXT_PUBLIC_SITE_URL. */
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://petprep.si").replace(/\/$/, ""),
   /**
-   * Legal operator of the service (identity confirmed by David, 2026-10-15). Shown only where the law requires
-   * naming the operator (privacy policy, terms, about-page imprint, footer identity line, accessibility, cookie
-   * banner controller); never used as a brand, meta author/publisher or JSON-LD name.
-   * Currently David's sole proprietorship (s.p.); will switch to a new d.o.o. later —
-   * change these values plus the hard-coded company mentions in content/en.ts + sl.ts (grep "s.p.").
+   * Legal operator of the service: PetPrep d.o.o. (registered 2 Dec 2026, Srg 2026/40708; David 2026-12-03).
+   * Shown only where the law requires naming the operator (privacy policy, terms, about-page imprint, footer identity
+   * line, accessibility, cookie banner controller, llms.txt); never used as a meta author/publisher or JSON-LD name.
    */
   company: {
-    /** Registered legal name (AJPES). */
+    /** Short registered name (skrajšana firma, AJPES). */
+    legalName: "PetPrep d.o.o.",
+    /** Full registered name (firma). */
+    fullName: "PetPrep, razvoj in izdajanje programske opreme, izobraževanje ter druge storitve d.o.o.",
+    founder: "David Tacer",
+    street: "Cesta k Tamu 12",
+    postalCode: "2000",
+    city: "Maribor",
+    country,
+    countryCode: "SI",
+    /** Not registered for VAT: no VAT ID, only the tax number is shown. */
+    vatId: "",
+    /** Davčna številka (tax number). */
+    taxNumber: "72832231",
+    vatRegistered: false,
+    /** Matična številka (business registration number). */
+    registrationNumber: "7645902000",
+    url: "https://petprep.si",
+  } as LegalEntity,
+  /**
+   * Sells the app in App Store and Google Play on behalf of PetPrep d.o.o. until the store accounts move to the
+   * d.o.o. (David 2026-12-03: Google Play already on the s.p., App Store transfer pending). Named in the terms only.
+   */
+  storeDistributor: {
     legalName: "Data Vallis David Tacer s.p.",
     founder: "David Tacer",
     street: "Robindvor 39",
     postalCode: "2370",
     city: "Dravograd",
-    country: { en: "Slovenia", sl: "Slovenija", de: "Slowenien", fr: "Slovénie", es: "Eslovenia", it: "Slovenia", pt: "Eslovénia", nl: "Slovenië", pl: "Słowenia", cs: "Slovinsko", hr: "Slovenija", sv: "Slovenien", da: "Slovenien", fi: "Slovenia", nb: "Slovenia" },
+    country,
     countryCode: "SI",
-    /** ID za DDV (VAT ID); the business is registered for VAT. */
     vatId: "SI36130800",
-    /** Davčna številka (tax number) = the VAT ID without the country prefix. */
     taxNumber: "36130800",
     vatRegistered: true,
-    /** Matična številka (business registration number). */
     registrationNumber: "6560024000",
     url: "https://www.davidtacer.com",
-  },
+  } as LegalEntity,
   // TODO(David): create these mailboxes (or change the addresses).
   email: {
     hello: "hello@petprep.si",
@@ -62,7 +100,7 @@ export const site = {
   /** Legal texts are drafts until reviewed by a lawyer; a notice is shown while false. */
   legalReviewed: false,
   /** Last change of the privacy policy and terms (shown on those pages only). */
-  legalUpdated: "2026-11-27",
+  legalUpdated: "2026-12-03",
   /** Google Analytics 4 (consent banner: Kockica, src/components/Kockica.tsx). Analytics only runs after consent (Consent Mode v2). */
   gaMeasurementId: "G-CGSBN9N46F",
   /** Google Tag Manager container (David 2026-11-05). */

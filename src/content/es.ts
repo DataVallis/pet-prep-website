@@ -781,6 +781,7 @@ const es: Dictionary = {
               heading: "1. El servicio",
               paragraphs: [
                 "PetPrep lo presta {company}, {address}; {companyIds}, la misma empresa que es responsable del tratamiento según la política de privacidad. Estas condiciones se aplican a la aplicación PetPrep y al sitio web petprep.si.",
+                "En App Store y Google Play, la app PetPrep la distribuye en nombre y por cuenta de {company} la empresa {distributor}, {distributorAddress}; {distributorIds}, por lo que la tienda la indica como vendedor. Los pagos los procesan Apple y Google. {company} es responsable del servicio, de su contenido y funcionamiento y de la atención a los usuarios.",
                 "PetPrep es una simulación del cuidado de una mascota. Ayuda a familias y particulares a averiguar si están preparados para cuidar de una mascota real: a niños, y a adultos que quieren comprobar si una raza les encaja antes de comprar o adoptar. Es una herramienta educativa, no asesoramiento veterinario ni de ningún otro tipo profesional.",
               ],
             },
@@ -1042,7 +1043,7 @@ const es: Dictionary = {
           id: "company",
           heading: "La empresa",
           paragraphs: [
-            "PetPrep lo ofrece Data Vallis David Tacer s.p., una empresa de desarrollo de software (empresario individual) con domicilio social en Dravograd (Eslovenia). Esta misma empresa gestiona este sitio web y la app PetPrep, y es la responsable del tratamiento de los datos personales (consulta la [política de privacidad](page:privacy)).",
+            "PetPrep lo ofrece PetPrep d.o.o., una empresa de desarrollo y edición de software (sociedad de responsabilidad limitada) con domicilio social en Maribor (Eslovenia). Esta misma empresa gestiona este sitio web y la app PetPrep, y es la responsable del tratamiento de los datos personales (consulta la [política de privacidad](page:privacy)).",
           ],
         },
         { type: "company" },

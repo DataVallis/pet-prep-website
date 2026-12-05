@@ -52,7 +52,7 @@ export const nl: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "nl",
-    company: "PetPrep (in oprichting)",
+    company: "PetPrep d.o.o.",
     title: "Perskit",
     tagline: "Klaar voor een huisdier. Er zijn, een heel leven lang.",
     what: {

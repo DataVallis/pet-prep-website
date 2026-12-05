@@ -835,6 +835,7 @@ const en: Dictionary = {
               heading: "1. The service",
               paragraphs: [
                 "PetPrep is provided by {company}, {address}; {companyIds} — the same company that is the data controller under the privacy policy. These terms apply to the PetPrep app and the petprep.si website.",
+                "In the App Store and Google Play the PetPrep app is distributed on behalf of {company} by {distributor}, {distributorAddress}; {distributorIds}, which is why the store names it as the seller. Payments are processed by Apple and Google. {company} is responsible for the service, its content and operation and for user support.",
                 "PetPrep is a pet-care simulation. It helps families and individuals find out whether they are ready to care for a real pet — children, and adults who want to test whether a breed suits them before buying or adopting. It is an educational tool, not veterinary or other professional advice.",
               ],
             },
@@ -1096,7 +1097,7 @@ const en: Dictionary = {
           id: "company",
           heading: "The company",
           paragraphs: [
-            "PetPrep is provided by Data Vallis David Tacer s.p., a software development business (sole proprietorship) with its registered office in Dravograd, Slovenia. The same business operates this website and the PetPrep app and is the controller of personal data (see the [privacy policy](page:privacy)).",
+            "PetPrep is provided by PetPrep d.o.o., a software development and publishing company (private limited company) with its registered office in Maribor, Slovenia. The same company operates this website and the PetPrep app and is the controller of personal data (see the [privacy policy](page:privacy)).",
           ],
         },
         { type: "company" },

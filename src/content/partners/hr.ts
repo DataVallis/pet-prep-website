@@ -52,7 +52,7 @@ export const hr: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "hr",
-    company: "PetPrep (tvrtka u osnivanju)",
+    company: "PetPrep d.o.o.",
     title: "Medijski paket",
     tagline: "Spremni za životinju. Uz nju cijeli život.",
     what: {

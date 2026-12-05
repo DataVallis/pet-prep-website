@@ -52,7 +52,7 @@ export const nb: PartnerLocalePack = {
   },
   kit: {
     htmlLang: "nb",
-    company: "PetPrep (selskap under stiftelse)",
+    company: "PetPrep d.o.o.",
     title: "Pressemappe",
     tagline: "Klar for et kjæledyr. Der for hele livet.",
     what: {

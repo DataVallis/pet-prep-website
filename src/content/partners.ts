@@ -172,7 +172,7 @@ export const mediaKitHref = (locale: Locale): string => `/media/petprep-media-ki
 const baseKit = {
   sl: {
     htmlLang: "sl",
-    company: "PetPrep (v ustanavljanju)",
+    company: "PetPrep d.o.o.",
     title: "Medijski komplet",
     tagline: "Pripravljeni na ljubljenčka. Ob njem vse življenje.",
     what: {
@@ -215,7 +215,7 @@ const baseKit = {
   },
   en: {
     htmlLang: "en",
-    company: "PetPrep (company in formation)",
+    company: "PetPrep d.o.o.",
     title: "Media kit",
     tagline: "Ready for a pet. There for its whole life.",
     what: {
@@ -258,5 +258,5 @@ const baseKit = {
   },
 } satisfies Partial<Record<Locale, KitDoc>>;
 
-/** Media kit text (scripts/build-media-kit.mjs). Company line: PetPrep is in formation, no other company name. */
+/** Media kit text (scripts/build-media-kit.mjs). Company line: PetPrep d.o.o. (the operator, site.company), no other company name. */
 export const kitCopy: Record<Locale, KitDoc> = { ...baseKit, ...mapPacks((p) => p.kit) };
