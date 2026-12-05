@@ -105,7 +105,8 @@ jobs:
     needs: plan
     if: needs.plan.outputs.image == ''
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    # ~16,000 static pages (15 languages): next build takes ~25–30 min, so 25 was too tight.
+    timeout-minutes: 45
     permissions:
       contents: read
       packages: write
@@ -121,7 +122,7 @@ jobs:
           key: npm-alpine-${{ hashFiles('package-lock.json') }}
           restore-keys: npm-alpine-
 
-      # The one `next build` of this run (~7,600 prerendered pages), in the runtime's base image.
+      # The one `next build` of this run (~16,000 prerendered pages, ~25–30 min), in the runtime's base image.
       # /investors prerenders the "12 Weeks" counts at build time: the read-only YouTube key is passed
       # by name (-e YOUTUBE_API_KEY, never on the command line) and is not part of the image.
       - name: next build (node:22-alpine)
