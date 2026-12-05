@@ -214,7 +214,7 @@ Same server as the API (`api.petprep.si`, Hetzner, Docker). **When it deploys, d
 
 **Before (2026-11-02 … 11-03):** the site was built twice per run (the »Lint, types, build« job and again in the Docker image job, which also exported ~500 MB of build cache), `main` repeated the whole PR pipeline and the deploy shipped a 450 MB `docker save` tarball — PR ~13 min, merge → live 17–20 min.
 
-**Registry sync** (`.github/workflows/registry-sync.yml`, hourly + Run workflow, 2026-10-25): when pet-prep's `docs/research/breed-registry.json` differs from `src/content/registry/registry.json` and builds, the job commits it to `main` as `github-actions[bot]` and dispatches this workflow with target `none` = CI only (a `GITHUB_TOKEN` push starts no run by itself); the change goes live with the next daily deploy (up to ~1 day). **Care sync** (`care-sync.yml`, hourly at :47) does the same for `src/content/care/care-knowledge.json`. Neither needs a secret (pet-prep is public).
+**Registry sync** (`.github/workflows/registry-sync.yml`, hourly + Run workflow, 2026-10-25): when pet-prep's `docs/research/breed-registry.json` differs from `src/content/registry/registry.json` and builds, the job commits it to `main` as `github-actions[bot]` and dispatches this workflow with target `none` = CI only (a `GITHUB_TOKEN` push starts no run by itself); the change goes live with the next daily deploy (up to ~1 day). **Care sync** (`care-sync.yml`, hourly at :47) does the same for `src/content/care/care-knowledge.json`. Both read pet-prep (private since ~2026-11-30) with the secret `PET_PREP_READ_TOKEN` below; without it they fail at »Fetch the export from pet-prep main«.
 
 Caddy (in the API stack, `deployment/Caddyfile` of the `pet-prep` repo) terminates TLS for `petprep.si` / `www.petprep.si` and proxies to `website:3000`.
 
@@ -227,6 +227,7 @@ Caddy (in the API stack, `deployment/Caddyfile` of the `pet-prep` repo) terminat
 | `PRODUCTION_USER` | `deploy` (optional, default) |
 | `KLAVIYO_PRIVATE_API_KEY` | Klaviyo private API key (`pk_…`) with write access to Profiles, Lists and Subscriptions |
 | `KLAVIYO_LIST_ID` | ID of the Klaviyo early-access list |
+| `PET_PREP_READ_TOKEN` | fine-grained personal access token, resource owner **DataVallis**, repository **DataVallis/pet-prep** only, permission **Contents: Read-only** — Registry sync and Care sync read the exports with it. Only in this repo. When it expires the two jobs fail at the fetch step: make a new one and replace the secret. |
 
 The two Klaviyo values (and `YOUTUBE_API_KEY`) are written to `/opt/petprep/website/.env` (mode 600) on every deploy and read by the container at start.
 Without them the early-access form answers “not configured” (HTTP 503).
