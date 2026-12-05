@@ -48,7 +48,7 @@ export const investorsCopy = {
     items: [
       { tag: "Problem", text: "Children promise to care for a pet; parents have no neutral way to test it before committing money and years of care." },
       { tag: "Solution", text: "A realistic 12-week simulation with a live parent dashboard and an objective Care Score, ending in a Certificate of Responsibility." },
-      { tag: "Expansion", text: "Once the real pet comes home, an AI assistant for it: collar data, AI first contact with vets, growth and nutrition, DNA tests, partner services." },
+      { tag: "Expansion", text: "Two ways to grow: new chapters with the same virtual pet (teenager, senior years), and “My real pet” — a subscription for families with a real animal, available on its own, without the challenge." },
     ],
   },
   flywheel: {
@@ -120,6 +120,8 @@ export const investorsCopy = {
         items: [
           { name: "12-week challenge", price: "€49.99 per pet, one-time", status: "live" as Status, label: "Built" },
           { name: "Wishes (items for the pet)", price: "€2.99–€15.99, looks only", status: "live" as Status, label: "Built" },
+          { name: "Chapters 2 and 3: teenager, senior years", price: "One-time per chapter, new certificate; price not final", status: "planned" as Status, label: "Planned" },
+          { name: "Partner handbook at the certificate", price: "Referrals: shelters and adoption, puppy schools, starter kits", status: "planned" as Status, label: "Planned" },
           { name: "Series sponsorship", price: "Season packages", status: "building" as Status, label: "In progress" },
           { name: "Shop: colouring books, Curio plush, puzzles", price: "Physical and digital", status: "planned" as Status, label: "Planned" },
         ],
@@ -128,7 +130,7 @@ export const investorsCopy = {
         tag: "Phase 2 · With a real pet",
         name: "The business",
         items: [
-          { name: "AI pet-care assistant", price: "Subscription from €3.99 / month + top-ups", status: "planned" as Status, label: "Planned" },
+          { name: "“My real pet” — care assistant", price: "Subscription, also without the challenge (any pet owner); price not final", status: "planned" as Status, label: "Planned" },
           { name: "Pet insurance partners", price: "Offers parents choose to see, per referral", status: "planned" as Status, label: "Planned" },
           { name: "Vet partner network", price: "Bookings and tele-consults", status: "planned" as Status, label: "Planned" },
           { name: "DNA tests and pet-store partners", price: "Affiliate, later own kit", status: "planned" as Status, label: "Planned" },
@@ -143,7 +145,7 @@ export const investorsCopy = {
         ],
       },
     ],
-    retention: "A family that adopts after the challenge stays with PetPrep for the pet's 10–15 years, not for 12 weeks.",
+    retention: "A family that adopts after the challenge stays with PetPrep for the pet's 10–15 years, not for 12 weeks. A family that is not ready yet plays on with new chapters — and families who already own a pet can start with “My real pet” directly.",
     stageTag: "Stage",
     stage: "Pre-launch, in closed beta on iOS and Android. App Store and Google Play launch next.",
   },

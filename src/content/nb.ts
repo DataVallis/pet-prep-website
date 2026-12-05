@@ -242,7 +242,7 @@ const nb: Dictionary = {
     after: {
       eyebrow: "Når det kommer hjem",
       title: "Når det ekte kjæledyret kommer, blir PetPrep værende.",
-      text: "Trykk på «Vi har fått et ekte kjæledyr», så blir simulatoren en AI-assistent for årene som kommer – som allerede kjenner familiens rytme.",
+      text: "«Mitt ekte kjæledyr» blir en egen del av appen for dyret som bor hos dere. Dere trenger ikke ta 12-ukersutfordringen først — familier som allerede har et kjæledyr, kan begynne med en gang.",
       features: [
         { title: "Smart halsbånd", text: "Aktivitet og varsler når noe ikke stemmer." },
         { title: "AI som første kontakt", text: "Svarer raskt og sender deg videre til en ekte dyrlege." },
@@ -252,7 +252,7 @@ const nb: Dictionary = {
         { title: "Kort til dyrlegen", text: "Rasesammensetning og DNA-funn samlet på ett sted, klart for dyrlegen." },
       ],
       link: "Om AI-assistenten",
-      planned: "Under utvikling",
+      planned: "Planlagt",
     },
     species: {
       title: "Hunder og katter i dag. Flere arter kommer.",
@@ -435,7 +435,7 @@ const nb: Dictionary = {
       eyebrow: "Når det kommer hjem",
       title: "Simuleringen slutter. Stellet gjør det ikke.",
       lead:
-        "Når familien tar med et ekte kjæledyr hjem, gjør ett trykk PetPrep om til en assistent for hele dyrets liv – i sanntid, uten helsestolper som i et spill, og allerede kjent med familiens rutiner.",
+        "«Mitt ekte kjæledyr» blir en egen del av PetPrep-appen for dyret som bor hos dere: i sanntid, uten behovsmålere. Dere trenger ikke ta 12-ukersutfordringen først. Familier som fullfører den, tar med seg rytmen sin, og det virtuelle kjæledyret blir værende.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const nb: Dictionary = {
             "Barnets data fra utfordringen flyttes til assistenten bare hvis du samtykker.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Spørsmål om «Mitt ekte kjæledyr»",
+          items: [
+            { q: "Må vi ta 12-ukersutfordringen først?", a: "Nei. «Mitt ekte kjæledyr» blir et eget produkt med abonnement. Dere kan begynne så snart det er tilgjengelig, også om kjæledyret allerede bor hos dere og dere aldri har tatt utfordringen. Hvordan det skal betales, er ikke bestemt ennå." },
+            { q: "Hva skjer med det virtuelle kjæledyret?", a: "Det blir værende. Det virtuelle kjæledyret og «Mitt ekte kjæledyr» er to separate deler av appen, så en familie kan ha begge — for eksempel en ekte hund mens et yngre barn fortsatt øver med en virtuell." },
+            { q: "Når kommer det, og hva vil det koste?", a: "Det er planlagt; det finnes ennå ingen dato og ingen pris. Meld dere på tidlig tilgang, så gir vi beskjed når det åpner." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const nb: Dictionary = {
             ["Velkomstpakke: seng + skåler + leke", "15,99 € (i stedet for 17,97 €)"],
           ],
           note: "Barnet ditt kan allerede ønske seg ting i appen; de kan kjøpes så snart tingene er tilgjengelige i App Store og Google Play. Prisene gjelder for Slovenia; butikken viser prisen for ditt land.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Senere: nye kapitler",
+          intro: "12-ukersutfordringen er kapittel 1 i kjæledyrets historie. Vi planlegger de neste kapitlene med det samme kjæledyret — hvert med eget mål, egen slutt og et nytt sertifikat.",
+          head: ["Kapittel", "Hva barnet lærer", "Status"],
+          rows: [
+            ["1 — 12-ukersutfordringen", "Daglig stell av en valp eller et eldre dyr: mat, vann, rydding, ekte turer, kommandoer", "49,99 €, engangskjøp"],
+            ["2 — Tenåring", "Sta dager og tålmodig trening, den første ferien med dyrepasser, et besøk hos veterinæren", "Planlagt"],
+            ["3 — Alderdom", "Å ta vare på et kjæledyr i alderdommen: roligere turer, mer hvile, flere kontroller hos veterinæren", "Planlagt"],
+          ],
+          note: "Hvert kapittel blir et engangskjøp, ikke et abonnement. Prisene for kapittel 2 og 3 er ikke endelige ennå. Kapitlene gjelder det virtuelle kjæledyret; «Mitt ekte kjæledyr» er et eget produkt.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const nb: Dictionary = {
             { q: "Er det skummelt for barn?", a: "Nei. Konsekvensene er ekte, men skånsomme: Kjæledyret kommer til dyrlegen eller på dyrehjem, aldri noe grafisk, og det er alltid mulig å starte på nytt." },
             { q: "Hvilke dyr er tilgjengelige?", a: "[Hunder](species:dog) og [katter](species:cat) i dag: en gratis blandingshund og huskatt, og 12-ukersutfordringen med en av dem eller med alle rasene i [dyreleksikonet](page:animals), som også viser hva hver rase trenger, med kilder. Flere arter er planlagt." },
             { q: "Hvilke språk?", a: "Appen finnes på engelsk og slovensk, og dette nettstedet på 15 språk. Flere språk kommer i appen når PetPrep lanseres i nye land." },
-            { q: "Hva skjer når vi får et ekte kjæledyr?", a: "PetPrep kan bli en AI-assistent for det ekte kjæledyret deres. Denne delen er under utvikling." },
+            { q: "Hva skjer når vi får et ekte kjæledyr?", a: "«Mitt ekte kjæledyr» blir en egen del av appen for det ekte dyret deres. Dere kan bruke den uten 12-ukersutfordringen, og det virtuelle kjæledyret blir værende. Den er planlagt." },
             { q: "Kan barnet mitt leke med kjæledyret?", a: "Ja. I 12-ukersutfordringen kan barnet leke med ball eller kose når det vil, og en katt jakter på en fjærstang. Lek løfter humøret til kjæledyret, men endrer aldri Care Score." },
             { q: "Kan kjæledyret få et navn?", a: "Ja. En forelder kan gi det et navn og endre det når som helst. Navnet vises på barnets skjerm, i albumet og på diplomet." },
             { q: "Kan forelder og barn dele én telefon?", a: "Ja. Trykk på Spill som ved barnet i foreldreappen, så bytter telefonen til barnets spill. Tilbake til foreldrevisningen kommer du med din innlogging. På en delt telefon teller skritt bare mens barnets profil er aktiv." },

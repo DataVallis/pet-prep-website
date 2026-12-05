@@ -242,7 +242,7 @@ const it: Dictionary = {
     after: {
       eyebrow: "Quando arriva a casa",
       title: "Quando arriva l’animale vero, PetPrep resta.",
-      text: "Tocca «Abbiamo un animale vero» e il simulatore diventa un assistente IA per gli anni a venire, che conosce già il ritmo della tua famiglia.",
+      text: "«Il mio animale vero» sarà una parte a sé dell'app per l'animale che vive con voi. Non servirà fare prima la sfida di 12 settimane: le famiglie che hanno già un animale potranno iniziare subito.",
       features: [
         { title: "Collare smart", text: "Attività e avvisi quando qualcosa non va." },
         { title: "Primo contatto con l’IA", text: "Risponde subito, poi ti indirizza a un veterinario vero." },
@@ -252,7 +252,7 @@ const it: Dictionary = {
         { title: "Scheda per il veterinario", text: "Mix di razze e risultati del DNA in un unico posto, pronti per il veterinario." },
       ],
       link: "Informazioni sull’assistente IA",
-      planned: "In sviluppo",
+      planned: "In programma",
     },
     species: {
       title: "Oggi cani e gatti. Presto altre specie.",
@@ -435,7 +435,7 @@ const it: Dictionary = {
       eyebrow: "Quando arriva a casa",
       title: "La simulazione finisce. Le cure no.",
       lead:
-        "Quando la tua famiglia porta a casa un animale vero, con un tocco PetPrep diventa un assistente per tutta la vita dell’animale: in tempo reale, senza barre della salute e già abituato alla routine della tua famiglia.",
+        "«Il mio animale vero» sarà una parte separata dell'app PetPrep per l'animale che vive con voi: in tempo reale, senza barre dei bisogni. Non servirà fare prima la sfida di 12 settimane. Le famiglie che la completano portano con sé la propria routine, e l'animale virtuale resta.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const it: Dictionary = {
             "I dati di tuo figlio raccolti durante la sfida passano all’assistente solo se sei d’accordo.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Domande su «Il mio animale vero»",
+          items: [
+            { q: "Dobbiamo prima fare la sfida di 12 settimane?", a: "No. «Il mio animale vero» sarà un prodotto a sé, con abbonamento. Potrete iniziare appena sarà disponibile, anche se il vostro animale vive già con voi e non avete mai fatto la sfida. Le modalità di pagamento non sono ancora decise." },
+            { q: "Che fine fa l'animale virtuale?", a: "Resta. L'animale virtuale e «Il mio animale vero» sono due parti separate dell'app, quindi una famiglia può avere entrambi: per esempio un cane vero e un figlio più piccolo che si esercita ancora con uno virtuale." },
+            { q: "Quando sarà disponibile e quanto costerà?", a: "È in programma; non ci sono ancora una data né un prezzo. Iscrivetevi all'accesso anticipato e vi avviseremo quando apre." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const it: Dictionary = {
             ["Kit di benvenuto: cuccia + ciotole + gioco", "15,99 € (invece di 17,97 €)"],
           ],
           note: "Tuo figlio può già chiedere oggetti nell’app; si potranno acquistare non appena saranno disponibili su App Store e Google Play. I prezzi si riferiscono alla Slovenia; lo store mostra il prezzo per il tuo Paese.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "In arrivo: nuovi capitoli",
+          intro: "La sfida di 12 settimane è il capitolo 1 della storia del vostro animale. Stiamo preparando i capitoli successivi con lo stesso animale, ognuno con il suo obiettivo, il suo finale e un nuovo certificato.",
+          head: ["Capitolo", "Cosa impara vostro figlio", "Stato"],
+          rows: [
+            ["1 — La sfida di 12 settimane", "Cura quotidiana di un cucciolo o di un animale più grande: pasti, acqua, pulizia, passeggiate vere, comandi", "49,99 €, una tantum"],
+            ["2 — Adolescente", "Giorni di testardaggine e addestramento paziente, la prima vacanza con un pet sitter, una visita dal veterinario", "Previsto"],
+            ["3 — Vecchiaia", "Prendersi cura di un animale anziano: passeggiate più tranquille, più riposo, controlli più frequenti dal veterinario", "Previsto"],
+          ],
+          note: "Ogni capitolo sarà un acquisto una tantum, non un abbonamento. I prezzi dei capitoli 2 e 3 non sono ancora definitivi. I capitoli riguardano l'animale virtuale; «Il mio animale vero» è un prodotto separato.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const it: Dictionary = {
             { q: "Fa paura ai bambini?", a: "No. Le conseguenze sono vere ma delicate: l’animale va dal veterinario o al rifugio, mai niente di cruento, e c’è sempre un nuovo inizio." },
             { q: "Quali animali sono disponibili?", a: "Oggi [cani](species:dog) e [gatti](species:cat): un cane meticcio e un gatto domestico gratuiti e la sfida di 12 settimane con uno dei due o con tutte le razze del [registro degli animali](page:animals), che riporta anche i loro bisogni con le fonti. Sono in programma altre specie." },
             { q: "In quali lingue è disponibile?", a: "L’app è in inglese e sloveno; questo sito è in 15 lingue. Altre lingue arriveranno nell’app man mano che PetPrep sarà lanciato in nuovi Paesi." },
-            { q: "Cosa succede quando prendiamo un animale vero?", a: "PetPrep può diventare un assistente IA per il tuo animale vero. Questa parte è in sviluppo." },
+            { q: "Cosa succede quando prendiamo un animale vero?", a: "«Il mio animale vero» sarà una parte separata dell'app per il vostro animale vero. Potrete usarla senza fare la sfida di 12 settimane, e l'animale virtuale resta. È in programma." },
             { q: "Mio figlio può giocare con l’animale?", a: "Sì. Nella sfida di 12 settimane tuo figlio può giocare a palla o fare le coccole quando vuole, e un gatto insegue una canna con le piume. Il gioco migliora l’umore dell’animale ma non cambia mai il Care Score." },
             { q: "L’animale può avere un nome?", a: "Sì. Un genitore può dargli un nome e cambiarlo in qualsiasi momento. Il nome compare sullo schermo di tuo figlio, nell’album e sul certificato." },
             { q: "Genitore e figlio possono usare lo stesso telefono?", a: "Sì. Nell’app genitore tocca Gioca come accanto a tuo figlio e il telefono passa al suo gioco. Per tornare alla vista genitore serve il tuo accesso. Su un telefono condiviso i passi contano solo mentre è attivo il profilo del bambino." },

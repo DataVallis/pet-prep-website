@@ -33,7 +33,7 @@ const sl: Dictionary = {
     contactUs: "Pišite nam",
   },
   common: {
-    planned: "V razvoju",
+    planned: "V načrtu",
     plannedNote:
       "Ta stran opisuje, kaj gradimo naslednje. V aplikaciji še ni na voljo, podrobnosti se lahko še spremenijo.",
     legalDraft:
@@ -241,7 +241,7 @@ const sl: Dictionary = {
     after: {
       eyebrow: "Ko pride domov",
       title: "Ko pride pravi ljubljenček, PetPrep ostane.",
-      text: "Tapnite „Dobili smo pravega ljubljenčka“ in simulator postane AI asistent za prihodnja leta – ki že pozna ritem vaše družine.",
+      text: "„Moj pravi ljubljenček“ bo samostojen del aplikacije za žival, ki živi z vami. 12-tedenskega izziva ne bo treba narediti prej — družine, ki ljubljenčka že imajo, lahko začnejo takoj.",
       features: [
         { title: "Pametna ovratnica", text: "Aktivnost in opozorila, ko nekaj ni v redu." },
         { title: "Prvi stik z AI", text: "Hiter odgovor, nato napotitev k pravemu veterinarju." },
@@ -251,7 +251,7 @@ const sl: Dictionary = {
         { title: "Kartica za veterinarja", text: "Sestava pasem in izsledki genskega testa na enem mestu, pripravljeni za veterinarja." },
       ],
       link: "O AI asistentu",
-      planned: "V razvoju",
+      planned: "V načrtu",
     },
     species: {
       title: "Danes psi in mačke. Kmalu še druge živali.",
@@ -434,7 +434,7 @@ const sl: Dictionary = {
       eyebrow: "Ko pride domov",
       title: "Simulacija se konča. Skrb ne.",
       lead:
-        "Ko družina domov pripelje pravega ljubljenčka, en dotik spremeni PetPrep v asistenta za vse njegovo življenje – v realnem času, brez igralnih merilnikov zdravja in z že znanim ritmom vaše družine.",
+        "„Moj pravi ljubljenček“ bo ločen del aplikacije PetPrep za žival, ki živi z vami: v realnem času, brez igralnih merilnikov. 12-tedenskega izziva ne bo treba narediti prej. Družine, ki ga končajo, lahko s seboj prinesejo svoj ritem, virtualni ljubljenček pa ostane.",
       planned: true,
       blocks: [
         {
@@ -465,6 +465,16 @@ const sl: Dictionary = {
             "Otrokovi podatki iz izziva se prenesejo k asistentu le, če se strinjate.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Vprašanja o „Mojem pravem ljubljenčku“",
+          items: [
+            { q: "Ali moramo najprej narediti 12-tedenski izziv?", a: "Ne. „Moj pravi ljubljenček“ bo samostojen izdelek z naročnino. Začeli boste lahko takoj, ko bo na voljo, tudi če ljubljenček že živi z vami in izziva niste nikoli naredili. Način plačevanja še ni določen." },
+            { q: "Kaj se zgodi z virtualnim ljubljenčkom?", a: "Ostane. Virtualni ljubljenček in „Moj pravi ljubljenček“ sta dva ločena dela aplikacije, zato ima družina lahko oboje — na primer pravega psa, mlajši otrok pa še vadi z virtualnim." },
+            { q: "Kdaj bo na voljo in koliko bo stal?", a: "Je v načrtu; datuma in cene še ni. Prijavite se na zgodnji dostop in sporočili vam bomo, ko bo na voljo." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -493,6 +503,19 @@ const sl: Dictionary = {
             ["Paket „Dobrodošlica“: postelja + skledi + igrača", "15,99 € (namesto 17,97 €)"],
           ],
           note: "Otrok lahko v aplikaciji že prosi za stvari; kupiti jih bo mogoče, ko bodo na voljo v App Store in Google Play. Cene veljajo v Sloveniji, trgovina pokaže ceno za vašo državo.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "V načrtu: nova poglavja",
+          intro: "12-tedenski izziv je prvo poglavje zgodbe vašega ljubljenčka. Pripravljamo naslednja poglavja z istim ljubljenčkom — vsako s svojim ciljem, svojim koncem in novim certifikatom.",
+          head: ["Poglavje", "Kaj se otrok nauči", "Stanje"],
+          rows: [
+            ["1 — 12-tedenski izziv", "Vsakodnevna skrb za mladička ali starejšega ljubljenčka: obroki, voda, čiščenje, pravi sprehodi, ukazi", "49,99 €, enkratno"],
+            ["2 — Najstnik", "Trmasti dnevi in potrpežljivo šolanje, prvi dopust z varstvom, obisk pri veterinarju", "V načrtu"],
+            ["3 — Starost", "Skrb za ljubljenčka v starosti: nežnejši sprehodi, več počitka, pogostejši pregledi pri veterinarju", "V načrtu"],
+          ],
+          note: "Vsako poglavje bo enkraten nakup, ne naročnina. Cene poglavij 2 in 3 še niso dokončne. Poglavja so za virtualnega ljubljenčka; „Moj pravi ljubljenček“ je ločen izdelek.",
         },
         {
           type: "faq",
@@ -536,7 +559,7 @@ const sl: Dictionary = {
             { q: "Je za otroke strašljivo?", a: "Ne. Posledice so resnične, a nežne: ljubljenček gre k veterinarju ali v zavetišče, nikoli nič grafičnega, in vedno obstaja nov začetek." },
             { q: "Katere živali so na voljo?", a: "Danes [psi](species:dog) in [mačke](species:cat): brezplačni mešanček in domača mačka ter 12-tedenski izziv z njima ali s katero koli pasmo iz [registra živali](page:animals), kjer so navedene tudi njihove potrebe z viri. Druge vrste so v načrtu." },
             { q: "V katerih jezikih?", a: "Aplikacija je v angleščini in slovenščini, ta spletna stran pa v 15 jezikih. Novi jeziki aplikacije pridejo, ko bo PetPrep prišel v nove države." },
-            { q: "Kaj se zgodi, ko dobimo pravega ljubljenčka?", a: "PetPrep lahko postane AI asistent za vašega pravega ljubljenčka. Ta del je v razvoju." },
+            { q: "Kaj se zgodi, ko dobimo pravega ljubljenčka?", a: "„Moj pravi ljubljenček“ bo ločen del aplikacije za vašo pravo žival. Uporabljali ga boste lahko brez 12-tedenskega izziva, virtualni ljubljenček pa ostane. Je v načrtu." },
             { q: "Ali se otrok lahko igra z ljubljenčkom?", a: "Da. V 12-tedenskem izzivu se otrok lahko z ljubljenčkom kadar koli igra z žogo ali ga crklja, muca pa lovi palico s peresom. Igra izboljša razpoloženje ljubljenčka, Care Score pa se zaradi nje ne spremeni." },
             { q: "Ali ima lahko ljubljenček ime?", a: "Da. Starš mu lahko da ime in ga kadar koli spremeni. Ime je na otrokovem zaslonu, v albumu in na certifikatu." },
             { q: "Ali si starš in otrok lahko delita en telefon?", a: "Da. V aplikaciji starša pri otroku tapnete Igraj kot in telefon preklopi v njegovo igro. Nazaj v pogled starša pridete s svojo prijavo. Na skupnem telefonu se koraki štejejo le, ko je odprt otrokov profil." },

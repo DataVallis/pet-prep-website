@@ -242,7 +242,7 @@ const cs: Dictionary = {
     after: {
       eyebrow: "Až přijde domů",
       title: "Když přijde skutečný mazlíček, PetPrep zůstává.",
-      text: "Klepněte na „Máme skutečného mazlíčka“ a ze simulátoru se stane AI asistent na další roky – a rytmus vaší rodiny už zná.",
+      text: "„Můj skutečný mazlíček“ bude samostatná část aplikace pro zvíře, které žije s vámi. Dvanáctitýdenní výzvu nebude nutné absolvovat předem — rodiny, které už zvíře mají, můžou začít hned.",
       features: [
         { title: "Chytrý obojek", text: "Aktivita a upozornění, když něco není v pořádku." },
         { title: "AI jako první kontakt", text: "Odpoví rychle a pak předá věc skutečnému veterináři." },
@@ -252,7 +252,7 @@ const cs: Dictionary = {
         { title: "Karta pro veterináře", text: "Směs plemen a výsledky DNA na jednom místě, připravené pro veterináře." },
       ],
       link: "O AI asistentovi",
-      planned: "Ve vývoji",
+      planned: "Plánováno",
     },
     species: {
       title: "Dnes psi a kočky. Další druhy přijdou.",
@@ -435,7 +435,7 @@ const cs: Dictionary = {
       eyebrow: "Až přijde domů",
       title: "Simulace končí. Péče ne.",
       lead:
-        "Když si vaše rodina přivede domů skutečného mazlíčka, jedno klepnutí promění PetPrep v asistenta na celý jeho život – v reálném čase, bez herních ukazatelů zdraví a s rytmem vaší rodiny, který už zná.",
+        "„Můj skutečný mazlíček“ bude samostatná část aplikace PetPrep pro zvíře, které žije s vámi: v reálném čase, bez ukazatelů potřeb. Dvanáctitýdenní výzvu nebude nutné absolvovat předem. Rodiny, které ji dokončí, si vezmou svůj rytmus s sebou a virtuální mazlíček zůstane.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const cs: Dictionary = {
             "Data vašeho dítěte z výzvy se do asistenta přenesou, jen pokud s tím souhlasíte.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Otázky k části „Můj skutečný mazlíček“",
+          items: [
+            { q: "Musíme nejdřív absolvovat dvanáctitýdenní výzvu?", a: "Ne. „Můj skutečný mazlíček“ bude samostatný produkt s předplatným. Začít můžete, jakmile bude k dispozici — i když u vás mazlíček už žije a výzvu jste nikdy nedělali. Způsob placení zatím není rozhodnutý." },
+            { q: "Co bude s virtuálním mazlíčkem?", a: "Zůstane. Virtuální mazlíček a „Můj skutečný mazlíček“ jsou dvě oddělené části aplikace, takže rodina může mít obojí — třeba skutečného psa a mladší dítě, které ještě trénuje s virtuálním." },
+            { q: "Kdy bude k dispozici a kolik bude stát?", a: "Je v plánu; datum ani cenu zatím nemáme. Přihlaste se k přednostnímu přístupu a dáme vám vědět, až bude spuštěný." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const cs: Dictionary = {
             ["Uvítací balíček: pelíšek + misky + hračka", "15,99 € (místo 17,97 €)"],
           ],
           note: "Dítě už může v aplikaci prosit o věci; koupit je půjde, až budou k dispozici v App Store a Google Play. Uvedené ceny platí pro Slovinsko; obchod ukáže cenu pro vaši zemi.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Později: nové kapitoly",
+          intro: "Dvanáctitýdenní výzva je 1. kapitola příběhu vašeho mazlíčka. Připravujeme další kapitoly se stejným mazlíčkem — každou s vlastním cílem, vlastním koncem a novým certifikátem.",
+          head: ["Kapitola", "Co se dítě naučí", "Stav"],
+          rows: [
+            ["1 — Dvanáctitýdenní výzva", "Každodenní péče o štěně nebo staršího mazlíčka: krmení, voda, úklid, skutečné procházky, povely", "49,99 €, jednorázově"],
+            ["2 — Puberťák", "Tvrdohlavé dny a trpělivý výcvik, první dovolená s hlídáním, návštěva veterináře", "Plánováno"],
+            ["3 — Stáří", "Péče o mazlíčka ve stáří: klidnější procházky, víc odpočinku, častější prohlídky u veterináře", "Plánováno"],
+          ],
+          note: "Každá kapitola bude jednorázový nákup, ne předplatné. Ceny 2. a 3. kapitoly zatím nejsou konečné. Kapitoly jsou pro virtuálního mazlíčka; „Můj skutečný mazlíček“ je samostatný produkt.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const cs: Dictionary = {
             { q: "Není to pro děti strašidelné?", a: "Ne. Důsledky jsou skutečné, ale šetrné: mazlíček jde k veterináři nebo do útulku, nikdy se neděje nic drastického a vždy je možné začít znovu." },
             { q: "Která zvířata jsou k dispozici?", a: "Dnes [psi](species:dog) a [kočky](species:cat): kříženec a domácí kočka jsou zdarma a 12týdenní výzvu si můžete vybrat s jedním z nich nebo s kterýmkoli plemenem z [encyklopedie zvířat](page:animals), kde najdete i jeho doložené potřeby. Další druhy plánujeme." },
             { q: "V jakých jazycích?", a: "Aplikace je v angličtině a slovinštině, tento web v 15 jazycích. Další jazyky aplikace přibudou, až PetPrep spustíme v nových zemích." },
-            { q: "Co se stane, až si pořídíme skutečného mazlíčka?", a: "PetPrep se může stát AI asistentem pro vašeho skutečného mazlíčka. Tato část je ve vývoji." },
+            { q: "Co se stane, až si pořídíme skutečného mazlíčka?", a: "„Můj skutečný mazlíček“ bude samostatná část aplikace pro vaše skutečné zvíře. Budete ji moct používat i bez dvanáctitýdenní výzvy a virtuální mazlíček zůstane. Je v plánu." },
             { q: "Může si dítě s mazlíčkem hrát?", a: "Ano. Ve 12týdenní výzvě si dítě může hrát s míčkem nebo se mazlit, kdykoli chce, a kočka honí udičku s peříčky. Hra zlepší náladu mazlíčka, ale Care Score nikdy nezmění." },
             { q: "Může mít mazlíček jméno?", a: "Ano. Rodič mu může dát jméno a kdykoli ho změnit. Jméno je na obrazovce dítěte, v albu a na certifikátu." },
             { q: "Mohou rodič a dítě sdílet jeden telefon?", a: "Ano. V rodičovské aplikaci klepněte u dítěte na Hrát jako a telefon se přepne do jeho hry. Zpět do rodičovského přehledu se dostanete se svým přihlášením. Na sdíleném telefonu se kroky počítají jen tehdy, když je aktivní profil dítěte." },

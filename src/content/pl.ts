@@ -242,7 +242,7 @@ const pl: Dictionary = {
     after: {
       eyebrow: "Gdy zwierzę zamieszka z wami",
       title: "Gdy pojawi się prawdziwe zwierzę, PetPrep zostaje.",
-      text: "Stuknij „Mamy prawdziwe zwierzę”, a symulator stanie się asystentem AI na kolejne lata – od początku znającym rytm twojej rodziny.",
+      text: "„Moje prawdziwe zwierzę” będzie osobną częścią aplikacji dla zwierzęcia, które z wami mieszka. Nie trzeba będzie najpierw przechodzić 12-tygodniowego wyzwania — rodziny, które już mają zwierzę, mogą zacząć od razu.",
       features: [
         { title: "Inteligentna obroża", text: "Aktywność i alerty, gdy coś jest nie tak." },
         { title: "Pierwszy kontakt z AI", text: "Odpowiada szybko, a potem przekazuje sprawę prawdziwemu weterynarzowi." },
@@ -252,7 +252,7 @@ const pl: Dictionary = {
         { title: "Karta dla weterynarza", text: "Mieszanka ras i wyniki DNA w jednym miejscu, gotowe dla weterynarza." },
       ],
       link: "O asystencie AI",
-      planned: "W przygotowaniu",
+      planned: "Planowane",
     },
     species: {
       title: "Dziś psy i koty. Kolejne gatunki w drodze.",
@@ -435,7 +435,7 @@ const pl: Dictionary = {
       eyebrow: "Gdy zwierzę zamieszka z wami",
       title: "Symulacja się kończy. Opieka – nie.",
       lead:
-        "Gdy twoja rodzina przyprowadzi do domu prawdziwe zwierzę, jedno stuknięcie zamienia PetPrep w asystenta na całe jego życie – w czasie rzeczywistym, bez pasków zdrowia i od początku znającego rytm dnia twojej rodziny.",
+        "„Moje prawdziwe zwierzę” będzie osobną częścią aplikacji PetPrep dla zwierzęcia, które z wami mieszka: w czasie rzeczywistym, bez pasków potrzeb. Nie trzeba będzie najpierw przechodzić 12-tygodniowego wyzwania. Rodziny, które je ukończą, zabiorą ze sobą swój rytm, a wirtualne zwierzę zostaje.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const pl: Dictionary = {
             "Dane twojego dziecka z wyzwania przechodzą do asystenta tylko wtedy, gdy się na to zgodzisz.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Pytania o „Moje prawdziwe zwierzę”",
+          items: [
+            { q: "Czy najpierw musimy przejść 12-tygodniowe wyzwanie?", a: "Nie. „Moje prawdziwe zwierzę” będzie osobnym produktem z subskrypcją. Możecie zacząć, gdy tylko będzie dostępne — nawet jeśli zwierzę już z wami mieszka, a wyzwania nigdy nie robiliście. Sposób rozliczania nie jest jeszcze ustalony." },
+            { q: "Co się stanie z wirtualnym zwierzęciem?", a: "Zostaje. Wirtualne zwierzę i „Moje prawdziwe zwierzę” to dwie osobne części aplikacji, więc rodzina może mieć oba — na przykład prawdziwego psa, a młodsze dziecko nadal ćwiczy z wirtualnym." },
+            { q: "Kiedy będzie dostępne i ile będzie kosztować?", a: "Jest w planach; nie ma jeszcze daty ani ceny. Zapisz się na wczesny dostęp, a damy znać, gdy wystartuje." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const pl: Dictionary = {
             ["Zestaw powitalny: legowisko + miski + zabawka", "15,99 € (zamiast 17,97 €)"],
           ],
           note: "Dziecko może już prosić o rzeczy w aplikacji; kupić je będzie można, gdy będą dostępne w App Store i Google Play. Ceny dotyczą Słowenii; sklep pokazuje cenę dla twojego kraju.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "W planach: nowe rozdziały",
+          intro: "12-tygodniowe wyzwanie to rozdział 1 historii waszego zwierzęcia. Planujemy kolejne rozdziały z tym samym zwierzęciem — każdy z własnym celem, własnym zakończeniem i nowym certyfikatem.",
+          head: ["Rozdział", "Czego uczy się dziecko", "Status"],
+          rows: [
+            ["1 — 12-tygodniowe wyzwanie", "Codzienna opieka nad szczeniakiem lub starszym zwierzęciem: posiłki, woda, sprzątanie, prawdziwe spacery, komendy", "49,99 €, jednorazowo"],
+            ["2 — Nastolatek", "Uparte dni i cierpliwa nauka, pierwsze wakacje z opiekunem, wizyta u weterynarza", "Planowane"],
+            ["3 — Starość", "Opieka nad zwierzęciem w podeszłym wieku: spokojniejsze spacery, więcej odpoczynku, częstsze wizyty kontrolne u weterynarza", "Planowane"],
+          ],
+          note: "Każdy rozdział będzie jednorazowym zakupem, nie subskrypcją. Ceny rozdziałów 2 i 3 nie są jeszcze ostateczne. Rozdziały dotyczą wirtualnego zwierzęcia; „Moje prawdziwe zwierzę” to osobny produkt.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const pl: Dictionary = {
             { q: "Czy to nie jest straszne dla dzieci?", a: "Nie. Konsekwencje są prawdziwe, ale łagodne: zwierzę trafia do weterynarza albo do schroniska, nigdy nie ma drastycznych scen i zawsze można zacząć od nowa." },
             { q: "Jakie zwierzęta są dostępne?", a: "Dziś [psy](species:dog) i [koty](species:cat): darmowy pies mieszaniec i kot domowy, a także 12-tygodniowe wyzwanie z jednym z nich lub z każdą rasą z [encyklopedii zwierząt](page:animals), która podaje też ich potrzeby ze źródłami. Kolejne gatunki są planowane." },
             { q: "W jakich językach?", a: "Aplikacja jest po angielsku i słoweńsku, a ta strona w 15 językach. Kolejne języki aplikacji pojawią się, gdy PetPrep wystartuje w nowych krajach." },
-            { q: "Co się dzieje, gdy już mamy prawdziwe zwierzę?", a: "PetPrep może stać się asystentem AI dla twojego prawdziwego zwierzęcia. Ta część jest w przygotowaniu." },
+            { q: "Co się dzieje, gdy już mamy prawdziwe zwierzę?", a: "„Moje prawdziwe zwierzę” będzie osobną częścią aplikacji dla waszego prawdziwego zwierzęcia. Będzie można z niej korzystać bez 12-tygodniowego wyzwania, a wirtualne zwierzę zostaje. Jest w planach." },
             { q: "Czy dziecko może bawić się ze zwierzęciem?", a: "Tak. W 12-tygodniowym wyzwaniu dziecko może bawić się piłką lub przytulać zwierzę, kiedy chce, a kot goni wędkę z piórkami. Zabawa poprawia nastrój zwierzęcia, ale nigdy nie zmienia Care Score." },
             { q: "Czy zwierzę może mieć imię?", a: "Tak. Rodzic może nadać mu imię i zmienić je w każdej chwili. Imię widać na ekranie dziecka, w albumie i na certyfikacie." },
             { q: "Czy rodzic i dziecko mogą korzystać z jednego telefonu?", a: "Tak. W aplikacji rodzica stuknij Graj jako przy dziecku, a telefon przełączy się na jego grę. Powrót do widoku rodzica wymaga twojego logowania. Na wspólnym telefonie kroki liczą się tylko wtedy, gdy aktywny jest profil dziecka." },

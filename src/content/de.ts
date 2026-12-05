@@ -242,7 +242,7 @@ const de: Dictionary = {
     after: {
       eyebrow: "Wenn es einzieht",
       title: "Wenn das echte Haustier kommt, bleibt PetPrep.",
-      text: "Tippen Sie auf „Wir haben ein echtes Haustier“, und der Simulator wird zum KI-Assistenten für die kommenden Jahre – der den Rhythmus Ihrer Familie schon kennt.",
+      text: "„Mein echtes Haustier“ wird ein eigener Bereich der App für das Tier, das bei Ihnen lebt. Die 12-Wochen-Challenge ist dafür nicht nötig — Familien, die schon ein Haustier haben, können direkt starten.",
       features: [
         { title: "Smartes Halsband", text: "Aktivität und Hinweise, wenn etwas nicht stimmt." },
         { title: "KI als erste Anlaufstelle", text: "Antwortet schnell und übergibt dann an einen echten Tierarzt." },
@@ -252,7 +252,7 @@ const de: Dictionary = {
         { title: "Karte für den Tierarzt", text: "Rassenmix und DNA-Befunde an einem Ort, bereit für die Tierarztpraxis." },
       ],
       link: "Über den KI-Assistenten",
-      planned: "In Entwicklung",
+      planned: "Geplant",
     },
     species: {
       title: "Heute Hunde und Katzen. Weitere Tierarten folgen.",
@@ -435,7 +435,7 @@ const de: Dictionary = {
       eyebrow: "Wenn es einzieht",
       title: "Die Simulation endet. Die Fürsorge nicht.",
       lead:
-        "Wenn Ihre Familie ein echtes Haustier nach Hause holt, macht ein Tippen aus PetPrep einen Assistenten für das ganze Leben Ihres Haustiers – in Echtzeit, ohne Statusbalken und bereits vertraut mit dem Alltag Ihrer Familie.",
+        "„Mein echtes Haustier“ wird ein eigener Bereich der PetPrep-App für das Tier, das bei Ihnen lebt: in Echtzeit, ohne Bedürfnisbalken. Die 12-Wochen-Challenge müssen Sie vorher nicht machen. Familien, die sie abschließen, nehmen ihren Rhythmus mit, und das virtuelle Haustier bleibt.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const de: Dictionary = {
             "Die Daten Ihres Kindes aus der Challenge gehen nur dann in den Assistenten über, wenn Sie zustimmen.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Fragen zu „Mein echtes Haustier“",
+          items: [
+            { q: "Müssen wir zuerst die 12-Wochen-Challenge machen?", a: "Nein. „Mein echtes Haustier“ wird ein eigenes Produkt mit Abo. Sie können starten, sobald es verfügbar ist — auch wenn Ihr Haustier schon bei Ihnen lebt und Sie die Challenge nie gemacht haben. Wie abgerechnet wird, steht noch nicht fest." },
+            { q: "Was passiert mit dem virtuellen Haustier?", a: "Es bleibt. Das virtuelle Haustier und „Mein echtes Haustier“ sind zwei getrennte Bereiche der App, eine Familie kann also beides haben — zum Beispiel einen echten Hund, während ein jüngeres Kind noch mit einem virtuellen übt." },
+            { q: "Wann ist es verfügbar und was kostet es?", a: "Es ist geplant; ein Datum und einen Preis gibt es noch nicht. Melden Sie sich für den frühen Zugang an, dann sagen wir Bescheid, sobald es startet." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const de: Dictionary = {
             ["Willkommenspaket: Bett + Näpfe + Spielzeug", "15,99 € (statt 17,97 €)"],
           ],
           note: "Ihr Kind kann sich in der App schon Dinge wünschen; kaufen kann man sie, sobald die Artikel im App Store und bei Google Play verfügbar sind. Die Preise gelten für Slowenien; der Store zeigt den Preis für Ihr Land.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Später: neue Kapitel",
+          intro: "Die 12-Wochen-Challenge ist Kapitel 1 der Geschichte Ihres Haustiers. Wir planen die nächsten Kapitel mit demselben Haustier — jedes mit eigenem Ziel, eigenem Ende und einem neuen Zertifikat.",
+          head: ["Kapitel", "Was Ihr Kind lernt", "Status"],
+          rows: [
+            ["1 — Die 12-Wochen-Challenge", "Tägliche Pflege für einen Welpen oder ein älteres Tier: Mahlzeiten, Wasser, Saubermachen, echte Spaziergänge, Kommandos", "49,99 €, einmalig"],
+            ["2 — Teenager", "Sture Tage und geduldiges Training, der erste Urlaub mit Tiersitter, ein Tierarztbesuch", "Geplant"],
+            ["3 — Alter", "Pflege eines Haustiers im Alter: ruhigere Spaziergänge, mehr Ruhe, häufigere Kontrollen beim Tierarzt", "Geplant"],
+          ],
+          note: "Jedes Kapitel wird ein einmaliger Kauf, kein Abo. Die Preise für Kapitel 2 und 3 stehen noch nicht fest. Kapitel gelten für das virtuelle Haustier; „Mein echtes Haustier“ ist ein eigenes Produkt.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const de: Dictionary = {
             { q: "Macht es Kindern Angst?", a: "Nein. Die Konsequenzen sind echt, aber behutsam: Das Haustier kommt zum Tierarzt oder ins Tierheim, nie etwas Drastisches, und es gibt immer einen Neuanfang." },
             { q: "Welche Tiere gibt es?", a: "Heute [Hunde](species:dog) und [Katzen](species:cat): einen kostenlosen Mischling und eine Hauskatze sowie die 12-wöchige Challenge mit einem der beiden oder mit jeder Rasse aus dem [Tierregister](page:animals), in dem auch ihre belegten Bedürfnisse stehen. Weitere Tierarten sind geplant." },
             { q: "In welchen Sprachen?", a: "Die App gibt es auf Englisch und Slowenisch, diese Website in 15 Sprachen. Weitere App-Sprachen folgen, wenn PetPrep in neuen Ländern startet." },
-            { q: "Was passiert, wenn wir ein echtes Haustier bekommen?", a: "PetPrep kann zum KI-Assistenten für Ihr echtes Haustier werden. Dieser Teil ist in Entwicklung." },
+            { q: "Was passiert, wenn wir ein echtes Haustier bekommen?", a: "„Mein echtes Haustier“ wird ein eigener Bereich der App für Ihr echtes Tier. Sie können ihn ohne die 12-Wochen-Challenge nutzen, und das virtuelle Haustier bleibt. Er ist geplant." },
             { q: "Kann mein Kind mit dem Haustier spielen?", a: "Ja. In der 12-Wochen-Challenge kann Ihr Kind jederzeit Ball spielen oder kuscheln, und eine Katze jagt eine Federangel. Spielen hebt die Laune des Haustiers, ändert aber nie den Care Score." },
             { q: "Kann das Haustier einen Namen haben?", a: "Ja. Ein Elternteil kann ihm einen Namen geben und ihn jederzeit ändern. Der Name steht auf dem Bildschirm Ihres Kindes, im Album und auf dem Zertifikat." },
             { q: "Können sich Eltern und Kind ein Handy teilen?", a: "Ja. Tippen Sie in der Eltern-App beim Kind auf „Spielen als“, dann wechselt das Handy in sein Spiel. Zurück zur Elternansicht geht es mit Ihrer Anmeldung. Auf einem geteilten Handy zählen Schritte nur, solange das Profil des Kindes aktiv ist." },

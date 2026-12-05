@@ -242,7 +242,7 @@ const pt: Dictionary = {
     after: {
       eyebrow: "Quando ele chega a casa",
       title: "Quando chega o animal a sério, o PetPrep fica.",
-      text: "Toca em «Já temos um animal a sério» e o simulador transforma-se num assistente de IA para os anos que aí vêm – já a conhecer o ritmo da tua família.",
+      text: "«O meu animal a sério» vai ser uma parte própria da app para o animal que vive convosco. Não vai ser preciso fazer primeiro o desafio de 12 semanas: as famílias que já têm um animal podem começar logo.",
       features: [
         { title: "Coleira inteligente", text: "Atividade e alertas quando algo não está bem." },
         { title: "Primeiro contacto com IA", text: "Responde depressa e depois encaminha-te para um veterinário a sério." },
@@ -252,7 +252,7 @@ const pt: Dictionary = {
         { title: "Ficha para o veterinário", text: "Mistura de raças e resultados do ADN num só sítio, prontos para o veterinário." },
       ],
       link: "Sobre o assistente de IA",
-      planned: "Em desenvolvimento",
+      planned: "Planeado",
     },
     species: {
       title: "Cães e gatos hoje. Mais espécies a caminho.",
@@ -435,7 +435,7 @@ const pt: Dictionary = {
       eyebrow: "Quando ele chega a casa",
       title: "A simulação acaba. Os cuidados não.",
       lead:
-        "Quando a tua família leva um animal a sério para casa, um toque transforma o PetPrep num assistente para toda a vida do animal – em tempo real, sem barras de saúde e já a conhecer a rotina da tua família.",
+        "«O meu animal a sério» vai ser uma parte separada da app PetPrep para o animal que vive convosco: em tempo real, sem barras de necessidades. Não vai ser preciso fazer primeiro o desafio de 12 semanas. As famílias que o terminam levam a sua rotina, e o animal virtual fica.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const pt: Dictionary = {
             "Os dados do teu filho no desafio só passam para o assistente se concordares.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Perguntas sobre «O meu animal a sério»",
+          items: [
+            { q: "Temos de fazer primeiro o desafio de 12 semanas?", a: "Não. «O meu animal a sério» vai ser um produto próprio, com subscrição. Podem começar assim que estiver disponível, mesmo que o vosso animal já viva convosco e nunca tenham feito o desafio. A forma de pagamento ainda não está decidida." },
+            { q: "O que acontece ao animal virtual?", a: "Fica. O animal virtual e «O meu animal a sério» são duas partes separadas da app, por isso uma família pode ter as duas — por exemplo, um cão a sério e um filho mais novo que ainda treina com um virtual." },
+            { q: "Quando vai estar disponível e quanto vai custar?", a: "Está planeado; ainda não há data nem preço. Inscrevam-se no acesso antecipado e avisamos quando abrir." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const pt: Dictionary = {
             ["Pacote de boas-vindas: cama + tigelas + brinquedo", "15,99\u00a0€ (em vez de 17,97\u00a0€)"],
           ],
           note: "O teu filho já pode pedir coisas na aplicação; podem ser compradas assim que os artigos estiverem disponíveis na App Store e no Google Play. Os preços são os da Eslovénia; a loja mostra o preço do teu país.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Mais tarde: novos capítulos",
+          intro: "O desafio de 12 semanas é o capítulo 1 da história do vosso animal. Estamos a preparar os capítulos seguintes com o mesmo animal, cada um com o seu objetivo, o seu final e um novo certificado.",
+          head: ["Capítulo", "O que o vosso filho aprende", "Estado"],
+          rows: [
+            ["1 — O desafio de 12 semanas", "Cuidados diários com um cachorro ou um animal mais velho: refeições, água, limpeza, passeios a sério, comandos", "49,99\u00a0€, pagamento único"],
+            ["2 — Adolescente", "Dias de teimosia e treino com paciência, as primeiras férias com um pet sitter, uma ida ao veterinário", "Previsto"],
+            ["3 — Velhice", "Cuidar de um animal na velhice: passeios mais calmos, mais descanso, mais consultas no veterinário", "Previsto"],
+          ],
+          note: "Cada capítulo vai ser um pagamento único, não uma subscrição. Os preços dos capítulos 2 e 3 ainda não são finais. Os capítulos são para o animal virtual; «O meu animal a sério» é um produto à parte.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const pt: Dictionary = {
             { q: "É assustador para as crianças?", a: "Não. As consequências são reais, mas suaves: o animal vai ao veterinário ou para o abrigo, nunca há nada chocante e há sempre um novo começo." },
             { q: "Que animais estão disponíveis?", a: "[Cães](species:dog) e [gatos](species:cat) hoje: um cão sem raça definida e um gato doméstico gratuitos e o desafio de 12 semanas com qualquer um deles ou com todas as raças do [registo de animais](page:animals), que indica também as suas necessidades com fontes. Estão planeadas mais espécies." },
             { q: "Em que idiomas?", a: "A aplicação está em inglês e esloveno; este site está em 15 línguas. Chegam mais línguas à aplicação à medida que o PetPrep for lançado em novos países." },
-            { q: "O que acontece depois de termos um animal a sério?", a: "O PetPrep pode tornar-se um assistente de IA para o teu animal a sério. Esta parte está em desenvolvimento." },
+            { q: "O que acontece depois de termos um animal a sério?", a: "«O meu animal a sério» vai ser uma parte separada da app para o vosso animal verdadeiro. Vão poder usá-la sem fazer o desafio de 12 semanas, e o animal virtual fica. Está planeado." },
             { q: "O meu filho pode brincar com o animal?", a: "Sim. No desafio de 12 semanas, o teu filho pode brincar com a bola ou dar mimos sempre que quiser, e um gato persegue uma vara com penas. A brincadeira melhora o humor do animal, mas nunca muda o Care Score." },
             { q: "O animal pode ter um nome?", a: "Sim. Um dos pais pode dar-lhe um nome e mudá-lo a qualquer momento. O nome aparece no ecrã do teu filho, no álbum e no certificado." },
             { q: "Pais e filhos podem partilhar um telemóvel?", a: "Sim. Na aplicação dos pais, toca em Jogar como junto ao teu filho e o telemóvel passa para o jogo dele. Para voltar à vista dos pais é preciso o teu início de sessão. Num telemóvel partilhado, os passos só contam enquanto o perfil da criança está ativo." },
