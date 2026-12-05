@@ -26,7 +26,7 @@ jobs:
   sync:
     name: Sync care knowledge from pet-prep
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50   # the check step runs a full `next build` (~16,000 pages, ~25–30 min)
     env:
       GH_TOKEN: ${{ github.token }}
       SOURCE_REPO: DataVallis/pet-prep
