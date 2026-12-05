@@ -1947,6 +1947,22 @@ const fi: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "French Water Dog",
+      text: [
+        "Barbet on keskikokoinen ranskalainen vesikoira, jota on jalostettu vesilintujen metsästykseen. FCI sijoittaa sen ryhmään 8, vesikoirien osastoon. FCI:n rotumääritelmän mukaan paksu, villainen, pitkä ja kihara turkki peittää luonnontilassa koko vartalon ja muodostaa leukaan parran, jonka mukaan rotu on saanut nimensä. Sallittuja värejä ovat yksivärinen musta, harmaa, ruskea, kellanruskea, vaalea kellanruskea ja valkoinen sekä enemmän tai vähemmän kirjava. Säkäkorkeus on FCI:n rotumääritelmän mukaan uroksilla 58–65 cm ja nartuilla 53–61 cm, mutta painoa määritelmä ei ilmoita. WebMD ilmoittaa painoksi uroksilla 18–27 kg ja nartuilla 13,5–23 kg sekä keskimääräiseksi eliniäksi yli 10 vuotta; monet koirat elävät 12–14 vuotta (PetMD: 12–15 vuotta). Keskikokoinen koira on yleensä täysikasvuinen noin 12–15 kuukauden iässä (PetMD).",
+        "PetMD suosittelee vähintään tunnin liikuntaa päivittäin ja rotuyhdistykseen vedoten harjausta kaksi tai kolme kertaa viikossa, jotta turkki ei takkuuntuisi. WebMD suosittelee hampaiden harjaamista päivittäin tai joka toinen päivä ja varoittaa, että paksun turkin vuoksi barbet ylikuumenee nopeasti, joten se ei ole hyvä lenkkikaveri. PetMD:n ja WebMD:n mukaan rotu on ystävällinen ja rauhallinen, tulee hyvin toimeen lasten ja muiden lemmikkien kanssa, karvaa vähän eikä viihdy yksin pitkiä aikoja. PetMD:n mukaan barbetin pennut tarvitsevat asianmukaista sosiaalistamista.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Islanninlammaskoira on pohjoismainen paimenpystykorva, joka on hieman keskikokoista pienempi ja tanakka. Sillä on pystyt korvat ja kihara häntä. FCI sijoittaa sen ryhmään 5, osastoon pohjoismaiset vahti- ja paimenkoirat, ja rodun alkuperämaa on Islanti. FCI:n rotumääritelmän mukaan tiheä, erittäin säänkestävä kaksikerroksinen turkki esiintyy useissa väreissä, joissa on aina valkoisia merkkejä. Ihannesäkäkorkeus on uroksilla 46 cm ja nartuilla 42 cm, mutta painoa määritelmä ei ilmoita. WebMD ilmoittaa painoksi 11,3–13,6 kg (25–30 paunaa) ja keskimääräiseksi eliniäksi 12–14 vuotta (PetMD: myös 12–14 vuotta). Tämänkokoinen koira on yleensä täysikasvuinen noin 12–15 kuukauden iässä (PetMD).",
+        "Dogs NSW:n mukaan rotu tarvitsee noin 40 minuuttia liikuntaa päivässä, ja WebMD:n mukaan se tarvitsee päivittäin kohtalaisesti liikuntaa ja sopii aktiiviseen perheeseen. PetMD suosittelee harjausta vähintään kerran viikossa ja korvien tarkistamista kerran kuukaudessa; WebMD suosittelee hampaiden harjaamista päivittäin ja kylvettämistä 4–6 viikon välein. WebMD kuvaa islanninlammaskoirat rakastaviksi perhekoiriksi, jotka ovat kärsivällisiä lasten kanssa ja voivat olla onnettomia, jos ne jäävät pitkiksi ajoiksi yksin. PetMD:n mukaan ne karvaavat ympäri vuoden, voivat haukkua paljon ja pennut pitää sosiaalistaa jo nuorena. Paimennusvietin vuoksi ne jahtaavat autoja ja muita liikkuvia kohteita (WebMD), ja AKC:n mukaan turvallinen aita on välttämätön, jotta koira ei karkaa pihalta.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 
