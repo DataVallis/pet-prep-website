@@ -1870,6 +1870,45 @@
         "tricolour": "Tricolour",
         "black-tan": "Schwarz mit Brand"
       }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "Französischer Wasserhund",
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Schwarz",
+        "brown": "Braun",
+        "grey": "Grau",
+        "fawn": "Falb",
+        "black-white": "Schwarz-Weiß",
+        "brown-white": "Braun-Weiß",
+        "pale-fawn": "Hellfalb",
+        "white": "Weiß"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Islandhund",
+      "slug": "islandhund",
+      "synonyms": [
+        "Isländischer Spitz",
+        "Isländischer Schäferhund",
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Rot-Weiß",
+        "black-tan-white": "Tricolour (Schwarz, Lohfarben, Weiß)",
+        "cream-white": "Creme-Weiß",
+        "sable-white": "Zobel-Weiß",
+        "grey-white": "Grau-Weiß",
+        "chocolate-tan-white": "Tricolour (Schokobraun, Lohfarben, Weiß)",
+        "white-red": "Weiß mit roten Platten"
+      }
     }
   },
   "suitability_labels": {

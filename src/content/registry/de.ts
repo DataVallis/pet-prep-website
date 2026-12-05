@@ -1768,6 +1768,22 @@ const de: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "Französischer Wasserhund, French Water Dog",
+      text: [
+        "Der Barbet ist ein mittelgroßer französischer Wasserhund, der für die Jagd auf Wassergeflügel gezüchtet wurde; die FCI führt ihn in Gruppe 8 bei den Wasserhunden. Laut FCI-Standard bedeckt das dichte, wollige, lange und gelockte Fell im natürlichen Zustand den ganzen Körper und bildet am Kinn einen Bart, dem die Rasse ihren Namen verdankt; zugelassen sind einfarbig schwarz, grau, braun, falb, hellfalb oder weiß sowie mehr oder weniger gescheckt. Die Widerristhöhe beträgt laut FCI-Standard 58–65 cm bei Rüden und 53–61 cm bei Hündinnen; ein Gewicht nennt der Standard nicht. WebMD gibt 18–27 kg bei Rüden und 13,5–23 kg bei Hündinnen an; die durchschnittliche Lebenserwartung liege bei über 10 Jahren, viele Hunde würden 12 bis 14 Jahre alt (PetMD: 12–15 Jahre). Als mittelgroßer Hund ist er meist mit etwa 12–15 Monaten ausgewachsen (PetMD).",
+        "PetMD empfiehlt mindestens eine Stunde Bewegung am Tag und, unter Berufung auf den Rasseclub, zwei- bis dreimal pro Woche zu bürsten, damit das Fell nicht verfilzt; WebMD rät, alle ein bis zwei Tage die Zähne zu putzen, und warnt, das dichte Fell lasse den Barbet schnell überhitzen, weshalb er sich nicht als Begleiter zum Joggen eigne. PetMD und WebMD beschreiben einen freundlichen, ruhigen Hund, der sich gut mit Kindern und anderen Haustieren versteht, kaum haart und langes Alleinsein schlecht verträgt; laut PetMD brauchen Barbet-Welpen eine gute Sozialisierung.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Isländischer Spitz, Isländischer Schäferhund, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Der Islandhund ist ein nordischer Hütespitz von knapp mittlerer Größe und kräftigem Körperbau, mit Stehohren und Ringelrute; die FCI führt ihn in Gruppe 5 (Spitze und Hunde vom Urtyp) bei den nordischen Wach- und Hütehunden, Ursprungsland ist Island. Laut FCI-Standard hat er ein dichtes, äußerst wetterfestes Doppelfell in mehreren Farben, stets mit weißen Abzeichen; die ideale Widerristhöhe liegt bei 46 cm für Rüden und 42 cm für Hündinnen. Ein Gewicht nennt der Standard nicht; WebMD gibt 11,3–13,6 kg (25 bis 30 Pfund) an und eine durchschnittliche Lebenserwartung von 12 bis 14 Jahren (PetMD: ebenfalls 12–14 Jahre). Als Hund dieser Größe ist er meist mit etwa 12–15 Monaten ausgewachsen (PetMD).",
+        "Dogs NSW nennt etwa 40 Minuten Bewegung am Tag, und WebMD schreibt, die Rasse brauche täglich moderate Bewegung und passe zu einer aktiven Familie. PetMD empfiehlt, mindestens einmal pro Woche zu bürsten und einmal im Monat die Ohren zu kontrollieren; WebMD rät zu täglichem Zähneputzen und einem Bad alle 4 bis 6 Wochen. WebMD beschreibt liebevolle Familienhunde, die mit Kindern geduldig umgehen und unglücklich werden können, wenn man sie lange allein lässt; PetMD weist darauf hin, dass sie ganzjährig haaren, viel bellen können und dass Welpen von klein auf sozialisiert werden sollten. Wegen ihres Hütetriebs rennen sie Autos und anderen bewegten Objekten hinterher (WebMD), und laut AKC ist ein sicherer Zaun unerlässlich, damit sie nicht aus dem Garten entkommen.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 
