@@ -747,11 +747,19 @@ const nb: Dictionary = {
               heading: "13. Endringer",
               paragraphs: ["Vi gir deg beskjed i appen om viktige endringer før de trer i kraft. Datoen øverst viser den nyeste versjonen."],
             },
+            {
+              heading: "14. YouTube API-tjenester",
+              paragraphs: [
+                "PetPrep publiserer egne korte videoer på sin egen YouTube-kanal (@petprep-si) med et internt verktøy som bruker YouTube API-tjenester. Verktøyet logger bare inn på vår egen kanal, med vår egen Google-konto. Det ber aldri besøkende på dette nettstedet eller brukere av appen om å logge inn med Google, og det verken får tilgang til, samler inn, lagrer eller deler data om YouTube-brukere.",
+                "Når du ser videoene våre på YouTube eller innebygd på dette nettstedet, gjelder [YouTubes vilkår for bruk](https://www.youtube.com/t/terms), og Google behandler data som beskrevet i [Googles personvernerklæring](https://policies.google.com/privacy).",
+                "De eneste dataene verktøyet lagrer, gjelder våre egne opplastinger: video-ID, tittel og tidspunkt for opplasting. Tillatelsen vi har gitt verktøyet, kan når som helst trekkes tilbake på [siden for Googles sikkerhetsinnstillinger](https://security.google.com/settings/security/permissions); etter tilbaketrekking sletter vi de lagrede autorisasjonstokenene innen 7 dager.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Informasjonskapsler",
+          heading: "15. Informasjonskapsler",
           paragraphs: [
             "Nødvendige informasjonskapsler holder nettstedet i gang og husker samtykkevalget ditt. Alle andre informasjonskapsler settes bare hvis du tillater dem i banneret, etter kategori: funksjonelle (ekstra funksjoner), analyse (Google Analytics: hvilke sider som besøkes) og markedsføring (YouTube-videoer innebygd på noen sider; vi viser ikke annonser på dette nettstedet). Google Tag Manager setter ikke selv informasjonskapsler, og hver tagg den laster inn, følger valget ditt. Du kan når som helst endre eller trekke tilbake valget ditt.",
             "Tabellen nedenfor lages automatisk av samtykkebanneret ut fra det det finner på dette nettstedet, så den viser informasjonskapslene vi faktisk bruker.",

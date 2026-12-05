@@ -747,11 +747,19 @@ const fr: Dictionary = {
               heading: "13. Modifications",
               paragraphs: ["Nous vous informerons dans l’application des modifications importantes avant leur entrée en vigueur. La date indiquée en haut de la page correspond à la dernière version."],
             },
+            {
+              heading: "14. Services d’API YouTube",
+              paragraphs: [
+                "PetPrep publie ses propres vidéos courtes sur sa propre chaîne YouTube (@petprep-si) à l’aide d’un outil interne qui utilise les services d’API YouTube. L’outil se connecte uniquement à notre chaîne, avec notre propre compte Google. Il ne demande jamais aux visiteurs de ce site ni aux utilisateurs de l’application de se connecter avec Google, et il n’accède à aucune donnée des utilisateurs de YouTube, ne la collecte, ne la conserve ni ne la partage.",
+                "Lorsque vous regardez nos vidéos sur YouTube ou intégrées à ce site, les [conditions d’utilisation de YouTube](https://www.youtube.com/t/terms) s’appliquent, et Google traite les données comme décrit dans les [règles de confidentialité de Google](https://policies.google.com/privacy).",
+                "Les seules données que l’outil conserve concernent nos propres mises en ligne : identifiant de la vidéo, titre et heure de mise en ligne. L’autorisation donnée à l’outil peut être révoquée à tout moment sur la [page des paramètres de sécurité Google](https://security.google.com/settings/security/permissions) ; après la révocation, nous supprimons les jetons d’autorisation enregistrés dans un délai de 7 jours.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Les cookies nécessaires assurent le fonctionnement du site web et mémorisent votre choix de consentement. Tous les autres cookies ne sont déposés que si vous les autorisez dans le bandeau, par catégorie : fonctionnels (fonctions supplémentaires), analytiques (Google Analytics : pages consultées) et publicitaires (vidéos YouTube intégrées sur certaines pages ; nous ne diffusons pas de publicité sur ce site web). Google Tag Manager ne dépose lui-même aucun cookie, et chaque balise qu’il charge respecte votre choix. Vous pouvez modifier ou retirer votre choix à tout moment.",
             "Le tableau ci-dessous est généré automatiquement par le bandeau de consentement à partir de ce qu’il détecte sur ce site web : il indique donc les cookies que nous utilisons réellement.",

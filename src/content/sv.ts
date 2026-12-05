@@ -747,11 +747,19 @@ const sv: Dictionary = {
               heading: "13. Ändringar",
               paragraphs: ["Vi berättar om viktiga ändringar i appen innan de börjar gälla. Datumet överst visar den senaste versionen."],
             },
+            {
+              heading: "14. YouTube API-tjänster",
+              paragraphs: [
+                "PetPrep publicerar egna korta videor på sin egen YouTube-kanal (@petprep-si) med ett internt verktyg som använder YouTube API-tjänster. Verktyget loggar bara in på vår egen kanal, med vårt eget Google-konto. Det ber aldrig besökare på den här webbplatsen eller användare av appen att logga in med Google, och det varken kommer åt, samlar in, lagrar eller delar data om YouTube-användare.",
+                "När du tittar på våra videor på YouTube eller inbäddade på den här webbplatsen gäller [YouTubes användarvillkor](https://www.youtube.com/t/terms), och Google behandlar data enligt [Googles integritetspolicy](https://policies.google.com/privacy).",
+                "Den enda data verktyget sparar gäller våra egna uppladdningar: video-id, titel och tidpunkt för uppladdningen. Behörigheten vi har gett verktyget kan när som helst återkallas på [sidan för Googles säkerhetsinställningar](https://security.google.com/settings/security/permissions); efter återkallandet raderar vi de sparade auktoriseringstokenerna inom 7 dagar.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Nödvändiga cookies håller webbplatsen igång och kommer ihåg ditt val om samtycke. Alla andra cookies sätts bara om du tillåter dem i bannern, per kategori: funktionella (extra funktioner), analys (Google Analytics: vilka sidor som besöks) och marknadsföring (YouTube-videor inbäddade på vissa sidor; vi visar inga annonser på den här webbplatsen). Google Tag Manager sätter själv inga cookies, och varje tagg som den laddar följer ditt val. Du kan när som helst ändra eller återkalla ditt val.",
             "Tabellen nedan skapas automatiskt av samtyckesbannern utifrån vad den hittar på den här webbplatsen, så den visar de cookies vi faktiskt använder.",

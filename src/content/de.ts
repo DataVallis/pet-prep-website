@@ -747,11 +747,19 @@ const de: Dictionary = {
               heading: "13. Änderungen",
               paragraphs: ["Über wichtige Änderungen informieren wir Sie in der App, bevor sie wirksam werden. Das Datum oben zeigt die aktuelle Fassung."],
             },
+            {
+              heading: "14. YouTube-API-Dienste",
+              paragraphs: [
+                "PetPrep veröffentlicht eigene Kurzvideos auf dem eigenen YouTube-Kanal (@petprep-si) mit einem internen Tool, das die YouTube-API-Dienste nutzt. Das Tool meldet sich nur bei unserem eigenen Kanal an, mit unserem eigenen Google-Konto. Es fordert Besucher dieser Website oder Nutzer der App nie auf, sich mit Google anzumelden, und es greift auf keine Daten von YouTube-Nutzern zu und erhebt, speichert oder teilt keine solchen Daten.",
+                "Wenn Sie unsere Videos auf YouTube oder eingebettet auf dieser Website ansehen, gelten die [Nutzungsbedingungen von YouTube](https://www.youtube.com/t/terms); Google verarbeitet Daten wie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy) beschrieben.",
+                "Das Tool speichert nur Daten über unsere eigenen Uploads: Video-ID, Titel und Zeitpunkt des Uploads. Die Berechtigung, die wir dem Tool erteilt haben, kann jederzeit auf der [Seite mit den Google-Sicherheitseinstellungen](https://security.google.com/settings/security/permissions) widerrufen werden; nach dem Widerruf löschen wir die gespeicherten Autorisierungstoken innerhalb von 7 Tagen.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Cookies",
+          heading: "15. Cookies",
           paragraphs: [
             "Notwendige Cookies halten die Website funktionsfähig und speichern Ihre Einwilligungsentscheidung. Alle anderen Cookies werden nur gesetzt, wenn Sie sie im Banner erlauben, nach Kategorie: Funktion (zusätzliche Funktionen), Analyse (Google Analytics: welche Seiten besucht werden) und Werbung (auf einigen Seiten eingebettete YouTube-Videos; auf dieser Website schalten wir keine Werbung). Google Tag Manager selbst setzt keine Cookies, und jedes Tag, das er lädt, richtet sich nach Ihrer Entscheidung. Sie können Ihre Entscheidung jederzeit ändern oder widerrufen.",
             "Die folgende Tabelle erstellt das Einwilligungsbanner automatisch aus dem, was es auf dieser Website erkennt; sie listet daher die Cookies, die wir tatsächlich verwenden.",

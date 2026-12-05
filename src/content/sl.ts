@@ -801,11 +801,19 @@ const sl: Dictionary = {
               heading: "13. Spremembe",
               paragraphs: ["O pomembnih spremembah vas obvestimo v aplikaciji, preden začnejo veljati. Datum na vrhu kaže zadnjo različico."],
             },
+            {
+              heading: "14. Storitve YouTube API",
+              paragraphs: [
+                "PetPrep svoje kratke videe objavlja na lastnem YouTube kanalu (@petprep-si) z notranjim orodjem, ki uporablja storitve YouTube API. Orodje se prijavi samo v naš kanal, z našim Google računom. Obiskovalcev te spletne strani in uporabnikov aplikacije nikoli ne prosi za prijavo z Googlom ter do podatkov uporabnikov YouTuba ne dostopa, jih ne zbira, ne hrani in ne deli.",
+                "Ko si naše videe ogledate na YouTubu ali vdelane na tej spletni strani, veljajo [pogoji storitve YouTube](https://www.youtube.com/t/terms), Google pa podatke obdeluje, kot je opisano v [Googlovem pravilniku o zasebnosti](https://policies.google.com/privacy).",
+                "Orodje hrani samo podatke o naših lastnih objavah: ID videa, naslov in čas objave. Pooblastilo, ki smo ga dali orodju, je mogoče kadar koli preklicati na [Googlovi strani z varnostnimi nastavitvami](https://security.google.com/settings/security/permissions); po preklicu shranjene žetone za pooblastilo izbrišemo v 7 dneh.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Piškotki",
+          heading: "15. Piškotki",
           paragraphs: [
             "Nujni piškotki skrbijo za delovanje strani in si zapomnijo vašo izbiro glede piškotkov. Vse druge piškotke nastavimo samo, če jih dovolite v pasici, po kategorijah: funkcionalni (dodatne funkcije), analitični (Google Analytics: katere strani obiskovalci odpirajo) in oglaševalski (videi z YouTuba, vdelani na nekaterih straneh; oglasov na tej spletni strani ne prikazujemo). Google Tag Manager sam ne nastavlja piškotkov, vsaka oznaka, ki jo naloži, pa upošteva vašo izbiro. Izbiro lahko kadar koli spremenite ali prekličete.",
             "Spodnjo tabelo samodejno ustvari pasica za privolitev glede na to, kar zazna na tej spletni strani, zato prikazuje piškotke, ki jih dejansko uporabljamo.",

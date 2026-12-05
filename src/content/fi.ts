@@ -747,11 +747,19 @@ const fi: Dictionary = {
               heading: "13. Muutokset",
               paragraphs: ["Kerromme tärkeistä muutoksista sovelluksessa ennen kuin ne tulevat voimaan. Ylhäällä oleva päivämäärä kertoo uusimman version."],
             },
+            {
+              heading: "14. YouTube API -palvelut",
+              paragraphs: [
+                "PetPrep julkaisee omia lyhytvideoitaan omalla YouTube-kanavallaan (@petprep-si) sisäisellä työkalulla, joka käyttää YouTube API -palveluja. Työkalu kirjautuu vain omalle kanavallemme omalla Google-tilillämme. Se ei koskaan pyydä tämän verkkosivuston kävijöitä tai sovelluksen käyttäjiä kirjautumaan Googlella, eikä se käytä, kerää, tallenna tai jaa YouTube-käyttäjien tietoja.",
+                "Kun katsot videoitamme YouTubessa tai tälle verkkosivustolle upotettuina, sovelletaan [YouTuben käyttöehtoja](https://www.youtube.com/t/terms), ja Google käsittelee tietoja [Googlen tietosuojakäytännön](https://policies.google.com/privacy) mukaisesti.",
+                "Työkalu säilyttää vain tietoja omista latauksistamme: videon tunnuksen, otsikon ja latausajan. Työkalulle antamamme valtuutuksen voi peruuttaa milloin tahansa [Googlen suojausasetusten sivulla](https://security.google.com/settings/security/permissions); peruutuksen jälkeen poistamme tallennetut valtuutustunnukset 7 päivän kuluessa.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Evästeet",
+          heading: "15. Evästeet",
           paragraphs: [
             "Välttämättömät evästeet pitävät verkkosivuston toiminnassa ja muistavat suostumusvalintasi. Kaikki muut evästeet asetetaan vain, jos sallit ne bannerissa, luokittain: toiminnalliset (lisätoiminnot), analytiikka (Google Analytics: mitä sivuja vieraillaan) ja markkinointi (joillekin sivuille upotetut YouTube-videot; emme näytä mainoksia tällä sivustolla). Google Tag Manager ei itse aseta evästeitä, ja jokainen sen lataama tagi noudattaa valintaasi. Voit muuttaa tai perua valintasi milloin tahansa.",
             "Suostumusbanneri luo alla olevan taulukon automaattisesti sen perusteella, mitä se löytää tältä sivustolta, joten siinä ovat ne evästeet, joita todella käytämme.",

@@ -31,6 +31,7 @@ Site-wide settings — domain, e-mail addresses, company details, launch state, 
 
 - `launchState: "prelaunch"` → calls to action ask for early access by e-mail. Set `"live"` and fill `stores.ios` / `stores.android` at launch.
 - `legalReviewed: false` → privacy policy and terms show a “being finalised with legal advisors” notice.
+- Privacy policy section **14. YouTube API Services** (all 15 languages, David 2026-12-05): required by the YouTube API audit for the reels uploader in `pet-prep` (`docs/engineering/YOUTUBE_REELS.md`) — own channel only, links to YouTube ToS, Google Privacy Policy and the revocation page; cookies became section 15. Legal-section paragraphs and items render `[label](url)` links (`RichText`).
 
 ## Animal register (M5-R11)
 

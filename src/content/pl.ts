@@ -747,11 +747,19 @@ const pl: Dictionary = {
               heading: "13. Zmiany",
               paragraphs: ["O ważnych zmianach poinformujemy cię w aplikacji, zanim wejdą w życie. Data na górze strony wskazuje najnowszą wersję."],
             },
+            {
+              heading: "14. Usługi API YouTube",
+              paragraphs: [
+                "PetPrep publikuje własne krótkie filmy na własnym kanale YouTube (@petprep-si) za pomocą wewnętrznego narzędzia, które korzysta z usług API YouTube. Narzędzie loguje się wyłącznie do naszego kanału, przy użyciu naszego własnego konta Google. Nigdy nie prosi odwiedzających tę stronę ani użytkowników aplikacji o zalogowanie się przez Google i nie uzyskuje dostępu do danych użytkowników YouTube, nie zbiera ich, nie przechowuje ani nie udostępnia.",
+                "Gdy oglądasz nasze filmy w YouTube lub osadzone na tej stronie, obowiązują [Warunki korzystania z YouTube](https://www.youtube.com/t/terms), a Google przetwarza dane zgodnie z [Polityką prywatności Google](https://policies.google.com/privacy).",
+                "Narzędzie przechowuje wyłącznie dane o naszych własnych przesłanych filmach: identyfikator filmu, tytuł i czas przesłania. Upoważnienie udzielone narzędziu można w każdej chwili cofnąć na [stronie ustawień zabezpieczeń Google](https://security.google.com/settings/security/permissions); po cofnięciu usuwamy zapisane tokeny autoryzacyjne w ciągu 7 dni.",
+              ],
+            },
           ],
         },
         {
           type: "cookies",
-          heading: "14. Pliki cookie",
+          heading: "15. Pliki cookie",
           paragraphs: [
             "Niezbędne pliki cookie zapewniają działanie strony i zapamiętują twój wybór dotyczący zgody. Wszystkie inne pliki cookie są ustawiane tylko wtedy, gdy pozwolisz na to w banerze, według kategorii: funkcjonalne (dodatkowe funkcje), analityczne (Google Analytics: które strony są odwiedzane) i reklamowe (filmy z YouTube osadzone na niektórych stronach; na tej stronie nie wyświetlamy reklam). Sam Google Tag Manager nie ustawia plików cookie, a każdy tag, który ładuje, respektuje twój wybór. Swój wybór możesz w każdej chwili zmienić lub wycofać.",
             "Poniższą tabelę automatycznie tworzy baner zgody na podstawie tego, co wykrywa na tej stronie, więc pokazuje pliki cookie, których faktycznie używamy.",
