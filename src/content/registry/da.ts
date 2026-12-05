@@ -1815,6 +1815,22 @@ const da: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "Fransk vandhund, French Water Dog",
+      text: [
+        "Barbet er en mellemstor fransk vandhund, avlet til jagt på vandfugle; FCI fører den i gruppe 8 blandt vandhundene. FCI-standarden beskriver en tyk, uldagtig, lang og krøllet pels, der i sin naturlige tilstand dækker hele kroppen og danner et skæg på hagen, som har givet racen dens navn. Standarden tillader ensfarvet sort, grå, brun, fawn, lys fawn eller hvid samt mere eller mindre broget. FCI-standarden angiver en højde på 58–65 cm for hanner og 53–61 cm for tæver, men ingen vægt; WebMD angiver 18–27 kg for hanner og 13,5–23 kg for tæver og skriver, at den gennemsnitlige levetid er over 10 år, og at mange hunde bliver 12 til 14 år (PetMD: 12–15 år). Som mellemstor hund er den som regel udvokset ved omkring 12–15 måneder (PetMD).",
+        "PetMD anbefaler mindst en times motion hver dag og, med henvisning til racens klub, børstning to til tre gange om ugen, så pelsen ikke filtrer; WebMD anbefaler tandbørstning hver eller hver anden dag og advarer om, at den tykke pels gør, at barbeten hurtigt bliver for varm, så den ikke er nogen god løbepartner. PetMD og WebMD beskriver en venlig, rolig hund, der kommer godt ud af det med børn og andre kæledyr, ikke fælder meget og ikke trives med at være alene i lange perioder; PetMD skriver, at barbethvalpe har brug for en grundig socialisering.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Islandsk spids, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Islandsk fårehund er en nordisk hyrdespids, lidt under mellemstor og kraftigt bygget, med opretstående ører og en krøllet hale; FCI fører den i gruppe 5 blandt de nordiske vogter- og hyrdehunde, med Island som oprindelsesland. FCI-standarden beskriver en tyk, ekstremt vejrbestandig dobbeltpels i flere farver, altid med hvide aftegn, og angiver en ideel højde på 46 cm for hanner og 42 cm for tæver, men ingen vægt; WebMD angiver 11,3–13,6 kg (25 til 30 pund) og en gennemsnitlig levetid på 12 til 14 år (PetMD: også 12–14 år). Som hund af denne størrelse er den som regel udvokset ved omkring 12–15 måneder (PetMD).",
+        "Dogs NSW angiver omkring 40 minutters motion om dagen, og WebMD skriver, at racen har brug for moderat motion hver dag og passer til en aktiv familie. PetMD anbefaler børstning mindst en gang om ugen og kontrol af ørerne en gang om måneden; WebMD anbefaler daglig tandbørstning og et bad hver 4. til 6. uge. WebMD beskriver kærlige familiehunde, der er tålmodige over for børn og kan blive kede af det, hvis de er alene i lange perioder; PetMD bemærker, at de fælder hele året, kan gø meget, og at hvalpene bør socialiseres fra en tidlig alder. På grund af hyrdeinstinktet jagter de biler og andre bevægelige ting (WebMD), og AKC skriver, at et sikkert hegn er afgørende for at forhindre dem i at slippe ud af haven.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
     finnish_lapphund: {
       aka: "Finnish Lapponian Dog, Suomenlapinkoira, Lapinkoira, Lappie, Lapphund",
       text: [

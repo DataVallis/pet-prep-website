@@ -1465,14 +1465,28 @@
       "synonyms": [
         "Russisk mynde",
         "Russian wolfhound"
-      ]
+      ],
+      "colours": {
+        "white-red": "Hvid med røde pletter",
+        "white": "Hvid",
+        "sable": "Rød zobel",
+        "brindle": "Tigret",
+        "black-tan": "Sort og tan",
+        "black": "Sort"
+      }
     },
     "bouvier_des_flandres": {
       "name": "Bouvier des Flandres",
       "slug": "bouvier-des-flandres",
       "synonyms": [
         "Bouvier"
-      ]
+      ],
+      "colours": {
+        "grey-brindle": "Mørkegrå tigret",
+        "brindle": "Tigret",
+        "black-brindle": "Tigret med sort anstrøg",
+        "black": "Sort"
+      }
     },
     "japanese_chin": {
       "name": "Japansk chin",
@@ -1480,7 +1494,11 @@
       "synonyms": [
         "Japanese chin",
         "Japansk spaniel"
-      ]
+      ],
+      "colours": {
+        "black-white": "Sort/hvid",
+        "red-white": "Rød/hvid"
+      }
     },
     "leonberger": {
       "name": "Leonberger",
@@ -1498,14 +1516,28 @@
       "synonyms": [
         "Miniature bull terrier",
         "Mini bullterrier"
-      ]
+      ],
+      "colours": {
+        "white": "Hvid",
+        "brindle": "Tigret",
+        "black-brindle": "Sort tigret",
+        "red": "Rød",
+        "fawn": "Fawn",
+        "tricolour": "Trefarvet"
+      }
     },
     "norwich_terrier": {
       "name": "Norwich terrier",
       "slug": "norwich-terrier",
       "synonyms": [
         "Norwichterrier"
-      ]
+      ],
+      "colours": {
+        "red": "Rød",
+        "wheaten": "Hvedefarvet",
+        "black-tan": "Sort og tan",
+        "grizzle": "Grizzle"
+      }
     },
     "schipperke": {
       "name": "Schipperke",
@@ -1520,7 +1552,11 @@
         "Tervuren",
         "Belgisk tervueren",
         "Belgian tervuren"
-      ]
+      ],
+      "colours": {
+        "fawn": "Fawn med sort maske",
+        "grey": "Grå med sort maske"
+      }
     },
     "belgian_sheepdog": {
       "name": "Belgisk hyrdehund groenendael",
@@ -1535,7 +1571,13 @@
     "toy_fox_terrier": {
       "name": "Toy fox terrier",
       "slug": "toy-fox-terrier",
-      "synonyms": []
+      "synonyms": [],
+      "colours": {
+        "tricolour": "Trefarvet (hvid, sort og tan)",
+        "chocolate-tan-white": "Hvid, chokoladebrun og tan",
+        "tan-white": "Hvid med tan aftegn",
+        "black-white": "Hvid med sorte aftegn"
+      }
     },
     "gordon_setter": {
       "name": "Gordon setter",
@@ -1548,7 +1590,15 @@
       "synonyms": [
         "Afghanhund",
         "Afghan hound"
-      ]
+      ],
+      "colours": {
+        "gold-black-mask": "Gylden med sort maske",
+        "cream": "Creme",
+        "red-black-mask": "Rød med sort maske",
+        "black": "Sort",
+        "black-tan": "Sort og tan",
+        "blue": "Blå"
+      }
     },
     "australian_silky_terrier": {
       "name": "Australsk silky terrier",
@@ -1561,7 +1611,12 @@
     "parson_russell_terrier": {
       "name": "Parson russell terrier",
       "slug": "parson-russell-terrier",
-      "synonyms": []
+      "synonyms": [],
+      "colours": {
+        "white-tan": "Hvid med tan aftegn",
+        "tricolour": "Trefarvet",
+        "white-black": "Hvid med sorte aftegn"
+      }
     },
     "wire_fox_terrier": {
       "name": "Foxterrier strihåret",
@@ -1569,7 +1624,12 @@
       "synonyms": [
         "Strihåret foxterrier",
         "Wire fox terrier"
-      ]
+      ],
+      "colours": {
+        "tricolour": "Trefarvet",
+        "white-tan": "Hvid med tan aftegn",
+        "white-black": "Hvid med sorte aftegn"
+      }
     },
     "manchester_terrier": {
       "name": "Manchesterterrier",
@@ -1910,6 +1970,43 @@
         "grizzle-tan": "Grizzle og tan",
         "tricolour": "Trefarvet",
         "black-tan": "Sort og tan"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "Fransk vandhund",
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Sort",
+        "brown": "Brun",
+        "grey": "Grå",
+        "fawn": "Fawn",
+        "black-white": "Sort/hvid",
+        "brown-white": "Brun/hvid",
+        "pale-fawn": "Lys fawn",
+        "white": "Hvid"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Islandsk fårehund",
+      "slug": "islandsk-faarehund",
+      "synonyms": [
+        "Islandsk spids",
+        "Islandsk hyrdehund",
+        "Icelandic Sheepdog",
+        "Icelandic Spitz"
+      ],
+      "colours": {
+        "red-white": "Rød/hvid",
+        "black-tan-white": "Trefarvet (sort, tan og hvid)",
+        "cream-white": "Creme/hvid",
+        "sable-white": "Rød zobel/hvid",
+        "grey-white": "Grå/hvid",
+        "chocolate-tan-white": "Chokoladebrun, tan og hvid",
+        "white-red": "Hvid med røde pletter"
       }
     }
   },
