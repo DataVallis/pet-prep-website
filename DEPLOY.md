@@ -8,11 +8,13 @@ The site runs on the **same Hetzner server as the PetPrep API** (`api.petprep.si
 
 | Event | What runs | Deploys? |
 |---|---|---|
-| Pull request | CI (`ci-deploy.yml`: lint, tests, tsc, shellcheck + harnesses, one `next build`, smoke test, image to GHCR) | no |
-| Push / merge to `main` | CI (or reuses the green image of the same git tree) | **no** |
-| Registry sync / care sync (hourly bots) | commit to `main` + dispatch `ci-deploy.yml` with target `none` = CI only | **no** |
+| Pull request | CI (`ci-deploy.yml`: lint, tests, tsc, shellcheck + harnesses; **no `next build` since 2026-12-05** unless the PR has the label `full-build`) | no |
+| Push / merge to `main` | CI checks only (no build since 2026-12-05) | **no** |
+| Registry sync / care sync (daily bots, 00:17 / 00:37 UTC) | commit to `main` + dispatch `ci-deploy.yml` with target `none` = CI only | **no** |
 | **Daily** — `.github/workflows/daily-deploy.yml`, **03:47 Europe/Ljubljana** | `deploy/daily-deploy.sh`: when `main` has commits the site does not run yet **and** CI on the `main` head is green → Run workflow on `main`, target `production` | **yes** |
 | **By hand** — Actions → CI & Deploy → Run workflow, branch `main`, target `production` | reuses the tested image of the tree (or builds + tests first) and deploys it | **yes** |
+
+**Actions minutes (David 2026-12-05 — Actions stopped on the spending limit; the repo is private, every minute is billed).** Measured 12-01 → 12-05: ~630 job-minutes, of which ~430 were PR builds (`next build` ~29 min each). Since then the full build (~16,000 pages) runs only in a production run (daily or by hand), a Run workflow started by a person (target `none`), a PR labelled `full-build`, or every run while the repository variable `WEB_CI_BUILD` is `always`. **Website CI OK** is then green on checks alone (no marker). **Trade-off:** a change that breaks `next build` (e.g. missing words for a breed) is caught by the daily production run, which then deploys nothing (red run) — label risky PRs `full-build`. The registry / care syncs still build before they commit.
 
 - `gh workflow run ci-deploy.yml --ref main -f target=production` = the manual deploy from a terminal.
 - Target `none` (the default) = a CI run on `main` only.
@@ -36,9 +38,9 @@ old images by hand (55 % used). David: »načeloma ni treba deployat tako pogost
 Nothing on the site needs near-real-time deploys. A change merged or synced to `main` reaches
 petprep.si with the **next daily deploy — at most ~1 day later** (plus any GitHub delay):
 
-- **Animal register** (`registry-sync.yml`, hourly): a breed flipping to "in the app" after an app
+- **Animal register** (`registry-sync.yml`, daily 00:17 UTC, before the deploy): a breed flipping to "in the app" after an app
   release shows on the site the next morning, not within the hour.
-- **Care knowledge** (`care-sync.yml`, hourly): same.
+- **Care knowledge** (`care-sync.yml`, daily 00:37 UTC): same.
 - **Vet directories / countries, languages, breeds, copy** (agent / human PRs): same.
 - Unaffected: `/investors` counts revalidate hourly at runtime (YouTube, cached a day) — no deploy needed.
 
