@@ -9,7 +9,9 @@ name: Registry sync
 # "CI & Deploy" with target none = CI only (a push by GITHUB_TOKEN starts no workflow; a dispatch
 # does). Since 2026-11-04 (DEPLOY.md) the change goes live with the next daily deploy (03:47
 # Europe/Ljubljana, daily-deploy.yml) — an availability flip reaches petprep.si up to ~1 day later.
-# No secret needed: pet-prep is public and is read anonymously (git ls-remote + raw.githubusercontent.com).
+# pet-prep is private since ~2026-11-30, so the job reads it with the secret PET_PREP_READ_TOKEN
+# (fine-grained token, DataVallis/pet-prep only, Contents: read-only — README »Repository secrets«).
+# This repo's GITHUB_TOKEN cannot read another private repo; it is still used for the commit and dispatch.
 # When the check fails (a new breed needs words / a portrait first) it only warns: the website
 # breed PR (pet-prep ADD_BREED_RUNBOOK §9) then carries the registry.
 
@@ -30,7 +32,7 @@ jobs:
   sync:
     name: Sync the register from pet-prep
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 50   # the check step runs a full `next build` (~16,000 pages, ~25–30 min)
     env:
       GH_TOKEN: ${{ github.token }}
       SOURCE_REPO: DataVallis/pet-prep
@@ -43,13 +45,15 @@ jobs:
 
       - name: Fetch the export from pet-prep main
         id: fetch
+        env:
+          # pet-prep is private: read it with its own read-only token (GITHUB_TOKEN gets 404 there).
+          PET_PREP_READ_TOKEN: ${{ secrets.PET_PREP_READ_TOKEN }}
         run: |
           set -euo pipefail
-          # Read the public repo anonymously (git + raw.githubusercontent.com): since 2026-11-05 this
-          # repo's GITHUB_TOKEN gets 404 from the API for DataVallis/pet-prep, while anonymous reads work.
-          sha="$(git ls-remote "https://github.com/${SOURCE_REPO}.git" refs/heads/main | cut -f1)"
+          [ -n "${PET_PREP_READ_TOKEN:-}" ] || { echo "::error title=Missing secret::PET_PREP_READ_TOKEN is not set — a fine-grained token with Contents: read-only on ${SOURCE_REPO} (README »Repository secrets«)."; exit 1; }
+          sha="$(GH_TOKEN="$PET_PREP_READ_TOKEN" gh api "repos/${SOURCE_REPO}/commits/main" --jq .sha)" || { echo "::error::could not read ${SOURCE_REPO} main — is PET_PREP_READ_TOKEN expired or missing access to ${SOURCE_REPO}?"; exit 1; }
           [ -n "$sha" ] || { echo "::error::could not read ${SOURCE_REPO} main"; exit 1; }
-          curl -fsSL --retry 3 "https://raw.githubusercontent.com/${SOURCE_REPO}/${sha}/${SOURCE_PATH}" > "$RUNNER_TEMP/registry.json"
+          GH_TOKEN="$PET_PREP_READ_TOKEN" gh api -H "Accept: application/vnd.github.raw" "repos/${SOURCE_REPO}/contents/${SOURCE_PATH}?ref=${sha}" > "$RUNNER_TEMP/registry.json"
           # Never copy an error page or a different schema over the register.
           node -e 'const r=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));if(r.schema_version!==2||!Array.isArray(r.breeds)||r.breeds.length===0)throw new Error("unexpected export: schema "+r.schema_version)' "$RUNNER_TEMP/registry.json"
           echo "sha=${sha}" >>"$GITHUB_OUTPUT"
