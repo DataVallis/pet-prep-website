@@ -1677,6 +1677,22 @@ const nb: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "Fransk vannhund, French Water Dog",
+      text: [
+        "Barbet er en middelsstor fransk vannhund, avlet for jakt på vannfugl; FCI fører den opp i gruppe 8 blant vannhundene. FCI-standarden beskriver en tykk, ullen, lang og krøllet pels som i naturlig tilstand dekker hele kroppen og danner skjegg på haken – det er derfra rasen har navnet sitt – og tillater ensfarget svart, grå, brun, falben, lys falben eller hvit, eller mer eller mindre flekket pels. Mankehøyden er 58–65 cm for hannhunder og 53–61 cm for tisper; FCI-standarden oppgir ingen vekt. WebMD oppgir 18–27 kg for hannhunder og 13,5–23 kg for tisper, og sier at den gjennomsnittlige levealderen er over ti år, og at mange hunder blir 12 til 14 år (PetMD: 12–15 år). En hund av middels størrelse er vanligvis utvokst ved rundt 12–15 måneder (PetMD).",
+        "PetMD anbefaler minst én times mosjon hver dag og, med henvisning til raseklubben, børsting to til tre ganger i uken for å hindre floker; WebMD anbefaler tannpuss hver eller annenhver dag og advarer om at den tykke pelsen gjør at barbeten fort blir overopphetet, og at den derfor ikke er noen god joggepartner. PetMD og WebMD beskriver en vennlig og rolig hund som kommer godt overens med barn og andre dyr, røyter lite og ikke trives med å være alene lenge av gangen; PetMD sier at barbetvalper trenger god sosialisering.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Islandshund, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Islandsk fårehund er en nordisk gjeterspisshund, litt under middels stor og kraftig bygd, med stående ører og krøllet hale; FCI fører den opp i gruppe 5 blant de nordiske vakt- og gjeterhundene, med Island som opprinnelsesland. FCI-standarden beskriver en tykk, svært værbestandig dobbel pels i flere farger, alltid med hvite tegn, og oppgir en ideell mankehøyde på 46 cm for hannhunder og 42 cm for tisper; FCI-standarden oppgir ingen vekt. WebMD oppgir 11,3–13,6 kg (25 til 30 pund) og en gjennomsnittlig levealder på 12 til 14 år (PetMD: også 12–14 år). En hund av denne størrelsen er vanligvis utvokst ved rundt 12–15 måneder (PetMD).",
+        "Dogs NSW oppgir omtrent 40 minutter mosjon om dagen, og WebMD sier at rasen trenger moderat mosjon hver dag og passer for en aktiv familie. PetMD anbefaler børsting minst én gang i uken og ørekontroll én gang i måneden; WebMD anbefaler daglig tannpuss og et bad hver fjerde til sjette uke. WebMD beskriver kjærlige familiehunder som er tålmodige med barn og kan bli ulykkelige hvis de blir alene lenge av gangen; PetMD skriver at de røyter hele året, kan bjeffe mye, og at valpene bør sosialiseres fra tidlig alder. På grunn av gjeteinstinktet jager de biler og andre bevegelige gjenstander (WebMD), og AKC sier at et sikkert gjerde er avgjørende for å hindre at de rømmer fra hagen.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
     kerry_blue_terrier: {
       aka: "Kerry Blue Terrier, Kerry Blue",
       text: [

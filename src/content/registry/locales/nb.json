@@ -1965,6 +1965,43 @@
         "tricolour": "Trefarget",
         "black-tan": "Svart med brune tegn"
       }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "Fransk vannhund",
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Svart",
+        "brown": "Brun",
+        "grey": "Grå",
+        "fawn": "Falben",
+        "black-white": "Svart og hvit",
+        "brown-white": "Brun og hvit",
+        "pale-fawn": "Lys falben",
+        "white": "Hvit"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Islandsk fårehund",
+      "slug": "islandsk-farehund",
+      "synonyms": [
+        "Islandshund",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Rød og hvit",
+        "black-tan-white": "Trefarget (svart, brun og hvit)",
+        "cream-white": "Krem og hvit",
+        "sable-white": "Sobel og hvit",
+        "grey-white": "Grå og hvit",
+        "chocolate-tan-white": "Trefarget (sjokoladebrun, brun og hvit)",
+        "white-red": "Hvit med røde flekker"
+      }
     }
   },
   "suitability_labels": {
