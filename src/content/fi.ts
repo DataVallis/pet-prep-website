@@ -242,7 +242,7 @@ const fi: Dictionary = {
     after: {
       eyebrow: "Kun lemmikki tulee kotiin",
       title: "Kun oikea lemmikki saapuu, PetPrep jää.",
-      text: "Napauta ”Saimme oikean lemmikin”, niin simulaattorista tulee tekoälyavustaja tuleville vuosille – ja se tuntee jo perheesi rytmin.",
+      text: "”Oma oikea lemmikki” on sovellukseen tuleva oma osio eläimelle, joka asuu kanssanne. 12 viikon haastetta ei tarvitse tehdä ensin — perheet, joilla on jo lemmikki, voivat aloittaa heti.",
       features: [
         { title: "Älypanta", text: "Aktiivisuus ja hälytykset, kun jokin on vialla." },
         { title: "Tekoäly ensikontaktina", text: "Vastaa nopeasti ja ohjaa sitten oikealle eläinlääkärille." },
@@ -435,7 +435,7 @@ const fi: Dictionary = {
       eyebrow: "Kun lemmikki tulee kotiin",
       title: "Simulaatio päättyy. Hoito ei.",
       lead:
-        "Kun perheesi tuo oikean lemmikin kotiin, yksi napautus muuttaa PetPrepin avustajaksi eläimen koko elämän ajaksi – reaaliajassa, ilman tarvepalkkeja ja jo valmiiksi perheesi arkeen tottuneena.",
+        "”Oma oikea lemmikki” on PetPrep-sovellukseen tuleva erillinen osio eläimelle, joka asuu kanssanne: reaaliajassa, ilman tarvepalkkeja. 12 viikon haastetta ei tarvitse tehdä ensin. Haasteen suorittaneet perheet saavat ottaa rytminsä mukaan, ja virtuaalinen lemmikki jää.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const fi: Dictionary = {
             "Lapsesi haasteen tiedot siirtyvät avustajaan vain, jos hyväksyt sen.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Kysymyksiä osiosta ”Oma oikea lemmikki”",
+          items: [
+            { q: "Pitääkö meidän tehdä ensin 12 viikon haaste?", a: "Ei. ”Oma oikea lemmikki” on oma tuotteensa kuukausitilauksella. Voitte aloittaa heti, kun se on saatavilla — vaikka lemmikki asuisi jo kanssanne ettekä olisi koskaan tehneet haastetta." },
+            { q: "Mitä virtuaaliselle lemmikille tapahtuu?", a: "Se jää. Virtuaalinen lemmikki ja ”Oma oikea lemmikki” ovat sovelluksen kaksi erillistä osaa, joten perheellä voi olla molemmat — esimerkiksi oikea koira, kun nuorempi lapsi harjoittelee vielä virtuaalisen kanssa." },
+            { q: "Milloin se tulee ja mitä se maksaa?", a: "Se on kehitteillä; päivämäärää tai lopullista hintaa ei vielä ole. Ilmoittaudu ennakkokäyttöön, niin kerromme, kun se avautuu." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const fi: Dictionary = {
             ["Tervetulopaketti: peti + kupit + lelu", "15,99 € (17,97 €:n sijaan)"],
           ],
           note: "Lapsesi voi jo toivoa tavaroita sovelluksessa; niitä voi ostaa, kun ne ovat saatavilla App Storessa ja Google Playssa. Hinnat koskevat Sloveniaa; kauppa näyttää maasi hinnan.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Myöhemmin: uusia lukuja",
+          intro: "12 viikon haaste on lemmikkinne tarinan ensimmäinen luku. Suunnittelemme seuraavia lukuja saman lemmikin kanssa — jokaisella oma tavoite, oma loppu ja uusi todistus.",
+          head: ["Luku", "Mitä lapsi oppii", "Tila"],
+          rows: [
+            ["1 — Pentu (12 viikon haaste)", "Päivittäinen hoito: ruoka, vesi, siivous, oikeat lenkit, ensimmäiset käskyt", "49,99 €, kertamaksu"],
+            ["2 — Teini", "Itsepäiset päivät ja kärsivällinen koulutus, ensimmäinen loma lemmikkivahdin kanssa, eläinlääkärikäynti", "Suunnitteilla"],
+            ["3 — Vanhuus", "Vanhemman lemmikin hoitaminen sairauden aikana; hyvästit vain, jos sinä vanhempana valitset ne", "Suunnitteilla"],
+          ],
+          note: "Jokainen luku on kertaostos, ei tilaus. Lukujen 2 ja 3 hinnat eivät ole vielä lopullisia. Luvut koskevat virtuaalista lemmikkiä; ”Oma oikea lemmikki” on erillinen tuote.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const fi: Dictionary = {
             { q: "Onko se lapsille pelottavaa?", a: "Ei. Seuraukset ovat todellisia mutta lempeitä: lemmikki joutuu eläinlääkäriin tai löytöeläinkotiin, mitään järkyttävää ei näytetä, ja aina voi aloittaa alusta." },
             { q: "Mitä eläimiä on saatavilla?", a: "Nyt [koirat](species:dog) ja [kissat](species:cat): maksuton sekarotuinen koira ja kotikissa sekä 12 viikon haaste jommankumman tai minkä tahansa [eläinhakemiston](page:animals) rodun kanssa – hakemistossa on myös niiden tarpeet lähteineen. Lisää lajeja on suunnitteilla." },
             { q: "Millä kielillä?", a: "Sovellus on englanniksi ja sloveniaksi, tämä verkkosivusto 15 kielellä. Sovellukseen tulee lisää kieliä, kun PetPrep laajenee uusiin maihin." },
-            { q: "Mitä tapahtuu, kun saamme oikean lemmikin?", a: "PetPrepistä voi tulla tekoälyavustaja oikealle lemmikillesi. Tämä osa on kehitteillä." },
+            { q: "Mitä tapahtuu, kun saamme oikean lemmikin?", a: "”Oma oikea lemmikki” on sovellukseen tuleva erillinen osio oikealle eläimellenne. Sitä voi käyttää ilman 12 viikon haastetta, ja virtuaalinen lemmikki jää. Se on kehitteillä." },
             { q: "Voiko lapseni leikkiä lemmikin kanssa?", a: "Kyllä. 12 viikon haasteessa lapsesi voi leikkiä pallolla tai rapsutella milloin haluaa, ja kissa jahtaa höyhenonkea. Leikki parantaa lemmikin mielialaa, mutta se ei koskaan muuta Care Scorea." },
             { q: "Voiko lemmikillä olla nimi?", a: "Kyllä. Vanhempi voi antaa sille nimen ja vaihtaa sen milloin tahansa. Nimi näkyy lapsen näytöllä, albumissa ja todistuksessa." },
             { q: "Voivatko vanhempi ja lapsi jakaa yhden puhelimen?", a: "Kyllä. Napauta vanhemman sovelluksessa lapsesi kohdalla Pelaa nimellä, niin puhelin vaihtuu lapsen peliin. Takaisin vanhemman näkymään pääset omalla kirjautumisellasi. Jaetussa puhelimessa askeleet lasketaan vain, kun lapsen profiili on käytössä." },

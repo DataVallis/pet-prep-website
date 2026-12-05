@@ -242,7 +242,7 @@ const es: Dictionary = {
     after: {
       eyebrow: "Cuando llega a casa",
       title: "Cuando llega la mascota real, PetPrep se queda.",
-      text: "Pulsa «Ya tenemos una mascota real» y el simulador se convierte en un asistente de IA que ya conoce el ritmo de tu familia, para los años que vienen.",
+      text: "«Mi mascota real» será una parte propia de la app para el animal que vive contigo. No hará falta hacer antes el reto de 12 semanas: las familias que ya tienen mascota podrán empezar enseguida.",
       features: [
         { title: "Collar inteligente", text: "Actividad y avisos cuando algo no va bien." },
         { title: "Primer contacto con IA", text: "Responde rápido y luego te pasa a un veterinario de verdad." },
@@ -435,7 +435,7 @@ const es: Dictionary = {
       eyebrow: "Cuando llega a casa",
       title: "La simulación termina. Los cuidados, no.",
       lead:
-        "Cuando tu familia lleva a casa una mascota real, con un solo toque PetPrep se convierte en un asistente para toda la vida de la mascota: funciona en tiempo real, sin barras de salud, y ya conoce la rutina de tu familia.",
+        "«Mi mascota real» será una parte independiente de la app PetPrep para el animal que vive contigo: en tiempo real, sin barras de necesidades. No hará falta hacer antes el reto de 12 semanas. Las familias que lo terminen se llevan su rutina, y la mascota virtual se queda.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const es: Dictionary = {
             "Los datos de tu hijo del reto solo pasan al asistente si tú lo aceptas.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Preguntas sobre «Mi mascota real»",
+          items: [
+            { q: "¿Tenemos que hacer antes el reto de 12 semanas?", a: "No. «Mi mascota real» será un producto propio, con suscripción mensual. Podréis empezar en cuanto esté disponible, aunque vuestra mascota ya viva con vosotros y nunca hayáis hecho el reto." },
+            { q: "¿Qué pasa con la mascota virtual?", a: "Se queda. La mascota virtual y «Mi mascota real» son dos partes separadas de la app, así que una familia puede tener las dos: por ejemplo, un perro de verdad y un hijo pequeño que todavía practica con uno virtual." },
+            { q: "¿Cuándo estará disponible y cuánto costará?", a: "Está en desarrollo; todavía no hay fecha ni precio definitivo. Apúntate al acceso anticipado y te avisaremos cuando abra." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const es: Dictionary = {
             ["Pack de bienvenida: cama + comedero y bebedero + juguete", "15,99 € (en lugar de 17,97 €)"],
           ],
           note: "Tu hijo ya puede pedir cosas en la app; se podrán comprar en cuanto los artículos estén disponibles en App Store y Google Play. Los precios son los de Eslovenia; la tienda muestra el precio de tu país.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Más adelante: nuevos capítulos",
+          intro: "El reto de 12 semanas es el capítulo 1 de la historia de tu mascota. Estamos preparando los siguientes capítulos con la misma mascota, cada uno con su objetivo, su final y un nuevo certificado.",
+          head: ["Capítulo", "Qué aprende tu hijo", "Estado"],
+          rows: [
+            ["1 — Cachorro (el reto de 12 semanas)", "Cuidado diario: comidas, agua, limpieza, paseos reales, primeras órdenes", "49,99 €, pago único"],
+            ["2 — Adolescente", "Días de cabezonería y adiestramiento con paciencia, las primeras vacaciones con un cuidador, una visita al veterinario", "Previsto"],
+            ["3 — Vejez", "Cuidar de una mascota mayor durante una enfermedad; la despedida solo si tú, como padre o madre, la eliges", "Previsto"],
+          ],
+          note: "Cada capítulo será un pago único, no una suscripción. Los precios de los capítulos 2 y 3 aún no son definitivos. Los capítulos son para la mascota virtual; «Mi mascota real» es un producto aparte.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const es: Dictionary = {
             { q: "¿Asusta a los niños?", a: "No. Las consecuencias son reales pero suaves: la mascota va al veterinario o a la protectora, nunca hay nada desagradable y siempre hay una nueva oportunidad." },
             { q: "¿Qué mascotas hay disponibles?", a: "Hoy, [perros](species:dog) y [gatos](species:cat): un perro mestizo y un gato doméstico gratuitos y el reto de 12 semanas con cualquiera de los dos o con cualquier raza del [registro de animales](page:animals), que también recoge sus necesidades con fuentes. Hay más especies previstas." },
             { q: "¿En qué idiomas?", a: "La app está en inglés y esloveno; esta web, en 15 idiomas. Llegarán más idiomas a la app a medida que PetPrep se lance en nuevos países." },
-            { q: "¿Qué pasa cuando tengamos una mascota real?", a: "PetPrep puede convertirse en un asistente de IA para tu mascota real. Esta parte está en desarrollo." },
+            { q: "¿Qué pasa cuando tengamos una mascota real?", a: "«Mi mascota real» será una parte independiente de la app para tu animal de verdad. Podrás usarla sin hacer el reto de 12 semanas, y la mascota virtual se queda. Está en desarrollo." },
             { q: "¿Mi hijo puede jugar con la mascota?", a: "Sí. En el reto de 12 semanas, tu hijo puede jugar a la pelota o dar mimos cuando quiera, y un gato persigue una caña con plumas. El juego mejora el humor de la mascota, pero nunca cambia el Care Score." },
             { q: "¿La mascota puede tener nombre?", a: "Sí. Un padre o una madre puede ponerle nombre y cambiarlo cuando quiera. El nombre aparece en la pantalla de tu hijo, en el álbum y en el certificado." },
             { q: "¿Pueden compartir un teléfono un padre y un hijo?", a: "Sí. En la app de padres, toca Jugar como junto a tu hijo y el teléfono pasa a su juego. Para volver a la vista de padres hace falta tu inicio de sesión. En un teléfono compartido, los pasos solo cuentan mientras el perfil del niño está activo." },

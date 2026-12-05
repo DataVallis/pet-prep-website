@@ -241,7 +241,7 @@ const en: Dictionary = {
     after: {
       eyebrow: "When it comes home",
       title: "When the real pet arrives, PetPrep stays.",
-      text: "Tap “We got a real pet” and the simulator becomes an AI assistant for the years ahead — already knowing your family's rhythm.",
+      text: "“My real pet” will be its own part of the app for the animal that lives with you. You won't need the 12-week challenge first — families who already have a pet can start right away.",
       features: [
         { title: "Smart collar", text: "Activity and alerts when something is off." },
         { title: "AI first contact", text: "Answers fast, then hands over to a real vet." },
@@ -434,7 +434,7 @@ const en: Dictionary = {
       eyebrow: "When it comes home",
       title: "The simulation ends. The care does not.",
       lead:
-        "When your family brings a real pet home, one tap turns PetPrep into an assistant for the animal's whole life — in real time, without health bars, and already familiar with your family's routine.",
+        "“My real pet” will be a separate part of the PetPrep app for the animal that lives with you: in real time, without health bars. You won't need to do the 12-week challenge first. Families who finish it can bring their routine along, and the virtual pet stays.",
       planned: true,
       blocks: [
         {
@@ -465,6 +465,16 @@ const en: Dictionary = {
             "Your child's data from the challenge moves to the assistant only if you agree.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Questions about “My real pet”",
+          items: [
+            { q: "Do we need to do the 12-week challenge first?", a: "No. “My real pet” will be a product of its own, with a monthly subscription. You can start as soon as it is available, even if your pet already lives with you and you never did the challenge." },
+            { q: "What happens to the virtual pet?", a: "It stays. The virtual pet and “My real pet” are two separate parts of the app, so a family can have both — for example a real dog, and a younger child who is still practising with a virtual one." },
+            { q: "When will it be available, and what will it cost?", a: "It is in development, and there is no date or final price yet. Join early access and we will let you know when it opens." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -493,6 +503,19 @@ const en: Dictionary = {
             ["Welcome bundle: bed + bowls + toy", "€15.99 (instead of €17.97)"],
           ],
           note: "Your child can already ask for things in the app; buying opens once the items are available in the App Store and Google Play. Prices are for Slovenia; the store shows the price for your country.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Coming later: new chapters",
+          intro: "The 12-week challenge is chapter 1 of your pet's story. We are planning the next chapters with the same pet — each with its own goal, its own ending and a new certificate.",
+          head: ["Chapter", "What your child learns", "Status"],
+          rows: [
+            ["1 — Puppy (the 12-week challenge)", "Daily care: meals, water, cleaning up, real walks, first commands", "€49.99, one-time"],
+            ["2 — Teenager", "Stubborn days and patient training, the first holiday with a pet-sitter, a visit to the vet", "Planned"],
+            ["3 — Senior years", "Caring for an older pet through an illness; saying goodbye only if you as a parent choose it", "Planned"],
+          ],
+          note: "Each chapter will be a one-time purchase, not a subscription. Prices for chapters 2 and 3 are not final yet. Chapters are for the virtual pet; “My real pet” is a separate product.",
         },
         {
           type: "faq",
@@ -536,7 +559,7 @@ const en: Dictionary = {
             { q: "Is it scary for children?", a: "No. Consequences are real but gentle: the pet goes to the vet or the shelter, never anything graphic, and there is always a fresh start." },
             { q: "Which animals are available?", a: "[Dogs](species:dog) and [cats](species:cat) today: a free mixed-breed dog and domestic cat, and the 12-week challenge with either of them or with any breed in the [animal register](page:animals), which also lists their sourced needs. More species are planned." },
             { q: "Which languages?", a: "The app is in English and Slovenian; this website is in 15 languages. More app languages are coming as PetPrep launches in new countries." },
-            { q: "What happens after we get a real pet?", a: "PetPrep can become an AI assistant for your real pet. This part is in development." },
+            { q: "What happens after we get a real pet?", a: "“My real pet” will be a separate part of the app for your real animal. You can use it without doing the 12-week challenge first, and the virtual pet stays. It is in development." },
             { q: "Can my child play with the pet?", a: "Yes. In the 12-week challenge your child can play ball or cuddle the pet whenever they like, and a cat chases a feather wand. Play lifts the pet's mood but never changes the Care Score." },
             { q: "Can the pet have a name?", a: "Yes. A parent can give it a name and change it anytime. The name shows on your child's screen, in the album and on the certificate." },
             { q: "Can a parent and a child share one phone?", a: "Yes. In the parent app, tap Play as next to your child and the phone switches to their game. Getting back to the parent view needs your sign-in. On a shared phone, steps count only while the child's profile is active." },

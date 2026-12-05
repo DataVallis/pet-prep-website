@@ -242,7 +242,7 @@ const hr: Dictionary = {
     after: {
       eyebrow: "Kad stigne kući",
       title: "Kad stigne pravi ljubimac, PetPrep ostaje.",
-      text: "Dodirni „Dobili smo pravog ljubimca“ i simulator postaje AI asistent za godine koje dolaze – a već poznaje ritam tvoje obitelji.",
+      text: "„Moj pravi ljubimac“ bit će zaseban dio aplikacije za životinju koja živi s vama. 12-tjedni izazov neće trebati odraditi prije — obitelji koje već imaju ljubimca mogu odmah početi.",
       features: [
         { title: "Pametna ogrlica", text: "Aktivnost i upozorenja kad nešto nije u redu." },
         { title: "AI prvi kontakt", text: "Brzo odgovara, a zatim te upućuje pravom veterinaru." },
@@ -435,7 +435,7 @@ const hr: Dictionary = {
       eyebrow: "Kad stigne kući",
       title: "Simulacija završava. Briga ne.",
       lead:
-        "Kad tvoja obitelj dovede pravog ljubimca kući, jedan dodir pretvara PetPrep u asistenta za cijeli život životinje – u stvarnom vremenu, bez traka života i već upoznat s ritmom tvoje obitelji.",
+        "„Moj pravi ljubimac“ bit će zaseban dio aplikacije PetPrep za životinju koja živi s vama: u stvarnom vremenu, bez traka potreba. 12-tjedni izazov neće trebati odraditi prije. Obitelji koje ga završe ponijet će svoj ritam, a virtualni ljubimac ostaje.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const hr: Dictionary = {
             "Podaci tvog djeteta iz izazova prelaze u asistenta samo ako se složiš.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Pitanja o „Mom pravom ljubimcu“",
+          items: [
+            { q: "Moramo li prvo odraditi 12-tjedni izazov?", a: "Ne. „Moj pravi ljubimac“ bit će zaseban proizvod s mjesečnom pretplatom. Možete početi čim bude dostupan, čak i ako ljubimac već živi s vama, a izazov nikad niste radili." },
+            { q: "Što se događa s virtualnim ljubimcem?", a: "Ostaje. Virtualni ljubimac i „Moj pravi ljubimac“ dva su odvojena dijela aplikacije, pa obitelj može imati oboje — primjerice pravog psa, dok mlađe dijete još vježba s virtualnim." },
+            { q: "Kada će biti dostupan i koliko će koštati?", a: "U razvoju je; datuma ni konačne cijene još nema. Prijavite se za rani pristup i javit ćemo vam kad se otvori." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const hr: Dictionary = {
             ["Paket dobrodošlice: ležaljka + zdjelice + igračka", "15,99 € (umjesto 17,97 €)"],
           ],
           note: "Dijete već može tražiti stvari u aplikaciji; kupiti ih se može čim budu dostupne u trgovinama App Store i Google Play. Cijene vrijede za Sloveniju; trgovina prikazuje cijenu za tvoju zemlju.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Uskoro: nova poglavlja",
+          intro: "12-tjedni izazov prvo je poglavlje priče vašeg ljubimca. Pripremamo sljedeća poglavlja s istim ljubimcem — svako sa svojim ciljem, svojim krajem i novim certifikatom.",
+          head: ["Poglavlje", "Što dijete uči", "Status"],
+          rows: [
+            ["1 — Štene (12-tjedni izazov)", "Svakodnevna briga: obroci, voda, čišćenje, prave šetnje, prve naredbe", "49,99 €, jednokratno"],
+            ["2 — Tinejdžer", "Tvrdoglavi dani i strpljiva dresura, prvi odmor uz čuvanje, posjet veterinaru", "U planu"],
+            ["3 — Starost", "Briga o starijem ljubimcu tijekom bolesti; oproštaj samo ako ga vi kao roditelj odaberete", "U planu"],
+          ],
+          note: "Svako poglavlje bit će jednokratna kupnja, a ne pretplata. Cijene 2. i 3. poglavlja još nisu konačne. Poglavlja su za virtualnog ljubimca; „Moj pravi ljubimac“ zaseban je proizvod.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const hr: Dictionary = {
             { q: "Je li djeci strašno?", a: "Nije. Posljedice su stvarne, ali nježne: ljubimac ide veterinaru ili u sklonište, nikad ništa uznemirujuće, i uvijek postoji novi početak." },
             { q: "Koje su životinje dostupne?", a: "Danas [psi](species:dog) i [mačke](species:cat): besplatni mješanac i domaća mačka te 12-tjedni izazov s jednim od njih ili sa svakom pasminom iz [enciklopedije životinja](page:animals), u kojoj su navedene i njihove potrebe s izvorima. Druge vrste su u planu." },
             { q: "Na kojim jezicima?", a: "Aplikacija je na engleskom i slovenskom, a ova stranica na 15 jezika. Novi jezici aplikacije stižu kako PetPrep bude kretao u nove zemlje." },
-            { q: "Što se događa kad dobijemo pravog ljubimca?", a: "PetPrep može postati AI asistent za tvog pravog ljubimca. Taj je dio u razvoju." },
+            { q: "Što se događa kad dobijemo pravog ljubimca?", a: "„Moj pravi ljubimac“ bit će zaseban dio aplikacije za vašu pravu životinju. Možete ga koristiti bez 12-tjednog izazova, a virtualni ljubimac ostaje. U razvoju je." },
             { q: "Može li se dijete igrati s ljubimcem?", a: "Da. U 12-tjednom izazovu dijete se može igrati loptom ili maziti ljubimca kad god želi, a mačka lovi štap s perjem. Igra popravlja raspoloženje ljubimca, ali nikad ne mijenja Care Score." },
             { q: "Može li ljubimac imati ime?", a: "Da. Roditelj mu može dati ime i promijeniti ga bilo kada. Ime se vidi na djetetovu zaslonu, u albumu i na certifikatu." },
             { q: "Mogu li roditelj i dijete dijeliti jedan mobitel?", a: "Da. U roditeljskoj aplikaciji dodirni Igraj kao pokraj djeteta i mobitel prelazi u njegovu igru. Natrag u roditeljski prikaz vraćaš se svojom prijavom. Na zajedničkom mobitelu koraci se broje samo dok je aktivan djetetov profil." },

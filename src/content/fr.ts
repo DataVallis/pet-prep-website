@@ -242,7 +242,7 @@ const fr: Dictionary = {
     after: {
       eyebrow: "Quand l’animal arrive à la maison",
       title: "Quand le vrai animal arrive, PetPrep reste.",
-      text: "Appuyez sur « Nous avons un vrai animal » et le simulateur devient un assistant IA pour les années à venir – qui connaît déjà le rythme de votre famille.",
+      text: "« Mon vrai animal » sera un espace à part dans l'appli, pour l'animal qui vit avec vous. Pas besoin de faire d'abord le défi de 12 semaines : les familles qui ont déjà un animal pourront commencer tout de suite.",
       features: [
         { title: "Collier connecté", text: "L’activité, et des alertes quand quelque chose ne va pas." },
         { title: "Premier contact par l’IA", text: "Répond vite, puis passe le relais à un vrai vétérinaire." },
@@ -435,7 +435,7 @@ const fr: Dictionary = {
       eyebrow: "Quand l’animal arrive à la maison",
       title: "La simulation se termine. Les soins, non.",
       lead:
-        "Quand votre famille ramène un vrai animal à la maison, un simple geste transforme PetPrep en assistant pour toute la vie de l’animal – en temps réel, sans jauges de santé, et déjà au fait des habitudes de votre famille.",
+        "« Mon vrai animal » sera un espace à part dans l'appli PetPrep, pour l'animal qui vit avec vous : en temps réel, sans jauges. Vous n'aurez pas besoin de faire d'abord le défi de 12 semaines. Les familles qui le terminent gardent leur rythme, et l'animal virtuel reste.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const fr: Dictionary = {
             "Les données de votre enfant issues du Challenge ne sont transférées à l’assistant qu’avec votre accord.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Questions sur « Mon vrai animal »",
+          items: [
+            { q: "Faut-il d'abord faire le défi de 12 semaines ?", a: "Non. « Mon vrai animal » sera un produit à part entière, avec un abonnement mensuel. Vous pourrez commencer dès qu'il sera disponible, même si votre animal vit déjà avec vous et que vous n'avez jamais fait le défi." },
+            { q: "Que devient l'animal virtuel ?", a: "Il reste. L'animal virtuel et « Mon vrai animal » sont deux espaces séparés de l'appli : une famille peut avoir les deux, par exemple un vrai chien et un enfant plus jeune qui s'entraîne encore avec un animal virtuel." },
+            { q: "Quand sera-t-il disponible, et à quel prix ?", a: "Il est en cours de développement ; il n'y a pas encore de date ni de prix définitif. Inscrivez-vous à l'accès anticipé et nous vous préviendrons à son ouverture." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const fr: Dictionary = {
             ["Pack de bienvenue : panier + gamelles + jouet", "15,99 € (au lieu de 17,97 €)"],
           ],
           note: "Votre enfant peut déjà demander des objets dans l’application ; l’achat sera possible dès que les objets seront disponibles sur l’App Store et Google Play. Les prix indiqués sont ceux de la Slovénie ; la boutique affiche le prix de votre pays.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Bientôt : de nouveaux chapitres",
+          intro: "Le défi de 12 semaines est le chapitre 1 de l'histoire de votre animal. Nous préparons les chapitres suivants avec le même animal, chacun avec son objectif, sa fin et un nouveau certificat.",
+          head: ["Chapitre", "Ce que votre enfant apprend", "Statut"],
+          rows: [
+            ["1 — Chiot (le défi de 12 semaines)", "Les soins quotidiens : repas, eau, nettoyage, vraies promenades, premiers ordres", "49,99 €, achat unique"],
+            ["2 — Ado", "Les jours de têtes de mule et l'éducation patiente, les premières vacances avec un pet-sitter, une visite chez le vétérinaire", "Prévu"],
+            ["3 — Vieillesse", "Prendre soin d'un animal âgé pendant une maladie ; les adieux seulement si vous, parent, les choisissez", "Prévu"],
+          ],
+          note: "Chaque chapitre sera un achat unique, pas un abonnement. Les prix des chapitres 2 et 3 ne sont pas encore fixés. Les chapitres concernent l'animal virtuel ; « Mon vrai animal » est un produit à part.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const fr: Dictionary = {
             { q: "Est-ce effrayant pour les enfants ?", a: "Non. Les conséquences sont réelles mais douces : l’animal va chez le vétérinaire ou au refuge, jamais rien de choquant, et il y a toujours un nouveau départ." },
             { q: "Quels animaux sont disponibles ?", a: "Les [chiens](species:dog) et les [chats](species:cat) aujourd’hui : un chien croisé et un chat domestique gratuits, et le Challenge de 12 semaines avec l’un d’eux ou avec toutes les races du [registre des animaux](page:animals), qui présente aussi leurs besoins, avec les sources. D’autres espèces sont prévues." },
             { q: "Dans quelles langues ?", a: "L’application est en anglais et en slovène ; ce site est disponible en 15 langues. D’autres langues arriveront dans l’application à mesure que PetPrep sera lancé dans de nouveaux pays." },
-            { q: "Que se passe-t-il quand nous avons un vrai animal ?", a: "PetPrep peut devenir un assistant IA pour votre vrai animal. Cette partie est en cours de développement." },
+            { q: "Que se passe-t-il quand nous avons un vrai animal ?", a: "« Mon vrai animal » sera un espace à part dans l'appli pour votre vrai animal. Vous pourrez l'utiliser sans faire le défi de 12 semaines, et l'animal virtuel reste. Il est en cours de développement." },
             { q: "Mon enfant peut-il jouer avec l’animal ?", a: "Oui. Dans le défi de 12 semaines, votre enfant peut jouer à la balle ou faire des câlins quand il le veut, et un chat poursuit une canne à plumes. Le jeu améliore l’humeur de l’animal mais ne change jamais le Care Score." },
             { q: "L’animal peut-il avoir un nom ?", a: "Oui. Un parent peut lui donner un nom et le changer à tout moment. Le nom apparaît sur l’écran de votre enfant, dans l’album et sur le certificat." },
             { q: "Un parent et un enfant peuvent-ils partager un téléphone ?", a: "Oui. Dans l’application parent, touchez Jouer en tant que à côté de votre enfant et le téléphone passe à son jeu. Pour revenir à la vue parent, il faut votre connexion. Sur un téléphone partagé, les pas ne comptent que lorsque le profil de l’enfant est actif." },

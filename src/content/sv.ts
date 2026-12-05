@@ -242,7 +242,7 @@ const sv: Dictionary = {
     after: {
       eyebrow: "När djuret kommer hem",
       title: "När det riktiga djuret flyttar in stannar PetPrep kvar.",
-      text: "Tryck på ”Vi har skaffat ett riktigt husdjur” så blir simulatorn en AI-assistent för åren som kommer – som redan känner familjens rytm.",
+      text: "”Mitt riktiga husdjur” blir en egen del av appen för djuret som bor hos er. Ni behöver inte göra 12-veckorsutmaningen först — familjer som redan har ett husdjur kan börja direkt.",
       features: [
         { title: "Smart halsband", text: "Aktivitet och larm när något inte stämmer." },
         { title: "AI som första kontakt", text: "Svarar snabbt och lämnar sedan över till en riktig veterinär." },
@@ -435,7 +435,7 @@ const sv: Dictionary = {
       eyebrow: "När djuret kommer hem",
       title: "Simuleringen tar slut. Omsorgen gör det inte.",
       lead:
-        "När familjen tar hem ett riktigt husdjur gör ett tryck PetPrep till en assistent för djurets hela liv – i realtid, utan hälsomätare och redan bekant med familjens rutiner.",
+        "”Mitt riktiga husdjur” blir en separat del av PetPrep-appen för djuret som bor hos er: i realtid, utan behovsmätare. Ni behöver inte göra 12-veckorsutmaningen först. Familjer som slutför den tar med sig sina rutiner, och det virtuella husdjuret finns kvar.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const sv: Dictionary = {
             "Barnets data från utmaningen flyttas till assistenten bara om du godkänner det.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Frågor om ”Mitt riktiga husdjur”",
+          items: [
+            { q: "Måste vi göra 12-veckorsutmaningen först?", a: "Nej. ”Mitt riktiga husdjur” blir en egen produkt med månadsabonnemang. Ni kan börja så snart den finns, även om husdjuret redan bor hos er och ni aldrig har gjort utmaningen." },
+            { q: "Vad händer med det virtuella husdjuret?", a: "Det finns kvar. Det virtuella husdjuret och ”Mitt riktiga husdjur” är två separata delar av appen, så en familj kan ha båda — till exempel en riktig hund medan ett yngre barn fortfarande övar med en virtuell." },
+            { q: "När kommer den och vad kommer den att kosta?", a: "Den är under utveckling; det finns ännu inget datum och inget slutligt pris. Anmäl er till tidig åtkomst så hör vi av oss när den öppnar." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const sv: Dictionary = {
             ["Välkomstpaket: bädd + skålar + leksak", "15,99 € (i stället för 17,97 €)"],
           ],
           note: "Ditt barn kan redan önska saker i appen; de kan köpas så snart sakerna finns i App Store och Google Play. Priserna gäller i Slovenien; butiken visar priset för ditt land.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Senare: nya kapitel",
+          intro: "12-veckorsutmaningen är kapitel 1 i ert husdjurs berättelse. Vi planerar nästa kapitel med samma husdjur — vart och ett med eget mål, eget slut och ett nytt certifikat.",
+          head: ["Kapitel", "Vad barnet lär sig", "Status"],
+          rows: [
+            ["1 — Valp (12-veckorsutmaningen)", "Daglig skötsel: mat, vatten, städning, riktiga promenader, första kommandona", "49,99 €, engångsköp"],
+            ["2 — Tonåring", "Envisa dagar och tålmodig träning, den första semestern med djurvakt, ett veterinärbesök", "Planerat"],
+            ["3 — Ålderdom", "Att ta hand om ett äldre husdjur genom en sjukdom; ett avsked bara om du som förälder väljer det", "Planerat"],
+          ],
+          note: "Varje kapitel blir ett engångsköp, inte ett abonnemang. Priserna för kapitel 2 och 3 är inte fastställda än. Kapitlen gäller det virtuella husdjuret; ”Mitt riktiga husdjur” är en separat produkt.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const sv: Dictionary = {
             { q: "Är det läskigt för barn?", a: "Nej. Konsekvenserna är verkliga men varsamma: djuret hamnar hos veterinären eller på djurhemmet, aldrig något otäckt, och det finns alltid en ny start." },
             { q: "Vilka djur finns?", a: "[Hundar](species:dog) och [katter](species:cat) i dag: en kostnadsfri blandrashund och huskatt, och 12-veckorsutmaningen med någon av dem eller med alla raser i [djurregistret](page:animals), där även rasernas källbelagda behov redovisas. Fler arter är planerade." },
             { q: "Vilka språk finns?", a: "Appen finns på engelska och slovenska, och den här webbplatsen på 15 språk. Fler språk kommer till appen när PetPrep lanseras i nya länder." },
-            { q: "Vad händer när vi har skaffat ett riktigt husdjur?", a: "PetPrep kan bli en AI-assistent för ditt riktiga husdjur. Den delen är under utveckling." },
+            { q: "Vad händer när vi har skaffat ett riktigt husdjur?", a: "”Mitt riktiga husdjur” blir en separat del av appen för ert riktiga djur. Ni kan använda den utan 12-veckorsutmaningen, och det virtuella husdjuret finns kvar. Den är under utveckling." },
             { q: "Kan mitt barn leka med djuret?", a: "Ja. I 12-veckorsutmaningen kan ditt barn leka med bollen eller gosa när det vill, och en katt jagar ett fjäderspö. Lek höjer djurets humör men ändrar aldrig Care Score." },
             { q: "Kan djuret få ett namn?", a: "Ja. En förälder kan ge det ett namn och ändra det när som helst. Namnet syns på barnets skärm, i albumet och på diplomet." },
             { q: "Kan förälder och barn dela en telefon?", a: "Ja. Tryck på Spela som vid ditt barn i föräldraappen, så växlar telefonen till barnets spel. Tillbaka till föräldravyn kommer du med din inloggning. På en delad telefon räknas steg bara medan barnets profil är aktiv." },

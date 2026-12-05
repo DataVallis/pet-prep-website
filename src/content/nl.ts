@@ -242,7 +242,7 @@ const nl: Dictionary = {
     after: {
       eyebrow: "Als het thuis is",
       title: "Als het echte huisdier komt, blijft PetPrep.",
-      text: "Tik op “We hebben een echt huisdier” en de simulator wordt een AI-assistent voor de jaren die komen – die het ritme van je gezin al kent.",
+      text: "“Mijn echte huisdier” wordt een apart deel van de app voor het dier dat bij jullie woont. De 12-wekenchallenge hoef je niet eerst te doen — gezinnen die al een huisdier hebben, kunnen meteen beginnen.",
       features: [
         { title: "Slimme halsband", text: "Activiteit en meldingen als er iets niet klopt." },
         { title: "AI als eerste aanspreekpunt", text: "Geeft snel antwoord en verwijst je daarna door naar een echte dierenarts." },
@@ -435,7 +435,7 @@ const nl: Dictionary = {
       eyebrow: "Als het thuis is",
       title: "De simulatie stopt. De zorg niet.",
       lead:
-        "Als je gezin een echt huisdier in huis haalt, verandert PetPrep met één tik in een assistent voor het hele leven van het dier – in realtime, zonder gezondheidsbalkjes en al vertrouwd met de routine van je gezin.",
+        "“Mijn echte huisdier” wordt een apart deel van de PetPrep-app voor het dier dat bij jullie woont: in realtime, zonder behoeftebalken. De 12-wekenchallenge hoef je niet eerst te doen. Gezinnen die hem afronden, nemen hun ritme mee, en het virtuele huisdier blijft.",
       planned: true,
       blocks: [
         {
@@ -466,6 +466,16 @@ const nl: Dictionary = {
             "De gegevens van je kind uit de challenge gaan alleen naar de assistent als jij daarmee instemt.",
           ],
         },
+        {
+          type: "faq",
+          id: "real-pet",
+          heading: "Vragen over “Mijn echte huisdier”",
+          items: [
+            { q: "Moeten we eerst de 12-wekenchallenge doen?", a: "Nee. “Mijn echte huisdier” wordt een eigen product met een maandabonnement. Je kunt beginnen zodra het beschikbaar is, ook als je huisdier al bij je woont en je de challenge nooit hebt gedaan." },
+            { q: "Wat gebeurt er met het virtuele huisdier?", a: "Dat blijft. Het virtuele huisdier en “Mijn echte huisdier” zijn twee aparte delen van de app, dus een gezin kan allebei hebben — bijvoorbeeld een echte hond, terwijl een jonger kind nog oefent met een virtuele." },
+            { q: "Wanneer komt het en wat gaat het kosten?", a: "Het is in ontwikkeling; er is nog geen datum en geen definitieve prijs. Meld je aan voor vroege toegang, dan laten we het je weten zodra het opengaat." },
+          ],
+        },
       ],
     },
     pricing: {
@@ -494,6 +504,19 @@ const nl: Dictionary = {
             ["Welkomstpakket: mand + bakken + speeltje", "€ 15,99 (in plaats van € 17,97)"],
           ],
           note: "Je kind kan in de app al om spullen vragen; kopen kan zodra de artikelen beschikbaar zijn in de App Store en Google Play. De prijzen gelden voor Slovenië; in de store zie je de prijs voor jouw land.",
+        },
+        {
+          type: "table",
+          id: "chapters",
+          heading: "Later: nieuwe hoofdstukken",
+          intro: "De 12-wekenchallenge is hoofdstuk 1 van het verhaal van je huisdier. We plannen de volgende hoofdstukken met hetzelfde huisdier — elk met een eigen doel, een eigen einde en een nieuw certificaat.",
+          head: ["Hoofdstuk", "Wat je kind leert", "Status"],
+          rows: [
+            ["1 — Puppy (de 12-wekenchallenge)", "Dagelijkse zorg: eten, water, schoonmaken, echte wandelingen, eerste commando's", "€ 49,99, eenmalig"],
+            ["2 — Puber", "Koppige dagen en geduldig trainen, de eerste vakantie met een oppas, een bezoek aan de dierenarts", "Gepland"],
+            ["3 — Oude dag", "Zorgen voor een ouder huisdier tijdens een ziekte; afscheid alleen als jij als ouder daarvoor kiest", "Gepland"],
+          ],
+          note: "Elk hoofdstuk wordt een eenmalige aankoop, geen abonnement. De prijzen voor hoofdstuk 2 en 3 liggen nog niet vast. Hoofdstukken zijn voor het virtuele huisdier; “Mijn echte huisdier” is een apart product.",
         },
         {
           type: "faq",
@@ -537,7 +560,7 @@ const nl: Dictionary = {
             { q: "Is het eng voor kinderen?", a: "Nee. De gevolgen zijn echt, maar zacht: het huisdier gaat naar de dierenarts of het asiel, nooit iets naars om te zien, en er is altijd een nieuwe start." },
             { q: "Welke dieren zijn er?", a: "Nu [honden](species:dog) en [katten](species:cat): een gratis kruisingshond en huiskat, en de challenge van 12 weken met een van beide of met elk ras uit de [dierenencyclopedie](page:animals), waarin ook hun onderbouwde behoeften staan. Meer diersoorten zijn gepland." },
             { q: "Welke talen?", a: "De app is in het Engels en Sloveens; deze website in 15 talen. Er komen meer talen in de app zodra PetPrep in nieuwe landen start." },
-            { q: "Wat gebeurt er als we een echt huisdier nemen?", a: "PetPrep kan een AI-assistent worden voor je echte huisdier. Dat deel is in ontwikkeling." },
+            { q: "Wat gebeurt er als we een echt huisdier nemen?", a: "“Mijn echte huisdier” wordt een apart deel van de app voor je echte dier. Je kunt het gebruiken zonder de 12-wekenchallenge, en het virtuele huisdier blijft. Het is in ontwikkeling." },
             { q: "Kan mijn kind met het huisdier spelen?", a: "Ja. In de 12-wekenchallenge kan je kind met de bal spelen of knuffelen wanneer het wil, en een kat jaagt op een hengel met veren. Spelen verbetert de stemming van het huisdier, maar verandert nooit de Care Score." },
             { q: "Kan het huisdier een naam krijgen?", a: "Ja. Een ouder kan het een naam geven en die altijd veranderen. De naam staat op het scherm van je kind, in het album en op het certificaat." },
             { q: "Kunnen ouder en kind één telefoon delen?", a: "Ja. Tik in de ouder-app bij je kind op Spelen als en de telefoon schakelt naar zijn spel. Terug naar de oudervisie kan met jouw aanmelding. Op een gedeelde telefoon tellen stappen alleen zolang het profiel van het kind actief is." },
