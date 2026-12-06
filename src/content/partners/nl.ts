@@ -54,7 +54,7 @@ export const nl: PartnerLocalePack = {
     htmlLang: "nl",
     company: "PetPrep d.o.o.",
     title: "Perskit",
-    tagline: "Klaar voor een huisdier. Er zijn, een heel leven lang.",
+    tagline: "Klaar voor een huisdier. Er voor zijn hele leven.",
     what: {
       heading: "Wat PetPrep is",
       paragraphs: [

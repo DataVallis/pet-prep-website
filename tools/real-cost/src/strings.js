@@ -350,7 +350,7 @@ export const STR = {
     fig: 'A figura do cão é um brinquedo. Na app PetPrep o animal é realista.',
   },
   nl: {
-    title: '{name}: hoeveel werk is deze hond? — PetPrep',
+    title: '{name}: hoeveel werk is deze hond? – PetPrep',
     bin_jobs: 'Klusjes', bin_cost: 'Kosten over {years_u}',
     tok_meal: 'maaltijd', tok_walk: 'wandeling', tok_poop: 'poepzakje', tok_out: 'plasrondje', tok_train: 'training',
     i_close: 'Sluiten',
