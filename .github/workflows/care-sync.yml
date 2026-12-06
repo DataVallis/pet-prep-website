@@ -11,7 +11,8 @@ name: Care sync
 
 on:
   schedule:
-    - cron: '47 * * * *'   # hourly, offset from registry-sync (:17)
+    # Once a day before the daily deploy, offset from registry-sync (Actions minutes, 2026-12-05; hourly before).
+    - cron: '37 0 * * *'
   workflow_dispatch:
 
 concurrency:

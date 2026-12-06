@@ -56,6 +56,7 @@ jobs:
     outputs:
       tree: ${{ steps.tree.outputs.tree }}
       image: ${{ steps.reuse.outputs.image }}
+      build: ${{ steps.build.outputs.build }}
     steps:
       - uses: actions/checkout@v4
       - name: Git tree
@@ -72,6 +73,23 @@ jobs:
           TREE: ${{ steps.tree.outputs.tree }}
           WORKFLOW_FILE: ci-deploy.yml
         run: bash deploy/ci-reuse-image.sh
+      # Actions minutes (David 2026-12-05): the full `next build` (~16,000 pages, ~29 min) runs only
+      # where an image is needed or asked for — a production Run workflow (daily deploy / by hand),
+      # a Run workflow started by a person (target none = "test everything"), a PR labelled
+      # `full-build`, or every run while the repository variable WEB_CI_BUILD is `always`.
+      # PRs, pushes to main and the sync bots' CI dispatches run lint, tests and tsc only; the
+      # daily deploy builds + smoke-tests the tree before it deploys (no image → no deploy).
+      - name: Build here?
+        id: build
+        env:
+          WANT: >-
+            ${{ (inputs.target == 'production' || vars.WEB_CI_BUILD == 'always' ||
+                 (github.event_name == 'workflow_dispatch' && github.triggering_actor != 'github-actions[bot]') ||
+                 contains(github.event.pull_request.labels.*.name, 'full-build')) && 'true' || 'false' }}
+        run: |
+          echo "build=${WANT}" >> "$GITHUB_OUTPUT"
+          if [ "$WANT" = true ]; then echo "Full build: yes"; else
+            echo "::notice title=build deferred::No next build in this run (Actions minutes, 2026-12-05) — the daily production run builds this tree. Label the PR full-build to build it here."; fi
 
   checks:
     name: Lint, types, tests
@@ -103,7 +121,7 @@ jobs:
   build:
     name: Build, package, smoke test, push
     needs: plan
-    if: needs.plan.outputs.image == ''
+    if: needs.plan.outputs.image == '' && needs.plan.outputs.build == 'true'
     runs-on: ubuntu-latest
     # ~16,000 static pages (15 languages): next build takes ~25–30 min, so 25 was too tight.
     timeout-minutes: 45
@@ -232,21 +250,31 @@ jobs:
           package-type: container
           min-versions-to-keep: 40
 
-  # The single gate for PRs and automations (breed / language runbooks): green only when checks AND
-  # build passed; uploads the marker for this tree with the image digest (B reads it on main).
+  # The single gate for PRs and automations (breed / language runbooks): green when checks passed
+  # AND either the build passed (then it uploads the marker for this tree with the image digest —
+  # B reads it on main) or plan deferred the build (2026-12-05, Actions minutes: no marker).
+  # !cancelled(): the implicit success() would skip this job whenever build was skipped.
   green:
     name: Website CI OK
     needs: [plan, checks, build]
-    if: needs.checks.result == 'success' && needs.build.result == 'success' && needs.build.outputs.image != ''
+    if: >-
+      !cancelled() && needs.plan.result == 'success' && needs.checks.result == 'success' &&
+      ((needs.build.result == 'success' && needs.build.outputs.image != '') ||
+       (needs.build.result == 'skipped' && needs.plan.outputs.build != 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Build deferred (no marker)
+        if: needs.build.result != 'success'
+        run: echo "Checks passed; the build of this tree was deferred to the daily production run."
       - name: Write marker
+        if: needs.build.result == 'success'
         env:
           TREE: ${{ needs.plan.outputs.tree }}
           IMAGE: ${{ needs.build.outputs.image }}
         run: printf '%s %s\nimage=%s\n' "$TREE" "$GITHUB_RUN_ID" "$IMAGE" > "${RUNNER_TEMP}/web-green.txt"
       - uses: actions/upload-artifact@v4
+        if: needs.build.result == 'success'
         with:
           name: web-green-${{ needs.plan.outputs.tree }}
           path: ${{ runner.temp }}/web-green.txt

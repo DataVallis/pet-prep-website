@@ -17,7 +17,9 @@ name: Registry sync
 
 on:
   schedule:
-    - cron: '17 * * * *'   # hourly; exits within seconds when nothing changed
+    # Once a day before the daily deploy (01:47 / 02:47 UTC) — every run bills at least a minute and
+    # the site only changes at that deploy (Actions minutes, David 2026-12-05; hourly before).
+    - cron: '17 0 * * *'
   workflow_dispatch:
 
 concurrency:
