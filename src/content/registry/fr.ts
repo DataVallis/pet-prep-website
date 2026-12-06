@@ -1582,6 +1582,22 @@ const fr: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "French Water Dog",
+      text: [
+        "Le Barbet est un chien d’eau français de taille moyenne, sélectionné pour la chasse au gibier d’eau ; la FCI le classe dans le groupe 8, parmi les chiens d’eau. Le standard FCI décrit un poil épais, laineux, long et frisé, qui recouvre tout le corps à l’état naturel et forme une barbe au menton – d’où le nom de la race –, et admet les robes unicolores noir, gris, marron, fauve, fauve clair ou blanc, ou plus ou moins panachées. Le standard FCI donne une hauteur de 58 à 65 cm pour les mâles et de 53 à 61 cm pour les femelles, mais aucun poids ; WebMD indique 18 à 27 kg pour les mâles et 13,5 à 23 kg pour les femelles, et une espérance de vie moyenne de plus de 10 ans, de nombreux chiens vivant de 12 à 14 ans (PetMD : 12 à 15 ans). Comme il s’agit d’un chien de taille moyenne, il atteint généralement sa taille adulte vers 12 à 15 mois (PetMD).",
+        "PetMD recommande au moins une heure d’exercice par jour et, en s’appuyant sur le club de race, un brossage deux à trois fois par semaine pour éviter les nœuds ; WebMD recommande un brossage des dents tous les un ou deux jours et avertit que le pelage épais fait vite surchauffer le Barbet, qui n’est donc pas un bon compagnon de jogging. PetMD et WebMD décrivent un chien affectueux et calme, qui s’entend bien avec les enfants et les autres animaux, perd peu de poils et supporte mal d’être laissé seul longtemps ; PetMD précise que les chiots barbets ont besoin d’une bonne socialisation.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Berger islandais, Spitz islandais, Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Le chien de berger islandais (Icelandic Sheepdog) est un spitz nordique de berger, robuste, de taille un peu inférieure à la moyenne, aux oreilles dressées et à la queue enroulée ; la FCI le classe dans le groupe 5, parmi les chiens de garde et de berger nordiques, avec l’Islande comme pays d’origine. Le standard FCI décrit un double poil épais, extrêmement résistant aux intempéries, de plusieurs couleurs, toujours avec des marques blanches, et donne une hauteur idéale de 46 cm pour les mâles et de 42 cm pour les femelles, mais aucun poids ; WebMD indique 11,3 à 13,6 kg (25 à 30 livres) et une espérance de vie moyenne de 12 à 14 ans (PetMD : également 12 à 14 ans). Comme il s’agit d’un chien de ce gabarit, il atteint généralement sa taille adulte vers 12 à 15 mois (PetMD).",
+        "Dogs NSW indique environ 40 minutes d’exercice par jour, et WebMD précise que la race a besoin d’un exercice modéré chaque jour et convient à une famille active. PetMD recommande un brossage au moins une fois par semaine et un contrôle des oreilles une fois par mois ; WebMD recommande un brossage des dents quotidien et un bain toutes les 4 à 6 semaines. WebMD décrit des chiens de famille affectueux, patients avec les enfants, qui peuvent être malheureux s’ils restent seuls longtemps ; PetMD note qu’ils perdent du poil toute l’année, peuvent aboyer beaucoup et que les chiots doivent être socialisés dès le plus jeune âge. En raison de leur instinct de berger, ils poursuivent les voitures et autres objets en mouvement (WebMD), et l’AKC précise qu’une clôture sûre est indispensable pour les empêcher de s’échapper du jardin.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
     toy_fox_terrier: {
       aka: "American Toy Terrier, Amertoy, TFT",
       text: [
