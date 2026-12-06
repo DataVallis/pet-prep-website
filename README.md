@@ -32,6 +32,7 @@ Site-wide settings — domain, e-mail addresses, company details, launch state, 
 - `launchState: "prelaunch"` → calls to action ask for early access by e-mail. Set `"live"` and fill `stores.ios` / `stores.android` at launch.
 - `legalReviewed: false` → privacy policy and terms show a “being finalised with legal advisors” notice.
 - Privacy policy section **14. YouTube API Services** (all 15 languages, David 2026-12-05): required by the YouTube API audit for the reels uploader in `pet-prep` (`docs/engineering/YOUTUBE_REELS.md`) — own channel only, links to YouTube ToS, Google Privacy Policy and the revocation page; cookies became section 15. Legal-section paragraphs and items render `[label](url)` links (`RichText`).
+- Privacy policy + terms, website shop and validation signals (all 15 languages, 2026-12-06): privacy §2 items for Stripe purchases (what Stripe passes us, buyer e-mail used only for delivery / support), »Where did you hear about PetPrep?«, dashboard opens (400 days) and »We got a real pet«; §6 purposes, §9 Stripe / Link + own mail server (Stripe account held by `{distributor}` until the d.o.o. is VAT-registered), §10 retention; terms §4 items on buying on petprep.si, the gift voucher (12 months, unredeemed refundable 14 days, redeemed not, Link may refund ≤ 60 days) and the Pet Promise Kit. Still waiting for the human legal review (`legalReviewed: false`). `fillPlaceholders` drops the doubled dot after a legal name that ends in a dot (»PetPrep d.o.o..«).
 
 ## Animal register (M5-R11)
 

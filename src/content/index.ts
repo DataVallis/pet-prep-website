@@ -71,7 +71,7 @@ export function companyIds(locale: Locale, c: LegalEntity = site.company): strin
 
 /** Fills {company}, {address}, {companyIds}, {distributor}, {distributorAddress}, {distributorIds}, {privacyEmail}… placeholders used in legal texts. */
 export function fillPlaceholders(text: string, locale: Locale): string {
-  return text
+  const filled = text
     .replaceAll("{distributorIds}", companyIds(locale, site.storeDistributor))
     .replaceAll("{distributorAddress}", companyAddress(locale, site.storeDistributor))
     .replaceAll("{distributor}", site.storeDistributor.legalName)
@@ -83,4 +83,8 @@ export function fillPlaceholders(text: string, locale: Locale): string {
     .replaceAll("{privacyEmail}", site.email.privacy)
     .replaceAll("{helloEmail}", site.email.hello)
     .replaceAll("{termsEmail}", site.email.terms);
+  // A sentence that ends with a legal name ending in a dot ("PetPrep d.o.o.", "… s.p.") must not end in "..".
+  return [site.company.legalName, site.storeDistributor.legalName]
+    .filter((name) => name.endsWith("."))
+    .reduce((t, name) => t.replaceAll(`${name}.`, name), filled);
 }
