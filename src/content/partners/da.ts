@@ -54,7 +54,7 @@ export const da: PartnerLocalePack = {
     htmlLang: "da",
     company: "PetPrep d.o.o.",
     title: "Pressemappe",
-    tagline: "Klar til et dyr. Der for det hele livet.",
+    tagline: "Klar til et kæledyr. Til stede hele dets liv.",
     what: {
       heading: "Hvad PetPrep er",
       paragraphs: [

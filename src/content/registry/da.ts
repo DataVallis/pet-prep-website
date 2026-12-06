@@ -287,7 +287,7 @@ const da: RegistryCopy = {
     senior_share: (p, f) => `Bliver senior i måned ${p.months} (${f.num(p.months / 12, 1)}${NB}år) – den sidste fjerdedel af racens forventede levetid.`,
     walk_sensor: () => "Gåturene tæller rigtige skridt fra Apple Sundhed eller Health Connect (med tilladelse, kun læseadgang) og telefonens bevægelsessensor – ingen GPS.",
     play_instead_of_steps: (p, f) =>
-      `Ingen gåture: en voksen kat har brug for ${p.sessions} ${s(p.sessions, "legestund", "legestunder")} om dagen med en legestang, med mindst ${f.num(p.gap_minutes / 60)}${NB}${hours(p.gap_minutes / 60)} imellem.`,
+      `Ingen gåture: en voksen kat har brug for ${p.sessions} ${s(p.sessions, "legestund", "legestunder")} om dagen med en fjerstang, med mindst ${f.num(p.gap_minutes / 60)}${NB}${hours(p.gap_minutes / 60)} imellem.`,
     litter_rule: (p) =>
       `Kattebakke: en voksen kat bruger den ${p.uses} ${s(p.uses, "gang", "gange")} om dagen; bakken renses inden for ${p.scoop_hours}${NB}${hours(p.scoop_hours)} efter hvert besøg (uden for de stille timer), og alt kattegruset skiftes ${p.change_days === 7 ? "én gang om ugen" : p.change_days === 1 ? "hver dag" : p.change_days === 2 ? "hver anden dag" : `hver ${ord(p.change_days)} dag`}.`,
     scratching_after_missed_play: () => "Efter en dag med for lidt leg kradser katten én gang i noget; barnet bærer den hen til kradsetræet.",
@@ -749,15 +749,15 @@ const da: RegistryCopy = {
     anatolian_shepherd_dog: {
       aka: "Kangal, Anatolian Shepherd Dog, Karabash",
       text: [
-        "Anatolsk hyrdehund er en stor, kraftigt bygget husdyrvogter fra Tyrkiet; FCI beskriver den tyrkiske hyrdehund som kangal (Kangal Shepherd Dog) — ensfarvet fra fawn til ulvegrå med sort maske, 72–78 cm høj for hanner og 65–73 cm for tæver. Den amerikanske racestandard angiver 110–150 pund (ca. 50–68 kg) for hanner og 80–120 pund (ca. 36–54 kg) for tæver. En hund af denne størrelse er udvokset ved cirka 18–24 måneder (PetMD); The Royal Kennel Club angiver en levealder på over 10 år og WebMD i gennemsnit 11 til 13 år.",
-        "The Royal Kennel Club anbefaler mere end 2 timers motion om dagen og pelspleje mere end én gang om ugen, oplyser, at den fælder og passer til et stort hus med en stor have på landet, og placerer den i Breed Watch-kategori 1. PetMD skriver, at anatolske hyrdehunde nok passer bedst i hjem uden små børn, at hvalpe, der tidligt møder andre dyr, som regel kommer godt ud af det med dem, at tidlig socialisering er afgørende, at pelsen uden for de to årlige fældeperioder skal børstes ugentligt, og at motion omkring måltiderne bør undgås.",
+        "Anatolsk hyrdehund er en stor, kraftigt bygget husdyrvogter fra Tyrkiet; FCI beskriver den tyrkiske hyrdehund som kangal (Kangal Shepherd Dog) – ensfarvet fra fawn til ulvegrå med sort maske, 72–78 cm høj for hanner og 65–73 cm for tæver. Den amerikanske racestandard angiver 110–150 pund (ca. 50–68 kg) for hanner og 80–120 pund (ca. 36–54 kg) for tæver. En hund af denne størrelse er udvokset ved cirka 18–24 måneder (PetMD); Royal Kennel Club angiver en levealder på over 10 år og WebMD i gennemsnit 11 til 13 år.",
+        "Royal Kennel Club anbefaler mere end 2 timers motion om dagen og pelspleje mere end én gang om ugen, oplyser, at den fælder og passer til et stort hus med en stor have på landet, og placerer den i Breed Watch-kategori 1. PetMD skriver, at anatolske hyrdehunde nok passer bedst i hjem uden små børn, at hvalpe, der tidligt møder andre dyr, som regel kommer godt ud af det med dem, at tidlig socialisering er afgørende, at pelsen uden for de to årlige fældeperioder skal børstes ugentligt, og at motion omkring måltiderne bør undgås.",
       ],
       sources: ["S682", "S685", "S686", "S687", "S688", "S10"],
     },
     irish_setter: {
       aka: "Irsk rød setter, Irish Setter",
       text: [
-        "Irsk setter (irsk rød setter) er en elegant, atletisk hønsehund fra Irland, avlet til at søge vidt i terrænet. FCI-standarden beskriver én farve — dyb kastanjerød uden spor af sort — og en højde på 58–67 cm for hanner og 55–62 cm for tæver; den amerikanske racestandard angiver omkring 70 pund (ca. 32 kg) som ideelt for en han og 60 pund (ca. 27 kg) for en tæve. En hund af denne størrelse er udvokset ved omkring 15–18 måneder (PetMD), og Royal Kennel Club angiver en levetid på over 10 år.",
+        "Irsk setter (irsk rød setter) er en elegant, atletisk hønsehund fra Irland, avlet til at søge vidt i terrænet. FCI-standarden beskriver én farve – dyb kastanjerød uden spor af sort – og en højde på 58–67 cm for hanner og 55–62 cm for tæver; den amerikanske racestandard angiver omkring 70 pund (ca. 32 kg) som ideelt for en han og 60 pund (ca. 27 kg) for en tæve. En hund af denne størrelse er udvokset ved omkring 15–18 måneder (PetMD), og Royal Kennel Club angiver en levetid på over 10 år.",
         "Royal Kennel Club anbefaler mere end 2 timers motion om dagen og pelspleje mere end én gang om ugen, oplyser, at racen fælder og passer til et stort hus med stor have, og placerer den i Breed Watch-kategori 1. PDSA beskriver meget venlige, kærlige hunde, der kommer godt ud af det med børn og andre kæledyr, og anbefaler pelspleje 2-3 gange om ugen; PetMD anbefaler ugentlig kontrol og rengøring af ørerne og skriver, at irske settere har brug for meget menneskeligt selskab.",
       ],
       sources: ["S675", "S676", "S678", "S680", "S10"],

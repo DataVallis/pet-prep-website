@@ -167,7 +167,8 @@
       "colours": {
         "blue-merle": "Blue merle",
         "black": "Svart",
-        "red-merle": "Red merle"
+        "red-merle": "Red merle",
+        "red": "Röd"
       }
     },
     "havanese": {
@@ -283,8 +284,8 @@
       "colours": {
         "black": "Svart",
         "grey": "Blygrå (blå)",
-        "black-brindle": "Svart brindle",
-        "grey-brindle": "Grå brindle",
+        "black-brindle": "Svart tigrerad",
+        "grey-brindle": "Grå tigrerad",
         "fawn": "Fawn",
         "stag-red": "Hjortröd",
         "dark-wheat": "Mörkt vetefärgad"
@@ -461,7 +462,8 @@
         "sable-white": "Sobel med vitt",
         "tricolour": "Trefärgad",
         "blue-merle": "Blue merle",
-        "black-white": "Svartvit"
+        "black-white": "Svartvit",
+        "black-tan": "Svart och tan"
       }
     },
     "brittany": {
@@ -531,7 +533,11 @@
         "Vizsla",
         "Ungersk vorsteh",
         "Magyar vizsla"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Rostguld",
+        "dark-sandy-gold": "Mörkt sandguld"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Engelsk cocker spaniel",
@@ -639,7 +645,8 @@
         "red-white": "Rödvit",
         "sable-white": "Sobel med vitt",
         "tricolour": "Trefärgad",
-        "black-white": "Svartvit"
+        "black-white": "Svartvit",
+        "lemon-white": "Citronvit"
       }
     },
     "portuguese_water_dog": {
@@ -653,7 +660,9 @@
       "colours": {
         "black": "Svart",
         "black-white": "Svartvit",
-        "brown": "Brun"
+        "brown": "Brun",
+        "brown-white": "Brunvit",
+        "white": "Vit"
       }
     },
     "bichon_frise": {
@@ -759,7 +768,8 @@
       ],
       "colours": {
         "white": "Vit",
-        "cream": "Gräddfärgad"
+        "cream": "Gräddfärgad",
+        "white-biscuit": "Vit och biskvi"
       }
     },
     "scottish_terrier": {
@@ -785,7 +795,8 @@
       ],
       "colours": {
         "silver-grey": "Silvergrå",
-        "roe-grey": "Rådjursgrå"
+        "roe-grey": "Rådjursgrå",
+        "mouse-grey": "Musgrå"
       }
     },
     "italian_greyhound": {
@@ -816,7 +827,8 @@
       ],
       "colours": {
         "black": "Svart",
-        "pepper-salt": "Peppar och salt"
+        "pepper-salt": "Peppar och salt",
+        "black-silver": "Svart och silver"
       }
     },
     "bloodhound": {
@@ -995,7 +1007,8 @@
         "red": "Röd",
         "cream": "Gräddfärgad",
         "grey": "Grå",
-        "nearly-black": "Nästan svart"
+        "nearly-black": "Nästan svart",
+        "brindle": "Tigrerad"
       }
     },
     "bull_terrier": {
@@ -1066,7 +1079,8 @@
         "fawn": "Fawn",
         "red": "Röd",
         "black": "Svart",
-        "white": "Helvit"
+        "white": "Helvit",
+        "grey-brindle": "Grå tigrerad"
       }
     },
     "american_staffordshire_terrier": {
@@ -1179,7 +1193,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lila point",
         "red-point": "Red point",
-        "cream-point": "Creme point"
+        "cream-point": "Creme point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1271,7 +1286,8 @@
         "black-white": "Svartvit",
         "apricot-white": "Aprikos och vit",
         "lemon-white": "Citron och vit",
-        "blue-tan-white": "Blå, tan och vit"
+        "blue-tan-white": "Blå, tan och vit",
+        "red-white": "Rödvit"
       }
     },
     "brussels_griffon": {
@@ -1332,7 +1348,8 @@
       ],
       "colours": {
         "grey-white": "Gråvit",
-        "blue-white": "Blåvit"
+        "blue-white": "Blåvit",
+        "grizzle-white": "Grizzle och vit"
       }
     },
     "pekingese": {
@@ -1439,7 +1456,8 @@
         "parti-colour": "Flerfärgad",
         "black": "Svart",
         "white": "Vit",
-        "brown": "Brun"
+        "brown": "Brun",
+        "slate": "Skiffergrå"
       }
     },
     "border_terrier": {
@@ -1461,7 +1479,8 @@
       "colours": {
         "lion-yellow": "Lejongul",
         "red": "Röd",
-        "sandy": "Sandfärgad"
+        "sandy": "Sandfärgad",
+        "red-brown": "Rödbrun"
       }
     },
     "beauceron": {
@@ -1659,7 +1678,8 @@
         "cream": "Gräddfärgad",
         "grey-smoke": "Grå eller rökfärgad",
         "parti-colour": "Tvåfärgad",
-        "tricolour": "Trefärgad (svart, vit och tan)"
+        "tricolour": "Trefärgad (svart, vit och tan)",
+        "black": "Svart"
       }
     },
     "greyhound": {
@@ -1889,7 +1909,9 @@
         "blue": "Blå",
         "liver": "Leverbrun",
         "blue-tan": "Blå och tan",
-        "liver-tan": "Leverbrun och tan"
+        "liver-tan": "Leverbrun och tan",
+        "sandy": "Sandfärgad",
+        "sandy-tan": "Sandfärgad med tan"
       }
     },
     "kerry_blue_terrier": {
@@ -1902,7 +1924,8 @@
       "colours": {
         "blue": "Blå",
         "deep-slate-blue": "Mörk skifferblå",
-        "light-blue-grey": "Ljus blågrå"
+        "light-blue-grey": "Ljus blågrå",
+        "blue-black-points": "Blå med svarta spetsar"
       }
     },
     "irish_terrier": {
@@ -1913,7 +1936,8 @@
       ],
       "colours": {
         "red": "Röd",
-        "yellow-red": "Gulröd"
+        "yellow-red": "Gulröd",
+        "red-wheaten": "Rödvetefärgad"
       }
     },
     "bluetick_coonhound": {
@@ -1922,7 +1946,11 @@
       "synonyms": [
         "Bluetick",
         "Blue Tick Coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Blå med tickning och tan",
+        "blue-ticked": "Blå med tickning"
+      }
     },
     "welsh_springer_spaniel": {
       "name": "Welsh springer spaniel",
@@ -1976,6 +2004,42 @@
         "grizzle-tan": "Grizzlad och tan",
         "tricolour": "Trefärgad",
         "black-tan": "Svart och tan"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Svart",
+        "brown": "Brun",
+        "grey": "Grå",
+        "fawn": "Fawn",
+        "black-white": "Svartvit",
+        "brown-white": "Brunvit",
+        "pale-fawn": "Ljust fawn",
+        "white": "Vit"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Isländsk fårhund",
+      "slug": "islandsk-farhund",
+      "synonyms": [
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Rödvit",
+        "black-tan-white": "Trefärgad (svart, vit och tan)",
+        "cream-white": "Gräddvit",
+        "sable-white": "Röd sobel med vitt",
+        "grey-white": "Gråvit",
+        "chocolate-tan-white": "Chokladbrun, tan och vit",
+        "white-red": "Vit med röda fläckar"
       }
     }
   },

@@ -19,11 +19,11 @@ test("sub-line: 112 pasem psov in 6 pasem mačk; 101 pasma psov in 2 pasmi mačk
 });
 
 test("pl / cs / hr have their own plural rules", () => {
-  assert.equal(label("pl", 1), "1 rasa w encyklopedii zwierząt");
-  assert.equal(label("pl", 3), "3 rasy w encyklopedii zwierząt");
-  assert.equal(label("pl", 5), "5 ras w encyklopedii zwierząt");
-  assert.equal(label("pl", 22), "22 rasy w encyklopedii zwierząt");
-  assert.equal(label("pl", 118), "118 ras w encyklopedii zwierząt");
+  assert.equal(label("pl", 1), "1 rasa w\u00a0encyklopedii zwierząt");
+  assert.equal(label("pl", 3), "3 rasy w\u00a0encyklopedii zwierząt");
+  assert.equal(label("pl", 5), "5 ras w\u00a0encyklopedii zwierząt");
+  assert.equal(label("pl", 22), "22 rasy w\u00a0encyklopedii zwierząt");
+  assert.equal(label("pl", 118), "118 ras w\u00a0encyklopedii zwierząt");
   assert.equal(label("cs", 1), "1 plemeno v encyklopedii zvířat");
   assert.equal(label("cs", 4), "4 plemena v encyklopedii zvířat");
   assert.equal(label("cs", 118), "118 plemen v encyklopedii zvířat");

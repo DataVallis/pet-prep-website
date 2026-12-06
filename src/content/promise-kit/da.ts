@@ -167,7 +167,7 @@ export const da: KitCopy = {
     appHeading: "12-ugers-udfordringen i PetPrep",
     appText: "I PetPrep-appen passer dit barn i tolv uger et naturtro, AI-genereret dyr: mad, vand, ture og oprydning. Du følger med i din egen forældreoversigt. Det er øvelse, ikke et løfte om, at et kæledyr er det rigtige for jer.",
     cta: "Læs mere på petprep.si",
-    slogan: "Klar til et kæledyr. Der for dets hele liv.",
+    slogan: "Klar til et kæledyr. Til stede hele dets liv.",
     mascotLine: "Held og lykke fra Curio.",
   },
 };

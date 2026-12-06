@@ -165,7 +165,8 @@
       "colours": {
         "blue-merle": "Blue merle",
         "black": "Sort",
-        "red-merle": "Red merle"
+        "red-merle": "Red merle",
+        "red": "Rød"
       }
     },
     "havanese": {
@@ -456,7 +457,8 @@
         "sable-white": "Zobel med hvidt",
         "tricolour": "Trefarvet",
         "blue-merle": "Blue merle",
-        "black-white": "Sort/hvid"
+        "black-white": "Sort/hvid",
+        "black-tan": "Sort og tan"
       }
     },
     "brittany": {
@@ -526,7 +528,11 @@
         "Vizsla",
         "Magyar vizsla",
         "Ungarsk hønsehund"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Rustguld",
+        "dark-sandy-gold": "Mørk sandguld"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Engelsk cocker spaniel",
@@ -635,7 +641,8 @@
         "red-white": "Rød/hvid",
         "sable-white": "Zobel med hvidt",
         "tricolour": "Trefarvet",
-        "black-white": "Sort/hvid"
+        "black-white": "Sort/hvid",
+        "lemon-white": "Hvid/citron"
       }
     },
     "portuguese_water_dog": {
@@ -649,7 +656,9 @@
       "colours": {
         "black": "Sort",
         "black-white": "Sort/hvid",
-        "brown": "Brun"
+        "brown": "Brun",
+        "brown-white": "Brun/hvid",
+        "white": "Hvid"
       }
     },
     "bichon_frise": {
@@ -755,7 +764,8 @@
       ],
       "colours": {
         "white": "Hvid",
-        "cream": "Creme"
+        "cream": "Creme",
+        "white-biscuit": "Hvid og biscuit"
       }
     },
     "scottish_terrier": {
@@ -781,7 +791,8 @@
       ],
       "colours": {
         "silver-grey": "Sølvgrå",
-        "roe-grey": "Rådyrgrå"
+        "roe-grey": "Rådyrgrå",
+        "mouse-grey": "Musegrå"
       }
     },
     "italian_greyhound": {
@@ -812,7 +823,8 @@
       ],
       "colours": {
         "black": "Sort",
-        "pepper-salt": "Peber og salt"
+        "pepper-salt": "Peber og salt",
+        "black-silver": "Sort og sølv"
       }
     },
     "bloodhound": {
@@ -991,7 +1003,8 @@
         "red": "Rød",
         "cream": "Creme",
         "grey": "Grå",
-        "nearly-black": "Næsten sort"
+        "nearly-black": "Næsten sort",
+        "brindle": "Tigret"
       }
     },
     "bull_terrier": {
@@ -1062,7 +1075,8 @@
         "fawn": "Fawn",
         "red": "Rød",
         "black": "Sort",
-        "white": "Ren hvid"
+        "white": "Ren hvid",
+        "grey-brindle": "Grå tigret"
       }
     },
     "american_staffordshire_terrier": {
@@ -1175,7 +1189,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chokoladepoint"
       }
     },
     "siberian_cat": {
@@ -1267,7 +1282,8 @@
         "black-white": "Sort/hvid",
         "apricot-white": "Abrikos/hvid",
         "lemon-white": "Citron/hvid",
-        "blue-tan-white": "Blå, tan og hvid"
+        "blue-tan-white": "Blå, tan og hvid",
+        "red-white": "Rød/hvid"
       }
     },
     "brussels_griffon": {
@@ -1327,7 +1343,8 @@
       ],
       "colours": {
         "grey-white": "Grå/hvid",
-        "blue-white": "Blå/hvid"
+        "blue-white": "Blå/hvid",
+        "grizzle-white": "Grizzle/hvid"
       }
     },
     "pekingese": {
@@ -1431,7 +1448,8 @@
         "parti-colour": "Broget",
         "black": "Sort",
         "white": "Hvid",
-        "brown": "Brun"
+        "brown": "Brun",
+        "slate": "Skifergrå"
       }
     },
     "beauceron": {
@@ -1472,7 +1490,8 @@
         "sable": "Rød zobel",
         "brindle": "Tigret",
         "black-tan": "Sort og tan",
-        "black": "Sort"
+        "black": "Sort",
+        "red": "Rød"
       }
     },
     "bouvier_des_flandres": {
@@ -1507,7 +1526,8 @@
       "colours": {
         "lion-yellow": "Løvegul",
         "red": "Rød",
-        "sandy": "Sandfarvet"
+        "sandy": "Sandfarvet",
+        "red-brown": "Rødbrun"
       }
     },
     "miniature_bull_terrier": {
@@ -1597,7 +1617,8 @@
         "red-black-mask": "Rød med sort maske",
         "black": "Sort",
         "black-tan": "Sort og tan",
-        "blue": "Blå"
+        "blue": "Blå",
+        "brindle": "Tigret"
       }
     },
     "australian_silky_terrier": {
@@ -1615,7 +1636,8 @@
       "colours": {
         "white-tan": "Hvid med tan aftegn",
         "tricolour": "Trefarvet",
-        "white-black": "Hvid med sorte aftegn"
+        "white-black": "Hvid med sorte aftegn",
+        "white-lemon": "Hvid/citron"
       }
     },
     "wire_fox_terrier": {
@@ -1650,7 +1672,8 @@
         "cream": "Creme",
         "grey-smoke": "Grå/røgfarvet",
         "parti-colour": "Broget",
-        "tricolour": "Trefarvet"
+        "tricolour": "Trefarvet",
+        "black": "Sort"
       }
     },
     "greyhound": {
@@ -1878,7 +1901,9 @@
         "blue": "Blå",
         "liver": "Leverfarvet",
         "blue-tan": "Blå og tan",
-        "liver-tan": "Leverfarvet og tan"
+        "liver-tan": "Leverfarvet og tan",
+        "sandy": "Sandfarvet",
+        "sandy-tan": "Sandfarvet og tan"
       }
     },
     "kerry_blue_terrier": {
@@ -1891,7 +1916,8 @@
       "colours": {
         "blue": "Blå",
         "deep-slate-blue": "Mørk skiferblå",
-        "light-blue-grey": "Lys blågrå"
+        "light-blue-grey": "Lys blågrå",
+        "blue-black-points": "Blå med sorte aftegninger"
       }
     },
     "irish_terrier": {
@@ -1902,7 +1928,8 @@
       ],
       "colours": {
         "red": "Rød",
-        "yellow-red": "Gulrød"
+        "yellow-red": "Gulrød",
+        "red-wheaten": "Rødhvedefarvet"
       }
     },
     "bluetick_coonhound": {
@@ -1911,7 +1938,11 @@
       "synonyms": [
         "Bluetick",
         "Blue Tick Coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Blå med prikker og tan",
+        "blue-ticked": "Blå med prikker"
+      }
     },
     "welsh_springer_spaniel": {
       "name": "Welsh springer spaniel",

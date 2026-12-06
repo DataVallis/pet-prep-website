@@ -1794,6 +1794,22 @@ const nl: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "French Water Dog",
+      text: [
+        "De barbet is een middelgrote Franse waterhond, gefokt voor de jacht op watervogels; de FCI plaatst hem in groep 8, bij de waterhonden. De FCI-standaard beschrijft een dichte, wollige, lange en krullende vacht die in natuurlijke staat het hele lichaam bedekt en op de kin een baard vormt – waar het ras zijn naam aan dankt. De vacht mag effen zwart, grijs, bruin, fawn, licht fawn of wit zijn, of min of meer gevlekt. De FCI-standaard noemt een schofthoogte van 58–65 cm voor reuen en 53–61 cm voor teven, maar geen gewicht; WebMD noemt 18–27 kg voor reuen en 13,5–23 kg voor teven, en zegt dat de gemiddelde levensverwachting meer dan 10 jaar bedraagt, waarbij veel honden 12 tot 14 jaar worden (PetMD: 12–15 jaar). Een middelgrote hond is meestal volgroeid rond 12–15 maanden (PetMD).",
+        "PetMD raadt minstens een uur beweging per dag aan en – met verwijzing naar de rasvereniging – twee tot drie keer per week borstelen om klitten te voorkomen. WebMD raadt aan om elke dag of om de dag de tanden te poetsen en waarschuwt dat de barbet door zijn dichte vacht snel oververhit raakt en daarom geen goed hardloopmaatje is. PetMD en WebMD beschrijven een vriendelijke, rustige hond die goed overweg kan met kinderen en andere huisdieren, weinig verhaart en slecht tegen lang alleen zijn kan; volgens PetMD moeten barbetpups goed worden gesocialiseerd.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "IJslandse herdershond, Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "De IJslandse hond is een Noordse hoedehond van het spitstype, iets kleiner dan middelgroot en stevig gebouwd, met rechtopstaande oren en een gekrulde staart; de FCI plaatst hem in groep 5, bij de Noordse waak- en hoedhonden, met IJsland als land van herkomst. De FCI-standaard beschrijft een dichte, extreem weerbestendige dubbele vacht in verschillende kleuren, altijd met witte aftekeningen, en noemt een ideale schofthoogte van 46 cm voor reuen en 42 cm voor teven, maar geen gewicht; WebMD noemt 11,3–13,6 kg (25 tot 30 pond) en een gemiddelde levensverwachting van 12 tot 14 jaar (PetMD: eveneens 12–14 jaar). Een hond van dit formaat is meestal volgroeid rond 12–15 maanden (PetMD).",
+        "Dogs NSW noemt ongeveer 40 minuten beweging per dag, en WebMD zegt dat het ras elke dag matige beweging nodig heeft en goed past bij een actief gezin. PetMD raadt aan om minstens één keer per week te borstelen en één keer per maand de oren te controleren; WebMD raadt aan om elke dag de tanden te poetsen en om de 4 tot 6 weken te baden. WebMD beschrijft liefdevolle gezinshonden die geduldig zijn met kinderen en ongelukkig kunnen worden als ze lang alleen worden gelaten; PetMD merkt op dat ze het hele jaar door verharen, veel kunnen blaffen en dat pups van jongs af aan gesocialiseerd moeten worden. Door hun drang om te hoeden rennen ze auto’s en andere bewegende voorwerpen achterna (WebMD), en volgens de AKC is een veilig hek onmisbaar om te voorkomen dat ze uit de tuin ontsnappen.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 

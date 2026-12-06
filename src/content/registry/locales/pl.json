@@ -93,7 +93,7 @@
         "German shepherd"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "black-gold": "Czarny ze złotym podpalaniem",
         "sable": "Wilczasty",
         "black": "Czarny"
@@ -109,10 +109,10 @@
         "CKCS"
       ],
       "colours": {
-        "blenheim": "Blenheim (kasztanowy i biały)",
+        "blenheim": "Blenheim (kasztanowy i biały)",
         "tricolour": "Trójkolorowy (czarny, biały, podpalany)",
         "ruby": "Ruby (intensywnie czerwony)",
-        "black-tan": "Czarny z podpalaniem"
+        "black-tan": "Czarny z podpalaniem"
       }
     },
     "beagle": {
@@ -157,8 +157,8 @@
       ],
       "colours": {
         "red": "Rudy",
-        "black-tan": "Czarny z podpalaniem",
-        "chocolate-tan": "Czekoladowy z podpalaniem"
+        "black-tan": "Czarny z podpalaniem",
+        "chocolate-tan": "Czekoladowy z podpalaniem"
       }
     },
     "australian_shepherd": {
@@ -171,7 +171,8 @@
       "colours": {
         "blue-merle": "Blue merle",
         "black": "Czarny",
-        "red-merle": "Red merle"
+        "red-merle": "Red merle",
+        "red": "Czerwony"
       }
     },
     "havanese": {
@@ -223,7 +224,7 @@
         "black-white": "Czarno-biały",
         "red-white": "Czerwono-biały",
         "agouti": "Agouti (wilczasty)",
-        "sable-white": "Sable z białym",
+        "sable-white": "Sable z białym",
         "white": "Biały"
       }
     },
@@ -235,8 +236,8 @@
         "Rottie"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
-        "black-mahogany": "Czarny z mahoniowym podpalaniem"
+        "black-tan": "Czarny z podpalaniem",
+        "black-mahogany": "Czarny z mahoniowym podpalaniem"
       }
     },
     "bulldog": {
@@ -308,7 +309,7 @@
       ],
       "colours": {
         "red-white": "Czerwono-biały",
-        "sable-white": "Sable z białym",
+        "sable-white": "Sable z białym",
         "fawn-white": "Płowo-biały",
         "tricolour": "Trójkolorowy (czarny, podpalany, biały)"
       }
@@ -322,8 +323,8 @@
         "Doberman pinscher"
       ],
       "colours": {
-        "black-rust": "Czarny z rdzawym podpalaniem",
-        "brown-rust": "Brązowy z rdzawym podpalaniem"
+        "black-rust": "Czarny z rdzawym podpalaniem",
+        "brown-rust": "Brązowy z rdzawym podpalaniem"
       }
     },
     "boxer": {
@@ -349,7 +350,7 @@
         "Miniature schnauzer"
       ],
       "colours": {
-        "pepper-salt": "Pieprz z solą",
+        "pepper-salt": "Pieprz z solą",
         "black-silver": "Czarno-srebrny",
         "black": "Czarny"
       }
@@ -410,7 +411,7 @@
       "colours": {
         "brindle-white": "Pręgowano-biały",
         "black-white": "Czarno-biały",
-        "seal-white": "Seal z białym"
+        "seal-white": "Seal z białym"
       }
     },
     "miniature_american_shepherd": {
@@ -440,7 +441,7 @@
       "colours": {
         "fawn": "Płowy",
         "cream": "Kremowy",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "chocolate": "Czekoladowy",
         "white": "Biały",
         "fawn-white": "Płowo-biały"
@@ -457,8 +458,8 @@
       "colours": {
         "liver-white": "Wątrobiano-biały",
         "black-white": "Czarno-biały",
-        "liver-white-tan": "Wątrobiano-biały z podpalaniem",
-        "black-white-tan": "Czarno-biały z podpalaniem"
+        "liver-white-tan": "Wątrobiano-biały z podpalaniem",
+        "black-white-tan": "Czarno-biały z podpalaniem"
       }
     },
     "shetland_sheepdog": {
@@ -470,10 +471,11 @@
         "Shetland sheepdog"
       ],
       "colours": {
-        "sable-white": "Sable z białym",
+        "sable-white": "Sable z białym",
         "tricolour": "Trójkolorowy",
         "blue-merle": "Blue merle",
-        "black-white": "Czarno-biały"
+        "black-white": "Czarno-biały",
+        "black-tan": "Czarny z podpalaniem"
       }
     },
     "brittany": {
@@ -504,7 +506,7 @@
       "colours": {
         "buff": "Buff",
         "black": "Czarny",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "red": "Czerwony",
         "chocolate": "Czekoladowy",
         "black-white": "Czarno-biały",
@@ -521,8 +523,8 @@
         "Belgian malinois"
       ],
       "colours": {
-        "fawn": "Płowy z czarną maską",
-        "mahogany": "Mahoniowy z czarną maską"
+        "fawn": "Płowy z czarną maską",
+        "mahogany": "Mahoniowy z czarną maską"
       }
     },
     "basset_hound": {
@@ -545,7 +547,11 @@
         "Wyżeł węgierski",
         "Magyar vizsla",
         "Hungarian vizsla"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Rdzawozłoty",
+        "dark-sandy-gold": "Ciemny piaskowozłoty"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Cocker spaniel angielski",
@@ -560,7 +566,7 @@
         "golden": "Złoty",
         "black": "Czarny",
         "liver": "Wątrobiany",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "blue-roan": "Niebieski szymel",
         "orange-roan": "Pomarańczowy szymel",
         "black-white": "Czarno-biały",
@@ -602,9 +608,9 @@
         "Rough collie"
       ],
       "colours": {
-        "sable-white": "Sable z białym",
+        "sable-white": "Sable z białym",
         "tricolour": "Trójkolorowy",
-        "blue-merle-white": "Blue merle z białym"
+        "blue-merle-white": "Blue merle z białym"
       }
     },
     "mastiff": {
@@ -630,7 +636,7 @@
       ],
       "colours": {
         "red": "Czerwony",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "sesame": "Sezamowy"
       }
     },
@@ -659,7 +665,8 @@
         "red-white": "Biało-czerwony",
         "sable-white": "Biało-sable",
         "tricolour": "Trójkolorowy",
-        "black-white": "Biało-czarny"
+        "black-white": "Biało-czarny",
+        "lemon-white": "Biało-cytrynowy"
       }
     },
     "portuguese_water_dog": {
@@ -673,7 +680,9 @@
       "colours": {
         "black": "Czarny",
         "black-white": "Czarno-biały",
-        "brown": "Brązowy"
+        "brown": "Brązowy",
+        "brown-white": "Brązowo-biały",
+        "white": "Biały"
       }
     },
     "bichon_frise": {
@@ -708,8 +717,8 @@
         "Dalmatian"
       ],
       "colours": {
-        "black-spotted": "W czarne łatki",
-        "liver-spotted": "W wątrobiane łatki"
+        "black-spotted": "W czarne łatki",
+        "liver-spotted": "W wątrobiane łatki"
       }
     },
     "australian_cattle_dog": {
@@ -751,7 +760,7 @@
         "Wirehaired pointing griffon"
       ],
       "colours": {
-        "steel-grey-liver": "Stalowoszary z wątrobianymi plamami",
+        "steel-grey-liver": "Stalowoszary z wątrobianymi plamami",
         "liver-roan": "Wątrobiany szymel",
         "liver": "Wątrobiany",
         "liver-white": "Wątrobiano-biały",
@@ -781,7 +790,8 @@
       ],
       "colours": {
         "white": "Biały",
-        "cream": "Kremowy"
+        "cream": "Kremowy",
+        "white-biscuit": "Biały z biszkoptowym"
       }
     },
     "scottish_terrier": {
@@ -809,7 +819,8 @@
       ],
       "colours": {
         "silver-grey": "Srebrnoszary",
-        "roe-grey": "Sarnioszary"
+        "roe-grey": "Sarnioszary",
+        "mouse-grey": "Mysioszary"
       }
     },
     "italian_greyhound": {
@@ -841,7 +852,8 @@
       ],
       "colours": {
         "black": "Czarny",
-        "pepper-salt": "Pieprz z solą"
+        "pepper-salt": "Pieprz z solą",
+        "black-silver": "Czarno-srebrny"
       }
     },
     "bloodhound": {
@@ -853,8 +865,8 @@
         "Chien de Saint-Hubert"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
-        "liver-tan": "Wątrobiany z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
+        "liver-tan": "Wątrobiany z podpalaniem",
         "red": "Rudy"
       }
     },
@@ -884,10 +896,10 @@
       "colours": {
         "red-white": "Czerwono-biały",
         "brindle-white": "Pręgowano-biały",
-        "sable-white": "Sable z białym",
+        "sable-white": "Sable z białym",
         "blue-merle": "Blue merle",
-        "tricolour-brindle": "Trójkolorowy z pręgowanymi znaczeniami",
-        "tricolour-red": "Trójkolorowy z czerwonymi znaczeniami"
+        "tricolour-brindle": "Trójkolorowy z pręgowanymi znaczeniami",
+        "tricolour-red": "Trójkolorowy z czerwonymi znaczeniami"
       }
     },
     "german_wirehaired_pointer": {
@@ -916,8 +928,8 @@
       ],
       "colours": {
         "red-white": "Czerwono-biały",
-        "white-red": "Biały z czerwonymi łatami",
-        "brindle-white": "Czerwony pręgowany z białym"
+        "white-red": "Biały z czerwonymi łatami",
+        "brindle-white": "Czerwony pręgowany z białym"
       }
     },
     "staffordshire_bull_terrier": {
@@ -951,8 +963,8 @@
         "Król terierów"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
-        "grizzle-tan": "Grizzle z podpalaniem"
+        "black-tan": "Czarny z podpalaniem",
+        "grizzle-tan": "Grizzle z podpalaniem"
       }
     },
     "russell_terrier": {
@@ -965,9 +977,9 @@
         "JRT"
       ],
       "colours": {
-        "white-tan": "Biały z podpalaniem",
+        "white-tan": "Biały z podpalaniem",
         "tricolour": "Trójkolorowy",
-        "white-black": "Biały z czarnymi łatami"
+        "white-black": "Biały z czarnymi łatami"
       }
     },
     "bullmastiff": {
@@ -993,7 +1005,7 @@
         "Chinese crested"
       ],
       "colours": {
-        "pink-spotted": "Różowy z ciemnymi plamami",
+        "pink-spotted": "Różowy z ciemnymi plamami",
         "slate": "Ciemnołupkowy",
         "pink": "Różowy"
       }
@@ -1007,8 +1019,8 @@
         "NSDTR"
       ],
       "colours": {
-        "red-white": "Czerwony z białymi znaczeniami",
-        "orange-white": "Pomarańczowy z białymi znaczeniami",
+        "red-white": "Czerwony z białymi znaczeniami",
+        "orange-white": "Pomarańczowy z białymi znaczeniami",
         "red": "Czerwony"
       }
     },
@@ -1024,7 +1036,8 @@
         "red": "Rudy",
         "cream": "Kremowy",
         "grey": "Szary",
-        "nearly-black": "Prawie czarny"
+        "nearly-black": "Prawie czarny",
+        "brindle": "Pręgowany"
       }
     },
     "bull_terrier": {
@@ -1055,7 +1068,7 @@
       ],
       "colours": {
         "red": "Rudy",
-        "black-tan": "Czarny z podpalaniem"
+        "black-tan": "Czarny z podpalaniem"
       }
     },
     "pyrenean_mountain_dog": {
@@ -1069,10 +1082,10 @@
       ],
       "colours": {
         "white": "Biały",
-        "white-badger": "Biały z borsuczymi łatami",
-        "white-grey": "Biały z szarymi łatami",
-        "white-yellow": "Biały z bladożółtymi łatami",
-        "white-orange": "Biały z pomarańczowymi łatami"
+        "white-badger": "Biały z borsuczymi łatami",
+        "white-grey": "Biały z szarymi łatami",
+        "white-yellow": "Biały z bladożółtymi łatami",
+        "white-orange": "Biały z pomarańczowymi łatami"
       }
     },
     "soft_coated_wheaten_terrier": {
@@ -1099,7 +1112,8 @@
         "fawn": "Płowy",
         "red": "Rudy",
         "black": "Czarny",
-        "white": "Czysto biały"
+        "white": "Czysto biały",
+        "grey-brindle": "Szary pręgowany"
       }
     },
     "american_staffordshire_terrier": {
@@ -1127,8 +1141,8 @@
       "colours": {
         "brown-roan": "Brązowy szymel",
         "off-white": "Złamana biel",
-        "white-brown": "Biały z brązowymi łatami",
-        "white-orange": "Biały z pomarańczowymi łatami",
+        "white-brown": "Biały z brązowymi łatami",
+        "white-orange": "Biały z pomarańczowymi łatami",
         "orange-roan": "Pomarańczowy szymel",
         "brown": "Brązowy",
         "orange": "Pomarańczowy"
@@ -1145,7 +1159,7 @@
       "colours": {
         "grey-white": "Szaro-biały",
         "black-white": "Czarno-biały",
-        "sable-white": "Sable z białym",
+        "sable-white": "Sable z białym",
         "red-white": "Czerwono-biały",
         "white": "Biały"
       }
@@ -1223,7 +1237,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1303,11 +1318,12 @@
       ],
       "colours": {
         "black-tan-white": "Trójkolorowy (czarny, podpalany, biały)",
-        "chocolate-tan-white": "Czekoladowy, podpalany i biały",
+        "chocolate-tan-white": "Czekoladowy, podpalany i biały",
         "black-white": "Czarno-biały",
         "apricot-white": "Morelowo-biały",
         "lemon-white": "Cytrynowo-biały",
-        "blue-tan-white": "Niebieski, podpalany i biały"
+        "blue-tan-white": "Niebieski, podpalany i biały",
+        "red-white": "Rudo-biały"
       }
     },
     "brussels_griffon": {
@@ -1319,7 +1335,7 @@
       ],
       "colours": {
         "red": "Rudy",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "black": "Czarny"
       }
     },
@@ -1339,8 +1355,8 @@
         "Anatolian Shepherd Dog"
       ],
       "colours": {
-        "fawn": "Płowy z czarną maską",
-        "wolf-sable": "Wilczasty z czarną maską"
+        "fawn": "Płowy z czarną maską",
+        "wolf-sable": "Wilczasty z czarną maską"
       }
     },
     "chow_chow": {
@@ -1369,7 +1385,8 @@
       ],
       "colours": {
         "grey-white": "Szaro-biały",
-        "blue-white": "Niebiesko-biały"
+        "blue-white": "Niebiesko-biały",
+        "grizzle-white": "Grizzle z białym"
       }
     },
     "pekingese": {
@@ -1379,12 +1396,12 @@
         "Pekingese"
       ],
       "colours": {
-        "red-gold": "Rudozłoty z czarną maską",
-        "fawn": "Płowy z czarną maską",
-        "sable": "Sable z czarną maską",
+        "red-gold": "Rudozłoty z czarną maską",
+        "fawn": "Płowy z czarną maską",
+        "sable": "Sable z czarną maską",
         "cream": "Kremowy",
         "black": "Czarny",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "white": "Biały",
         "parti-colour": "Parti-colour"
       }
@@ -1405,7 +1422,7 @@
         "Standard schnauzer"
       ],
       "colours": {
-        "pepper-salt": "Pieprz z solą",
+        "pepper-salt": "Pieprz z solą",
         "black": "Czarny"
       }
     },
@@ -1426,10 +1443,10 @@
       "colours": {
         "blue-belton": "Niebieski belton",
         "orange-belton": "Pomarańczowy belton",
-        "blue-belton-tan": "Trójkolorowy (niebieski belton z podpalaniem)",
+        "blue-belton-tan": "Trójkolorowy (niebieski belton z podpalaniem)",
         "lemon-belton": "Cytrynowy belton",
         "liver-belton": "Wątrobiany belton",
-        "liver-belton-tan": "Trójkolorowy (wątrobiany belton z podpalaniem)"
+        "liver-belton-tan": "Trójkolorowy (wątrobiany belton z podpalaniem)"
       }
     },
     "dogue_de_bordeaux": {
@@ -1441,8 +1458,8 @@
         "Dog bordoski"
       ],
       "colours": {
-        "mahogany-brown-mask": "Mahoniowy z brązową maską",
-        "fawn-black-mask": "Płowy z czarną maską",
+        "mahogany-brown-mask": "Mahoniowy z brązową maską",
+        "fawn-black-mask": "Płowy z czarną maską",
         "fawn-no-mask": "Płowy bez maski",
         "isabella": "Izabelowaty"
       }
@@ -1476,17 +1493,18 @@
         "parti-colour": "Dwubarwny",
         "black": "Czarny",
         "white": "Biały",
-        "brown": "Brązowy"
+        "brown": "Brązowy",
+        "slate": "Łupkowoszary"
       }
     },
     "border_terrier": {
       "name": "Border terrier",
       "slug": "border-terrier",
       "colours": {
-        "grizzle-tan": "Grizzle z podpalaniem",
+        "grizzle-tan": "Grizzle z podpalaniem",
         "red": "Rudy",
         "wheaten": "Pszeniczny",
-        "blue-tan": "Niebieski z podpalaniem"
+        "blue-tan": "Niebieski z podpalaniem"
       }
     },
     "leonberger": {
@@ -1495,7 +1513,8 @@
       "colours": {
         "lion-yellow": "Lwiożółty",
         "red": "Rudy",
-        "sandy": "Piaskowy"
+        "sandy": "Piaskowy",
+        "red-brown": "Rudobrązowy"
       }
     },
     "beauceron": {
@@ -1505,7 +1524,7 @@
         "Owczarek z Beauce"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "harlequin": "Arlekin"
       }
     },
@@ -1640,7 +1659,7 @@
         "Pinscher"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "red": "Rudy"
       }
     },
@@ -1655,8 +1674,10 @@
       "colours": {
         "blue": "Niebieski",
         "liver": "Wątrobiany",
-        "blue-tan": "Niebieski z podpalaniem",
-        "liver-tan": "Wątrobiany z podpalaniem"
+        "blue-tan": "Niebieski z podpalaniem",
+        "liver-tan": "Wątrobiany z podpalaniem",
+        "sandy": "Piaskowy",
+        "sandy-tan": "Piaskowy z podpalaniem"
       }
     },
     "kerry_blue_terrier": {
@@ -1670,7 +1691,8 @@
       "colours": {
         "blue": "Niebieski",
         "deep-slate-blue": "Głęboki łupkowoniebieski",
-        "light-blue-grey": "Jasny niebieskoszary"
+        "light-blue-grey": "Jasny niebieskoszary",
+        "blue-black-points": "Niebieski z czarnymi końcówkami"
       }
     },
     "irish_terrier": {
@@ -1681,7 +1703,8 @@
       ],
       "colours": {
         "red": "Czerwony",
-        "yellow-red": "Żółtoczerwony"
+        "yellow-red": "Żółtoczerwony",
+        "red-wheaten": "Czerwono-pszeniczny"
       }
     },
     "bluetick_coonhound": {
@@ -1690,7 +1713,11 @@
       "synonyms": [
         "Bluetick",
         "Blue tick coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Niebieski nakrapiany z podpalaniem",
+        "blue-ticked": "Niebieski nakrapiany"
+      }
     },
     "toy_fox_terrier": {
       "name": "Toy fox terrier",
@@ -1787,7 +1814,8 @@
         "cream": "Kremowy",
         "grey-smoke": "Szary lub dymny",
         "parti-colour": "Parti-colour",
-        "tricolour": "Trójkolorowy (czarny, biały, podpalany)"
+        "tricolour": "Trójkolorowy (czarny, biały, podpalany)",
+        "black": "Czarny"
       }
     },
     "greyhound": {
@@ -1880,8 +1908,8 @@
         "Welshie"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
-        "black-grizzle-tan": "Czarny grizzle z podpalaniem"
+        "black-tan": "Czarny z podpalaniem",
+        "black-grizzle-tan": "Czarny grizzle z podpalaniem"
       }
     },
     "norwegian_elkhound": {
@@ -1908,10 +1936,10 @@
         "AHT"
       ],
       "colours": {
-        "pink-black-spots": "Różowy z czarnymi plamkami",
-        "pink-chocolate-spots": "Różowy z czekoladowymi plamkami",
-        "grey-pink-patches": "Ciemnoszary z różowymi plamami",
-        "pink-tan-spots": "Różowy z podpalanymi plamkami"
+        "pink-black-spots": "Różowy z czarnymi plamkami",
+        "pink-chocolate-spots": "Różowy z czekoladowymi plamkami",
+        "grey-pink-patches": "Ciemnoszary z różowymi plamami",
+        "pink-tan-spots": "Różowy z podpalanymi plamkami"
       }
     },
     "tibetan_spaniel": {
@@ -1927,7 +1955,7 @@
         "red": "Czerwony",
         "sable": "Sable",
         "cream": "Kremowy",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "black": "Czarny"
       }
     },
@@ -1940,7 +1968,7 @@
       ],
       "colours": {
         "black": "Czarny",
-        "black-grey": "Czarny z siwymi włosami"
+        "black-grey": "Czarny z siwymi włosami"
       }
     },
     "neapolitan_mastiff": {
@@ -1969,7 +1997,7 @@
         "fiński pies lapoński"
       ],
       "colours": {
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "black": "Czarny",
         "brown": "Brązowy",
         "wolf-sable": "Wilczasty",
@@ -1986,7 +2014,7 @@
       "colours": {
         "red": "Rudy",
         "wheaten": "Pszeniczny",
-        "black-tan": "Czarny z podpalaniem",
+        "black-tan": "Czarny z podpalaniem",
         "grizzle": "Grizzle"
       }
     },
@@ -2011,8 +2039,8 @@
       ],
       "colours": {
         "tricolour": "Trójkolorowy",
-        "white-tan": "Biały z podpalaniem",
-        "white-black": "Biały z czarnymi łatami",
+        "white-tan": "Biały z podpalaniem",
+        "white-black": "Biały z czarnymi łatami",
         "white": "Jednolicie biały"
       }
     },
@@ -2026,12 +2054,12 @@
         "Hairy Mou'ed Collie"
       ],
       "colours": {
-        "grey-white": "Łupkowoszary z białym",
-        "black-white": "Czarny z białym",
-        "blue-white": "Niebieski z białym",
-        "brown-white": "Brązowy z białym",
-        "fawn-white": "Rudawopłowy z białym",
-        "sandy-white": "Piaskowy z białym"
+        "grey-white": "Łupkowoszary z białym",
+        "black-white": "Czarny z białym",
+        "blue-white": "Niebieski z białym",
+        "brown-white": "Brązowy z białym",
+        "fawn-white": "Rudawopłowy z białym",
+        "sandy-white": "Piaskowy z białym"
       }
     },
     "saluki": {
@@ -2048,9 +2076,48 @@
         "white": "Biały",
         "golden": "Złoty",
         "red": "Rudy",
-        "grizzle-tan": "Grizzle z podpalaniem",
+        "grizzle-tan": "Grizzle z podpalaniem",
         "tricolour": "Trójkolorowy",
-        "black-tan": "Czarny z podpalaniem"
+        "black-tan": "Czarny z podpalaniem"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "Francuski pies wodny",
+        "Francuski pies dowodny",
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Czarny",
+        "brown": "Brązowy",
+        "grey": "Szary",
+        "fawn": "Płowy",
+        "black-white": "Czarno-biały",
+        "brown-white": "Brązowo-biały",
+        "pale-fawn": "Jasnopłowy",
+        "white": "Biały"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Islandzki szpic pasterski",
+      "slug": "islandzki-szpic-pasterski",
+      "synonyms": [
+        "Owczarek islandzki",
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Rudo-biały",
+        "black-tan-white": "Trójkolorowy (czarny, podpalany, biały)",
+        "cream-white": "Kremowo-biały",
+        "sable-white": "Czerwony sable z białym",
+        "grey-white": "Szaro-biały",
+        "chocolate-tan-white": "Czekoladowy, podpalany i biały",
+        "white-red": "Biały z rudymi łatami"
       }
     }
   },

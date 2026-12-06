@@ -242,7 +242,7 @@ const cs: Dictionary = {
     after: {
       eyebrow: "Až přijde domů",
       title: "Když přijde skutečný mazlíček, PetPrep zůstává.",
-      text: "„Můj skutečný mazlíček“ bude samostatná část aplikace pro zvíře, které žije s vámi. Dvanáctitýdenní výzvu nebude nutné absolvovat předem — rodiny, které už zvíře mají, můžou začít hned.",
+      text: "„Můj skutečný mazlíček“ bude samostatná část aplikace pro zvíře, které žije s vámi. Dvanáctitýdenní výzvu nebude nutné absolvovat předem – rodiny, které už zvíře mají, mohou začít hned.",
       features: [
         { title: "Chytrý obojek", text: "Aktivita a upozornění, když něco není v pořádku." },
         { title: "AI jako první kontakt", text: "Odpoví rychle a pak předá věc skutečnému veterináři." },
@@ -471,8 +471,8 @@ const cs: Dictionary = {
           id: "real-pet",
           heading: "Otázky k části „Můj skutečný mazlíček“",
           items: [
-            { q: "Musíme nejdřív absolvovat dvanáctitýdenní výzvu?", a: "Ne. „Můj skutečný mazlíček“ bude samostatný produkt s předplatným. Začít můžete, jakmile bude k dispozici — i když u vás mazlíček už žije a výzvu jste nikdy nedělali. Způsob placení zatím není rozhodnutý." },
-            { q: "Co bude s virtuálním mazlíčkem?", a: "Zůstane. Virtuální mazlíček a „Můj skutečný mazlíček“ jsou dvě oddělené části aplikace, takže rodina může mít obojí — třeba skutečného psa a mladší dítě, které ještě trénuje s virtuálním." },
+            { q: "Musíme nejdřív absolvovat dvanáctitýdenní výzvu?", a: "Ne. „Můj skutečný mazlíček“ bude samostatný produkt s předplatným. Začít můžete, jakmile bude k dispozici – i když u vás mazlíček už žije a výzvu jste nikdy nedělali. Způsob placení zatím není rozhodnutý." },
+            { q: "Co bude s virtuálním mazlíčkem?", a: "Zůstane. Virtuální mazlíček a „Můj skutečný mazlíček“ jsou dvě oddělené části aplikace, takže rodina může mít obojí – třeba skutečného psa a mladší dítě, které ještě trénuje s virtuálním." },
             { q: "Kdy bude k dispozici a kolik bude stát?", a: "Je v plánu; datum ani cenu zatím nemáme. Přihlaste se k přednostnímu přístupu a dáme vám vědět, až bude spuštěný." },
           ],
         },
@@ -509,12 +509,12 @@ const cs: Dictionary = {
           type: "table",
           id: "chapters",
           heading: "Později: nové kapitoly",
-          intro: "Dvanáctitýdenní výzva je 1. kapitola příběhu vašeho mazlíčka. Připravujeme další kapitoly se stejným mazlíčkem — každou s vlastním cílem, vlastním koncem a novým certifikátem.",
+          intro: "Dvanáctitýdenní výzva je 1. kapitola příběhu vašeho mazlíčka. Připravujeme další kapitoly se stejným mazlíčkem – každou s vlastním cílem, vlastním koncem a novým certifikátem.",
           head: ["Kapitola", "Co se dítě naučí", "Stav"],
           rows: [
-            ["1 — Dvanáctitýdenní výzva", "Každodenní péče o štěně nebo staršího mazlíčka: krmení, voda, úklid, skutečné procházky, povely", "49,99 €, jednorázově"],
-            ["2 — Puberťák", "Tvrdohlavé dny a trpělivý výcvik, první dovolená s hlídáním, návštěva veterináře", "Plánováno"],
-            ["3 — Stáří", "Péče o mazlíčka ve stáří: klidnější procházky, víc odpočinku, častější prohlídky u veterináře", "Plánováno"],
+            ["1 – Dvanáctitýdenní výzva", "Každodenní péče o štěně nebo staršího mazlíčka: krmení, voda, úklid, skutečné procházky, povely", "49,99 €, jednorázově"],
+            ["2 – Puberťák", "Tvrdohlavé dny a trpělivý výcvik, první dovolená s hlídáním, návštěva veterináře", "Plánováno"],
+            ["3 – Stáří", "Péče o mazlíčka ve stáří: klidnější procházky, víc odpočinku, častější prohlídky u veterináře", "Plánováno"],
           ],
           note: "Každá kapitola bude jednorázový nákup, ne předplatné. Ceny 2. a 3. kapitoly zatím nejsou konečné. Kapitoly jsou pro virtuálního mazlíčka; „Můj skutečný mazlíček“ je samostatný produkt.",
         },

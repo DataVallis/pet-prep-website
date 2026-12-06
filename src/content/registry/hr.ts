@@ -1902,6 +1902,22 @@ const hr: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "Francuski pas za vodu, French Water Dog",
+      text: [
+        "Barbet je francuski pas za vodu srednje veličine, uzgojen za lov na vodene ptice; FCI ga svrstava u skupinu 8, među pse za vodu. Standard FCI-ja opisuje gustu, vunastu, dugu i kovrčavu dlaku koja u prirodnom stanju prekriva cijelo tijelo i na bradi tvori bradu – po čemu je pasmina dobila ime – a dopušta jednobojnu dlaku (crnu, sivu, smeđu, jelenje žutu (fawn), svijetlo jelenje žutu ili bijelu) te manje-više šarenu. Standard FCI-ja navodi visinu od 58–65 cm za mužjake i 53–61 cm za ženke, ali ne i težinu; WebMD navodi 18–27 kg za mužjake i 13,5–23 kg za ženke te kaže da je prosječan životni vijek više od 10 godina, a mnogi psi žive 12 do 14 godina (PetMD: 12–15 godina). Kao pas srednje veličine obično odraste s otprilike 12–15 mjeseci (PetMD).",
+        "PetMD preporučuje najmanje sat vremena kretanja svaki dan i – pozivajući se na klub pasmine – četkanje dva do tri puta tjedno kako se dlaka ne bi zapetljala; WebMD preporučuje četkanje zubi svaki dan ili svaki drugi dan i upozorava da se barbet zbog guste dlake brzo pregrije pa nije dobar partner za trčanje. PetMD i WebMD opisuju ga kao prijateljskog, mirnog psa koji se dobro slaže s djecom i drugim kućnim ljubimcima, malo se linja i loše podnosi dugo ostajanje samog; PetMD navodi da štenci barbeta trebaju pravilnu socijalizaciju.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Islandski ovčar nordijski je pastirski špic, nešto manji od srednje veličine, čvrste građe, uspravnih ušiju i uvijenog repa; FCI ga svrstava u skupinu 5, među nordijske pse čuvare i pastire, a podrijetlom je s Islanda. Standard FCI-ja opisuje gustu, iznimno otpornu dvoslojnu dlaku (otpornu na vremenske uvjete) u više boja, uvijek s bijelim oznakama, te navodi idealnu visinu od 46 cm za mužjake i 42 cm za ženke, ali ne i težinu; WebMD navodi 11,3–13,6 kg (25 do 30 funti) i prosječan životni vijek od 12 do 14 godina (PetMD: također 12–14 godina). Pas ove veličine obično odraste s otprilike 12–15 mjeseci (PetMD).",
+        "Dogs NSW navodi oko 40 minuta kretanja dnevno, a WebMD kaže da pasmini svaki dan treba umjereno kretanje i da odgovara aktivnoj obitelji. PetMD preporučuje četkanje barem jednom tjedno i pregled ušiju jednom mjesečno; WebMD preporučuje četkanje zubi svaki dan i kupanje svakih 4 do 6 tjedana. WebMD ih opisuje kao obiteljski privržene pse, strpljive s djecom, kojima može biti teško kad dugo ostaju sami; PetMD napominje da se linjaju tijekom cijele godine, da mogu mnogo lajati i da štence treba socijalizirati od malih nogu. Zbog pastirskog nagona jure automobile i druge predmete u pokretu (WebMD), a AKC kaže da je sigurna ograda nužna kako ne bi pobjegli iz dvorišta.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 

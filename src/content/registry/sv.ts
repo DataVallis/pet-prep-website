@@ -1874,6 +1874,22 @@ const sv: RegistryCopy = {
       ],
       sources: ["C13", "C37", "C38"],
     },
+    barbet: {
+      aka: "French Water Dog",
+      text: [
+        "Barbet är en medelstor fransk vattenhund som avlats för jakt på sjöfågel; FCI räknar den till vattenhundarna i grupp 8. FCI-standarden beskriver en tjock, ullig, lång och lockig päls som i naturligt skick täcker hela kroppen och bildar ett skägg på hakan – det som gett rasen dess namn – och tillåter enfärgat svart, grått, brunt, fawn, ljust fawn, vitt eller mer eller mindre brokigt. FCI-standarden anger en mankhöjd på 58–65 cm för hanar och 53–61 cm för tikar men ingen vikt; WebMD anger 18–27 kg för hanar och 13,5–23 kg för tikar och en genomsnittlig livslängd på över 10 år, där många hundar blir 12–14 år gamla (PetMD: 12–15 år). En medelstor hund är vanligen fullvuxen vid ungefär 12–15 månader (PetMD).",
+        "PetMD rekommenderar minst en timmes motion varje dag och, med hänvisning till rasklubben, borstning två till tre gånger i veckan för att undvika tovor; WebMD rekommenderar att tänderna borstas var eller varannan dag och varnar för att den täta pälsen gör att barbeten snabbt blir överhettad, så den är ingen bra joggingkompis. PetMD och WebMD beskriver en vänlig, lugn hund som kommer bra överens med barn och andra husdjur och fäller lite, men som inte mår bra av att lämnas ensam under långa perioder; enligt PetMD behöver barbetvalpar ordentlig socialisering.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Isländsk fårhund är en nordisk vallande spets, något under medelstorlek och kraftigt byggd, med upprätta öron och ringlad svans; FCI räknar den till de nordiska vakt- och vallhundarna i grupp 5, med Island som ursprungsland. FCI-standarden beskriver en tjock, extremt väderbeständig dubbelpäls i flera färger, alltid med vita tecken, och anger en idealisk mankhöjd på 46 cm för hanar och 42 cm för tikar men ingen vikt; WebMD anger 11,3–13,6 kg (25 till 30 pund) och en genomsnittlig livslängd på 12–14 år (PetMD: också 12–14 år). En hund av den här storleken är vanligen fullvuxen vid ungefär 12–15 månader (PetMD).",
+        "Dogs NSW anger omkring 40 minuters motion om dagen, och WebMD säger att rasen behöver måttlig motion varje dag och passar en aktiv familj. PetMD rekommenderar borstning minst en gång i veckan och öronkontroll en gång i månaden; WebMD rekommenderar att tänderna borstas varje dag och ett bad var fjärde till sjätte vecka. WebMD beskriver kärleksfulla familjehundar som är tålmodiga med barn och som kan må dåligt om de lämnas ensamma under långa perioder; PetMD påpekar att de fäller året runt, kan skälla mycket och att valparna bör socialiseras redan i unga år. På grund av sin vallningsinstinkt jagar de bilar och andra rörliga föremål (WebMD), och enligt AKC är ett säkert staket nödvändigt för att hindra dem från att rymma från trädgården.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 

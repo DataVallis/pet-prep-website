@@ -155,7 +155,8 @@
       "colours": {
         "blue-merle": "Blu merle",
         "black": "Nero",
-        "red-merle": "Rosso merle"
+        "red-merle": "Rosso merle",
+        "red": "Rosso"
       }
     },
     "havanese": {
@@ -429,7 +430,8 @@
         "sable-white": "Sable e bianco",
         "tricolour": "Tricolore",
         "blue-merle": "Blu merle",
-        "black-white": "Nero e bianco"
+        "black-white": "Nero e bianco",
+        "black-tan": "Nero focato"
       }
     },
     "brittany": {
@@ -497,7 +499,11 @@
         "Vizsla",
         "Bracco ungherese",
         "Magyar vizsla"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Oro ruggine",
+        "dark-sandy-gold": "Oro sabbia scuro"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Cocker spaniel inglese",
@@ -599,7 +605,8 @@
         "red-white": "Bianco e rosso",
         "sable-white": "Bianco e sable",
         "tricolour": "Tricolore",
-        "black-white": "Bianco e nero"
+        "black-white": "Bianco e nero",
+        "lemon-white": "Bianco e limone"
       }
     },
     "portuguese_water_dog": {
@@ -613,7 +620,9 @@
       "colours": {
         "black": "Nero",
         "black-white": "Nero e bianco",
-        "brown": "Marrone"
+        "brown": "Marrone",
+        "brown-white": "Marrone e bianco",
+        "white": "Bianco"
       }
     },
     "bichon_frise": {
@@ -704,7 +713,8 @@
       ],
       "colours": {
         "white": "Bianco",
-        "cream": "Crema"
+        "cream": "Crema",
+        "white-biscuit": "Bianco e biscotto"
       }
     },
     "scottish_terrier": {
@@ -728,7 +738,8 @@
       ],
       "colours": {
         "silver-grey": "Grigio argento",
-        "roe-grey": "Grigio capriolo"
+        "roe-grey": "Grigio capriolo",
+        "mouse-grey": "Grigio topo"
       }
     },
     "italian_greyhound": {
@@ -757,7 +768,8 @@
       ],
       "colours": {
         "black": "Nero",
-        "pepper-salt": "Pepe e sale"
+        "pepper-salt": "Pepe e sale",
+        "black-silver": "Nero e argento"
       }
     },
     "bloodhound": {
@@ -920,7 +932,8 @@
         "red": "Rosso",
         "cream": "Crema",
         "grey": "Grigio",
-        "nearly-black": "Quasi nero"
+        "nearly-black": "Quasi nero",
+        "brindle": "Tigrato"
       }
     },
     "bull_terrier": {
@@ -985,7 +998,8 @@
         "fawn": "Fulvo",
         "red": "Rosso",
         "black": "Nero",
-        "white": "Bianco puro"
+        "white": "Bianco puro",
+        "grey-brindle": "Grigio tigrato"
       }
     },
     "american_staffordshire_terrier": {
@@ -1083,7 +1097,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1150,7 +1165,8 @@
         "black-white": "Nero e bianco",
         "apricot-white": "Albicocca e bianco",
         "lemon-white": "Limone e bianco",
-        "blue-tan-white": "Blu, focato e bianco"
+        "blue-tan-white": "Blu, focato e bianco",
+        "red-white": "Rosso e bianco"
       }
     },
     "greater_swiss_mountain_dog": {
@@ -1239,7 +1255,8 @@
       ],
       "colours": {
         "grey-white": "Grigio e bianco",
-        "blue-white": "Blu e bianco"
+        "blue-white": "Blu e bianco",
+        "grizzle-white": "Grigio screziato e bianco"
       }
     },
     "pekingese": {
@@ -1317,7 +1334,8 @@
         "parti-colour": "Pezzato",
         "black": "Nero",
         "white": "Bianco",
-        "brown": "Marrone"
+        "brown": "Marrone",
+        "slate": "Grigio ardesia"
       }
     },
     "dogue_de_bordeaux": {
@@ -1366,7 +1384,8 @@
       "colours": {
         "lion-yellow": "Giallo leone",
         "red": "Rosso",
-        "sandy": "Sabbia"
+        "sandy": "Sabbia",
+        "red-brown": "Marrone rossiccio"
       }
     },
     "beauceron": {
@@ -1520,7 +1539,9 @@
         "blue": "Blu",
         "liver": "Fegato",
         "blue-tan": "Blu e focato",
-        "liver-tan": "Fegato e focato"
+        "liver-tan": "Fegato e focato",
+        "sandy": "Sabbia",
+        "sandy-tan": "Sabbia e focato"
       }
     },
     "toy_fox_terrier": {
@@ -1626,7 +1647,8 @@
         "cream": "Crema",
         "grey-smoke": "Grigio o fumo",
         "parti-colour": "Bicolore",
-        "tricolour": "Tricolore (nero, bianco e focato)"
+        "tricolour": "Tricolore (nero, bianco e focato)",
+        "black": "Nero"
       }
     },
     "xoloitzcuintli": {
@@ -1811,7 +1833,8 @@
       "colours": {
         "blue": "Blu",
         "deep-slate-blue": "Blu ardesia scuro",
-        "light-blue-grey": "Grigio blu chiaro"
+        "light-blue-grey": "Grigio blu chiaro",
+        "blue-black-points": "Blu con estremità nere"
       }
     },
     "irish_terrier": {
@@ -1822,7 +1845,8 @@
       ],
       "colours": {
         "red": "Rosso",
-        "yellow-red": "Giallo-rosso"
+        "yellow-red": "Giallo-rosso",
+        "red-wheaten": "Grano rosso"
       }
     },
     "bluetick_coonhound": {
@@ -1831,7 +1855,11 @@
       "synonyms": [
         "Bluetick",
         "Blue Tick Coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Blu picchiettato con focature",
+        "blue-ticked": "Blu picchiettato"
+      }
     },
     "welsh_springer_spaniel": {
       "name": "Welsh springer spaniel",
@@ -1887,6 +1915,42 @@
         "grizzle-tan": "Grizzle e focato",
         "tricolour": "Tricolore",
         "black-tan": "Nero e focato"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Nero",
+        "brown": "Marrone",
+        "grey": "Grigio",
+        "fawn": "Fulvo",
+        "black-white": "Nero e bianco",
+        "brown-white": "Marrone e bianco",
+        "pale-fawn": "Fulvo chiaro",
+        "white": "Bianco"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Cane da pastore islandese",
+      "slug": "cane-da-pastore-islandese",
+      "synonyms": [
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Rosso e bianco",
+        "black-tan-white": "Tricolore (nero, focato e bianco)",
+        "cream-white": "Crema e bianco",
+        "sable-white": "Sable rosso e bianco",
+        "grey-white": "Grigio e bianco",
+        "chocolate-tan-white": "Cioccolato, focato e bianco",
+        "white-red": "Bianco con macchie rosse"
       }
     }
   },

@@ -54,7 +54,7 @@ export const cs: PartnerLocalePack = {
     htmlLang: "cs",
     company: "PetPrep d.o.o.",
     title: "Tisková sada",
-    tagline: "Připraveni na zvíře. Po jeho boku celý život.",
+    tagline: "Připraveni na mazlíčka. Po jeho boku celý život.",
     what: {
       heading: "Co je PetPrep",
       paragraphs: [
@@ -74,7 +74,7 @@ export const cs: PartnerLocalePack = {
         ["Sponzorování seriálu „12 Weeks“", "Zmínka o sponzorovi v epizodě a jejím popisu. Sponzor obsah seriálu neovlivňuje."],
         ["Sponzorovaný obsah na petprep.si", "Označený příspěvek vedle stránky plemene nebo ve znalostní bázi, bez vlivu na obsah a zdroje."],
         ["Pojišťovny", "Pevné sponzorství nebo platba za předaný kontakt. Kontakt jen s výslovným souhlasem rodiče. Předávání kontaktů se připravuje."],
-        ["Zakládající partner adresáře", "Veterináři, psí školy, psí kadeřnictví, chovatelé: zvýrazněný záznam. 190 € ročně, cena zamčená, počet míst omezený podle země."],
+        ["Zakládající partner adresáře", "Veterináři, psí školy, psí salony, chovatelé: zvýrazněný záznam. 190 € ročně, cena zamčená, počet míst omezený podle země."],
         ["Útulky a spolky", "Bezplatný záznam a možnost doporučovat PetPrep osvojitelům."],
       ],
     },
@@ -120,7 +120,7 @@ export const cs: PartnerLocalePack = {
           { title: "Sponzorování seriálu „12 Weeks“", text: "Seriál sleduje 12 týdnů péče o mazlíčka. Sponzor je zmíněn v epizodě a jejím popisu; obsah seriálu neovlivňuje." },
           { title: "Sponzorovaný obsah na petprep.si", text: "Příspěvek vedle stránky plemene nebo ve znalostní bázi. Je vždy označený jako sponzorovaný a sponzor nemá žádný vliv na stránku ani na její uvedené zdroje." },
           { title: "Pojišťovny", text: "Platba za předaný kontakt nebo pevné sponzorství. Kontakt předáváme jen s výslovným souhlasem rodiče a nikdy ne údaje o dítěti. Předávání kontaktů se připravuje a zatím není k dispozici." },
-          { title: "Zakládající partner adresáře", text: "Pro veterináře, psí školy, psí kadeřnictví a chovatele: zvýrazněný záznam s logem, popisem a odkazem. 190 € ročně; cena je pro zakládající partnery zamčená. Počet míst je omezený podle země." },
+          { title: "Zakládající partner adresáře", text: "Pro veterináře, psí školy, psí salony a chovatele: zvýrazněný záznam s logem, popisem a odkazem. 190 € ročně; cena je pro zakládající partnery zamčená. Počet míst je omezený podle země." },
           { title: "Útulky a spolky", text: "Záznam je bezplatný. PetPrep můžete doporučovat osvojitelům, aby byli na příchod zvířete lépe připraveni." },
         ],
       },

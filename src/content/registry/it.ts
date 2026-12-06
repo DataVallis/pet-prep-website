@@ -1798,6 +1798,22 @@ const it: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "French Water Dog",
+      text: [
+        "Il barbet è un cane d’acqua francese di taglia media, selezionato per la caccia agli uccelli acquatici; la FCI lo inserisce nel Gruppo 8, tra i cani da acqua. Lo standard FCI descrive un mantello folto, lanoso, lungo e riccio, che allo stato naturale copre tutto il corpo e forma una barba sul mento – da cui la razza prende il nome – e ammette i colori nero, grigio, marrone, fulvo, fulvo chiaro e bianco, in tinta unita o più o meno pezzati. Lo standard FCI indica un’altezza di 58–65 cm per i maschi e 53–61 cm per le femmine, ma non il peso; WebMD indica 18–27 kg per i maschi e 13,5–23 kg per le femmine e una durata media della vita di oltre 10 anni, con molti cani che arrivano a 12–14 anni (PetMD: 12–15 anni). Essendo un cane di taglia media, di solito completa la crescita verso i 12–15 mesi (PetMD).",
+        "PetMD raccomanda almeno un’ora di movimento al giorno e, citando il club di razza, di spazzolarlo due o tre volte alla settimana per evitare i nodi; WebMD consiglia di lavargli i denti ogni giorno o a giorni alterni e avverte che, per via del mantello folto, il barbet si surriscalda in fretta e quindi non è un buon compagno di corsa. PetMD e WebMD lo descrivono come un cane socievole e calmo, che va d’accordo con i bambini e con gli altri animali, perde poco pelo e soffre se viene lasciato solo a lungo; PetMD precisa che i cuccioli di barbet hanno bisogno di una buona socializzazione.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Il cane da pastore islandese è uno spitz nordico da pastore, robusto e di taglia leggermente inferiore alla media, con orecchie erette e coda arrotolata; la FCI lo inserisce nel Gruppo 5, tra i cani nordici da guardia e da pastore, con l’Islanda come paese d’origine. Lo standard FCI descrive un doppio mantello folto e molto resistente alle intemperie, in diversi colori e sempre con macchie bianche, e indica un’altezza ideale di 46 cm per i maschi e 42 cm per le femmine, ma non il peso; WebMD indica 11,3–13,6 kg (da 25 a 30 libbre) e una durata media della vita da 12 a 14 anni (anche per PetMD: 12–14 anni). Un cane di questa taglia di solito completa la crescita verso i 12–15 mesi (PetMD).",
+        "Dogs NSW indica circa 40 minuti di movimento al giorno e, secondo WebMD, la razza ha bisogno ogni giorno di un’attività moderata e si adatta a una famiglia attiva. PetMD raccomanda di spazzolarlo almeno una volta alla settimana e di controllare le orecchie una volta al mese; WebMD consiglia di lavargli i denti ogni giorno e di fargli il bagno ogni 4–6 settimane. WebMD li descrive come cani di famiglia affettuosi e pazienti con i bambini, che possono soffrire se vengono lasciati soli a lungo; PetMD osserva che perdono pelo tutto l’anno, possono abbaiare molto e che i cuccioli vanno socializzati fin da piccoli. Per via dell’istinto da pastore inseguono le auto e altri oggetti in movimento (WebMD) e, secondo l’AKC, una recinzione sicura è indispensabile perché non scappino dal giardino.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 

@@ -167,7 +167,7 @@ export const cs: KitCopy = {
     appHeading: "12týdenní výzva PetPrep",
     appText: "V aplikaci PetPrep se vaše dítě dvanáct týdnů stará o realistické zvíře vytvořené umělou inteligencí: krmení, voda, procházky a úklid. Vy sledujete dění ve svém rodičovském přehledu. Je to trénink, ne slib, že mazlíček je pro vás správná volba.",
     cta: "Více na petprep.si",
-    slogan: "Připraveni na mazlíčka. S ním po celý jeho život.",
+    slogan: "Připraveni na mazlíčka. Po jeho boku celý život.",
     mascotLine: "Hodně štěstí přeje Curio.",
   },
 };

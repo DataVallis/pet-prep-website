@@ -45,7 +45,7 @@ export const companyIdLabels: Record<Locale, { vat: string; vatPayer: string; ta
   hr: { vat: "PDV ID broj", vatPayer: "obveznik PDV-a", taxNumber: "Porezni broj", notVatPayer: "nije obveznik PDV-a", registration: "Matični broj", legalName: "Naziv tvrtke", address: "Sjedište", web: "Mrežna stranica" },
   sv: { vat: "Momsregistreringsnummer", vatPayer: "momsregistrerat", taxNumber: "Skattenummer", notVatPayer: "ej momsregistrerat", registration: "Organisationsnummer", legalName: "Företagsnamn", address: "Säte", web: "Webbplats" },
   da: { vat: "Momsregistreringsnummer", vatPayer: "momsregistreret", taxNumber: "Skattenummer", notVatPayer: "ikke momsregistreret", registration: "Registreringsnummer", legalName: "Virksomhedsnavn", address: "Hjemsted", web: "Websted" },
-  fi: { vat: "ALV-tunniste", vatPayer: "arvonlisäverovelvollinen", taxNumber: "Verotunniste", notVatPayer: "ei arvonlisäverovelvollinen", registration: "Rekisterinumero", legalName: "Toiminimi", address: "Osoite", web: "Verkkosivusto" },
+  fi: { vat: "ALV-tunniste", vatPayer: "arvonlisäverovelvollinen", taxNumber: "Verotunniste", notVatPayer: "ei arvonlisäverovelvollinen", registration: "Rekisterinumero", legalName: "Yritys", address: "Rekisteröity osoite", web: "Verkkosivusto" },
   nb: { vat: "MVA-nummer", vatPayer: "registrert for merverdiavgift", taxNumber: "Skattenummer", notVatPayer: "ikke registrert for merverdiavgift", registration: "Organisasjonsnummer", legalName: "Foretaksnavn", address: "Forretningsadresse", web: "Nettsted" },
 };
 

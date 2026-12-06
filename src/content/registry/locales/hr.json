@@ -176,7 +176,8 @@
       "colours": {
         "blue-merle": "Plavi merle",
         "black": "Crna",
-        "red-merle": "Crveni merle"
+        "red-merle": "Crveni merle",
+        "red": "Crvena"
       }
     },
     "havanese": {
@@ -489,7 +490,8 @@
         "sable-white": "Sable-bijela",
         "tricolour": "Trobojna",
         "blue-merle": "Plavi merle",
-        "black-white": "Crno-bijela"
+        "black-white": "Crno-bijela",
+        "black-tan": "Crna s podpalinama"
       }
     },
     "brittany": {
@@ -563,7 +565,11 @@
         "Vižla",
         "Vizsla",
         "Magyar vizsla"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Rđastozlatna",
+        "dark-sandy-gold": "Tamna pješčanozlatna"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Engleski koker španijel",
@@ -681,7 +687,8 @@
         "red-white": "Bijelo-crvena",
         "sable-white": "Bijelo-sable",
         "tricolour": "Trobojna",
-        "black-white": "Bijelo-crna"
+        "black-white": "Bijelo-crna",
+        "lemon-white": "Limun-bijela"
       }
     },
     "portuguese_water_dog": {
@@ -695,7 +702,9 @@
       "colours": {
         "black": "Crna",
         "black-white": "Crno-bijela",
-        "brown": "Smeđa"
+        "brown": "Smeđa",
+        "brown-white": "Smeđe-bijela",
+        "white": "Bijela"
       }
     },
     "bichon_frise": {
@@ -807,7 +816,8 @@
       ],
       "colours": {
         "white": "Bijela",
-        "cream": "Krem"
+        "cream": "Krem",
+        "white-biscuit": "Bijelo-biskvitna"
       }
     },
     "scottish_terrier": {
@@ -835,7 +845,8 @@
       ],
       "colours": {
         "silver-grey": "Srebrnosiva",
-        "roe-grey": "Srnastosiva"
+        "roe-grey": "Srnastosiva",
+        "mouse-grey": "Mišje siva"
       }
     },
     "italian_greyhound": {
@@ -867,7 +878,8 @@
       ],
       "colours": {
         "black": "Crna",
-        "pepper-salt": "Papar i sol"
+        "pepper-salt": "Papar i sol",
+        "black-silver": "Crno-srebrna"
       }
     },
     "bloodhound": {
@@ -1054,7 +1066,8 @@
         "red": "Crvena",
         "cream": "Krem",
         "grey": "Siva",
-        "nearly-black": "Gotovo crna"
+        "nearly-black": "Gotovo crna",
+        "brindle": "Tigrasta"
       }
     },
     "bull_terrier": {
@@ -1129,7 +1142,8 @@
         "fawn": "Jelenje žuta (fawn)",
         "red": "Crvena",
         "black": "Crna",
-        "white": "Čisto bijela"
+        "white": "Čisto bijela",
+        "grey-brindle": "Sivotigrasta"
       }
     },
     "american_staffordshire_terrier": {
@@ -1258,7 +1272,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1342,7 +1357,8 @@
         "black-white": "Crno-bijela",
         "apricot-white": "Marelično-bijela",
         "lemon-white": "Limun-bijela",
-        "blue-tan-white": "Trobojna (plava, podpalina i bijela)"
+        "blue-tan-white": "Trobojna (plava, podpalina i bijela)",
+        "red-white": "Crveno-bijela"
       }
     },
     "brussels_griffon": {
@@ -1404,7 +1420,8 @@
       ],
       "colours": {
         "grey-white": "Sivo-bijela",
-        "blue-white": "Plavo-bijela"
+        "blue-white": "Plavo-bijela",
+        "grizzle-white": "Grizzle i bijela"
       }
     },
     "pekingese": {
@@ -1511,7 +1528,8 @@
         "parti-colour": "Šarena (parti-colour)",
         "black": "Crna",
         "white": "Bijela",
-        "brown": "Smeđa"
+        "brown": "Smeđa",
+        "slate": "Škriljavosiva"
       }
     },
     "beauceron": {
@@ -1592,7 +1610,8 @@
       "colours": {
         "lion-yellow": "Lavlje žuta",
         "red": "Crvena",
-        "sandy": "Pješčana"
+        "sandy": "Pješčana",
+        "red-brown": "Crvenkastosmeđa"
       }
     },
     "miniature_bull_terrier": {
@@ -1698,7 +1717,9 @@
         "blue": "Plava",
         "liver": "Jetrena",
         "blue-tan": "Plava s podpalinama",
-        "liver-tan": "Jetrena s podpalinama"
+        "liver-tan": "Jetrena s podpalinama",
+        "sandy": "Pješčana",
+        "sandy-tan": "Pješčana s podpalinama"
       }
     },
     "toy_fox_terrier": {
@@ -1795,7 +1816,8 @@
         "cream": "Krem",
         "grey-smoke": "Siva ili dimnosiva",
         "parti-colour": "Bijela s obojenim pjegama (parti-colour)",
-        "tricolour": "Trobojna (crna, bijela i podpalina)"
+        "tricolour": "Trobojna (crna, bijela i podpalina)",
+        "black": "Crna"
       }
     },
     "greyhound": {
@@ -2007,7 +2029,8 @@
       "colours": {
         "blue": "Plava",
         "deep-slate-blue": "Tamna škriljavoplava",
-        "light-blue-grey": "Svijetla plavosiva"
+        "light-blue-grey": "Svijetla plavosiva",
+        "blue-black-points": "Plava s crnim krajevima"
       }
     },
     "irish_terrier": {
@@ -2018,7 +2041,8 @@
       ],
       "colours": {
         "red": "Crvena",
-        "yellow-red": "Žutocrvena"
+        "yellow-red": "Žutocrvena",
+        "red-wheaten": "Crvenopšenična"
       }
     },
     "bluetick_coonhound": {
@@ -2027,7 +2051,11 @@
       "synonyms": [
         "Bluetick",
         "Blue Tick Coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Plava s pjegicama i podpalinama",
+        "blue-ticked": "Plava s pjegicama"
+      }
     },
     "welsh_springer_spaniel": {
       "name": "Velški springer španijel",
@@ -2086,6 +2114,43 @@
         "grizzle-tan": "Grizzle s podpalinama",
         "tricolour": "Trobojna",
         "black-tan": "Crna s podpalinama"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "Francuski pas za vodu",
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Crna",
+        "brown": "Smeđa",
+        "grey": "Siva",
+        "fawn": "Jelenje žuta (fawn)",
+        "black-white": "Crno-bijela",
+        "brown-white": "Smeđe-bijela",
+        "pale-fawn": "Svijetlo jelenje žuta (pale fawn)",
+        "white": "Bijela"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Islandski ovčar",
+      "slug": "islandski-ovcar",
+      "synonyms": [
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Crveno-bijela",
+        "black-tan-white": "Trobojna (crna, podpalina i bijela)",
+        "cream-white": "Krem-bijela",
+        "sable-white": "Crveni sable s bijelim",
+        "grey-white": "Sivo-bijela",
+        "chocolate-tan-white": "Trobojna (čokoladna, podpalina i bijela)",
+        "white-red": "Bijela s crvenim pjegama"
       }
     }
   },
