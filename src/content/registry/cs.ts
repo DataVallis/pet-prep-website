@@ -311,7 +311,7 @@ const cs: RegistryCopy = {
         ear_cleaning: "kontrola a čištění uší",
         nail_trim: "stříhání drápků",
         bath: "koupel",
-        groomer_visit: "návštěva u groomera",
+        groomer_visit: "návštěva psího salonu",
       };
       const what = task[q.task] ?? q.task.replace(/_/g, " ");
       const weeks = q.period_days / 7;
@@ -716,7 +716,7 @@ const cs: RegistryCopy = {
       aka: "Kangal, Anatolian Shepherd Dog, Karabash",
       text: [
         "Anatolský pastevecký pes je velký, mohutně stavěný pes k ochraně stád z Turecka; FCI popisuje tureckého pasteveckého psa jako kangala (Kangal Shepherd Dog) — jednobarevného, od plavé po vlčí sobolí s černou maskou, s kohoutkovou výškou 72–78 cm u psů a 65–73 cm u fen. Americký standard plemene uvádí 110–150 liber (asi 50–68 kg) u psů a 80–120 liber (asi 36–54 kg) u fen. Pes této velikosti dorůstá zhruba v 18–24 měsících (PetMD); Royal Kennel Club uvádí délku života přes 10 let a WebMD v průměru 11 až 13 let.",
-        "Royal Kennel Club doporučuje více než 2 hodiny pohybu denně a péči o srst víckrát týdně, uvádí, že pelichá a hodí se do velkého domu s velkou zahradou na venkově, a řadí ho do kategorie 1 programu Breed Watch. PetMD píše, že anatolský pastevecký pes se nejspíš nejlépe hodí do domácnosti bez malých dětí, že štěňata seznámená s jinými zvířaty včas s nimi obvykle vycházejí, že klíčová je časná socializace, že srst mimo línání dvakrát ročně stačí kartáčovat jednou týdně a že kolem krmení je třeba se vyhnout pohybu.",
+        "Royal Kennel Club doporučuje více než 2 hodiny pohybu denně a péči o srst víckrát týdně, uvádí, že se line a hodí se do velkého domu s velkou zahradou na venkově, a řadí ho do kategorie 1 programu Breed Watch. PetMD píše, že anatolský pastevecký pes se nejspíš nejlépe hodí do domácnosti bez malých dětí, že štěňata seznámená s jinými zvířaty včas s nimi obvykle vycházejí, že klíčová je časná socializace, že srst mimo línání dvakrát ročně stačí kartáčovat jednou týdně a že kolem krmení je třeba se vyhnout pohybu.",
       ],
       sources: ["S682", "S685", "S686", "S687", "S688", "S10"],
     },
@@ -811,7 +811,7 @@ const cs: RegistryCopy = {
       aka: "pudl, velký pudl, Standard Poodle",
       text: [
         "Pudl velký je největší ze čtyř velikostí pudla, společenské plemeno z Francie, které pochází z evropských psů na lov kachen. Standard ho popisuje jako elegantního, vyváženého psa s hrdým držením těla – věrného, veselé povahy a dobromyslného, schopného se učit a cvičit – s bohatou, kadeřavou srstí v jedné jednolité barvě: černé, bílé, hnědé, šedé nebo plavé.",
-        "Potřebuje až zhruba hodinu pohybu denně a hodí se do velkého domu s velkou zahradou. Se správnou socializací ve štěněcím věku obvykle dobře vychází s dětmi i s jinými zvířaty. Srst nelíná, to ho ale nedělá hypoalergenním: potřebuje každodenní péči a pravidelné stříhání u profesionálního groomera. Je známý tím, že je velmi poslušný a na výcvik dobře reaguje.",
+        "Potřebuje až zhruba hodinu pohybu denně a hodí se do velkého domu s velkou zahradou. Se správnou socializací ve štěněcím věku obvykle dobře vychází s dětmi i s jinými zvířaty. Srst nelíná, to ho ale nedělá hypoalergenním: potřebuje každodenní péči a pravidelné stříhání v psím salonu. Je známý tím, že je velmi poslušný a na výcvik dobře reaguje.",
       ],
       sources: ["S118", "S120", "S121", "S122"],
     },
@@ -931,7 +931,7 @@ const cs: RegistryCopy = {
       aka: "trpasličí knírač, Zwergschnauzer, Miniature Schnauzer",
       text: [
         "Knírač malý je malý německý společenský pes: silný, zavalitý a téměř čtvercový, s drsnou, drátovitou, hustou srstí, huňatým obočím a vousy. Standard FCI povoluje barvu pepř a sůl, černou se stříbrnou, čistě černou a čistě bílou; PetPrep zobrazuje první tři. Ocas se dříve běžně kupíroval a uši někdy také; standard FCI žádá přirozený ocas a klopené uši a PetPrep psa vždy zobrazuje s přirozenýma ušima a ocasem.",
-        "FCI ho řadí mezi psy do domu a společníky a Royal Kennel Club uvádí, že je jako společník velmi oblíbený. Royal Kennel Club doporučuje až hodinu pohybu denně a péči o srst víc než jednou týdně a uvádí, že nelíná. PDSA popisuje hravého, zvědavého psa, který může s dětmi dobře vycházet, pokud se s nimi seznámí v raném věku, při výcviku umí být tvrdohlavý a potřebuje péči o srst dvakrát až třikrát týdně a k tomu občas stříhání nebo trimování u profesionálního groomera. Royal Kennel Club uvádí délku života přes 10 let.",
+        "FCI ho řadí mezi psy do domu a společníky a Royal Kennel Club uvádí, že je jako společník velmi oblíbený. Royal Kennel Club doporučuje až hodinu pohybu denně a péči o srst víc než jednou týdně a uvádí, že nelíná. PDSA popisuje hravého, zvědavého psa, který může s dětmi dobře vycházet, pokud se s nimi seznámí v raném věku, při výcviku umí být tvrdohlavý a potřebuje péči o srst dvakrát až třikrát týdně a k tomu občas stříhání nebo trimování v psím salonu. Royal Kennel Club uvádí délku života přes 10 let.",
       ],
       sources: ["S221", "S223", "S226"],
     },
@@ -939,7 +939,7 @@ const cs: RegistryCopy = {
       aka: "shih-tzu, šicu, Shih Tzu",
       text: [
         "Shih-tzu je malý společenský pes z Tibetu; jeho standard FCI spravuje Velká Británie. Standardy popisují statného psa s bohatou srstí, hrdým držením těla a obličejem „připomínajícím chryzantému“: s dlouhou, hustou krycí srstí, velkýma tmavýma kulatýma očima, velkýma svěšenýma ušima a bohatě osrstěným ocasem neseným nad hřbetem. Standardy povolují mnoho barev; PetPrep zobrazuje zlatou s bílou, černou s bílou a játrovou s bílou, nikdy merle. Čenich je krátký a plochý a PDSA uvádí potíže s dýcháním způsobené kratším obličejem, proto PetPrep vždy kreslí přiměřený obličej s otevřenými nozdrami.",
-        "FCI ho popisuje jako inteligentního, aktivního a ostražitého, přátelského a samostatného. Royal Kennel Club doporučuje až hodinu pohybu denně a péči o srst každý den a jako vhodný domov uvádí i byt. PDSA uvádí, že shih-tzu mohou být dobromyslnými rodinnými mazlíčky, pokud prošli správnou socializací a výcvikem, označuje je za ideálního mazlíčka pro začínající majitele, doporučuje mít je s dětmi vždy pod dohledem a u většiny psů chovaných pro radost doporučuje každodenní kartáčování a k tomu stříhání u profesionálního groomera každých šest až osm týdnů. Royal Kennel Club uvádí délku života přes 10 let.",
+        "FCI ho popisuje jako inteligentního, aktivního a ostražitého, přátelského a samostatného. Royal Kennel Club doporučuje až hodinu pohybu denně a péči o srst každý den a jako vhodný domov uvádí i byt. PDSA uvádí, že shih-tzu mohou být dobromyslnými rodinnými mazlíčky, pokud prošli správnou socializací a výcvikem, označuje je za ideálního mazlíčka pro začínající majitele, doporučuje mít je s dětmi vždy pod dohledem a u většiny psů chovaných pro radost doporučuje každodenní kartáčování a k tomu stříhání v psím salonu každých šest až osm týdnů. Royal Kennel Club uvádí délku života přes 10 let.",
       ],
       sources: ["S229", "S231", "S233"],
     },
@@ -1107,7 +1107,7 @@ const cs: RegistryCopy = {
       aka: "Cão de Água Português, portie, Portuguese Water Dog",
       text: [
         "Portugalský vodní pes pochází z Portugalska, kde pracoval s rybáři. Standard Royal Kennel Clubu popisuje robustního, téměř čtvercového, velmi silně osvaleného psa – velmi inteligentního a nesmírně energického, s výbornými plaveckými a potápěčskými schopnostmi – s výškou 50–57 cm (psi) a 43–52 cm (feny) a hmotností 19–25 kg (psi) a 16–22 kg (feny). Jeho bohatá jednoduchá srst nemá podsadu a je černá, bílá, hnědá nebo černá či hnědá s bílou; tradiční lví střih ponechává čenich a zadní část těla nakrátko.",
-        "Royal Kennel Club doporučuje až hodinu pohybu denně a péči o srst každý den, uvádí, že plemeno nelíná a hodí se do velkého domu, a délku života přes 10 let. PDSA popisuje velmi přátelské, láskyplné psy, kteří dobře vycházejí s jinými zvířaty, jsou vynikajícími rodinnými mazlíčky a potřebují výcvik a socializaci v mladém věku; dodává, že během roku je třeba srst stříhat a tvarovat u profesionálního groomera.",
+        "Royal Kennel Club doporučuje až hodinu pohybu denně a péči o srst každý den, uvádí, že plemeno nelíná a hodí se do velkého domu, a délku života přes 10 let. PDSA popisuje velmi přátelské, láskyplné psy, kteří dobře vycházejí s jinými zvířaty, jsou vynikajícími rodinnými mazlíčky a potřebují výcvik a socializaci v mladém věku; dodává, že během roku je třeba srst stříhat a tvarovat v psím salonu.",
       ],
       sources: ["S403", "S404", "S405"],
     },
@@ -1115,7 +1115,7 @@ const cs: RegistryCopy = {
       aka: "bichon frisé, kadeřavý bišonek, Bichon Frise",
       text: [
         "Bišonek kadeřavý je francouzsko-belgický společenský pes. Standard FCI popisuje veselého malého psa s živým pohybem a velmi volnou, bílou srstí stočenou do vývrtek – opravdového společníka, kterého lze vzít všude, není nervózní ani často neštěká – s výškou v kohoutku 25–29 cm a hmotností přibližně 5 kg. Dospělý pes je vždy čistě bílý, s velmi tmavýma kulatýma očima, černým nosem, svěšenýma ušima a bohatě osrstěným ocasem neseným nad hřbetem.",
-        "Royal Kennel Club doporučuje až 30 minut pohybu denně a péči o srst každý den, uvádí, že plemeno nelíná a hodí se do bytu, a délku života přes 12 let. PDSA popisuje velmi mazlivé, láskyplné psy, kteří jsou výborní k dětem i k jiným zvířatům, a dodává, že srst je třeba zhruba každé dva měsíce zastřihnout, často u profesionálního groomera.",
+        "Royal Kennel Club doporučuje až 30 minut pohybu denně a péči o srst každý den, uvádí, že plemeno nelíná a hodí se do bytu, a délku života přes 12 let. PDSA popisuje velmi mazlivé, láskyplné psy, kteří jsou výborní k dětem i k jiným zvířatům, a dodává, že srst je třeba zhruba každé dva měsíce zastřihnout, často v psím salonu.",
       ],
       sources: ["S410", "S411", "S413"],
     },
@@ -1179,7 +1179,7 @@ const cs: RegistryCopy = {
       aka: "skotík, scottie, Scottish Terrier, aberdeenský teriér",
       text: [
         "Skotský teriér, často nazývaný scottie, pochází z Velké Británie; FCI ho řadí mezi malé teriéry. Standard Kennel Clubu popisuje zavalitého, krátkonohého psa s ostražitým držením těla, který působí dojmem velké síly a činorodosti v malém těle, věrného a oddaného, důstojného, samostatného a zdrženlivého, ale odvážného a velmi inteligentního – smělého, nikdy však agresivního. Jeho přiléhavá dvojitá srst má drsnou, drátovitou krycí srst; barva je černá, pšeničná nebo žíhaná v jakémkoli odstínu. Uvádí výšku 25–28 cm a hmotnost 8,5–10,5 kg.",
-        "PDSA uvádí, že skotští teriéři potřebují přibližně hodinu pohybu denně a každodenní péči o srst, s trimováním a stříháním u profesionálního groomera každé dva až tři měsíce, popisuje je jako věrné a oddané rodině a uvádí, že umí být tvrdohlaví, takže výcvik vyžaduje trpělivost a vytrvalost. PetMD uvádí, že se správným výcvikem a socializací mohou být dobrými rodinnými psy, že socializace štěněte je důležitá a že by neměli zůstávat dlouho sami.",
+        "PDSA uvádí, že skotští teriéři potřebují přibližně hodinu pohybu denně a každodenní péči o srst, s trimováním a stříháním v psím salonu každé dva až tři měsíce, popisuje je jako věrné a oddané rodině a uvádí, že umí být tvrdohlaví, takže výcvik vyžaduje trpělivost a vytrvalost. PetMD uvádí, že se správným výcvikem a socializací mohou být dobrými rodinnými psy, že socializace štěněte je důležitá a že by neměli zůstávat dlouho sami.",
       ],
       sources: ["S473", "S474", "S475"],
     },
@@ -1846,6 +1846,22 @@ const cs: RegistryCopy = {
         "Dogs NSW doporučuje asi 40 minut pohybu denně a píše, že je třeba hlídat jeho chování ke kočkám a dalším malým zvířatům. PetMD uvádí, že bluetick coonhoundi potřebují každý den hodně duševního vytížení i pohybu, že venku musí být na vodítku a doma potřebují oplocenou zahradu, protože neúnavně sledují stopu, že se mohou lépe hodit ke starším dětem a zkušeným majitelům, že jsou hlasitější než průměr a že jejich krátkou srst stačí kartáčovat jednou týdně.",
       ],
       sources: ["S1061", "S1060", "S10"],
+    },
+    barbet: {
+      aka: "francouzský vodní pes, French Water Dog",
+      text: [
+        "Barbet je středně velký francouzský vodní pes, vyšlechtěný k lovu vodní zvěře; FCI ho vede ve skupině 8 mezi vodními psy. Standard FCI popisuje hustou, vlnitou, dlouhou a kudrnatou srst, která v přirozeném stavu pokrývá celé tělo a na bradě tvoří vous – podle něhož plemeno dostalo jméno; připouští jednobarevnou černou, šedou, hnědou, plavou, světle plavou nebo bílou, případně víceméně strakatou. Standard FCI uvádí výšku 58–65 cm u psů a 53–61 cm u fen, hmotnost neuvádí; WebMD uvádí 18–27 kg u psů a 13,5–23 kg u fen a průměrnou délku života přes 10 let, přičemž mnoho psů se dožívá 12 až 14 let (PetMD: 12–15 let). Pes střední velikosti obvykle dorůstá zhruba ve 12–15 měsících (PetMD).",
+        "PetMD doporučuje alespoň hodinu pohybu denně a – s odkazem na plemenný klub – kartáčovat srst dvakrát až třikrát týdně, aby se nezacuchala; WebMD radí čistit zuby každý nebo obden a upozorňuje, že kvůli husté srsti se barbet rychle přehřívá, a proto se nehodí jako společník na běhání. PetMD i WebMD popisují přátelského, klidného psa, který vychází s dětmi i s jinými zvířaty, mnoho nelíná a špatně snáší dlouhé osamění; PetMD uvádí, že štěňata barbetů potřebují důkladnou socializaci.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "islandský ovčák, islandský pes, islandský špic, Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "Islandský ovčácký pes je severský pastevecký špic, o něco menší než středně velký a pevné stavby, se vztyčenýma ušima a stočeným ocasem; FCI ho vede ve skupině 5 mezi severskými hlídacími a pasteveckými psy, zemí původu je Island. Standard FCI popisuje hustou, mimořádně odolnou dvojitou srst, která dobře snáší nepřízeň počasí, v několika barvách, vždy s bílými znaky, a uvádí ideální výšku 46 cm u psů a 42 cm u fen, hmotnost neuvádí; WebMD uvádí 11,3–13,6 kg (25 až 30 liber) a průměrnou délku života 12 až 14 let (PetMD: také 12–14 let). Pes této velikosti obvykle dorůstá zhruba ve 12–15 měsících (PetMD).",
+        "Dogs NSW uvádí asi 40 minut pohybu denně a WebMD píše, že plemeno potřebuje každý den mírný pohyb a hodí se do aktivní rodiny. PetMD doporučuje kartáčovat srst alespoň jednou týdně a jednou měsíčně zkontrolovat uši; WebMD radí čistit zuby denně a koupat každé 4 až 6 týdnů. WebMD popisuje láskyplné rodinné psy, kteří jsou k dětem trpěliví a mohou být nešťastní, když zůstávají dlouho sami; PetMD upozorňuje, že línají celoročně, mohou hodně štěkat a že štěňata je třeba socializovat od útlého věku. Kvůli pasteveckému pudu honí auta a jiné pohybující se předměty (WebMD) a podle AKC je pevný plot nezbytný, aby jim zabránil v útěku ze zahrady.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
     },
   },
 };

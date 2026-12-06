@@ -1791,6 +1791,22 @@ const pt: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "French Water Dog",
+      text: [
+        "O barbet é um cão de água francês de porte médio, criado para caçar aves aquáticas; a FCI inclui-o no grupo 8, entre os cães de água. O padrão da FCI descreve um pelo espesso, lanoso, comprido e encaracolado, que cobre todo o corpo em estado natural e forma uma barba no queixo — daí o nome da raça — e admite as cores preto, cinzento, castanho, fulvo, fulvo claro e branco, lisas ou mais ou menos malhadas. O padrão indica uma altura de 58–65 cm nos machos e 53–61 cm nas fêmeas, mas não indica o peso; a WebMD indica 18–27 kg nos machos e 13,5–23 kg nas fêmeas e uma esperança de vida média superior a 10 anos, e muitos cães vivem entre 12 e 14 anos (PetMD: 12–15 anos). Sendo um cão de porte médio, costuma atingir o tamanho adulto por volta dos 12–15 meses (PetMD).",
+        "A PetMD recomenda pelo menos uma hora de exercício por dia e, citando o clube da raça, escovar o pelo duas a três vezes por semana para evitar nós; a WebMD recomenda escovar os dentes todos os dias ou de dois em dois dias e avisa que o pelo espesso faz com que o barbet sobreaqueça depressa, pelo que não é um bom companheiro de corrida. A PetMD e a WebMD descrevem um cão simpático e calmo, que se dá bem com crianças e outros animais, não perde muito pelo e não se sente bem quando fica muito tempo sozinho; a PetMD refere que os cachorros desta raça precisam de uma boa socialização.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "O pastor islandês é um spitz nórdico de pastoreio, robusto, de porte um pouco abaixo do médio, com orelhas eretas e cauda enrolada; a FCI inclui-o no grupo 5, entre os cães de guarda e de pastoreio nórdicos, e indica a Islândia como país de origem. O padrão da FCI descreve um pelo duplo espesso e extremamente resistente às intempéries, em várias cores, sempre com manchas brancas, e dá como altura ideal 46 cm nos machos e 42 cm nas fêmeas, mas não indica o peso; a WebMD indica 11,3–13,6 kg (25 a 30 libras) e uma esperança de vida média de 12 a 14 anos (PetMD: também 12–14 anos). Um cão deste tamanho costuma atingir o tamanho adulto por volta dos 12–15 meses (PetMD).",
+        "A Dogs NSW indica cerca de 40 minutos de exercício por dia, e a WebMD escreve que a raça precisa de exercício moderado todos os dias e se adapta bem a uma família ativa. A PetMD recomenda escovar o pelo pelo menos uma vez por semana e verificar as orelhas uma vez por mês; a WebMD recomenda escovar os dentes todos os dias e dar banho com intervalos de 4 a 6 semanas. A WebMD descreve cães carinhosos e pacientes com as crianças, que podem ficar tristes se passarem muito tempo sozinhos; a PetMD refere que perdem pelo durante todo o ano e podem ladrar muito, e que os cachorros devem ser socializados desde cedo. Por causa do instinto de pastoreio, perseguem carros e outros objetos em movimento (WebMD), e o AKC diz que uma vedação segura é essencial para que não fujam do jardim.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 

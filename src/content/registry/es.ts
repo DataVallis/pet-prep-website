@@ -1785,6 +1785,22 @@ const es: RegistryCopy = {
       ],
       sources: ["S1085", "S1086", "S1087", "S1088", "S10"],
     },
+    barbet: {
+      aka: "Perro de agua francés, French Water Dog",
+      text: [
+        "El barbet es un perro de agua francés de talla mediana, criado para cazar aves acuáticas; la FCI lo incluye en el grupo 8, entre los perros de agua. El estándar de la FCI describe un pelaje espeso, lanoso, largo y rizado que cubre todo el cuerpo en su estado natural y forma una barba en la barbilla —de ahí su nombre— y admite los colores negro, gris, marrón, leonado, leonado claro, blanco o pío en mayor o menor medida. El estándar de la FCI indica una altura de 58–65 cm en los machos y 53–61 cm en las hembras, pero no el peso; WebMD indica 18–27 kg en los machos y 13,5–23 kg en las hembras, y señala que la esperanza de vida media supera los 10 años, con muchos perros que viven de 12 a 14 años (PetMD: 12–15 años). Como perro de talla mediana, suele terminar de crecer hacia los 12–15 meses (PetMD).",
+        "PetMD recomienda al menos una hora de ejercicio al día y, citando al club de la raza, cepillarlo dos o tres veces por semana para evitar que se formen nudos; WebMD recomienda cepillarle los dientes cada día o cada dos días y advierte de que el pelaje espeso hace que el barbet se acalore enseguida, por lo que no es un buen compañero para salir a correr. PetMD y WebMD describen un perro amistoso y tranquilo que se lleva bien con los niños y con otras mascotas, suelta poco pelo y no lo pasa bien si se queda solo durante mucho tiempo; PetMD indica que los cachorros de barbet necesitan una buena socialización.",
+      ],
+      sources: ["S1094", "S1095", "S1096", "S10"],
+    },
+    icelandic_sheepdog: {
+      aka: "Perro pastor islandés, Icelandic Sheepdog, Icelandic Spitz, Iceland Dog, Íslenskur Fjárhundur",
+      text: [
+        "El perro de pastor islandés es un spitz nórdico de pastoreo, robusto y de talla algo inferior a la mediana, con orejas erguidas y cola enroscada; la FCI lo incluye en el grupo 5, entre los perros nórdicos de guarda y pastoreo, con Islandia como país de origen. El estándar de la FCI describe un pelaje doble, espeso y muy resistente a la intemperie, en varios colores y siempre con marcas blancas, y da una altura ideal de 46 cm en los machos y 42 cm en las hembras, pero no el peso; WebMD indica 11,3–13,6 kg (de 25 a 30 libras) y una esperanza de vida media de 12 a 14 años (PetMD: también 12–14 años). Un perro de este tamaño suele terminar de crecer hacia los 12–15 meses (PetMD).",
+        "Dogs NSW indica unos 40 minutos de ejercicio al día, y WebMD señala que la raza necesita ejercicio moderado a diario y encaja con una familia activa. PetMD recomienda cepillarlo al menos una vez por semana y revisarle los oídos una vez al mes; WebMD recomienda cepillarle los dientes a diario y bañarlo cada 4 a 6 semanas. WebMD describe perros de familia cariñosos y pacientes con los niños, que pueden pasarlo mal si se quedan solos durante mucho tiempo; PetMD indica que sueltan pelo durante todo el año, pueden ladrar mucho y que los cachorros deben socializarse desde pequeños. Por su instinto de pastoreo, persiguen coches y otros objetos en movimiento (WebMD), y la AKC señala que una valla segura es imprescindible para que no se escapen del jardín.",
+      ],
+      sources: ["S1100", "S1101", "S1102", "S1104", "S1106", "S10"],
+    },
   },
 };
 

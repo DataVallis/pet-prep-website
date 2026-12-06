@@ -440,7 +440,7 @@ const pl: CareCopy = {
     notVetReviewed: "Ogólne informacje z poniższych źródeł. Nie sprawdził ich weterynarz i nie zastępują porady weterynaryjnej. W razie wątpliwości zadzwoń do weterynarza.",
     otherSpecies: "Inne zwierzęta",
     simulates: "Jak dzieci ćwiczą to w aplikacji PetPrep",
-    simulatesText: (w) => `W aplikacji PetPrep dziecko opiekuje się realistycznym ${w.pet}: posiłki o właściwych porach, woda, spacery i pielęgnacja. Wiedza o tym, czym można bezpiecznie podzielić się ze zwierzęciem, to część gotowości na prawdziwe zwierzę domowe.`,
+    simulatesText: (w) => `W aplikacji PetPrep dziecko opiekuje się realistycznym ${w.pet}: posiłki o właściwych porach, woda, spacery i pielęgnacja. Wiedza o tym, co można bezpiecznie dawać zwierzęciu, to część gotowości na prawdziwe zwierzę domowe.`,
     backTo: "Wszystkie produkty",
   },
   breadcrumb: "Opieka",

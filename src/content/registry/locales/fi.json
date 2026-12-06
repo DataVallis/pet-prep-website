@@ -169,7 +169,8 @@
       "colours": {
         "blue-merle": "Sinimerle",
         "black": "Musta",
-        "red-merle": "Punamerle"
+        "red-merle": "Punamerle",
+        "red": "Punainen"
       }
     },
     "havanese": {
@@ -467,7 +468,8 @@
         "sable-white": "Soopelivalkoinen",
         "tricolour": "Kolmivärinen",
         "blue-merle": "Sinimerle",
-        "black-white": "Mustavalkoinen"
+        "black-white": "Mustavalkoinen",
+        "black-tan": "Musta ja ruskea"
       }
     },
     "brittany": {
@@ -539,7 +541,11 @@
         "Vizsla",
         "Magyar vizsla",
         "Hungarian vizsla"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Ruosteenkultainen",
+        "dark-sandy-gold": "Tumma hiekankultainen"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Cockerspanieli",
@@ -649,7 +655,8 @@
         "red-white": "Valkoinen ja punainen",
         "sable-white": "Valkoinen ja soopeli",
         "tricolour": "Kolmivärinen",
-        "black-white": "Valkoinen ja musta"
+        "black-white": "Valkoinen ja musta",
+        "lemon-white": "Valkoinen ja sitruunankeltainen"
       }
     },
     "portuguese_water_dog": {
@@ -663,7 +670,9 @@
       "colours": {
         "black": "Musta",
         "black-white": "Mustavalkoinen",
-        "brown": "Ruskea"
+        "brown": "Ruskea",
+        "brown-white": "Ruskea ja valkoinen",
+        "white": "Valkoinen"
       }
     },
     "bichon_frise": {
@@ -770,7 +779,8 @@
       ],
       "colours": {
         "white": "Valkoinen",
-        "cream": "Kerma"
+        "cream": "Kerma",
+        "white-biscuit": "Valkoinen ja keksinvärinen"
       }
     },
     "scottish_terrier": {
@@ -795,7 +805,8 @@
       ],
       "colours": {
         "silver-grey": "Hopeanharmaa",
-        "roe-grey": "Kauriinharmaa"
+        "roe-grey": "Kauriinharmaa",
+        "mouse-grey": "Hiirenharmaa"
       }
     },
     "italian_greyhound": {
@@ -827,7 +838,8 @@
       ],
       "colours": {
         "black": "Musta",
-        "pepper-salt": "Suola ja pippuri"
+        "pepper-salt": "Suola ja pippuri",
+        "black-silver": "Musta ja hopea"
       }
     },
     "bloodhound": {
@@ -1005,7 +1017,8 @@
         "red": "Punainen",
         "cream": "Kerma",
         "grey": "Harmaa",
-        "nearly-black": "Lähes musta"
+        "nearly-black": "Lähes musta",
+        "brindle": "Tiikerijuovainen"
       }
     },
     "bull_terrier": {
@@ -1079,7 +1092,8 @@
         "fawn": "Kellanruskea",
         "red": "Punainen",
         "black": "Musta",
-        "white": "Puhtaanvalkoinen"
+        "white": "Puhtaanvalkoinen",
+        "grey-brindle": "Harmaa tiikerijuovainen"
       }
     },
     "american_staffordshire_terrier": {
@@ -1193,7 +1207,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1287,7 +1302,8 @@
         "black-white": "Mustavalkoinen",
         "apricot-white": "Aprikoosi ja valkoinen",
         "lemon-white": "Sitruunankeltainen ja valkoinen",
-        "blue-tan-white": "Sininen, ruskea ja valkoinen"
+        "blue-tan-white": "Sininen, ruskea ja valkoinen",
+        "red-white": "Punavalkoinen"
       }
     },
     "brussels_griffon": {
@@ -1346,7 +1362,8 @@
       ],
       "colours": {
         "grey-white": "Harmaavalkoinen",
-        "blue-white": "Sinivalkoinen"
+        "blue-white": "Sinivalkoinen",
+        "grizzle-white": "Grizzle ja valkoinen"
       }
     },
     "pekingese": {
@@ -1450,7 +1467,8 @@
         "parti-colour": "Kirjava",
         "black": "Musta",
         "white": "Valkoinen",
-        "brown": "Ruskea"
+        "brown": "Ruskea",
+        "slate": "Liuskeenharmaa"
       }
     },
     "beauceron": {
@@ -1489,7 +1507,8 @@
         "sable": "Punasoopeli",
         "brindle": "Tiikerijuovainen",
         "black-tan": "Musta ja ruskea",
-        "black": "Musta"
+        "black": "Musta",
+        "red": "Punainen"
       }
     },
     "bouvier_des_flandres": {
@@ -1526,7 +1545,8 @@
       "colours": {
         "lion-yellow": "Leijonankeltainen",
         "red": "Punainen",
-        "sandy": "Hiekanvärinen"
+        "sandy": "Hiekanvärinen",
+        "red-brown": "Punaruskea"
       }
     },
     "miniature_bull_terrier": {
@@ -1617,7 +1637,8 @@
         "red-black-mask": "Punainen, musta naamio",
         "black": "Musta",
         "black-tan": "Musta ja ruskea",
-        "blue": "Sininen"
+        "blue": "Sininen",
+        "brindle": "Tiikerijuovainen"
       }
     },
     "australian_silky_terrier": {
@@ -1639,7 +1660,8 @@
       "colours": {
         "white-tan": "Valkoinen ja ruskea",
         "tricolour": "Kolmivärinen",
-        "white-black": "Valkoinen ja musta"
+        "white-black": "Valkoinen ja musta",
+        "white-lemon": "Valkoinen ja sitruunankeltainen"
       }
     },
     "wire_fox_terrier": {
@@ -1675,7 +1697,8 @@
         "cream": "Kerma",
         "grey-smoke": "Harmaa tai savunharmaa",
         "parti-colour": "Monivärinen",
-        "tricolour": "Kolmivärinen (musta, valkoinen ja ruskea)"
+        "tricolour": "Kolmivärinen (musta, valkoinen ja ruskea)",
+        "black": "Musta"
       }
     },
     "greyhound": {
@@ -1908,7 +1931,9 @@
         "blue": "Sininen",
         "liver": "Maksanruskea",
         "blue-tan": "Sininen ja ruskea",
-        "liver-tan": "Maksanruskea ja ruskea"
+        "liver-tan": "Maksanruskea ja ruskea",
+        "sandy": "Hiekanvärinen",
+        "sandy-tan": "Hiekanvärinen ja ruskea"
       }
     },
     "kerry_blue_terrier": {
@@ -1922,7 +1947,8 @@
       "colours": {
         "blue": "Sininen",
         "deep-slate-blue": "Tumma liuskeensininen",
-        "light-blue-grey": "Vaalea siniharmaa"
+        "light-blue-grey": "Vaalea siniharmaa",
+        "blue-black-points": "Sininen mustin merkein"
       }
     },
     "irish_terrier": {
@@ -1933,7 +1959,8 @@
       ],
       "colours": {
         "red": "Punainen",
-        "yellow-red": "Keltapunainen"
+        "yellow-red": "Keltapunainen",
+        "red-wheaten": "Punertava vehnänvärinen"
       }
     },
     "bluetick_coonhound": {
@@ -1943,7 +1970,11 @@
         "Bluetick",
         "Blue Tick Coonhound",
         "Coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Sinipilkullinen ja ruskea",
+        "blue-ticked": "Sinipilkullinen"
+      }
     },
     "welsh_springer_spaniel": {
       "name": "Walesinspringerspanieli",

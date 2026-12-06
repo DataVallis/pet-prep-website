@@ -174,7 +174,8 @@
       "colours": {
         "blue-merle": "Blue merle",
         "black": "Černá",
-        "red-merle": "Red merle"
+        "red-merle": "Red merle",
+        "red": "Červená"
       }
     },
     "havanese": {
@@ -481,7 +482,8 @@
         "sable-white": "Sobolí s bílou",
         "tricolour": "Tříbarevná (černá, bílá, pálení)",
         "blue-merle": "Blue merle",
-        "black-white": "Černobílá"
+        "black-white": "Černobílá",
+        "black-tan": "Černá s pálením"
       }
     },
     "brittany": {
@@ -553,7 +555,11 @@
         "Maďarský ohař",
         "Vizsla",
         "Magyar vizsla"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Rezavě zlatá",
+        "dark-sandy-gold": "Tmavě pískově zlatá"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Anglický kokršpaněl",
@@ -669,7 +675,8 @@
         "red-white": "Bílá s červenou",
         "sable-white": "Bílá se sobolí",
         "tricolour": "Tříbarevná (černá, bílá, pálení)",
-        "black-white": "Bílá s černou"
+        "black-white": "Bílá s černou",
+        "lemon-white": "Bílá s citronovou"
       }
     },
     "portuguese_water_dog": {
@@ -683,7 +690,9 @@
       "colours": {
         "black": "Černá",
         "black-white": "Černobílá",
-        "brown": "Hnědá"
+        "brown": "Hnědá",
+        "brown-white": "Hnědobílá",
+        "white": "Bílá"
       }
     },
     "bichon_frise": {
@@ -793,7 +802,8 @@
       ],
       "colours": {
         "white": "Bílá",
-        "cream": "Krémová"
+        "cream": "Krémová",
+        "white-biscuit": "Bílá s béžovou (biscuit)"
       }
     },
     "scottish_terrier": {
@@ -820,7 +830,8 @@
       ],
       "colours": {
         "silver-grey": "Stříbrošedá",
-        "roe-grey": "Srnčí šedá"
+        "roe-grey": "Srnčí šedá",
+        "mouse-grey": "Myšově šedá"
       }
     },
     "italian_greyhound": {
@@ -852,7 +863,8 @@
       ],
       "colours": {
         "black": "Černá",
-        "pepper-salt": "Pepř a sůl"
+        "pepper-salt": "Pepř a sůl",
+        "black-silver": "Černostříbrná"
       }
     },
     "bloodhound": {
@@ -1038,7 +1050,8 @@
         "red": "Červená",
         "cream": "Krémová",
         "grey": "Šedá",
-        "nearly-black": "Téměř černá"
+        "nearly-black": "Téměř černá",
+        "brindle": "Žíhaná"
       }
     },
     "bull_terrier": {
@@ -1113,7 +1126,8 @@
         "fawn": "Plavá",
         "red": "Červená",
         "black": "Černá",
-        "white": "Čistě bílá"
+        "white": "Čistě bílá",
+        "grey-brindle": "Šedá žíhaná"
       }
     },
     "american_staffordshire_terrier": {
@@ -1240,7 +1254,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1325,7 +1340,8 @@
         "black-white": "Černobílá",
         "apricot-white": "Meruňková s bílou",
         "lemon-white": "Citronová s bílou",
-        "blue-tan-white": "Modrá s pálením a bílou"
+        "blue-tan-white": "Modrá s pálením a bílou",
+        "red-white": "Červenobílá"
       }
     },
     "brussels_griffon": {
@@ -1386,7 +1402,8 @@
       ],
       "colours": {
         "grey-white": "Šedobílá",
-        "blue-white": "Modrobílá"
+        "blue-white": "Modrobílá",
+        "grizzle-white": "Šedá (grizzle) s bílou"
       }
     },
     "pekingese": {
@@ -1495,7 +1512,8 @@
         "parti-colour": "Dvoubarevná",
         "black": "Černá",
         "white": "Bílá",
-        "brown": "Hnědá"
+        "brown": "Hnědá",
+        "slate": "Břidlicově šedá"
       }
     },
     "border_terrier": {
@@ -1525,7 +1543,8 @@
       "colours": {
         "lion-yellow": "Lví žlutá",
         "red": "Červená",
-        "sandy": "Písková"
+        "sandy": "Písková",
+        "red-brown": "Červenohnědá"
       }
     },
     "beauceron": {
@@ -1694,7 +1713,9 @@
         "blue": "Modrá",
         "liver": "Játrová",
         "blue-tan": "Modrá s pálením",
-        "liver-tan": "Játrová s pálením"
+        "liver-tan": "Játrová s pálením",
+        "sandy": "Písková",
+        "sandy-tan": "Písková s pálením"
       }
     },
     "toy_fox_terrier": {
@@ -1791,7 +1812,8 @@
         "cream": "Krémová",
         "grey-smoke": "Šedá nebo kouřová",
         "parti-colour": "Strakatá",
-        "tricolour": "Tříbarevná (černá, bílá, pálení)"
+        "tricolour": "Tříbarevná (černá, bílá, pálení)",
+        "black": "Černá"
       }
     },
     "greyhound": {
@@ -2072,7 +2094,8 @@
       "colours": {
         "blue": "Modrá",
         "deep-slate-blue": "Tmavě břidlicově modrá",
-        "light-blue-grey": "Světle modrošedá"
+        "light-blue-grey": "Světle modrošedá",
+        "blue-black-points": "Modrá s černými konci"
       }
     },
     "irish_terrier": {
@@ -2083,7 +2106,8 @@
       ],
       "colours": {
         "red": "Červená",
-        "yellow-red": "Žlutočervená"
+        "yellow-red": "Žlutočervená",
+        "red-wheaten": "Rudě pšeničná"
       }
     },
     "bluetick_coonhound": {
@@ -2092,7 +2116,51 @@
       "synonyms": [
         "Bluetick",
         "Blue tick coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Modře tečkovaná s pálením",
+        "blue-ticked": "Modře tečkovaná"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "Francouzský vodní pes",
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Černá",
+        "brown": "Hnědá",
+        "grey": "Šedá",
+        "fawn": "Plavá",
+        "black-white": "Černobílá",
+        "brown-white": "Hnědobílá",
+        "pale-fawn": "Světle plavá",
+        "white": "Bílá"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "Islandský ovčácký pes",
+      "slug": "islandsky-ovcacky-pes",
+      "synonyms": [
+        "Islandský ovčák",
+        "Islandský pes",
+        "Islandský špic",
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Červenobílá",
+        "black-tan-white": "Tříbarevná (černá, pálení, bílá)",
+        "cream-white": "Krémovobílá",
+        "sable-white": "Červená sobolí s bílou",
+        "grey-white": "Šedobílá",
+        "chocolate-tan-white": "Čokoládová s pálením a bílou",
+        "white-red": "Bílá s červenými skvrnami"
+      }
     }
   },
   "suitability_labels": {

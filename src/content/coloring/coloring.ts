@@ -639,7 +639,7 @@ export const coloringCopy: Record<Locale, ColoringCopy> = {
       letter: "Målarbok som PDF (US Letter)",
     },
     how: {
-      title: "Så funkar det",
+      title: "Så fungerar det",
       steps: [
         "Välj en målarbild och skriv ut den – A4 eller US Letter, svartvitt räcker.",
         "Färglägg den, eller rita av teckningen på ett tomt papper.",

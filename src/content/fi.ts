@@ -242,7 +242,7 @@ const fi: Dictionary = {
     after: {
       eyebrow: "Kun lemmikki tulee kotiin",
       title: "Kun oikea lemmikki saapuu, PetPrep jää.",
-      text: "”Oma oikea lemmikki” on sovellukseen tuleva oma osio eläimelle, joka asuu kanssanne. 12 viikon haastetta ei tarvitse tehdä ensin — perheet, joilla on jo lemmikki, voivat aloittaa heti.",
+      text: "”Oma oikea lemmikki” on sovellukseen tuleva oma osio eläimelle, joka asuu kanssanne. 12 viikon haastetta ei tarvitse tehdä ensin – perheet, joilla on jo lemmikki, voivat aloittaa heti.",
       features: [
         { title: "Älypanta", text: "Aktiivisuus ja hälytykset, kun jokin on vialla." },
         { title: "Tekoäly ensikontaktina", text: "Vastaa nopeasti ja ohjaa sitten oikealle eläinlääkärille." },
@@ -471,8 +471,8 @@ const fi: Dictionary = {
           id: "real-pet",
           heading: "Kysymyksiä osiosta ”Oma oikea lemmikki”",
           items: [
-            { q: "Pitääkö meidän tehdä ensin 12 viikon haaste?", a: "Ei. ”Oma oikea lemmikki” on oma tuotteensa tilauksella. Voitte aloittaa heti, kun se on saatavilla — vaikka lemmikki asuisi jo kanssanne ettekä olisi koskaan tehneet haastetta. Laskutustapaa ei ole vielä päätetty." },
-            { q: "Mitä virtuaaliselle lemmikille tapahtuu?", a: "Se jää. Virtuaalinen lemmikki ja ”Oma oikea lemmikki” ovat sovelluksen kaksi erillistä osaa, joten perheellä voi olla molemmat — esimerkiksi oikea koira, kun nuorempi lapsi harjoittelee vielä virtuaalisen kanssa." },
+            { q: "Pitääkö meidän tehdä ensin 12 viikon haaste?", a: "Ei. ”Oma oikea lemmikki” on oma tuotteensa tilauksella. Voitte aloittaa heti, kun se on saatavilla – vaikka lemmikki asuisi jo kanssanne ettekä olisi koskaan tehneet haastetta. Laskutustapaa ei ole vielä päätetty." },
+            { q: "Mitä virtuaaliselle lemmikille tapahtuu?", a: "Se jää. Virtuaalinen lemmikki ja ”Oma oikea lemmikki” ovat sovelluksen kaksi erillistä osaa, joten perheellä voi olla molemmat – esimerkiksi oikea koira, kun nuorempi lapsi harjoittelee vielä virtuaalisen kanssa." },
             { q: "Milloin se tulee ja mitä se maksaa?", a: "Se on suunnitteilla; päivämäärää tai hintaa ei vielä ole. Ilmoittaudu ennakkokäyttöön, niin kerromme, kun se avautuu." },
           ],
         },
@@ -509,12 +509,12 @@ const fi: Dictionary = {
           type: "table",
           id: "chapters",
           heading: "Myöhemmin: uusia lukuja",
-          intro: "12 viikon haaste on lemmikkinne tarinan ensimmäinen luku. Suunnittelemme seuraavia lukuja saman lemmikin kanssa — jokaisella oma tavoite, oma loppu ja uusi todistus.",
+          intro: "12 viikon haaste on lemmikkinne tarinan ensimmäinen luku. Suunnittelemme seuraavia lukuja saman lemmikin kanssa – jokaisella oma tavoite, oma loppu ja uusi todistus.",
           head: ["Luku", "Mitä lapsi oppii", "Tila"],
           rows: [
-            ["1 — 12 viikon haaste", "Pennun tai vanhemman lemmikin päivittäinen hoito: ruoka, vesi, siivous, oikeat lenkit, käskyt", "49,99 €, kertamaksu"],
-            ["2 — Teini", "Itsepäiset päivät ja kärsivällinen koulutus, ensimmäinen loma lemmikkivahdin kanssa, eläinlääkärikäynti", "Suunnitteilla"],
-            ["3 — Vanhuus", "Ikääntyneen lemmikin hoito: rauhallisemmat lenkit, enemmän lepoa, tiheämmät käynnit eläinlääkärissä", "Suunnitteilla"],
+            ["1 – 12 viikon haaste", "Pennun tai vanhemman lemmikin päivittäinen hoito: ruoka, vesi, siivous, oikeat lenkit, käskyt", "49,99 €, kertamaksu"],
+            ["2 – Teini", "Itsepäiset päivät ja kärsivällinen koulutus, ensimmäinen loma lemmikkivahdin kanssa, eläinlääkärikäynti", "Suunnitteilla"],
+            ["3 – Vanhuus", "Ikääntyneen lemmikin hoito: rauhallisemmat lenkit, enemmän lepoa, tiheämmät käynnit eläinlääkärissä", "Suunnitteilla"],
           ],
           note: "Jokainen luku on kertaostos, ei tilaus. Lukujen 2 ja 3 hinnat eivät ole vielä lopullisia. Luvut koskevat virtuaalista lemmikkiä; ”Oma oikea lemmikki” on erillinen tuote.",
         },

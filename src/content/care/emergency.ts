@@ -341,7 +341,7 @@ export const emergencyCopy: Record<Locale, {
     countries: { SI: "Słowenia", HR: "Chorwacja", GB: "Wielka Brytania", US: "Stany Zjednoczone", AU: "Australia" },
     vetsTitle: "Weterynarze i przychodnie z dyżurem w poszczególnych krajach",
     vetsIntro: "W domu czy na wakacjach: wybierz kraj, filtruj według regionu lub miejscowości albo pokaż tylko przychodnie czynne całą dobę. Każdy wpis prowadzi do strony, z której go wzięliśmy – zadzwoń przed wizytą, godziny otwarcia mogą się zmienić.",
-    vetsStats: ["Weterynarze","Dyżury","Linie ds. zatruć","Kraje"],
+    vetsStats: ["Weterynarze","Dyżury","Telefony toksykologiczne","Kraje"],
     vets: {
       chooseCountry: "Wybierz kraj", choosePrompt: "Wybierz kraj powyżej, aby zobaczyć weterynarzy, dyżury i telefony w sprawie zatruć.", typeToSearch: "Wpisz, aby wyszukać…", noMatch: "Brak wyników",
       country: "Kraj", all: "Wszystkie kraje", region: "Region", allRegions: "Wszystkie regiony", search: "Miejscowość lub nazwa",
@@ -371,7 +371,7 @@ export const emergencyCopy: Record<Locale, {
     vetsIntro: "Doma i na dovolené: vyberte zemi, filtrujte podle regionu nebo města, nebo zobrazte jen kliniky otevřené 24 hodin denně. U každé položky je odkaz na stránku, ze které jsme ji převzali – před návštěvou zavolejte, otevírací doba se může změnit.",
     vetsStats: ["Veterináři","Pohotovosti","Toxikologické linky","Země"],
     vets: {
-      chooseCountry: "Vyberte zemi", choosePrompt: "Nahoře vyberte zemi a uvidíte její veterináře, pohotovosti a linky pro otravy.", typeToSearch: "Pište pro hledání…", noMatch: "Nic nenalezeno",
+      chooseCountry: "Vyberte zemi", choosePrompt: "Nahoře vyberte zemi a uvidíte její veterináře, pohotovosti a linky pro otravy.", typeToSearch: "Začněte psát…", noMatch: "Nic nenalezeno",
       country: "Země", all: "Všechny země", region: "Region", allRegions: "Všechny regiony", search: "Město nebo název",
       searchPlaceholder: "např. Split, Málaga, Maribor", only24h: "Jen nonstop", results: "Výsledky: {n}",
       none: "Nic nenalezeno – zkuste jiné město nebo region.", h24: "24 h", dutyRota: "Rozpis pohotovostí", poisonLine: "Toxikologická linka",
@@ -483,7 +483,7 @@ export const emergencyCopy: Record<Locale, {
     vetsIntro: "Kotona tai lomalla: valitse maa, rajaa hakua alueen tai paikkakunnan mukaan tai näytä vain ympäri vuorokauden avoinna olevat klinikat. Jokaisessa kohteessa on linkki sivulle, jolta tieto on peräisin – soita etukäteen, sillä aukioloajat voivat muuttua.",
     vetsStats: ["Eläinlääkärit","Päivystysvuorot","Myrkytyslinjat","Maat"],
     vets: {
-      chooseCountry: "Valitse maa", choosePrompt: "Valitse maa yläpuolelta, niin näet sen eläinlääkärit, päivystykset ja myrkytysneuvonnat.", typeToSearch: "Kirjoita hakeaksesi …", noMatch: "Ei osumia",
+      chooseCountry: "Valitse maa", choosePrompt: "Valitse maa yläpuolelta, niin näet sen eläinlääkärit, päivystykset ja myrkytysneuvonnat.", typeToSearch: "Kirjoita hakeaksesi…", noMatch: "Ei osumia",
       country: "Maa", all: "Kaikki maat", region: "Alue", allRegions: "Kaikki alueet", search: "Paikkakunta tai nimi",
       searchPlaceholder: "esim. Split, Málaga, Maribor", only24h: "Vain 24 h", results: "Tuloksia: {n}",
       none: "Ei tuloksia – kokeile toista paikkakuntaa tai aluetta.", h24: "24 h", dutyRota: "Päivystysvuorot", poisonLine: "Myrkytysneuvonta",
@@ -509,7 +509,7 @@ export const emergencyCopy: Record<Locale, {
     countries: { SI: "Slovenia", HR: "Kroatia", GB: "Storbritannia", US: "USA", AU: "Australia" },
     vetsTitle: "Dyrleger og dyrlegevakter, land for land",
     vetsIntro: "Hjemme eller på ferie: velg land, filtrer etter region eller sted, eller vis bare klinikker som har åpent hele døgnet. Hver oppføring lenker til siden vi hentet opplysningene fra – ring før du drar dit, for åpningstidene kan endre seg.",
-    vetsStats: ["Dyrleger","Vaktordninger","Giftlinjer","Land"],
+    vetsStats: ["Dyrleger","Vaktordninger","Giftinformasjon","Land"],
     vets: {
       chooseCountry: "Velg et land", choosePrompt: "Velg et land ovenfor for å se dyrleger, vaktordninger og giftlinjer der.", typeToSearch: "Skriv for å søke …", noMatch: "Ingen treff",
       country: "Land", all: "Alle land", region: "Region", allRegions: "Alle regioner", search: "Sted eller navn",

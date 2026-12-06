@@ -120,7 +120,7 @@ export const fi: GiftCopy = {
     codeHint: "Koodi on kortissa. Välilyönneillä ei ole väliä.",
     emailLabel: "Sähköpostiosoite",
     button: "Lunasta lahjakortti",
-    pending: "Tarkistetaan …",
+    pending: "Tarkistetaan…",
     giftLink: "Eikö sinulla ole vielä lahjakorttia? Tutustu lahjakorttiin.",
     signInHeading: "Kirjaudu vanhemman tilillesi",
     signInLead: "Kirjaudu samalla tavalla kuin PetPrep-sovellukseen. Syötä sen jälkeen kortin koodi.",

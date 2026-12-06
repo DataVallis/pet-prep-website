@@ -47,7 +47,7 @@ export const da: QuizCopy = {
   ],
   resultTitle: "Racer, der kan passe til din familie",
   resultLead: "Disse tre passer bedst til dine svar. Læs noterne under hver race, før du beslutter dig.",
-  pool: "Vi har valgt blandt {n} racer, som vores register har dokumenterede kilder til.",
+  pool: "Vi har valgt blandt {n} racer, som vores dyreleksikon har dokumenterede kilder til.",
   rank: "Match {n}",
   fitSize: "Den størrelse, du ønskede",
   fitExercise: "Daglig motion, der passer til dig",
@@ -65,5 +65,5 @@ export const da: QuizCopy = {
   shareButton: "Kopiér linket til dit resultat",
   shareCopied: "Link kopieret",
   disclaimer: "Testen hjælper dig med at tænke. Den erstatter ikke en samtale med en dyrlæge eller et dyreinternat.",
-  noScript: "Testen kræver JavaScript. Slå det til, eller se racerne i vores dyreregister.",
+  noScript: "Testen kræver JavaScript. Slå det til, eller se racerne i vores dyreleksikon.",
 };

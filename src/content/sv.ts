@@ -242,7 +242,7 @@ const sv: Dictionary = {
     after: {
       eyebrow: "När djuret kommer hem",
       title: "När det riktiga djuret flyttar in stannar PetPrep kvar.",
-      text: "”Mitt riktiga husdjur” blir en egen del av appen för djuret som bor hos er. Ni behöver inte göra 12-veckorsutmaningen först — familjer som redan har ett husdjur kan börja direkt.",
+      text: "”Mitt riktiga husdjur” blir en egen del av appen för djuret som bor hos er. Ni behöver inte göra 12-veckorsutmaningen först – familjer som redan har ett husdjur kan börja direkt.",
       features: [
         { title: "Smart halsband", text: "Aktivitet och larm när något inte stämmer." },
         { title: "AI som första kontakt", text: "Svarar snabbt och lämnar sedan över till en riktig veterinär." },
@@ -472,8 +472,8 @@ const sv: Dictionary = {
           heading: "Frågor om ”Mitt riktiga husdjur”",
           items: [
             { q: "Måste vi göra 12-veckorsutmaningen först?", a: "Nej. ”Mitt riktiga husdjur” blir en egen produkt med abonnemang. Ni kan börja så snart den finns, även om husdjuret redan bor hos er och ni aldrig har gjort utmaningen. Hur betalningen ska fungera är inte bestämt än." },
-            { q: "Vad händer med det virtuella husdjuret?", a: "Det finns kvar. Det virtuella husdjuret och ”Mitt riktiga husdjur” är två separata delar av appen, så en familj kan ha båda — till exempel en riktig hund medan ett yngre barn fortfarande övar med en virtuell." },
-            { q: "När kommer den och vad kommer den att kosta?", a: "Den är planerad; det finns ännu inget datum och inget pris. Anmäl er till tidig åtkomst så hör vi av oss när den öppnar." },
+            { q: "Vad händer med det virtuella husdjuret?", a: "Det finns kvar. Det virtuella husdjuret och ”Mitt riktiga husdjur” är två separata delar av appen, så en familj kan ha båda – till exempel en riktig hund medan ett yngre barn fortfarande övar med en virtuell." },
+            { q: "När kommer den och vad kommer den att kosta?", a: "Den är planerad; det finns ännu inget datum och inget pris. Anmäl er till tidig tillgång så hör vi av oss när den öppnar." },
           ],
         },
       ],
@@ -509,12 +509,12 @@ const sv: Dictionary = {
           type: "table",
           id: "chapters",
           heading: "Senare: nya kapitel",
-          intro: "12-veckorsutmaningen är kapitel 1 i ert husdjurs berättelse. Vi planerar nästa kapitel med samma husdjur — vart och ett med eget mål, eget slut och ett nytt certifikat.",
+          intro: "12-veckorsutmaningen är kapitel 1 i ert husdjurs berättelse. Vi planerar nästa kapitel med samma husdjur – vart och ett med eget mål, eget slut och ett nytt certifikat.",
           head: ["Kapitel", "Vad barnet lär sig", "Status"],
           rows: [
-            ["1 — 12-veckorsutmaningen", "Daglig skötsel av en valp eller ett äldre djur: mat, vatten, städning, riktiga promenader, kommandon", "49,99 €, engångsköp"],
-            ["2 — Tonåring", "Envisa dagar och tålmodig träning, den första semestern med djurvakt, ett veterinärbesök", "Planerat"],
-            ["3 — Ålderdom", "Att ta hand om ett husdjur på ålderns höst: lugnare promenader, mer vila, fler kontroller hos veterinären", "Planerat"],
+            ["1 – 12-veckorsutmaningen", "Daglig skötsel av en valp eller ett äldre djur: mat, vatten, städning, riktiga promenader, kommandon", "49,99 €, engångsköp"],
+            ["2 – Tonåring", "Envisa dagar och tålmodig träning, den första semestern med djurvakt, ett veterinärbesök", "Planerat"],
+            ["3 – Ålderdom", "Att ta hand om ett husdjur på ålderns höst: lugnare promenader, mer vila, fler kontroller hos veterinären", "Planerat"],
           ],
           note: "Varje kapitel blir ett engångsköp, inte ett abonnemang. Priserna för kapitel 2 och 3 är inte fastställda än. Kapitlen gäller det virtuella husdjuret; ”Mitt riktiga husdjur” är en separat produkt.",
         },

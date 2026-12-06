@@ -156,7 +156,8 @@
       "colours": {
         "blue-merle": "Blue merle",
         "black": "Zwart",
-        "red-merle": "Red merle"
+        "red-merle": "Red merle",
+        "red": "Rood"
       }
     },
     "havanese": {
@@ -434,7 +435,8 @@
         "sable-white": "Sable met wit",
         "tricolour": "Driekleur",
         "blue-merle": "Blue merle",
-        "black-white": "Zwart-wit"
+        "black-white": "Zwart-wit",
+        "black-tan": "Zwart met tan"
       }
     },
     "brittany": {
@@ -503,7 +505,11 @@
         "Vizsla",
         "Magyar vizsla",
         "Hongaarse staande hond korthaar"
-      ]
+      ],
+      "colours": {
+        "russet-gold": "Roestgoud",
+        "dark-sandy-gold": "Donker zandgoud"
+      }
     },
     "english_cocker_spaniel": {
       "name": "Engelse cocker spaniel",
@@ -611,7 +617,8 @@
         "red-white": "Wit-rood",
         "sable-white": "Wit met sable",
         "tricolour": "Driekleur",
-        "black-white": "Wit-zwart"
+        "black-white": "Wit-zwart",
+        "lemon-white": "Wit met lemon"
       }
     },
     "portuguese_water_dog": {
@@ -624,7 +631,9 @@
       "colours": {
         "black": "Zwart",
         "black-white": "Zwart-wit",
-        "brown": "Bruin"
+        "brown": "Bruin",
+        "brown-white": "Bruin-wit",
+        "white": "Wit"
       }
     },
     "bichon_frise": {
@@ -722,7 +731,8 @@
       ],
       "colours": {
         "white": "Wit",
-        "cream": "Crème"
+        "cream": "Crème",
+        "white-biscuit": "Wit met biscuit"
       }
     },
     "scottish_terrier": {
@@ -746,7 +756,8 @@
       ],
       "colours": {
         "silver-grey": "Zilvergrijs",
-        "roe-grey": "Reegrijs"
+        "roe-grey": "Reegrijs",
+        "mouse-grey": "Muisgrijs"
       }
     },
     "italian_greyhound": {
@@ -775,7 +786,8 @@
       ],
       "colours": {
         "black": "Zwart",
-        "pepper-salt": "Peper en zout"
+        "pepper-salt": "Peper en zout",
+        "black-silver": "Zwart-zilver"
       }
     },
     "bloodhound": {
@@ -944,7 +956,8 @@
         "red": "Rood",
         "cream": "Crème",
         "grey": "Grijs",
-        "nearly-black": "Bijna zwart"
+        "nearly-black": "Bijna zwart",
+        "brindle": "Gestroomd"
       }
     },
     "bull_terrier": {
@@ -1013,7 +1026,8 @@
         "fawn": "Fawn",
         "red": "Rood",
         "black": "Zwart",
-        "white": "Zuiver wit"
+        "white": "Zuiver wit",
+        "grey-brindle": "Grijs gestroomd"
       }
     },
     "american_staffordshire_terrier": {
@@ -1117,7 +1131,8 @@
         "blue-point": "Blue point",
         "lilac-point": "Lilac point",
         "red-point": "Red point",
-        "cream-point": "Cream point"
+        "cream-point": "Cream point",
+        "chocolate-point": "Chocolate point"
       }
     },
     "siberian_cat": {
@@ -1198,7 +1213,8 @@
         "black-white": "Zwart-wit",
         "apricot-white": "Abrikoos met wit",
         "lemon-white": "Lemon met wit",
-        "blue-tan-white": "Blauw, tan en wit"
+        "blue-tan-white": "Blauw, tan en wit",
+        "red-white": "Rood met wit"
       }
     },
     "brussels_griffon": {
@@ -1260,7 +1276,8 @@
       ],
       "colours": {
         "grey-white": "Grijs-wit",
-        "blue-white": "Blauw-wit"
+        "blue-white": "Blauw-wit",
+        "grizzle-white": "Grizzle met wit"
       }
     },
     "pekingese": {
@@ -1368,7 +1385,8 @@
         "parti-colour": "Parti-colour (wit met gekleurde vlekken)",
         "black": "Zwart",
         "white": "Wit",
-        "brown": "Bruin"
+        "brown": "Bruin",
+        "slate": "Leigrijs"
       }
     },
     "border_terrier": {
@@ -1387,7 +1405,8 @@
       "colours": {
         "lion-yellow": "Leeuwgeel",
         "red": "Rood",
-        "sandy": "Zandkleurig"
+        "sandy": "Zandkleurig",
+        "red-brown": "Roodbruin"
       }
     },
     "beauceron": {
@@ -1544,7 +1563,9 @@
         "blue": "Blauw",
         "liver": "Leverbruin",
         "blue-tan": "Blauw met tan",
-        "liver-tan": "Leverbruin met tan"
+        "liver-tan": "Leverbruin met tan",
+        "sandy": "Zandkleurig",
+        "sandy-tan": "Zandkleurig met tan"
       }
     },
     "kerry_blue_terrier": {
@@ -1558,7 +1579,8 @@
       "colours": {
         "blue": "Blauw",
         "deep-slate-blue": "Diep leiblauw",
-        "light-blue-grey": "Licht blauwgrijs"
+        "light-blue-grey": "Licht blauwgrijs",
+        "blue-black-points": "Blauw met zwarte uiteinden"
       }
     },
     "irish_terrier": {
@@ -1570,7 +1592,8 @@
       ],
       "colours": {
         "red": "Rood",
-        "yellow-red": "Geelrood"
+        "yellow-red": "Geelrood",
+        "red-wheaten": "Rood tarwekleurig"
       }
     },
     "bluetick_coonhound": {
@@ -1580,7 +1603,11 @@
         "Bluetick",
         "Blue Tick Coonhound",
         "Bluetick Coonhound"
-      ]
+      ],
+      "colours": {
+        "blue-ticked-tan": "Blauw gespikkeld met tan",
+        "blue-ticked": "Blauw gespikkeld"
+      }
     },
     "toy_fox_terrier": {
       "name": "Toy fox terrier",
@@ -1680,7 +1707,8 @@
         "cream": "Crème",
         "grey-smoke": "Grijs of rookkleurig",
         "parti-colour": "Parti-colour",
-        "tricolour": "Driekleur (zwart, wit en tan)"
+        "tricolour": "Driekleur (zwart, wit en tan)",
+        "black": "Zwart"
       }
     },
     "greyhound": {
@@ -1934,6 +1962,43 @@
         "grizzle-tan": "Grizzle met tan",
         "tricolour": "Driekleur",
         "black-tan": "Zwart met tan"
+      }
+    },
+    "barbet": {
+      "name": "Barbet",
+      "slug": "barbet",
+      "synonyms": [
+        "French Water Dog"
+      ],
+      "colours": {
+        "black": "Zwart",
+        "brown": "Bruin",
+        "grey": "Grijs",
+        "fawn": "Fawn",
+        "black-white": "Zwart-wit",
+        "brown-white": "Bruin-wit",
+        "pale-fawn": "Licht fawn",
+        "white": "Wit"
+      }
+    },
+    "icelandic_sheepdog": {
+      "name": "IJslandse hond",
+      "slug": "ijslandse-hond",
+      "synonyms": [
+        "IJslandse herdershond",
+        "Icelandic Sheepdog",
+        "Icelandic Spitz",
+        "Iceland Dog",
+        "Íslenskur Fjárhundur"
+      ],
+      "colours": {
+        "red-white": "Rood-wit",
+        "black-tan-white": "Driekleur (zwart, tan en wit)",
+        "cream-white": "Crème-wit",
+        "sable-white": "Roodsable met wit",
+        "grey-white": "Grijs-wit",
+        "chocolate-tan-white": "Chocolade, tan en wit",
+        "white-red": "Wit met rode vlekken"
       }
     }
   },

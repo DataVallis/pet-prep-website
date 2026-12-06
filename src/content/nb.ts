@@ -513,8 +513,8 @@ const nb: Dictionary = {
           head: ["Kapittel", "Hva barnet lærer", "Status"],
           rows: [
             ["1 — 12-ukersutfordringen", "Daglig stell av en valp eller et eldre dyr: mat, vann, rydding, ekte turer, kommandoer", "49,99 €, engangskjøp"],
-            ["2 — Tenåring", "Sta dager og tålmodig trening, den første ferien med dyrepasser, et besøk hos veterinæren", "Planlagt"],
-            ["3 — Alderdom", "Å ta vare på et kjæledyr i alderdommen: roligere turer, mer hvile, flere kontroller hos veterinæren", "Planlagt"],
+            ["2 — Tenåring", "Sta dager og tålmodig trening, den første ferien med dyrepasser, et besøk hos dyrlegen", "Planlagt"],
+            ["3 — Alderdom", "Å ta vare på et kjæledyr i alderdommen: roligere turer, mer hvile, flere kontroller hos dyrlegen", "Planlagt"],
           ],
           note: "Hvert kapittel blir et engangskjøp, ikke et abonnement. Prisene for kapittel 2 og 3 er ikke endelige ennå. Kapitlene gjelder det virtuelle kjæledyret; «Mitt ekte kjæledyr» er et eget produkt.",
         },
@@ -1263,7 +1263,7 @@ const nb: Dictionary = {
           heading: "I PetPrep-appen",
           columns: 3,
           items: [
-            { title: "Hundeskole", text: "Lær kjæledyret ditt sitt, kom og dekk. Ros det akkurat i riktig øyeblikk!" },
+            { title: "Hundeskole", text: "Lær kjæledyret ditt «sitt», «kom» og «dekk». Ros det akkurat i riktig øyeblikk!" },
             { title: "Lek og kos", text: "Kast ballen, klapp kjæledyret ditt eller sving en fjærstang for katten din." },
             { title: "Ønsker", text: "Vil kjæledyret ditt ha en ny seng eller en leke? Spør foreldrene dine i appen." },
             { title: "Kjæledyrets album", text: "Se kjæledyret ditt vokse opp på bilder. En valp har til og med sin første bursdag." },
