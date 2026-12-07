@@ -39,7 +39,7 @@ function alternatesFromHead(): Partial<Record<Locale, string>> {
   return out;
 }
 
-export function LanguageSwitcher({ label, dark = false, align = "right" }: { label: string; dark?: boolean; align?: "left" | "right" | "inline" }) {
+export function LanguageSwitcher({ label, dark = false, align = "right", compact = false }: { label: string; dark?: boolean; align?: "left" | "right" | "inline"; /** Small, borderless button for the desktop top bar (David 2026-12-07). */ compact?: boolean }) {
   const pathname = usePathname() ?? "/";
   const { locale, key } = currentRoute(pathname);
   const [alternates, setAlternates] = useState<{ path: string; hrefs: Partial<Record<Locale, string>> }>({ path: "", hrefs: {} });
@@ -81,7 +81,7 @@ export function LanguageSwitcher({ label, dark = false, align = "right" }: { lab
     <details ref={ref} className="group relative self-start">
       <summary
         aria-label={`${label}: ${localeMeta[locale].label}`}
-        className={`flex min-h-10 cursor-pointer list-none items-center gap-1.5 rounded-xl border px-3 text-sm font-semibold [&::-webkit-details-marker]:hidden ${tone.button}`}
+        className={`flex cursor-pointer list-none items-center gap-1.5 rounded-xl border text-sm font-semibold [&::-webkit-details-marker]:hidden ${compact ? "min-h-8 border-transparent bg-transparent px-2 text-[13px]" : `min-h-10 px-3 ${tone.button}`}`}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <circle cx="12" cy="12" r="10" />
