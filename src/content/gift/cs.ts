@@ -102,6 +102,7 @@ export const cs: GiftCopy = {
     voucher: {
       kind: "Dárkový poukaz",
       title: "12týdenní výzva PetPrep",
+      child: "Tvůj mazlíček už na tebe čeká.",
       line: "Jedna výzva pro jedno zvíře v aplikaci PetPrep.",
       code: "Kód",
       redeemAt: "Uplatněte na",

@@ -102,6 +102,7 @@ export const fi: GiftCopy = {
     voucher: {
       kind: "Lahjakortti",
       title: "PetPrepin 12 viikon haaste",
+      child: "Lemmikkisi odottaa jo sinua.",
       line: "Yksi haaste yhdelle eläimelle PetPrep-sovelluksessa.",
       code: "Koodi",
       redeemAt: "Lunasta osoitteessa",

@@ -102,6 +102,7 @@ export const pt: GiftCopy = {
     voucher: {
       kind: "Vale-oferta",
       title: "O Desafio PetPrep de 12 semanas",
+      child: "O teu animal já está à tua espera.",
       line: "Um desafio para um animal na aplicação PetPrep.",
       code: "Código",
       redeemAt: "Resgatar em",

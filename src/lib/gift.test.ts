@@ -96,8 +96,11 @@ test("every message key has an SL and an EN text; SL uses the formal address", (
   // Informal 2nd person singular must not occur in the Slovenian text. Forms that equal the 3rd person
   // ("preveri", "ustvari", "unovči") are left out; letters are matched with Unicode so "pošti" does not match "ti".
   const informal = /(?<![\p{L}])(vnesi|tvoj\p{L}*|prilepi|kupi|poskusi|počakaj|piši|imaš|boš|tebi|ti|si lahko|lahko vrneš)(?![\p{L}])/iu;
-  const text = JSON.stringify(giftCopy.sl);
+  // The one line printed on the voucher for the child who gets it speaks to the child (informal, David 2026-12-07).
+  const sl = giftCopy.sl;
+  const text = JSON.stringify({ ...sl, thanks: { ...sl.thanks, voucher: { ...sl.thanks.voucher, child: "" } } });
   assert.doesNotMatch(text, informal);
+  assert.equal(sl.thanks.voucher.child, "Tvoj ljubljenček te že čaka.");
   assert.doesNotMatch(text, /\b(Natisni|Unovči|Kupi|Vnesi)\b/); // button labels use the formal plural
 });
 

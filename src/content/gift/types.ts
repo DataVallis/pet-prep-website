@@ -35,7 +35,7 @@ export type GiftCopy = {
     stepsHeading: string;
     steps: string[];
     notChecked: string;
-    voucher: { kind: string; title: string; line: string; code: string; redeemAt: string; validity: string; forLabel: string; fromLabel: string; parentNote: string };
+    voucher: { kind: string; title: string; /** One line to the child who gets the voucher (2026-12-07). */ child: string; line: string; code: string; redeemAt: string; validity: string; forLabel: string; fromLabel: string; parentNote: string };
   };
   redeem: {
     meta: { title: string; description: string };
