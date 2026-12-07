@@ -8,6 +8,8 @@ import { speciesHref } from "@/lib/registry/views";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { promiseKitConfig, promiseKitFooterHref } from "@/lib/promiseKit";
 import { sales } from "@/content/promise-kit/sales.ts";
+import { giftPath, isGiftEnabled } from "@/lib/gift";
+import { giftCopy } from "@/content/gift";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
@@ -86,6 +88,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                       ))
                     : []),
                 ]),
+                // Gift voucher (M6-S01): only with the switch on, in every language.
+                ...(g.links.includes("pricing") && isGiftEnabled()
+                  ? [<Link key="gift" href={giftPath(locale, "gift")} className="hover:text-fog">{giftCopy[locale].breadcrumb}</Link>]
+                  : []),
                 // Pet Promise Kit (M6-S02): only with the switch on, in every language.
                 ...(g.links.includes("pricing") && promiseKitFooterHref(promiseKitConfig().enabled, locale)
                   ? [<Link key="promiseKit" href={promiseKitFooterHref(promiseKitConfig().enabled, locale)!} className="hover:text-fog">{sales[locale].breadcrumb}</Link>]
