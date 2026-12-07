@@ -16,6 +16,7 @@ import { isShopEnabled, shopFlags, shopPath, shopPathsOf, type ShopFlags } from 
 import { JsonLd } from "../JsonLd";
 import { BuyButton } from "../gift/BuyButton";
 import { OneVoucher } from "../gift/Voucher";
+import { PlushWaitlist } from "./PlushWaitlist";
 
 /** Sample code on the voucher preview: the real format, obviously not a real code. */
 const SAMPLE_CODE = "PP-XXXX-XXXX-XXXX";
@@ -151,6 +152,19 @@ export function ShopPage({ locale: localeParam }: { locale: string }) {
           ))}
         </div>
         <p className="mt-6 text-sm text-muted">{shopCopy[locale].checkout.secure}</p>
+        {/* Plush Curio: not made yet — no price, no buy button, only "tell me when" (David 2026-12-07, interest test). */}
+        <article aria-labelledby="product-plush" className="mt-10 grid overflow-hidden rounded-[26px] border border-dashed border-graphite/30 bg-white md:grid-cols-[280px_1fr]">
+          <div className="flex h-[170px] items-center justify-center bg-mint-tint p-5 md:h-auto">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/curio/curio-waving.webp" alt="" width={720} height={948} loading="lazy" className="h-full max-h-[140px] w-auto md:max-h-[200px]" />
+          </div>
+          <div className="flex flex-col gap-3 p-6 sm:p-8">
+            <p><span className="inline-flex rounded-full bg-graphite px-3 py-1 text-[13px] font-bold text-white">{s.plush.badge}</span></p>
+            <h2 id="product-plush" className="h-card text-[26px]">{s.plush.name}</h2>
+            <p className="max-w-xl text-[17px] leading-relaxed text-muted">{s.plush.line}</p>
+            <div className="max-w-xl pt-1"><PlushWaitlist locale={locale} /></div>
+          </div>
+        </article>
         <p className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-[22px] bg-mint-tint px-6 py-5 text-[17px]">
           <span>{s.app.text}</span>
           <Link href={pathFor(locale, "pricing")} className="rich-link font-semibold">{s.app.link}</Link>

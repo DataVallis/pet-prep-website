@@ -39,6 +39,7 @@ test("storefront copy is complete in every language", () => {
     assert.equal(s.kit.points.length, 3, l);
     assert.equal(s.giftHero.points.length, 2, l);
     assert.ok(s.giftHero.sample && s.giftHero.kitPoint && s.giftHero.sampleAlt, l);
+    assert.ok(s.plush.name && s.plush.badge && s.plush.line && s.plush.button && s.plush.done, l);
     assert.ok(s.meta.description.length <= 200, `${l} description ${s.meta.description.length}`);
   }
 });
