@@ -51,14 +51,16 @@ const sv: Dictionary = {
   },
   footer: {
     tagline: "Redo för ett husdjur. Med dig under hela djurets liv.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Företag", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "För barn", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Butik", shop: true, links: ["pricing"] },
+      { title: "Företag", links: ["about", "partners", "investors", "contact"] },
       { title: "Trygghet", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Alla rättigheter förbehållna.",
     dataEu: "Data lagras inom EU.",
-    languages: "Fler språk kommer snart.",
     company: "Drivs av:",
     cookieSettings: "Cookieinställningar",
     a11yBadge: { title: "Tillgängligt spel", text: "Enklare gester · Skärmläsare · Mindre rörelse" },

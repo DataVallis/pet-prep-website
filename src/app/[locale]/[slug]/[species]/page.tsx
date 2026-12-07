@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AppPromptHint } from "@/components/AppPromptHint";
-import { isLocale, locales, pageSlugs, pathFor, salesSlugs, type Locale } from "@/i18n/config";
+import { isLocale, locales, pageSlugs, pathFor, shopProductFromSlugs, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/content";
 import { breedsOf, registry, speciesBySlug, type Species } from "@/content/registry/registry";
 import { activityText, breedHref, catalogueIndex, compareHref, formatDay, getRegistryCopy, speciesHref, speciesUpdated } from "@/lib/registry/views";
@@ -14,10 +14,10 @@ import { PAGE_SIZE, recommendedOrder } from "@/components/registry/catalogue-sha
 import { RichText } from "@/components/RichText";
 import { CareSpeciesPage, EmergencyPage, careSpeciesMetadata, careSpeciesParams, emergencyMetadata, emergencyParams, isEmergencySlug, resolveCareSpecies } from "@/components/care/CarePages";
 import { isCareSlug } from "@/content/care/care";
-import { assertGift, giftMetadata, ThanksPage } from "@/components/gift/GiftPages";
-import { giftThanksParams } from "@/lib/giftRoutes";
-import { kitThanksParams, promiseKitConfig } from "@/lib/promiseKit";
-import { KitThanksPage, kitThanksMetadata } from "@/components/promise-kit/KitThanksPage";
+import { assertGift, giftMetadata, GiftPage } from "@/components/gift/GiftPages";
+import { giftProductParams } from "@/lib/giftRoutes";
+import { kitProductParams, promiseKitConfig } from "@/lib/promiseKit";
+import { PromiseKitPage, promiseKitMetadata } from "@/components/promise-kit/PromiseKitPage";
 import { realCostAlternates, realCostBase, realCostCopy, realCostPath, isRealCostSlug } from "@/content/realCost";
 import { realCostBreedBySlug, realCostBreeds } from "@/lib/realCostRoutes";
 import { RealCostPage } from "@/components/real-cost/RealCostPage";
@@ -38,10 +38,10 @@ export function generateStaticParams({ params }: { params: { locale: string } })
     ...careSpeciesParams(locale),
     ...emergencyParams(locale),
     ...coloringParams(locale),
-    // Gift voucher thank-you page (M6-S01): a child of the sales page, only while the switch is on.
-    ...giftThanksParams(locale),
-    // Pet Promise Kit thank-you page with the downloads (M6-S09): a child of the kit page, only while its switch is on.
-    ...kitThanksParams(locale, promiseKitConfig().enabled),
+    // Shop products (since 2026-12-07 under the shop, David »naj bo lepo shop/gift«): gift voucher (M6-S01) and
+    // Pet Promise Kit (M6-S02) sales pages, each only while its switch is on. Thank-you pages: `[breed]`.
+    ...giftProductParams(locale),
+    ...kitProductParams(locale, promiseKitConfig().enabled),
     // "How much work is a dog?" (M6-S04 / M6-S07 / M6-S08): one page per dog breed of the register, in every language.
     ...realCostBreeds().map(({ breed }) => ({ slug: realCostBase[locale], species: breed.slug[locale] })),
     // Breed quiz "Which breed is for you?" (M6-S06): the one child of the "Before you get a dog" hub.
@@ -49,8 +49,6 @@ export function generateStaticParams({ params }: { params: { locale: string } })
   ];
 }
 
-const isGiftThanks = (locale: Locale, slug: string, species: string) => slug === salesSlugs.gift[locale] && species === salesSlugs.giftThanks[locale];
-const isKitThanks = (locale: Locale, slug: string, species: string) => slug === salesSlugs.promiseKit[locale] && species === salesSlugs.giftThanks[locale];
 
 function resolve(localeParam: string, slug: string, speciesSlug: string): { locale: Locale; species: Species } | undefined {
   if (!isLocale(localeParam) || slug !== pageSlugs.animals[localeParam]) return undefined;
@@ -62,8 +60,8 @@ const paths = (s: Species) => Object.fromEntries(locales.map((l) => [l, speciesH
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/[slug]/[species]">): Promise<Metadata> {
   const { locale, slug, species } = await params;
-  if (isLocale(locale) && isGiftThanks(locale, slug, species)) return giftMetadata("thanks", locale);
-  if (isLocale(locale) && isKitThanks(locale, slug, species)) return kitThanksMetadata(locale);
+  const product = isLocale(locale) ? shopProductFromSlugs(locale, slug, species) : undefined;
+  if (isLocale(locale) && product) return product === "gift" ? giftMetadata("gift", locale) : promiseKitMetadata(locale);
   if (isLocale(locale) && isQuizSlug(locale, slug, species)) return quizMetadata(locale);
   if (isLocale(locale) && isRealCostSlug(locale, slug)) {
     const hit = realCostBreedBySlug(locale, species);
@@ -89,8 +87,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/[slug]/[
 
 export default async function SpeciesCatalogue({ params }: PageProps<"/[locale]/[slug]/[species]">) {
   const { locale: l, slug, species: s } = await params;
-  if (isLocale(l) && isGiftThanks(l, slug, s)) return <><AppPromptHint variant="none" /><ThanksPage lang={assertGift(l)} /></>;
-  if (isLocale(l) && isKitThanks(l, slug, s)) return <><AppPromptHint variant="none" /><KitThanksPage locale={l} /></>;
+  const product = isLocale(l) ? shopProductFromSlugs(l, slug, s) : undefined;
+  if (isLocale(l) && product) return <><AppPromptHint variant="none" />{product === "gift" ? <GiftPage lang={assertGift(l)} /> : <PromiseKitPage locale={l} />}</>;
   if (isLocale(l) && isQuizSlug(l, slug, s)) return <><AppPromptHint variant="quiet" /><QuizPage locale={l} /></>;
   if (isLocale(l) && isRealCostSlug(l, slug)) {
     const hit = realCostBreedBySlug(l, s);

@@ -13,10 +13,11 @@ test("switch is on only for the exact value 1", () => {
 });
 
 test("localized paths: English at the root, other languages under their prefix", () => {
-  assert.equal(promiseKitPath("en"), "/promise-kit");
-  assert.equal(promiseKitPath("sl"), "/sl/obljuba-o-ljubljencku");
-  assert.equal(promiseKitPath("de"), "/de/haustier-versprechen");
-  assert.equal(promiseKitPath("nb"), "/nb/kjaeledyrloftet");
+  // Under the shop since 2026-12-07 (David: »naj bo lepo shop/gift«).
+  assert.equal(promiseKitPath("en"), "/shop/promise-kit");
+  assert.equal(promiseKitPath("sl"), "/sl/trgovina/obljuba-o-ljubljencku");
+  assert.equal(promiseKitPath("de"), "/de/shop/haustier-versprechen");
+  assert.equal(promiseKitPath("nb"), "/nb/butikk/kjaeledyrloftet");
   for (const l of locales) {
     const taken = new Set(Object.values(pageSlugs).map((m) => (m as Record<string, string>)[l]));
     assert.ok(!taken.has(salesSlugs.promiseKit[l]), l);
@@ -40,17 +41,17 @@ test("switch on: all 15 languages in the sitemap and the hreflang map", () => {
   assert.deepEqual([...promiseKitLocales(true)].sort(), [...locales].sort());
   const rows = promiseKitSitemapEntries(true);
   assert.equal(rows.length, locales.length);
-  assert.equal(rows.find((r) => r.locale === "en")?.path, "/promise-kit");
+  assert.equal(rows.find((r) => r.locale === "en")?.path, "/shop/promise-kit");
   assert.deepEqual(Object.keys(promiseKitAlternatePaths()).sort(), [...locales].sort());
-  assert.equal(promiseKitFooterHref(true, "sl"), "/sl/obljuba-o-ljubljencku");
+  assert.equal(promiseKitFooterHref(true, "sl"), "/sl/trgovina/obljuba-o-ljubljencku");
   for (const l of locales) assert.equal(promiseKitFooterHref(true, l), promiseKitPath(l), l);
   assert.equal(promiseKitFooterHref(true, "xx"), undefined);
 });
 
 test("kit thank-you page: one child of the kit page per language, none while the switch is off", () => {
   assert.deepEqual(kitThanksParams("en", false), []);
-  assert.deepEqual(kitThanksParams("en", true), [{ slug: "promise-kit", species: "thanks" }]);
-  assert.deepEqual(kitThanksParams("sl", true), [{ slug: "obljuba-o-ljubljencku", species: "hvala" }]);
+  assert.deepEqual(kitThanksParams("en", true), [{ slug: "shop", species: "promise-kit", breed: "thanks" }]);
+  assert.deepEqual(kitThanksParams("sl", true), [{ slug: "trgovina", species: "obljuba-o-ljubljencku", breed: "hvala" }]);
 });
 
 test("kit copy: all 15 languages have the same shape, ten questions, empty cost fields, no ages or company name", () => {

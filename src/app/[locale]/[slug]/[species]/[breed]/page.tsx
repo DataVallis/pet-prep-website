@@ -5,7 +5,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AppPromptHint } from "@/components/AppPromptHint";
-import { compareSlug, isLocale, locales, pageSlugs, pathFor, type Locale } from "@/i18n/config";
+import { compareSlug, isLocale, locales, pageSlugs, pathFor, salesSlugs, shopProductFromSlugs, type Locale } from "@/i18n/config";
+import { assertGift, giftMetadata, ThanksPage } from "@/components/gift/GiftPages";
+import { KitThanksPage, kitThanksMetadata } from "@/components/promise-kit/KitThanksPage";
+import { giftThanksParams } from "@/lib/giftRoutes";
+import { kitThanksParams, promiseKitConfig } from "@/lib/promiseKit";
 import { getDictionary } from "@/content";
 import { breedBySlug, breedsOf, registry, speciesBySlug, type Breed, type Species } from "@/content/registry/registry";
 import { realCostLinkFor } from "@/lib/realCostRoutes";
@@ -32,7 +36,14 @@ export function generateStaticParams({ params }: { params: { locale: string } })
     ...breedsOf(s.id).map((b) => ({ slug: pageSlugs.animals[locale], species: s.slug[locale], breed: b.slug[locale] })),
     { slug: pageSlugs.animals[locale], species: s.slug[locale], breed: compareSlug[locale] },
   ]);
-  return [...register, ...careFoodParams(locale)];
+  // Thank-you pages of the shop products (`/<shop>/<product>/<thanks>`, since 2026-12-07), each only while its switch is on.
+  return [...register, ...careFoodParams(locale), ...giftThanksParams(locale), ...kitThanksParams(locale, promiseKitConfig().enabled)];
+}
+
+/** `/<shop>/<product>/<thanks>` → which product's thank-you page, or undefined. */
+function shopThanks(locale: string, slug: string, product: string, last: string): "gift" | "promiseKit" | undefined {
+  if (!isLocale(locale) || last !== salesSlugs.giftThanks[locale]) return undefined;
+  return shopProductFromSlugs(locale, slug, product);
 }
 
 type Resolved = { locale: Locale; species: Species; breed: Breed | null };
@@ -50,6 +61,8 @@ const each = (fn: (l: Locale) => string) => Object.fromEntries(locales.map((l) =
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/[slug]/[species]/[breed]">): Promise<Metadata> {
   const p = await params;
+  const thanks = shopThanks(p.locale, p.slug, p.species, p.breed);
+  if (thanks && isLocale(p.locale)) return thanks === "gift" ? giftMetadata("thanks", p.locale) : kitThanksMetadata(p.locale);
   if (isLocale(p.locale) && isCareSlug(p.locale, p.slug)) {
     const cf = resolveCareFood(p.locale, p.species, p.breed);
     return cf ? careFoodMetadata(p.locale, cf.food) : {};
@@ -118,6 +131,8 @@ function Crumbs({ items }: { items: { name: string; href?: string }[] }) {
 
 export default async function BreedOrComparePage({ params }: PageProps<"/[locale]/[slug]/[species]/[breed]">) {
   const p = await params;
+  const thanks = shopThanks(p.locale, p.slug, p.species, p.breed);
+  if (thanks && isLocale(p.locale)) return <><AppPromptHint variant="none" />{thanks === "gift" ? <ThanksPage lang={assertGift(p.locale)} /> : <KitThanksPage locale={p.locale} />}</>;
   if (isLocale(p.locale) && isCareSlug(p.locale, p.slug)) {
     const cf = resolveCareFood(p.locale, p.species, p.breed);
     if (!cf) notFound();

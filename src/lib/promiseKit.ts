@@ -49,14 +49,14 @@ export function promiseKitLocales(enabled: boolean): KitLocale[] {
   return enabled ? [...kitLocales] : [];
 }
 
-/** Static params `{ locale, slug }` of the sales page: none while the switch is off. */
-export function promiseKitSlugParams(enabled: boolean): { locale: KitLocale; slug: string }[] {
-  return promiseKitLocales(enabled).map((locale) => ({ locale, slug: salesSlugs.promiseKit[locale] }));
+/** Static params `{ slug, species }` of the sales page under the shop (since 2026-12-07): none while the switch is off. */
+export function kitProductParams(locale: KitLocale, enabled: boolean): { slug: string; species: string }[] {
+  return enabled ? [{ slug: salesSlugs.shop[locale], species: salesSlugs.promiseKit[locale] }] : [];
 }
 
 /** Static params `{ slug, species }` of the kit thank-you page (a child of the kit page): none while the switch is off. */
-export function kitThanksParams(locale: KitLocale, enabled: boolean): { slug: string; species: string }[] {
-  return enabled ? [{ slug: salesSlugs.promiseKit[locale], species: salesSlugs.giftThanks[locale] }] : [];
+export function kitThanksParams(locale: KitLocale, enabled: boolean): { slug: string; species: string; breed: string }[] {
+  return enabled ? [{ slug: salesSlugs.shop[locale], species: salesSlugs.promiseKit[locale], breed: salesSlugs.giftThanks[locale] }] : [];
 }
 
 /** Paths per language for the hreflang map. */

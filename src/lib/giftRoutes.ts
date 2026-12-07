@@ -2,20 +2,25 @@
  * Routing of the gift voucher pages (M6-S01, contract §8), in all 15 site languages, everything behind
  * NEXT_PUBLIC_FEATURE_GIFT. Pure (no alias imports) so the sitemap, the route files and the unit tests share it.
  * Switch off → no static params and no sitemap entry: the URLs answer the branded 404.
- * The pages are served by the `[locale]/[slug]` routes (sales page, redeem) and `[locale]/[slug]/[species]`
- * (thank-you, a child of the sales page), like every other localized page.
+ * Since 2026-12-07 the sales page is a child of the shop (`[locale]/[slug]/[species]`) and the thank-you page
+ * one level below it (`[locale]/[slug]/[species]/[breed]`); redeem stays top-level (`[locale]/[slug]`).
  */
 import { locales, salesSlugs, type Locale } from "../i18n/config.ts";
 import { giftPathsOf, isGiftEnabled } from "./gift.ts";
 
-/** Static params `{ locale, slug }` of the top-level gift pages (sales page and redeem): none while the switch is off. */
+/** Static params `{ locale, slug }` of the top-level redeem page: none while the switch is off. */
 export function giftSlugParams(enabled: boolean = isGiftEnabled()): { locale: Locale; slug: string }[] {
-  return enabled ? locales.flatMap((locale) => [{ locale, slug: salesSlugs.gift[locale] }, { locale, slug: salesSlugs.redeem[locale] }]) : [];
+  return enabled ? locales.map((locale) => ({ locale, slug: salesSlugs.redeem[locale] })) : [];
 }
 
-/** Static params of the thank-you page, which lives one level below the sales page. */
-export function giftThanksParams(locale: Locale, enabled: boolean = isGiftEnabled()): { slug: string; species: string }[] {
-  return enabled ? [{ slug: salesSlugs.gift[locale], species: salesSlugs.giftThanks[locale] }] : [];
+/** Static params of the sales page under the shop (`/<shop>/<gift>`, since 2026-12-07). */
+export function giftProductParams(locale: Locale, enabled: boolean = isGiftEnabled()): { slug: string; species: string }[] {
+  return enabled ? [{ slug: salesSlugs.shop[locale], species: salesSlugs.gift[locale] }] : [];
+}
+
+/** Static params of the thank-you page, which lives one level below the sales page (`/<shop>/<gift>/<thanks>`). */
+export function giftThanksParams(locale: Locale, enabled: boolean = isGiftEnabled()): { slug: string; species: string; breed: string }[] {
+  return enabled ? [{ slug: salesSlugs.shop[locale], species: salesSlugs.gift[locale], breed: salesSlugs.giftThanks[locale] }] : [];
 }
 
 /**

@@ -51,14 +51,16 @@ const nb: Dictionary = {
   },
   footer: {
     tagline: "Klar for et kjæledyr. Der for hele livet.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Selskap", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "For barn", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Butikk", shop: true, links: ["pricing"] },
+      { title: "Selskap", links: ["about", "partners", "investors", "contact"] },
       { title: "Tillit", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Alle rettigheter forbeholdt.",
     dataEu: "Data lagres i EU.",
-    languages: "Flere språk kommer snart.",
     company: "Drives av:",
     cookieSettings: "Innstillinger for informasjonskapsler",
     a11yBadge: { title: "Tilgjengelig lek", text: "Enklere bevegelser · Skjermlesere · Mindre bevegelse" },

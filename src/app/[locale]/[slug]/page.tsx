@@ -12,10 +12,8 @@ import { AppPromptHint } from "@/components/AppPromptHint";
 import { Blocks } from "@/components/Blocks";
 import { StoreButtons } from "@/components/Cta";
 import { coloringHubLd } from "@/components/coloring/ColoringPages";
-import { assertGift, giftMetadata, GiftPage, RedeemPage } from "@/components/gift/GiftPages";
-import { PromiseKitPage, promiseKitMetadata } from "@/components/promise-kit/PromiseKitPage";
+import { assertGift, giftMetadata, RedeemPage } from "@/components/gift/GiftPages";
 import { giftSlugParams } from "@/lib/giftRoutes";
-import { promiseKitConfig, promiseKitSlugParams } from "@/lib/promiseKit";
 import { ShopPage, shopMetadata } from "@/components/shop/Storefront";
 import { shopFlags, shopSlugParams } from "@/lib/shopPage";
 import { isQuizHubSlug } from "@/content/quiz/slugs";
@@ -26,9 +24,9 @@ export const dynamicParams = false;
 export function generateStaticParams() {
   return [
     ...locales.flatMap((locale) => sitePageKeys.map((key) => ({ locale, slug: pageSlugs[key][locale] }))),
-    // Gift voucher (M6-S01) and Pet Promise Kit (M6-S02) sales pages, in every language, each only while its switch is on.
+    // Gift voucher redeem page (M6-S01), every language, while the gift switch is on. The product pages
+    // live under the shop since 2026-12-07 (`[slug]/[species]`).
     ...giftSlugParams(),
-    ...promiseKitSlugParams(promiseKitConfig().enabled),
     // Shop page listing every product (M6-S11), while at least one product page is on.
     ...shopSlugParams(shopFlags()),
     // "Before you get a dog" hub (M6-S06), every language.
@@ -51,7 +49,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/[slug]">
   const { locale, slug } = await params;
   if (isLocale(locale) && isQuizHubSlug(locale, slug)) return quizHubMetadata(locale);
   const sales = isLocale(locale) ? salesPageFromSlug(locale, slug) : undefined;
-  if (sales) return sales === "promiseKit" ? promiseKitMetadata(locale) : sales === "shop" ? shopMetadata(locale) : giftMetadata(sales, locale);
+  if (sales) return sales === "shop" ? shopMetadata(locale) : giftMetadata(sales, locale);
   const r = resolve(locale, slug);
   if (!r) return {};
   const page = getDictionary(r.locale).pages[r.key];
@@ -66,12 +64,8 @@ export default async function SubPage({ params }: PageProps<"/[locale]/[slug]">)
   const { locale: localeParam, slug } = await params;
   if (isLocale(localeParam) && isQuizHubSlug(localeParam, slug)) return <QuizHubPage locale={localeParam} />;
   const sales = isLocale(localeParam) ? salesPageFromSlug(localeParam, slug) : undefined;
-  if (sales === "promiseKit") return <><AppPromptHint variant="none" /><PromiseKitPage locale={localeParam} /></>;
   if (sales === "shop") return <><AppPromptHint variant="none" /><ShopPage locale={localeParam} /></>;
-  if (sales) {
-    const lang = assertGift(localeParam);
-    return <><AppPromptHint variant="none" />{sales === "gift" ? <GiftPage lang={lang} /> : <RedeemPage lang={lang} />}</>;
-  }
+  if (sales === "redeem") return <><AppPromptHint variant="none" /><RedeemPage lang={assertGift(localeParam)} /></>;
   const r = resolve(localeParam, slug);
   if (!r) notFound();
   const { locale, key } = r;

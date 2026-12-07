@@ -51,14 +51,16 @@ const fi: Dictionary = {
   },
   footer: {
     tagline: "Valmis lemmikkiin. Mukana koko sen elämän.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Tuote", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Yritys", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Tuote", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Lapsille", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Kauppa", shop: true, links: ["pricing"] },
+      { title: "Yritys", links: ["about", "partners", "investors", "contact"] },
       { title: "Luottamus", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Kaikki oikeudet pidätetään.",
     dataEu: "Tiedot säilytetään EU:ssa.",
-    languages: "Lisää kieliä tulossa pian.",
     company: "Ylläpitäjä:",
     cookieSettings: "Evästeasetukset",
     a11yBadge: { title: "Esteetöntä leikkiä", text: "Helpommat eleet · Ruudunlukijat · Vähemmän liikettä" },

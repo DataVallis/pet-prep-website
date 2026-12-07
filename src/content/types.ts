@@ -127,10 +127,13 @@ export type Dictionary = {
   };
   footer: {
     tagline: string;
-    groups: { title: string; links: PageKey[] }[];
+    /**
+     * Link columns. `titlePage`: the heading links to that page (e.g. the kids hub); `shop`: the heading links to
+     * the shop page and the column lists the shop products (gift voucher, promise kit) above its links.
+     */
+    groups: { title: string; links: PageKey[]; titlePage?: PageKey; shop?: true }[];
     rights: string;
     dataEu: string;
-    languages: string;
     company: string;
     cookieSettings: string;
     /** Accessibility badge in the footer, links to the accessibility page. */

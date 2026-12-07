@@ -59,7 +59,7 @@ Need it live now (a launch, a fix)? Run workflow → target `production`.
 
 - **Flip = a pull request** that edits `.env.production`. Do not use a repository variable: CI reuses the image of a green run per git tree (`plan` job), so an unchanged tree would ship the old image.
 - The manual full build (`Dockerfile`, `deploy/deploy.sh`) reads the same `.env.production` (`.dockerignore` lets that one file through); there are no build args for these values (so the two sign-in ids above are set in that file too, not as `--build-arg`).
-- Order for go-live (David): app in the stores → Stripe products + webhook + server env and a test purchase (pet-prep HANDOFF §1b.23) → server switch "Gift vouchers" on → this switch. Then check `/gift`, `/redeem` and that `sitemap.xml` lists `/gift` and `/sl/darilni-bon` only.
+- Order for go-live (David): app in the stores → Stripe products + webhook + server env and a test purchase (pet-prep HANDOFF §1b.23) → server switch "Gift vouchers" on → this switch. Then check `/shop/gift`, `/redeem` and that `sitemap.xml` lists `/shop/gift` and `/sl/trgovina/darilni-bon` only.
 
 ## Disk (every deploy)
 

@@ -51,14 +51,16 @@ const hr: Dictionary = {
   },
   footer: {
     tagline: "Spremni za ljubimca. Uz njega cijeli život.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Proizvod", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Tvrtka", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Proizvod", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Za djecu", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Trgovina", shop: true, links: ["pricing"] },
+      { title: "Tvrtka", links: ["about", "partners", "investors", "contact"] },
       { title: "Povjerenje", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Sva prava pridržana.",
     dataEu: "Podaci se pohranjuju u EU-u.",
-    languages: "Uskoro još jezika.",
     company: "Operator:",
     cookieSettings: "Postavke kolačića",
     a11yBadge: { title: "Pristupačna igra", text: "Lakše geste · Čitači zaslona · Manje pokreta" },

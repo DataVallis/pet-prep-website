@@ -51,14 +51,16 @@ const nl: Dictionary = {
   },
   footer: {
     tagline: "Klaar voor een huisdier. Er voor zijn hele leven.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Product", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Bedrijf", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Product", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Voor kinderen", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Winkel", shop: true, links: ["pricing"] },
+      { title: "Bedrijf", links: ["about", "partners", "investors", "contact"] },
       { title: "Vertrouwen", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Alle rechten voorbehouden.",
     dataEu: "Gegevens worden opgeslagen in de EU.",
-    languages: "Binnenkort meer talen.",
     company: "Exploitant:",
     cookieSettings: "Cookie-instellingen",
     a11yBadge: { title: "Toegankelijk spelen", text: "Eenvoudigere gebaren · Schermlezers · Minder beweging" },

@@ -116,9 +116,19 @@ export const salesSlugs = {
 } as const satisfies Record<string, Record<Locale, string>>;
 export type SalesPageKey = "gift" | "redeem" | "promiseKit" | "shop";
 
-/** Top-level sales slugs (the thank-you page is a child of the gift page). */
-export function salesPageFromSlug(locale: Locale, slug: string): SalesPageKey | undefined {
-  return (["gift", "redeem", "promiseKit", "shop"] as const).find((k) => salesSlugs[k][locale] === slug);
+/**
+ * Top-level sales slugs: the shop and the redeem page. The products live under the shop since 2026-12-07
+ * (David: »naj bo lepo shop/gift«) — `/shop/gift`, `/sl/trgovina/darilni-bon`, their thank-you page one level
+ * below; the old top-level URLs redirect (next.config.ts). Redeem stays short: it is printed on the voucher.
+ */
+export function salesPageFromSlug(locale: Locale, slug: string): "redeem" | "shop" | undefined {
+  return (["redeem", "shop"] as const).find((k) => salesSlugs[k][locale] === slug);
+}
+
+/** A product page under the shop (`/<shop>/<product>`), or undefined. */
+export function shopProductFromSlugs(locale: Locale, slug: string, product: string): "gift" | "promiseKit" | undefined {
+  if (slug !== salesSlugs.shop[locale]) return undefined;
+  return (["gift", "promiseKit"] as const).find((k) => salesSlugs[k][locale] === product);
 }
 
 /**

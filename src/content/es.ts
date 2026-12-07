@@ -51,14 +51,16 @@ const es: Dictionary = {
   },
   footer: {
     tagline: "Listos para una mascota. A su lado toda su vida.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Producto", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Empresa", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Producto", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Para niños", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Tienda", shop: true, links: ["pricing"] },
+      { title: "Empresa", links: ["about", "partners", "investors", "contact"] },
       { title: "Confianza", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Todos los derechos reservados.",
     dataEu: "Datos alojados en la UE.",
-    languages: "Pronto, más idiomas.",
     company: "Operador:",
     cookieSettings: "Configuración de cookies",
     a11yBadge: { title: "Juego accesible", text: "Gestos más fáciles · Lectores de pantalla · Menos movimiento" },

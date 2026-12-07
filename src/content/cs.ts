@@ -51,14 +51,16 @@ const cs: Dictionary = {
   },
   footer: {
     tagline: "Připraveni na mazlíčka. Po jeho boku celý život.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Společnost", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Pro děti", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Obchod", shop: true, links: ["pricing"] },
+      { title: "Společnost", links: ["about", "partners", "investors", "contact"] },
       { title: "Důvěra", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Všechna práva vyhrazena.",
     dataEu: "Data uložená v EU.",
-    languages: "Další jazyky již brzy.",
     company: "Provozovatel:",
     cookieSettings: "Nastavení cookies",
     a11yBadge: { title: "Přístupné hraní", text: "Jednodušší gesta · Čtečky obrazovky · Méně pohybu" },

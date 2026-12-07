@@ -5,6 +5,7 @@ import { readFileSync } from "node:fs";
 import {
   giftPath,
   giftPathsOf,
+  legacyProductRedirects,
   isGiftEnabled,
   isPlausibleCode,
   isPromiseKitEnabled,
@@ -17,7 +18,7 @@ import {
   apiBase,
   formatGiftPrice,
 } from "./gift.ts";
-import { giftSitemapPaths, giftSlugParams, giftThanksParams } from "./giftRoutes.ts";
+import { giftProductParams, giftSitemapPaths, giftSlugParams, giftThanksParams } from "./giftRoutes.ts";
 import { giftCopy } from "../content/gift/index.ts";
 import { locales, salesSlugs, pageSlugs } from "../i18n/config.ts";
 
@@ -132,38 +133,50 @@ test("switch: only the exact value 1 turns the feature on", () => {
 test("switch off: no static params and no sitemap entry", () => {
   assert.deepEqual(giftSlugParams(false), []);
   for (const l of locales) assert.deepEqual(giftThanksParams(l, false), []);
+  for (const l of locales) assert.deepEqual(giftProductParams(l, false), []);
   assert.equal(giftSitemapPaths(false), null);
 });
 
 test("switch on: static params for all 15 languages; sitemap has the sales page only", () => {
   const params = giftSlugParams(true);
-  assert.equal(params.length, locales.length * 2);
+  // Top level: only redeem; the sales page is a child of the shop and its thank-you page one level below (2026-12-07).
+  assert.equal(params.length, locales.length);
   for (const l of locales) {
-    assert.ok(params.some((p) => p.locale === l && p.slug === salesSlugs.gift[l]), l);
     assert.ok(params.some((p) => p.locale === l && p.slug === salesSlugs.redeem[l]), l);
-    assert.deepEqual(giftThanksParams(l, true), [{ slug: salesSlugs.gift[l], species: salesSlugs.giftThanks[l] }]);
+    assert.deepEqual(giftProductParams(l, true), [{ slug: salesSlugs.shop[l], species: salesSlugs.gift[l] }]);
+    assert.deepEqual(giftThanksParams(l, true), [{ slug: salesSlugs.shop[l], species: salesSlugs.gift[l], breed: salesSlugs.giftThanks[l] }]);
   }
   const paths = giftSitemapPaths(true);
   assert.deepEqual(Object.keys(paths ?? {}).sort(), [...locales].sort());
-  assert.equal(paths?.en, "/gift");
-  assert.equal(paths?.sl, "/sl/darilni-bon");
-  assert.equal(paths?.de, "/de/geschenkgutschein");
+  assert.equal(paths?.en, "/shop/gift");
+  assert.equal(paths?.sl, "/sl/trgovina/darilni-bon");
+  assert.equal(paths?.de, "/de/shop/geschenkgutschein");
   const sitemap = src("../app/sitemap.ts");
   assert.doesNotMatch(sitemap.replace(/\/\/.*$/gm, ""), /thanks|hvala|redeem|unovci|giftPath\(/);
 });
 
-test("no redirects: every language has its own page", () => {
-  assert.doesNotMatch(src("../../next.config.ts"), /giftRedirects|darilni-bon|promise-kit/);
+test("products under the shop (David 2026-12-07): the old top-level URLs of every language redirect to the new ones", () => {
+  assert.match(src("../../next.config.ts"), /\.\.\.legacyProductRedirects\(\)\.map\(\(r\) => \(\{ \.\.\.r, permanent: true \}\)\)/);
+  const r = legacyProductRedirects();
+  assert.equal(r.length, locales.length * 4);
+  assert.deepEqual(r.filter((x) => x.source.startsWith("/sl/")), [
+    { source: "/sl/darilni-bon", destination: "/sl/trgovina/darilni-bon" },
+    { source: "/sl/darilni-bon/hvala", destination: "/sl/trgovina/darilni-bon/hvala" },
+    { source: "/sl/obljuba-o-ljubljencku", destination: "/sl/trgovina/obljuba-o-ljubljencku" },
+    { source: "/sl/obljuba-o-ljubljencku/hvala", destination: "/sl/trgovina/obljuba-o-ljubljencku/hvala" },
+  ]);
+  assert.deepEqual(r[0], { source: "/gift", destination: "/shop/gift" });
+  for (const x of r) assert.notEqual(x.source, x.destination);
 });
 
 test("public paths: localized slugs, English at the root", () => {
-  assert.equal(giftPath("en", "gift"), "/gift");
-  assert.equal(giftPath("sl", "gift"), "/sl/darilni-bon");
-  assert.equal(giftPath("en", "thanks"), "/gift/thanks");
-  assert.equal(giftPath("sl", "thanks"), "/sl/darilni-bon/hvala");
+  assert.equal(giftPath("en", "gift"), "/shop/gift");
+  assert.equal(giftPath("sl", "gift"), "/sl/trgovina/darilni-bon");
+  assert.equal(giftPath("en", "thanks"), "/shop/gift/thanks");
+  assert.equal(giftPath("sl", "thanks"), "/sl/trgovina/darilni-bon/hvala");
   assert.equal(giftPath("en", "redeem"), "/redeem");
   assert.equal(giftPath("sl", "redeem"), "/sl/unovci");
-  assert.equal(giftPath("de", "thanks"), "/de/geschenkgutschein/danke");
+  assert.equal(giftPath("de", "thanks"), "/de/shop/geschenkgutschein/danke");
   assert.equal(giftPath("nb", "redeem"), "/nb/los-inn");
   for (const page of ["gift", "thanks", "redeem"] as const) {
     const all = giftPathsOf(page);
@@ -261,8 +274,8 @@ test("the printed voucher never shows a computed date", () => {
 
 // MA3
 test("no third-party script on the thanks and redeem pages", () => {
-  for (const p of ["/gift/thanks", "/en/gift/thanks", "/sl/darilni-bon/hvala", "/redeem", "/en/redeem", "/sl/unovci", "/sl/unovci/", "/redeem/", "/promise-kit/thanks", "/sl/obljuba-o-ljubljencku/hvala", ...locales.flatMap((l) => [giftPath(l, "thanks"), giftPath(l, "redeem")])]) assert.ok(isGiftPrivatePath(p), p);
-  for (const p of ["/", "/gift", "/sl/darilni-bon", "/de/geschenkgutschein", "/sl", "/privacy", "/sl/pogoji", "/redeemx", null, undefined]) assert.ok(!isGiftPrivatePath(p as string), String(p));
+  for (const p of ["/shop/gift/thanks", "/en/shop/gift/thanks", "/sl/trgovina/darilni-bon/hvala", "/redeem", "/en/redeem", "/sl/unovci", "/sl/unovci/", "/redeem/", "/shop/promise-kit/thanks", "/sl/trgovina/obljuba-o-ljubljencku/hvala", ...locales.flatMap((l) => [giftPath(l, "thanks"), giftPath(l, "redeem")])]) assert.ok(isGiftPrivatePath(p), p);
+  for (const p of ["/", "/shop/gift", "/sl/trgovina/darilni-bon", "/de/shop/geschenkgutschein", "/sl", "/privacy", "/sl/pogoji", "/redeemx", null, undefined]) assert.ok(!isGiftPrivatePath(p as string), String(p));
   const layout = src("../app/[locale]/layout.tsx");
   assert.match(layout, /<PrivatePageGate>\s*<GoogleAnalytics \/>\s*<GoogleTagManager \/>\s*<\/PrivatePageGate>/);
   assert.match(src("../components/gift/PrivatePageGate.tsx"), /isGiftPrivatePath\(usePathname\(\)\)/);
