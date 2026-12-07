@@ -35,10 +35,26 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   // The product pages belong to the shop: the item stays marked there too.
   const shopPages = [giftPath(locale, "gift"), giftPath(locale, "redeem"), promiseKitHref(locale)];
   return (
+    <>
+    <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-white focus:px-3 focus:py-2">
+      {dict.nav.skip}
+    </a>
+    {/* Desktop top bar (David 2026-12-07): language + shop live here so the main menu is not crowded.
+        It scrolls away; only the main bar below stays sticky. z-40 keeps the language list above it. */}
+    <div className="relative z-40 hidden border-b border-line bg-white xl:block">
+      <div className="container-page flex h-9 items-center justify-end gap-2 text-[13px] font-medium">
+        {shop ? (
+          <NavLink href={shop} alsoActiveFor={shopPages} className="inline-flex min-h-8 items-center gap-1.5 rounded-xl px-2 text-graphite hover:text-mint-text" activeClassName="!text-mint-text">
+            <span className="inline-flex items-center gap-1.5">
+              <BagIcon />
+              {storefront[locale].nav}
+            </span>
+          </NavLink>
+        ) : null}
+        <LanguageSwitcher label={dict.lang.label} compact />
+      </div>
+    </div>
     <header className="sticky top-0 z-30 border-b border-line bg-fog/90 backdrop-blur-md">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-white focus:px-3 focus:py-2">
-        {dict.nav.skip}
-      </a>
       <div className="container-page flex h-16 items-center gap-3 xl:gap-6">
         <Link href={pathFor(locale, "home")} className="flex shrink-0 items-center" aria-label={`PetPrep — ${dict.nav.home}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -69,7 +85,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </nav>
 
         <div className="ml-auto hidden shrink-0 items-center gap-3 xl:flex">
-          <LanguageSwitcher label={dict.lang.label} />
           <PrimaryCta locale={locale} dict={dict} className="!min-h-10 !px-4 !text-[15px]" />
         </div>
 
@@ -102,7 +117,19 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 {quizCopy[locale].nav}
               </NavLink>
               <KidsMobile locale={locale} />
-              {(["afterAdoption", "pricing", "faq", "contact"] as PageKey[]).map((k) => (
+              {(["afterAdoption", "pricing"] as PageKey[]).map((k) => (
+                <NavLink key={k} href={pathFor(locale, k)} className="border-b border-line py-3 text-[17px] font-semibold" activeClassName={MOBILE_ACTIVE}>
+                  {label(k)}
+                </NavLink>
+              ))}
+              {/* Shop sits with the other practical items, not on top (David 2026-12-07: »nočem da je shop najbolj izpostavljen«). */}
+              {shop ? (
+                <NavLink href={shop} alsoActiveFor={shopPages} className="flex items-center gap-2 border-b border-line py-3 text-[17px] font-semibold" activeClassName={MOBILE_ACTIVE}>
+                  {storefront[locale].nav}
+                  <BagIcon />
+                </NavLink>
+              ) : null}
+              {(["faq", "contact"] as PageKey[]).map((k) => (
                 <NavLink key={k} href={pathFor(locale, k)} className="border-b border-line py-3 text-[17px] font-semibold last:border-0" activeClassName={MOBILE_ACTIVE}>
                   {label(k)}
                 </NavLink>
@@ -115,5 +142,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </MobileMenu>
       </div>
     </header>
+    </>
   );
 }
