@@ -74,14 +74,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <NavLink href={pathFor(locale, "pricing")} className={DESKTOP_ITEM} activeClassName={DESKTOP_ACTIVE}>
             {label("pricing")}
           </NavLink>
-          {shop ? (
-            <NavLink href={shop} alsoActiveFor={shopPages} className={DESKTOP_ITEM} activeClassName={DESKTOP_ACTIVE}>
-              <span className="inline-flex items-center gap-1.5">
-                <BagIcon />
-                {storefront[locale].nav}
-              </span>
-            </NavLink>
-          ) : null}
         </nav>
 
         <div className="ml-auto hidden shrink-0 items-center gap-3 xl:flex">
@@ -102,12 +94,6 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           }
         >
             <nav aria-label="Mobile" className="flex flex-col">
-              {shop ? (
-                <NavLink href={shop} alsoActiveFor={shopPages} className="flex items-center gap-2 border-b border-line py-3 text-[17px] font-semibold" activeClassName={MOBILE_ACTIVE}>
-                  <BagIcon />
-                  {storefront[locale].nav}
-                </NavLink>
-              ) : null}
               {(["howItWorks", "parents", "animals", "care"] as PageKey[]).map((k) => (
                 <NavLink key={k} href={pathFor(locale, k)} className="border-b border-line py-3 text-[17px] font-semibold" activeClassName={MOBILE_ACTIVE}>
                   {label(k)}
