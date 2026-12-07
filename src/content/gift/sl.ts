@@ -102,6 +102,7 @@ export const sl: GiftCopy = {
     voucher: {
       kind: "Darilni bon",
       title: "12-tedenski PetPrep izziv",
+      child: "Tvoj ljubljenček te že čaka.",
       line: "En izziv za enega ljubljenčka v aplikaciji PetPrep.",
       code: "Koda",
       redeemAt: "Unovčite na",

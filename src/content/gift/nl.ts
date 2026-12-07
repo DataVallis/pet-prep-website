@@ -102,6 +102,7 @@ export const nl: GiftCopy = {
     voucher: {
       kind: "Cadeaubon",
       title: "De PetPrep Challenge van 12 weken",
+      child: "Je huisdier wacht al op je.",
       line: "Eén challenge voor één dier in de PetPrep-app.",
       code: "Code",
       redeemAt: "Wissel in op",

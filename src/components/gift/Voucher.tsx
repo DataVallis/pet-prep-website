@@ -28,21 +28,28 @@ function CodeText({ code }: { code: string }) {
   );
 }
 
-function OneVoucher({ locale, code }: { locale: GiftLocale; code: string }) {
+/** One voucher as it prints. Exported for the sales-page preview (with a sample code). */
+export function OneVoucher({ locale, code }: { locale: GiftLocale; code: string }) {
   const v = giftCopy[locale].thanks.voucher;
   return (
     <div className="voucher-slot">
       <div className="voucher-wrap">
         <div className="voucher">
+          {/* A dog and a cat from the app (what the child gets) with a small Curio (David 2026-12-07). */}
           <div className="voucher-art">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/curio/curio-waving.webp" alt="" width={720} height={948} />
+            <img src="/media/voucher-dog.webp" alt="" width={320} height={320} className="voucher-pet" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/media/voucher-cat.webp" alt="" width={320} height={320} className="voucher-pet" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/curio/curio-waving.webp" alt="" width={720} height={948} className="voucher-curio" />
           </div>
           <div className="voucher-body">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/petprep-logo-horizontal.svg" alt="PetPrep" width={128} height={32} className="voucher-logo" />
             <p className="voucher-kind">{v.kind}</p>
             <p className="voucher-title">{v.title}</p>
+            <p className="voucher-child">{v.child}</p>
             <p className="voucher-line">{v.line}</p>
             <div className="voucher-code-box">
               <p className="voucher-code-label">{v.code}</p>

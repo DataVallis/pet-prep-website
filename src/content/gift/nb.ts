@@ -102,6 +102,7 @@ export const nb: GiftCopy = {
     voucher: {
       kind: "Gavekort",
       title: "12-ukersutfordringen fra PetPrep",
+      child: "Kjæledyret ditt venter allerede på deg.",
       line: "Én utfordring for ett dyr i PetPrep-appen.",
       code: "Kode",
       redeemAt: "Løs inn på",

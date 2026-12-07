@@ -10,6 +10,7 @@ import { ColoringHub } from "@/components/coloring/ColoringPages";
 import { KidsHub } from "@/components/kids/Kids";
 import { Faq } from "./Faq";
 import { Pricing } from "./Pricing";
+import { ShopStrip } from "./shop/Storefront";
 import { Screen } from "./Screen";
 import { RichText } from "./RichText";
 import { partnerCopy } from "@/content/partners";
@@ -181,7 +182,13 @@ export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Loca
             );
           case "pricing":
             // The plans are first on /pricing, right under the H1: plan names are H2 there.
-            return <Pricing key={i} locale={locale} dict={dict} headingLevel={i === 0 ? 2 : 3} />;
+            // The website products sit right under the plans (M6-S11): what can be bought today, on the web.
+            return (
+              <div key={i} className="flex flex-col gap-14">
+                <Pricing locale={locale} dict={dict} headingLevel={i === 0 ? 2 : 3} />
+                <ShopStrip locale={locale} headingLevel={i === 0 ? 2 : 3} />
+              </div>
+            );
           case "contact":
             return <ContactCards key={i} dict={dict} />;
           case "partnerStats":

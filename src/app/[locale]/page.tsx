@@ -12,6 +12,7 @@ import { EARLY_ACCESS_ID, PrimaryCta, StoreButtons } from "@/components/Cta";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
 import { site } from "@/lib/site";
 import { Pricing } from "@/components/Pricing";
+import { ShopStrip } from "@/components/shop/Storefront";
 import { Faq } from "@/components/Faq";
 import { Screen } from "@/components/Screen";
 import { notFound } from "next/navigation";
@@ -292,6 +293,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
           <h2 id="pricing-title" className="h-section">{h.pricing.title}</h2>
         </div>
         <Pricing locale={locale} dict={dict} />
+        <ShopStrip locale={locale} headingLevel={3} />
       </section>
 
       {/* FAQ */}

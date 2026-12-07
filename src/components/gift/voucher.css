@@ -20,17 +20,35 @@
   print-color-adjust: exact;
 }
 .voucher-art {
+  position: relative;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 2.2cqw;
   background: #7fe0b4;
-  padding: 2cqw;
+  padding: 2.4cqw 2cqw;
 }
-.voucher-art img {
-  width: 100%;
+.voucher-art .voucher-pet {
+  width: 18cqw;
+  height: 18cqw;
+  border-radius: 50%;
+  border: 0.8cqw solid #fff;
+  object-fit: cover;
+  box-shadow: 0 0.6cqw 1.6cqw rgba(18, 22, 20, 0.18);
+}
+.voucher-art .voucher-pet + .voucher-pet {
+  margin-left: 6cqw;
+}
+.voucher-art .voucher-pet:first-child {
+  margin-right: 6cqw;
+}
+.voucher-art .voucher-curio {
+  position: absolute;
+  right: 1.2cqw;
+  bottom: 1.6cqw;
+  width: 10cqw;
   height: auto;
-  max-height: 100%;
-  object-fit: contain;
 }
 .voucher-body {
   display: flex;
@@ -58,6 +76,13 @@
   letter-spacing: -0.03em;
   line-height: 1;
   font-size: 5.4cqw;
+}
+.voucher-child {
+  margin-top: 0.8cqw;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 2.6cqw;
+  color: #1a7a55;
 }
 .voucher-line {
   margin-top: 1cqw;
@@ -150,9 +175,12 @@
   .voucher-slot + .voucher-slot {
     border-top: 0.3mm dashed #777;
   }
-  .voucher-sheet .voucher-art img {
-    max-height: 100% !important;
-    width: 100% !important;
+  .voucher-sheet .voucher-art .voucher-pet {
+    width: 18cqw !important;
+    height: 18cqw !important;
+  }
+  .voucher-sheet .voucher-art .voucher-curio {
+    width: 10cqw !important;
     height: auto !important;
   }
   .voucher-sheet .voucher-logo {

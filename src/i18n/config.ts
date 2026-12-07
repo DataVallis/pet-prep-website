@@ -111,12 +111,14 @@ export const salesSlugs = {
   giftThanks: { en: "thanks", sl: "hvala", de: "danke", fr: "merci", es: "gracias", it: "grazie", pt: "obrigado", nl: "bedankt", pl: "dziekujemy", cs: "dekujeme", hr: "hvala", sv: "tack", da: "tak", fi: "kiitos", nb: "takk" },
   redeem: { en: "redeem", sl: "unovci", de: "einloesen", fr: "utiliser-le-bon", es: "canjear", it: "riscatta", pt: "resgatar", nl: "inwisselen", pl: "zrealizuj", cs: "uplatnit", hr: "iskoristi", sv: "los-in", da: "indloes", fi: "lunasta", nb: "los-inn" },
   promiseKit: { en: "promise-kit", sl: "obljuba-o-ljubljencku", de: "haustier-versprechen", fr: "promesse-animal", es: "promesa-mascota", it: "promessa-animale", pt: "promessa-animal", nl: "huisdierbelofte", pl: "obietnica-dla-zwierzaka", cs: "slib-pro-mazlicka", hr: "obecanje-za-ljubimca", sv: "husdjursloftet", da: "kaeledyrsloeftet", fi: "lemmikkilupaus", nb: "kjaeledyrloftet" },
+  /** Shop page listing every website product (M6-S11, David 2026-12-07); exists while at least one product page is on. */
+  shop: { en: "shop", sl: "trgovina", de: "shop", fr: "boutique", es: "tienda", it: "negozio", pt: "loja", nl: "winkel", pl: "sklep", cs: "obchod", hr: "trgovina", sv: "butik", da: "butik", fi: "kauppa", nb: "butikk" },
 } as const satisfies Record<string, Record<Locale, string>>;
-export type SalesPageKey = "gift" | "redeem" | "promiseKit";
+export type SalesPageKey = "gift" | "redeem" | "promiseKit" | "shop";
 
 /** Top-level sales slugs (the thank-you page is a child of the gift page). */
 export function salesPageFromSlug(locale: Locale, slug: string): SalesPageKey | undefined {
-  return (["gift", "redeem", "promiseKit"] as const).find((k) => salesSlugs[k][locale] === slug);
+  return (["gift", "redeem", "promiseKit", "shop"] as const).find((k) => salesSlugs[k][locale] === slug);
 }
 
 /**

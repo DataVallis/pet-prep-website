@@ -9,6 +9,19 @@ import { KidsMobile } from "./kids/Kids";
 import { KidsMenu } from "./kids/KidsMenu";
 import { quizCopy } from "@/content/quiz";
 import { quizHubPath } from "@/content/quiz/slugs";
+import { storefront } from "@/content/shop/storefront.ts";
+import { shopFlags, shopHref } from "@/lib/shopPage";
+import { giftPath, promiseKitHref } from "@/lib/gift";
+
+/** Shopping bag next to the shop label (M6-S11): the one nav item that sells, so it reads at a glance. */
+function BagIcon() {
+  return (
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="shrink-0">
+      <path d="M5 8h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 8z" />
+      <path d="M9 10V7a3 3 0 0 1 6 0v3" />
+    </svg>
+  );
+}
 
 // "When it comes home" moved to the footer to make room for "For kids" (David 2026-10-31).
 /** Active item in the mobile menu: mint bar on the left + mint-text colour. */
@@ -18,6 +31,9 @@ const navKeys: PageKey[] = ["howItWorks", "parents", "animals", "care"];
 
 export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const label = (k: PageKey) => dict.pages[k].navLabel ?? dict.pages[k].eyebrow;
+  const shop = shopHref(locale, shopFlags());
+  // The product pages belong to the shop: the item stays marked there too.
+  const shopPages = [giftPath(locale, "gift"), giftPath(locale, "redeem"), promiseKitHref(locale)];
   return (
     <header className="sticky top-0 z-30 border-b border-line bg-fog/90 backdrop-blur-md">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-md focus:bg-white focus:px-3 focus:py-2">
@@ -42,6 +58,14 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <NavLink href={pathFor(locale, "pricing")} className={DESKTOP_ITEM} activeClassName={DESKTOP_ACTIVE}>
             {label("pricing")}
           </NavLink>
+          {shop ? (
+            <NavLink href={shop} alsoActiveFor={shopPages} className={DESKTOP_ITEM} activeClassName={DESKTOP_ACTIVE}>
+              <span className="inline-flex items-center gap-1.5">
+                <BagIcon />
+                {storefront[locale].nav}
+              </span>
+            </NavLink>
+          ) : null}
         </nav>
 
         <div className="ml-auto hidden shrink-0 items-center gap-3 xl:flex">
@@ -63,6 +87,12 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           }
         >
             <nav aria-label="Mobile" className="flex flex-col">
+              {shop ? (
+                <NavLink href={shop} alsoActiveFor={shopPages} className="flex items-center gap-2 border-b border-line py-3 text-[17px] font-semibold" activeClassName={MOBILE_ACTIVE}>
+                  <BagIcon />
+                  {storefront[locale].nav}
+                </NavLink>
+              ) : null}
               {(["howItWorks", "parents", "animals", "care"] as PageKey[]).map((k) => (
                 <NavLink key={k} href={pathFor(locale, k)} className="border-b border-line py-3 text-[17px] font-semibold" activeClassName={MOBILE_ACTIVE}>
                   {label(k)}
