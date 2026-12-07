@@ -154,9 +154,9 @@ export function ShopPage({ locale: localeParam }: { locale: string }) {
         <p className="mt-6 text-sm text-muted">{shopCopy[locale].checkout.secure}</p>
         {/* Plush Curio: not made yet — no price, no buy button, only "tell me when" (David 2026-12-07, interest test). */}
         <article aria-labelledby="product-plush" className="mt-10 grid overflow-hidden rounded-[26px] border border-dashed border-graphite/30 bg-white md:grid-cols-[280px_1fr]">
-          <div className="flex h-[170px] items-center justify-center bg-mint-tint p-5 md:h-auto">
+          <div className="flex h-[260px] items-center justify-center overflow-hidden bg-[#f2f2f0] md:h-auto">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/curio/curio-waving.webp" alt="" width={720} height={948} loading="lazy" className="h-full max-h-[140px] w-auto md:max-h-[200px]" />
+            <img src="/curio/curio-plush.webp" alt={s.plush.imageAlt} width={720} height={964} loading="lazy" className="h-full w-full object-contain md:object-cover" />
           </div>
           <div className="flex flex-col gap-3 p-6 sm:p-8">
             <p><span className="inline-flex rounded-full bg-graphite px-3 py-1 text-[13px] font-bold text-white">{s.plush.badge}</span></p>
