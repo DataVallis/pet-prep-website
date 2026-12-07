@@ -5,6 +5,7 @@ import { pageUpdated } from "@/content/updated";
 import { alternatesFor, pathAlternates } from "@/lib/seo";
 import { giftSitemapPaths } from "@/lib/giftRoutes";
 import { giftUpdated } from "@/lib/gift";
+import { shopFlags, shopPathsOf, shopSlugParams, shopUpdated } from "@/lib/shopPage";
 import { promiseKitAlternatePaths, promiseKitConfig, promiseKitSitemapEntries } from "@/lib/promiseKit";
 import { registry } from "@/content/registry/registry";
 import { realCostAlternates, realCostLocales, realCostPath, realCostUpdated } from "@/content/realCost";
@@ -123,10 +124,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
     alternates: { languages: pathAlternates(promiseKitAlternatePaths()) },
   }));
+  // Shop page (M6-S11): every language, while at least one product page is on.
+  const shop = shopSlugParams(shopFlags()).map(({ locale }) => ({
+    url: absoluteUrl(shopPathsOf()[locale]),
+    lastModified: new Date(shopUpdated),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+    alternates: { languages: pathAlternates(shopPathsOf()) },
+  }));
   // "Before you get a dog" hub and the breed quiz (M6-S06): all 15 languages, hreflang with x-default English.
   const quiz = locales.flatMap((locale) => [
     { url: absoluteUrl(quizHubPath(locale)), lastModified: new Date(quizUpdated), changeFrequency: "monthly" as const, priority: 0.8, alternates: { languages: quizHubAlternates(absoluteUrl) } },
     { url: absoluteUrl(quizPath(locale)), lastModified: new Date(quizUpdated), changeFrequency: "monthly" as const, priority: 0.8, alternates: { languages: quizAlternates(absoluteUrl) } },
   ]);
-  return [...pages, ...quiz, ...register, ...care, ...emergency, ...coloring, ...gift, ...promiseKit, ...realCost];
+  return [...pages, ...quiz, ...register, ...care, ...emergency, ...coloring, ...shop, ...gift, ...promiseKit, ...realCost];
 }

@@ -28,7 +28,8 @@ function CodeText({ code }: { code: string }) {
   );
 }
 
-function OneVoucher({ locale, code }: { locale: GiftLocale; code: string }) {
+/** One voucher as it prints. Exported for the sales-page preview (with a sample code). */
+export function OneVoucher({ locale, code }: { locale: GiftLocale; code: string }) {
   const v = giftCopy[locale].thanks.voucher;
   return (
     <div className="voucher-slot">

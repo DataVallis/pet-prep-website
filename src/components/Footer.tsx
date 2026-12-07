@@ -10,6 +10,8 @@ import { promiseKitConfig, promiseKitFooterHref } from "@/lib/promiseKit";
 import { sales } from "@/content/promise-kit/sales.ts";
 import { giftPath, isGiftEnabled } from "@/lib/gift";
 import { giftCopy } from "@/content/gift";
+import { storefront } from "@/content/shop/storefront.ts";
+import { shopFlags, shopHref } from "@/lib/shopPage";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const year = new Date().getFullYear();
@@ -88,6 +90,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                       ))
                     : []),
                 ]),
+                // Shop page (M6-S11): while at least one product page is on.
+                ...(g.links.includes("pricing") && shopHref(locale, shopFlags())
+                  ? [<Link key="shop" href={shopHref(locale, shopFlags())!} className="hover:text-fog">{storefront[locale].nav}</Link>]
+                  : []),
                 // Gift voucher (M6-S01): only with the switch on, in every language.
                 ...(g.links.includes("pricing") && isGiftEnabled()
                   ? [<Link key="gift" href={giftPath(locale, "gift")} className="hover:text-fog">{giftCopy[locale].breadcrumb}</Link>]

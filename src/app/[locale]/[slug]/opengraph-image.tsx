@@ -8,6 +8,8 @@ import { ogImage, ogSize } from "@/lib/og";
 import { isQuizHubSlug } from "@/content/quiz/slugs";
 import { quizCopy } from "@/content/quiz";
 import { quizHubParams } from "@/components/quiz/QuizPages";
+import { storefront } from "@/content/shop/storefront.ts";
+import { shopFlags, shopSlugParams } from "@/lib/shopPage";
 
 export const size = ogSize;
 export const contentType = "image/png";
@@ -18,6 +20,7 @@ export function generateStaticParams() {
     ...locales.flatMap((locale) => sitePageKeys.map((key) => ({ locale, slug: pageSlugs[key][locale] }))),
     ...giftSlugParams(),
     ...promiseKitSlugParams(promiseKitConfig().enabled),
+    ...shopSlugParams(shopFlags()),
     ...quizHubParams(),
   ];
 }
@@ -32,7 +35,7 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
   // Gift voucher and promise kit sales pages (every language): their own title.
   const salesKey = salesPageFromSlug(locale, slug);
   if (salesKey) {
-    const c = salesKey === "promiseKit" ? sales[locale] : giftCopy[locale];
+    const c = salesKey === "promiseKit" ? sales[locale] : salesKey === "shop" ? storefront[locale] : giftCopy[locale];
     return ogImage({ eyebrow: c.eyebrow, title: c.title, footer: `PetPrep · ${dict.meta.slogan}` });
   }
   return ogImage({

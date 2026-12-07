@@ -12,6 +12,8 @@ import { kidsHubMarkdown } from "@/components/kids/Kids";
 import { careSpecies } from "@/content/care/care";
 import { speciesWords } from "@/content/care/copy";
 import { promiseKitConfig, promiseKitPath } from "@/lib/promiseKit";
+import { isShopEnabled, shopFlags, shopPath } from "@/lib/shopPage";
+import { storefront } from "@/content/shop/storefront.ts";
 import { sales } from "@/content/promise-kit/sales.ts";
 import { quizCopy } from "@/content/quiz";
 import { quizHubPath, quizPath } from "@/content/quiz/slugs";
@@ -143,6 +145,10 @@ export function llmsIndex(): string {
     // "Before you get a dog" hub and breed quiz (M6-S06).
     lines.push(`- [${quizCopy[locale].hubMetaTitle}](${absoluteUrl(quizHubPath(locale))}): ${quizCopy[locale].hubMetaDesc}`);
     lines.push(`- [${quizCopy[locale].quizMetaTitle}](${absoluteUrl(quizPath(locale))}): ${quizCopy[locale].quizMetaDesc}`);
+    // Shop page (M6-S11): every language, while at least one product page is on.
+    if (isShopEnabled(shopFlags())) {
+      lines.push(`- [${storefront[locale].meta.title}](${absoluteUrl(shopPath(locale))}): ${storefront[locale].meta.description}`);
+    }
     // Pet Promise Kit (M6-S02): every language, only while the switch is on.
     if (promiseKitConfig().enabled) {
       lines.push(`- [${sales[locale].metaTitle}](${absoluteUrl(promiseKitPath(locale))}): ${sales[locale].metaDescription}`);
