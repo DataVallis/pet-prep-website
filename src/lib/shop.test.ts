@@ -34,9 +34,9 @@ test("checkout: every language sends its own thank-you and return paths, all acc
       assert.equal(body.locale, l);
     }
   }
-  assert.deepEqual(checkoutPaths("gift_voucher", "sl"), { success_path: "/sl/darilni-bon/hvala", cancel_path: "/sl/darilni-bon" });
-  assert.deepEqual(checkoutPaths("promise_kit", "en"), { success_path: "/promise-kit/thanks", cancel_path: "/promise-kit" });
-  assert.equal(kitThanksPath("de"), "/de/haustier-versprechen/danke");
+  assert.deepEqual(checkoutPaths("gift_voucher", "sl"), { success_path: "/sl/trgovina/darilni-bon/hvala", cancel_path: "/sl/trgovina/darilni-bon" });
+  assert.deepEqual(checkoutPaths("promise_kit", "en"), { success_path: "/shop/promise-kit/thanks", cancel_path: "/shop/promise-kit" });
+  assert.equal(kitThanksPath("de"), "/de/shop/haustier-versprechen/danke");
   for (const bad of ["//evil.example", "https://evil.example", "/x?y=1", "/Upper"]) assert.ok(!isSafeReturnPath(bad), bad);
 });
 

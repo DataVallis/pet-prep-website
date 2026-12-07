@@ -16,6 +16,7 @@ import { BuyButton } from "./BuyButton";
 import { RedeemFlow } from "./RedeemFlow";
 import { ThanksClient } from "./ThanksClient";
 import { VoucherMockup } from "../shop/Storefront";
+import { shopPath } from "@/lib/shopPage";
 
 /** The `[slug]` routes call this: the language of a gift page, or a 404 while the switch is off. */
 export function assertGift(locale: string): GiftLocale {
@@ -51,13 +52,20 @@ export function giftMetadata(page: GiftPageKey, locale: string): Metadata {
     : base;
 }
 
-function Breadcrumb({ lang, label }: { lang: GiftLocale; label: string }) {
+/** `inShop`: the sales page sits under the shop since 2026-12-07 — Home / Shop / Gift voucher. */
+function Breadcrumb({ lang, label, inShop = false }: { lang: GiftLocale; label: string; inShop?: boolean }) {
   const dict = getDictionary(lang);
   return (
     <nav aria-label="Breadcrumb" className="mb-8 text-sm text-muted">
       <ol className="flex items-center gap-2">
         <li><Link href={pathFor(lang, "home")} className="hover:text-graphite">{dict.common.breadcrumbHome}</Link></li>
         <li aria-hidden="true">/</li>
+        {inShop ? (
+          <>
+            <li><Link href={shopPath(lang)} className="hover:text-graphite">{storefront[lang].nav}</Link></li>
+            <li aria-hidden="true">/</li>
+          </>
+        ) : null}
         <li aria-current="page" className="font-medium text-graphite">{label}</li>
       </ol>
     </nav>
@@ -91,6 +99,7 @@ export function GiftPage({ lang }: { lang: GiftLocale }) {
     },
     breadcrumbsLd([
       { name: dict.common.breadcrumbHome, path: pathFor(lang, "home") },
+      { name: storefront[lang].nav, path: shopPath(lang) },
       { name: c.breadcrumb, path },
     ]),
     faqLd(c.faq.items),
@@ -99,7 +108,7 @@ export function GiftPage({ lang }: { lang: GiftLocale }) {
     <>
       <JsonLd data={ld} />
       <div className="container-page pb-24 pt-10 sm:pt-14">
-        <Breadcrumb lang={lang} label={c.breadcrumb} />
+        <Breadcrumb lang={lang} label={c.breadcrumb} inShop />
 
         {/* Hero (redesign 2026-12-07, David: »da je bon nekje viden … takoj vidno«): the voucher itself, price and buy above the fold. */}
         <div className="mb-16 grid items-center gap-x-14 gap-y-6 lg:grid-cols-[1fr_minmax(0,560px)] lg:gap-y-7">

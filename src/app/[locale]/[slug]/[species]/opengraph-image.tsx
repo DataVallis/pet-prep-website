@@ -1,4 +1,8 @@
-import { isLocale, pageSlugs } from "@/i18n/config";
+import { isLocale, pageSlugs, shopProductFromSlugs } from "@/i18n/config";
+import { giftCopy } from "@/content/gift";
+import { sales } from "@/content/promise-kit/sales.ts";
+import { giftProductParams } from "@/lib/giftRoutes";
+import { kitProductParams, promiseKitConfig } from "@/lib/promiseKit";
 import { getDictionary } from "@/content";
 import { registry, speciesBySlug } from "@/content/registry/registry";
 import { getRegistryCopy } from "@/lib/registry/views";
@@ -25,12 +29,18 @@ export const alt = "PetPrep";
 export function generateStaticParams({ params }: { params: { locale: string } }) {
   if (!isLocale(params.locale)) return [];
   const locale = params.locale;
-  return [...registry.species.map((s) => ({ slug: pageSlugs.animals[locale], species: s.slug[locale] })), ...careSpeciesParams(locale), ...emergencyParams(locale), ...coloringParams(locale), ...realCostBreeds().map(({ breed }) => ({ slug: realCostBase[locale], species: breed.slug[locale] })), quizChildParams(locale)];
+  return [...registry.species.map((s) => ({ slug: pageSlugs.animals[locale], species: s.slug[locale] })), ...careSpeciesParams(locale), ...emergencyParams(locale), ...coloringParams(locale), ...realCostBreeds().map(({ breed }) => ({ slug: realCostBase[locale], species: breed.slug[locale] })), quizChildParams(locale), ...giftProductParams(locale), ...kitProductParams(locale, promiseKitConfig().enabled)];
 }
 
 export default async function Image({ params }: { params: Promise<{ locale: string; slug: string; species: string }> }) {
   const { locale: l, slug, species } = await params;
   const locale = isLocale(l) ? l : "en";
+  // Shop products (gift voucher, promise kit) under the shop since 2026-12-07: their own title.
+  const product = shopProductFromSlugs(locale, slug, species);
+  if (product) {
+    const c = product === "promiseKit" ? sales[locale] : giftCopy[locale];
+    return ogImage({ eyebrow: c.eyebrow, title: c.title, footer: `PetPrep · ${getDictionary(locale).meta.slogan}` });
+  }
   if (isQuizSlug(locale, slug, species)) return ogImage({ eyebrow: quizCopy[locale].quizEyebrow, title: quizCopy[locale].quizTitle, footer: `PetPrep · ${getDictionary(locale).meta.slogan}` });
   if (isRealCostSlug(locale, slug)) {
     const hit = realCostBreedBySlug(locale, species);

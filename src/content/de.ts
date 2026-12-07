@@ -51,14 +51,16 @@ const de: Dictionary = {
   },
   footer: {
     tagline: "Bereit für ein Haustier. An seiner Seite – sein ganzes Leben lang.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Unternehmen", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Für Kinder", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Shop", shop: true, links: ["pricing"] },
+      { title: "Unternehmen", links: ["about", "partners", "investors", "contact"] },
       { title: "Vertrauen", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Alle Rechte vorbehalten.",
     dataEu: "Daten werden in der EU gespeichert.",
-    languages: "Weitere Sprachen folgen bald.",
     company: "Betreiber:",
     cookieSettings: "Cookie-Einstellungen",
     a11yBadge: { title: "Barrierearm spielen", text: "Einfachere Gesten · Screenreader · Weniger Bewegung" },

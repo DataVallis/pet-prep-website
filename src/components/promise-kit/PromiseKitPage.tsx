@@ -14,6 +14,8 @@ import { Faq } from "@/components/Faq";
 import { BuyButton } from "@/components/gift/BuyButton";
 import { shopCopy } from "@/content/shop";
 import { SampleForm } from "./SampleForm";
+import { storefront } from "@/content/shop/storefront.ts";
+import { shopPath } from "@/lib/shopPage";
 
 /** Metadata of the sales page; empty for a language without the page or while the switch is off. */
 export function promiseKitMetadata(locale: string): Metadata {
@@ -50,7 +52,7 @@ export function PromiseKitPage({ locale: localeParam }: { locale: string }) {
       inLanguage: locale,
       dateModified: promiseKitUpdated,
     },
-    breadcrumbsLd([{ name: dict.common.breadcrumbHome, path: home }, { name: s.breadcrumb, path: promiseKitPath(locale) }]),
+    breadcrumbsLd([{ name: dict.common.breadcrumbHome, path: home }, { name: storefront[locale].nav, path: shopPath(locale) }, { name: s.breadcrumb, path: promiseKitPath(locale) }]),
     faqLd(s.faq),
   );
   // M6-S09: buying goes through our API and Stripe; the sample is a form further down the page.
@@ -70,6 +72,8 @@ export function PromiseKitPage({ locale: localeParam }: { locale: string }) {
         <nav aria-label="Breadcrumb" className="mb-8 text-sm text-muted">
           <ol className="flex items-center gap-2">
             <li><Link href={home} className="hover:text-graphite">{dict.common.breadcrumbHome}</Link></li>
+            <li aria-hidden="true">/</li>
+            <li><Link href={shopPath(locale)} className="hover:text-graphite">{storefront[locale].nav}</Link></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" className="font-medium text-graphite">{s.breadcrumb}</li>
           </ol>

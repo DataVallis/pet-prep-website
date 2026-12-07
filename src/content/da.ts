@@ -51,14 +51,16 @@ const da: Dictionary = {
   },
   footer: {
     tagline: "Klar til et kæledyr. Til stede hele dets liv.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Virksomhed", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "For børn", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Butik", shop: true, links: ["pricing"] },
+      { title: "Virksomhed", links: ["about", "partners", "investors", "contact"] },
       { title: "Tryghed", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Alle rettigheder forbeholdes.",
     dataEu: "Data opbevares i EU.",
-    languages: "Flere sprog kommer snart.",
     company: "Drives af:",
     cookieSettings: "Cookieindstillinger",
     a11yBadge: { title: "Tilgængelig leg", text: "Lettere bevægelser · Skærmlæsere · Mindre animation" },

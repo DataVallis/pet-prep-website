@@ -51,14 +51,16 @@ const pl: Dictionary = {
   },
   footer: {
     tagline: "Gotowi na zwierzaka. Przy nim przez całe jego życie.",
+    // Five even columns (David 2026-12-07: »v noga je spet grda, ker ma samo en stolpec polno vsebine«).
     groups: [
-      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "kids", "coloring", "afterAdoption", "pricing", "faq"] },
-      { title: "Firma", links: ["about", "curio", "walkyourpet", "partners", "investors", "contact"] },
+      { title: "Produkt", links: ["howItWorks", "parents", "animals", "care", "afterAdoption", "faq"] },
+      { title: "Dla dzieci", titlePage: "kids", links: ["coloring", "curio", "walkyourpet"] },
+      { title: "Sklep", shop: true, links: ["pricing"] },
+      { title: "Firma", links: ["about", "partners", "investors", "contact"] },
       { title: "Zaufanie", links: ["privacy", "terms", "childSafety", "accessibility", "deleteAccount"] },
     ],
     rights: "Wszelkie prawa zastrzeżone.",
     dataEu: "Dane przechowywane w UE.",
-    languages: "Wkrótce kolejne języki.",
     company: "Operator:",
     cookieSettings: "Ustawienia plików cookie",
     a11yBadge: { title: "Dostępna zabawa", text: "Łatwiejsze gesty · Czytniki ekranu · Mniej ruchu" },

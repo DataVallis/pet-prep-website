@@ -10,7 +10,6 @@ import { promiseKitConfig, promiseKitFooterHref } from "@/lib/promiseKit";
 import { sales } from "@/content/promise-kit/sales.ts";
 import { giftPath, isGiftEnabled } from "@/lib/gift";
 import { giftCopy } from "@/content/gift";
-import { storefront } from "@/content/shop/storefront.ts";
 import { shopFlags, shopHref } from "@/lib/shopPage";
 
 export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -20,9 +19,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <footer className="on-dark bg-graphite text-muted-dark">
       <div className="container-page flex flex-col gap-10 pb-10 pt-14">
-        {/* Even grid: brand column + one column per link group (David 2026-10-25: no empty middle). */}
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[minmax(0,1.5fr)_repeat(3,minmax(0,1fr))] lg:gap-x-10">
-          <div className="col-span-2 flex max-w-sm flex-col gap-5 lg:col-span-1">
+        {/* Even grid: brand column + five link columns (David 2026-10-25: no empty middle; 2026-12-07: balanced columns).
+            Below xl the brand block sits on its own row so long German / Finnish labels never run off the edge. */}
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-8 xl:grid-cols-[minmax(0,1.4fr)_repeat(5,minmax(0,1fr))] xl:gap-x-10">
+          <div className="col-span-2 flex max-w-sm flex-col gap-5 sm:col-span-3 lg:col-span-5 xl:col-span-1">
             <Link href={pathFor(locale, "home")} aria-label={`PetPrep — ${dict.nav.home}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/brand/petprep-logo-horizontal-inverse.svg" alt="PetPrep" width={128} height={32} className="h-8 w-auto" />
@@ -73,45 +73,46 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             </div>
           </div>
           <div className="contents text-sm">
-            {dict.footer.groups.map((g) => (
-              <nav key={g.title} aria-label={g.title} className="flex flex-col gap-2.5">
-                <h2 className="font-semibold text-fog">{g.title}</h2>
-                {[...g.links.flatMap((k) => [
-                  <Link key={k} href={englishOnlyPages.includes(k) ? pathFor("en", k) : pathFor(locale, k)} hrefLang={englishOnlyPages.includes(k) ? "en" : undefined} className="hover:text-fog">
-                    {dict.pages[k].navLabel ?? dict.pages[k].eyebrow}
-                    {englishOnlyPages.includes(k) && locale !== "en" ? <span className="ml-1 text-xs font-semibold opacity-70">(EN)</span> : null}
-                  </Link>,
-                  // Species catalogues of the animal register, indented under "Animals".
-                  ...(k === "animals"
-                    ? registry.species.map((sp) => (
-                        <Link key={sp.id} href={speciesHref(locale, sp)} className="pl-3 hover:text-fog">
-                          {sp.name[locale].many}
-                        </Link>
-                      ))
-                    : []),
-                ]),
-                // Shop page (M6-S11): while at least one product page is on.
-                ...(g.links.includes("pricing") && shopHref(locale, shopFlags())
-                  ? [<Link key="shop" href={shopHref(locale, shopFlags())!} className="hover:text-fog">{storefront[locale].nav}</Link>]
-                  : []),
-                // Gift voucher (M6-S01): only with the switch on, in every language.
-                ...(g.links.includes("pricing") && isGiftEnabled()
-                  ? [<Link key="gift" href={giftPath(locale, "gift")} className="hover:text-fog">{giftCopy[locale].breadcrumb}</Link>]
-                  : []),
-                // Pet Promise Kit (M6-S02): only with the switch on, in every language.
-                ...(g.links.includes("pricing") && promiseKitFooterHref(promiseKitConfig().enabled, locale)
-                  ? [<Link key="promiseKit" href={promiseKitFooterHref(promiseKitConfig().enabled, locale)!} className="hover:text-fog">{sales[locale].breadcrumb}</Link>]
-                  : []),
-              ]}
-              </nav>
-            ))}
+            {dict.footer.groups.map((g) => {
+              const shop = g.shop ? shopHref(locale, shopFlags()) : null;
+              const titleHref = g.titlePage ? pathFor(locale, g.titlePage) : shop;
+              return (
+                <nav key={g.title} aria-label={g.title} className="flex flex-col gap-2.5">
+                  <h2 className="font-semibold text-fog">
+                    {titleHref ? <Link href={titleHref} className="underline-offset-2 hover:underline">{g.title}</Link> : g.title}
+                  </h2>
+                  {[
+                    // Shop column (M6-S11, David 2026-12-07): the products first, each only while its switch is on.
+                    ...(g.shop && isGiftEnabled()
+                      ? [<Link key="gift" href={giftPath(locale, "gift")} className="hover:text-fog">{giftCopy[locale].breadcrumb}</Link>]
+                      : []),
+                    ...(g.shop && promiseKitFooterHref(promiseKitConfig().enabled, locale)
+                      ? [<Link key="promiseKit" href={promiseKitFooterHref(promiseKitConfig().enabled, locale)!} className="hover:text-fog">{sales[locale].breadcrumb}</Link>]
+                      : []),
+                    ...g.links.flatMap((k) => [
+                      <Link key={k} href={englishOnlyPages.includes(k) ? pathFor("en", k) : pathFor(locale, k)} hrefLang={englishOnlyPages.includes(k) ? "en" : undefined} className="hover:text-fog">
+                        {dict.pages[k].navLabel ?? dict.pages[k].eyebrow}
+                        {englishOnlyPages.includes(k) && locale !== "en" ? <span className="ml-1 text-xs font-semibold opacity-70">(EN)</span> : null}
+                      </Link>,
+                      // Species catalogues of the animal register, indented under "Animals".
+                      ...(k === "animals"
+                        ? registry.species.map((sp) => (
+                            <Link key={sp.id} href={speciesHref(locale, sp)} className="pl-3 hover:text-fog">
+                              {sp.name[locale].many}
+                            </Link>
+                          ))
+                        : []),
+                    ]),
+                  ]}
+                </nav>
+              );
+            })}
           </div>
         </div>
         <div className="flex flex-wrap justify-between gap-4 border-t border-graphite-3 pt-6 text-[13px]">
           <span>
             © {year} {site.name}. {dict.footer.rights} {dict.footer.dataEu}
           </span>
-          <span>{dict.footer.languages}</span>
           {/* Kockica opens its cookie settings from any element with data-kockica-preferences. */}
           <a href="#" data-kockica-preferences className="underline-offset-2 hover:text-fog hover:underline">
             {dict.footer.cookieSettings}

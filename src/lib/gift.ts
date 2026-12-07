@@ -25,12 +25,15 @@ export const SHOP_SUPPORT_EMAIL = "hello@petprep.si";
 
 const prefixOf = (locale: Locale) => (locale === "en" ? "" : `/${locale}`);
 
-/** Public path of a gift page in a language: `/gift`, `/gift/thanks`, `/redeem` (en); `/sl/darilni-bon/hvala` (sl); `/de/einloesen` (de) … */
+/**
+ * Public path of a gift page in a language: `/shop/gift`, `/shop/gift/thanks`, `/redeem` (en);
+ * `/sl/trgovina/darilni-bon/hvala` (sl); `/de/einloesen` (de) … Products live under the shop since 2026-12-07.
+ */
 export function giftPath(locale: Locale, page: GiftPageKey): string {
-  const p = prefixOf(locale);
+  const p = `${prefixOf(locale)}/${salesSlugs.shop[locale]}`;
   if (page === "gift") return `${p}/${salesSlugs.gift[locale]}`;
   if (page === "thanks") return `${p}/${salesSlugs.gift[locale]}/${salesSlugs.giftThanks[locale]}`;
-  return `${p}/${salesSlugs.redeem[locale]}`;
+  return `${prefixOf(locale)}/${salesSlugs.redeem[locale]}`;
 }
 export type GiftPageKey = "gift" | "thanks" | "redeem";
 
@@ -39,9 +42,26 @@ export function giftPathsOf(page: GiftPageKey): Record<Locale, string> {
   return Object.fromEntries(locales.map((l) => [l, giftPath(l, page)])) as Record<Locale, string>;
 }
 
-/** Promise kit page (M6-S02); linked from the gift pages only while its own switch is on. */
+/** Promise kit page (M6-S02), under the shop since 2026-12-07: `/shop/promise-kit`, `/sl/trgovina/obljuba-o-ljubljencku`. */
 export function promiseKitHref(locale: Locale): string {
-  return `${prefixOf(locale)}/${salesSlugs.promiseKit[locale]}`;
+  return `${prefixOf(locale)}/${salesSlugs.shop[locale]}/${salesSlugs.promiseKit[locale]}`;
+}
+
+/**
+ * Pre-2026-12-07 product URLs → the new ones (301 in next.config.ts), every language: the sales pages and
+ * their thank-you pages (Stripe sessions opened before the move still return to the old thank-you path).
+ */
+export function legacyProductRedirects(): { source: string; destination: string }[] {
+  return locales.flatMap((l) => {
+    const old = (k: "gift" | "promiseKit") => `${prefixOf(l)}/${salesSlugs[k][l]}`;
+    const thanks = salesSlugs.giftThanks[l];
+    return [
+      { source: old("gift"), destination: giftPath(l, "gift") },
+      { source: `${old("gift")}/${thanks}`, destination: giftPath(l, "thanks") },
+      { source: old("promiseKit"), destination: promiseKitHref(l) },
+      { source: `${old("promiseKit")}/${thanks}`, destination: `${promiseKitHref(l)}/${thanks}` },
+    ];
+  });
 }
 
 /** Redeem page without the leading slash, as shown on the printed voucher. */
