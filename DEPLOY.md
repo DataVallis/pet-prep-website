@@ -73,14 +73,19 @@ Need it live now (a launch, a fix)? Run workflow → target `production`.
    `docker image ls`). `DEPLOY_MIN_FREE_GB=0` skips the check (the prune still runs). The variable is
    read on the server, so it applies to manual runs; for CI deploys change the default in `deploy.sh`.
 2. **Pull (step 1):** a failed `docker pull` of the digest is retried once after 15 s (incident 2026-11-17: containerd failed to extract a layer of an image that had passed CI's smoke test — `UtimesNanoAt … .next/node_modules: no such file or directory`). After two failures the deploy stops — nothing changed, the live site keeps running.
-3. **After a successful deploy:** the same prune again.
+3. **After a successful deploy:** the same prune again, but **without keeping `:previous`** (David
+   2026-12-08: with ~16,000 prerendered pages one image is ~5.6 GB, and the old release kept as
+   `:previous` alone took ~5.5 GB of the shared 38 GB disk). The new container is healthy by then; the
+   `:previous` name is dropped first (an untag) and its image removed by id. `:previous` still exists
+   during the deploy, so a failed health check rolls back as before. `WEBSITE_KEEP_PREVIOUS=1` on the
+   server keeps the old behaviour.
 
 **Pruned — by image id** (`docker image rm <id>`, never `-f`): every image of
 `ghcr.io/datavallis/petprep-website` or `petprep-website` whose id is **not kept**. By id because on the
 server (Docker with the containerd image store) a digest-pulled image is listed as
 `ghcr.io/datavallis/petprep-website:<none>` — its only reference is `…@sha256:<digest>`; the first,
 name-based version (2026-11-04) therefore removed **0** images and the disk climbed to 89 % (2026-11-05).
-**Kept:** the ids of `petprep-website:production` (live), `:previous` (rollback) and `:next`, every image
+**Kept:** the ids of `petprep-website:production` (live), `:previous` (rollback; in the preflight only — see 3.) and `:next`, every image
 any container uses (running or stopped — `docker ps -a` prints a name or an id, resolved with
 `docker image inspect`) and any id that also has a name in another repository. Older releases come back
 by deploying them again (GHCR keeps the newest 40 versions).
@@ -98,11 +103,16 @@ All three run in CI (job *Lint, types, tests*).
 
 ## Rollback
 
-On the server (as `deploy`):
+`deploy.sh` rolls back by itself when the new container does not become healthy (`:previous` still
+exists at that point).
+
+After a successful deploy `:previous` is removed (Disk, 3.), so a later rollback **deploys the older
+release again**: Actions → *CI & Deploy* → Run workflow on the older commit, or on the server (as
+`deploy`, logged in to ghcr.io) `IMAGE_REF=ghcr.io/datavallis/petprep-website@sha256:<digest> bash
+/opt/petprep/website/incoming/deploy/deploy.sh /opt/petprep/website/incoming manual` — GHCR keeps the
+newest 40 versions. Only when `:previous` still exists (e.g. `WEBSITE_KEEP_PREVIOUS=1`):
 
 ```bash
 docker tag petprep-website:previous petprep-website:production
 docker compose -f /opt/petprep/website/incoming/deploy/compose.yaml up -d --force-recreate
 ```
-
-`deploy.sh` does this by itself when the new container does not become healthy.

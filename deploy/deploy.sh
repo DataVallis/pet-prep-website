@@ -29,7 +29,8 @@
 #   petprep-website / ghcr.io/datavallis/petprep-website image that is NOT kept. By id because
 #   with the containerd image store a digest-pulled image is listed with tag <none> — the first,
 #   name-based version (2026-11-04) removed 0 images and the disk reached 89 % (2026-11-05).
-#   KEPT: the ids of petprep-website:production (live), :previous (rollback), :next, every image
+#   KEPT: the ids of petprep-website:production (live), :previous (rollback; preflight only — AFTER A
+#   SUCCESS below), :next, every image
 #   any container uses (running or stopped; `docker ps -a` name or id resolved via
 #   `docker image inspect`) and any id that also has a name in another repository. Fail safe:
 #   images or containers cannot be listed / resolved → nothing is removed; a refused rm only
@@ -42,6 +43,11 @@
 #   free; below it the whole build cache is dropped once more, and if it is still below, the
 #   deploy stops BEFORE pulling (nothing changed, the live site keeps running).
 #   DEPLOY_MIN_FREE_GB=0 skips the check (the prune still runs).
+#   AFTER A SUCCESS (David 2026-12-08, disk 68 %: each image is ~5.6 GB with ~16,000 prerendered
+#   pages, :previous alone took ~5.5 GB): the final prune no longer keeps :previous — the new
+#   container is healthy by then, and an older release comes back by deploying it again from
+#   GHCR (newest 40 kept). :previous still exists during the deploy, so a failed health check
+#   rolls back as before. WEBSITE_KEEP_PREVIOUS=1 keeps it (old behaviour).
 #
 # Test harness (stubbed docker / df / curl, no server): deploy/tests/deploy.test.sh
 set -Eeuo pipefail
@@ -72,14 +78,16 @@ short_id() { local i="${1#sha256:}"; printf '%s\n' "${i:0:12}"; }
 # `ghcr.io/datavallis/petprep-website:<none>` — the old name-based prune matched nothing and
 # removed 0 images (2026-11-05, disk at 89 %). Returns 1 (prunes nothing) when the containers
 # or images cannot be listed or resolved — never guess what is in use.
+# KEEP_TAGS (default "production previous next") = the release tags whose ids are kept.
 prune_release_images() {
+  local keep_tags="${KEEP_TAGS:-production previous next}"
   local listing used ref rid keep="" foreign="" id repo tag removed=0 failed=0 seen=""
   if ! listing="$(docker image ls --no-trunc --format '{{.ID}}\t{{.Repository}}\t{{.Tag}}\t{{.Digest}}')"; then
     warn "cannot list images — old website images not pruned."
     return 1
   fi
   # Keep: what the release tags point at (a missing tag is fine — e.g. no :previous yet).
-  for tag in production previous next; do
+  for tag in $keep_tags; do
     if rid="$(docker image inspect --format '{{.Id}}' "${IMAGE}:${tag}" 2>/dev/null)"; then
       keep+="$(short_id "$rid")"$'\n'
     fi
@@ -102,6 +110,12 @@ prune_release_images() {
     [ -n "$id" ] || continue
     [[ "$repo" =~ $RELEASE_REPO_RE ]] || foreign+="$(short_id "$id")"$'\n'
   done <<< "$listing"
+  # After a success :previous is not kept: drop that name first (an untag), so its id is left with
+  # only the GHCR digest name and the rm by id below is not refused for "several names".
+  if [[ " $keep_tags " != *" previous "* ]] && rid="$(docker image inspect --format '{{.Id}}' "${IMAGE}:previous" 2>/dev/null)" \
+    && ! grep -qxF -- "$(short_id "$rid")" <<< "$keep"; then
+    docker image rm "${IMAGE}:previous" >/dev/null || warn "could not untag ${IMAGE}:previous."
+  fi
   while IFS=$'\t' read -r id repo tag _; do
     [ -n "$id" ] || continue
     [[ "$repo" =~ $RELEASE_REPO_RE ]] || continue
@@ -114,7 +128,7 @@ prune_release_images() {
       failed=$((failed + 1))
     fi
   done <<< "$listing"
-  echo "Old website images: removed ${removed} image(s) (kept: petprep-website:production, :previous, :next and every image a container uses)."
+  echo "Old website images: removed ${removed} image(s) (kept: petprep-website $(sed 's/[^ ]*/:&/g; s/ /, /g' <<< "$keep_tags") and every image a container uses)."
   if [ "$failed" -gt 0 ]; then warn "${failed} old website image(s) could not be removed (docker image ls; docker refuses images that are in use or have several names)."; fi
   return 0
 }
@@ -270,7 +284,11 @@ else
   echo "WARNING: https://petprep.si did not answer through Caddy yet (Caddyfile change deployed? DNS?)."
 fi
 # Old releases (DISK above): every petprep-website image (by id) except :production (this
-# release), :previous (the rollback), :next and images a container uses; then dangling images and the build
-# cache (capped at 1 GB).
-prune_disk
+# release), :next and images a container uses — :previous too since 2026-12-08 (AFTER A SUCCESS
+# above; WEBSITE_KEEP_PREVIOUS=1 keeps it); then dangling images and the build cache (capped at 1 GB).
+if [ "${WEBSITE_KEEP_PREVIOUS:-0}" = "1" ]; then
+  prune_disk
+else
+  KEEP_TAGS="production next" prune_disk
+fi
 echo "Deployed ${SHA}."

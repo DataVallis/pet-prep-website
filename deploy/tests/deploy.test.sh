@@ -79,6 +79,10 @@ case "$1" in
       rm)
         [ "$3" != -f ] || exit 65                       # the prune must never force
         id="$(id_of "$3")"; [ -n "$id" ] || exit 1
+        # by name (repo:tag) like docker: only an untag while the id has other names
+        if [[ "$3" != sha256:* ]] && [[ "$3" == *:* ]] && [ "$(awk -F'\t' -v i="$id" '$1==i' "$IMAGES" | wc -l)" -gt 1 ]; then
+          awk -F'\t' -v r="${3%:*}" -v t="${3##*:}" '!($2==r && $3==t)' "$IMAGES" > "$IMAGES.n" && mv "$IMAGES.n" "$IMAGES"; exit 0
+        fi
         # like docker without -f: refuse an image a container uses or one with several names
         while read -r _ img; do [ "$(id_of "$img")" != "$id" ] || exit 1; done < "$FIX/containers"
         [ "$(awk -F'\t' -v i="$id" '$1==i' "$IMAGES" | wc -l)" -eq 1 ] || exit 1
@@ -172,15 +176,16 @@ reset; check "deploy succeeds" 0 "$(deploy)"
 check "… all 8 old ghcr.io/…:<none> releases removed" 0 "$(old_left)"
 check "… removed by the preflight, before the pull" 8 "$(rm_before_pull)"
 check "… preflight reports 8 (not 0)" 1 "$(grep -c 'Old website images: removed 8 image(s)' "$TMP/out")"
-check "… removed by id, never by name" 0 "$(grep '^image rm ' "$FIX/docker.log" | grep -vcE '^image rm sha256:[0-9a-f]{64}$' || true)"
+check "… removed by id, never by name (only the :previous untag)" 0 "$(grep '^image rm ' "$FIX/docker.log" | grep -vE '^image rm petprep-website:previous$' | grep -vcE '^image rm sha256:[0-9a-f]{64}$' || true)"
 check "… never forced" 0 "$(grep -cE '^(image rm|rmi) .*-f' "$FIX/docker.log" || true)"
 check "… pulls once" 1 "$(pulled)"
 check "… :production is the new image" "$ID_NEW" "$(tagged production)"
-check "… :previous is the old production" "$ID_PROD" "$(tagged previous)"
+check "… :previous dropped after the success (David 2026-12-08, ~5.5 GB)" "" "$(tagged previous)"
 check "… the new image keeps its ghcr digest name" 1 "$(awk -F'\t' -v i="$ID_NEW" -v d="$NEW_DIGEST" '$1==i && $4==d' "$FIX/images.tsv" | wc -l | tr -d ' ')"
-check "… the old production (now :previous; :next moved on) kept" 2 "$(ids_of "$ID_PROD")"
+check "… the old production (briefly :previous) removed after the success" 0 "$(ids_of "$ID_PROD")"
 check "… the old :previous removed after the deploy" 0 "$(ids_of "$ID_PREV")"
-check "… after the deploy removed 1" 1 "$(grep -c 'Old website images: removed 1 image(s)' "$TMP/out")"
+check "… after the deploy removed 2" 1 "$(grep -c 'Old website images: removed 2 image(s) (kept: petprep-website :production, :next' "$TMP/out")"
+check "… untagged :previous only after the health check" 1 "$(awk '/^image rm petprep-website:previous$/{print (seen?1:0); exit} /^tag .*petprep-website:production$/{seen=1}' "$FIX/docker.log")"
 check "… image a stopped container uses (ps: short id) kept" 1 "$(ids_of "$ID_USED")"
 check "… id with a name in another repository kept" 2 "$(ids_of "$ID_MIRROR")"
 check "… image with two website names: refused → kept, warned" "2 1" "$(ids_of "$ID_TWO") $(grep -c 'could not be removed' "$TMP/out" | awk '{print ($1>0)?1:0}')"
@@ -188,6 +193,12 @@ check "… API / postgres / similar names untouched" "3 2 1" "$(ids_of "$ID_APP"
 check "… never touches API images" 0 "$(grep -cE "^image rm (${ID_APP}|${ID_WEB}|${ID_PG})$" "$FIX/docker.log" || true)"
 check "… never docker system prune / volume rm" 0 "$(grep -cE '^(system|volume) ' "$FIX/docker.log" || true)"
 check "… builder prune twice (preflight + after)" 2 "$(grep -c '^builder prune -af --keep-storage 1GB' "$FIX/docker.log")"
+
+# WEBSITE_KEEP_PREVIOUS=1: the old behaviour (the old production stays as :previous).
+reset; check "WEBSITE_KEEP_PREVIOUS=1 → deploy succeeds" 0 "$(deploy WEBSITE_KEEP_PREVIOUS=1)"
+check "… :previous is the old production" "$ID_PROD" "$(tagged previous)"
+check "… the old production kept" 2 "$(ids_of "$ID_PROD")"
+check "… after the deploy removed 1" 1 "$(grep -c 'Old website images: removed 1 image(s) (kept: petprep-website :production, :previous, :next' "$TMP/out")"
 
 # Same with {{.Digest}} printed as <none> (no name of an old release can be built at all —
 # the old prune skipped them as "dangling" and reported "removed 0").
