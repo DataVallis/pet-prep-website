@@ -1091,7 +1091,7 @@ const sv: Dictionary = {
           id: "founder",
           heading: "Varför jag byggde PetPrep",
           paragraphs: [
-            "Vår mops blev sexton år. Nu vill våra barn ha ett nytt husdjur.",
+            "I juli 2026 dog vår mops Toja. Det var mest jag som tog hand om henne. Nu vill våra barn ha ett nytt husdjur.",
             "En bil provkör vi innan vi köper den. En hund aldrig.",
             "Jag bygger mjukvara. Så i stället för att säga ja eller nej byggde jag ett test åt dem: 12 veckor av omsorg om ett husdjur innan det riktiga kommer.",
             "Hemma slog det an snabbt. En kompis till mina barn sa när han var på besök: ”Vi kan gå ut med ditt husdjur.” Nu är det vår hashtag: [#walkyourpet](page:walkyourpet). En morgon klockan 8 satte ett av barnen på sig skorna. Jag frågade: ”Vart ska du?” ”Ut på promenad. Med hunden.” Vi har ingen hund. Hunden bor i telefonen. Stegen är riktiga.",

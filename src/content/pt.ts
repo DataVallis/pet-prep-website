@@ -1091,7 +1091,7 @@ const pt: Dictionary = {
           id: "founder",
           heading: "Porque criei o PetPrep",
           paragraphs: [
-            "O nosso pug viveu até aos dezasseis anos. Agora os nossos filhos querem um novo animal.",
+            "Em julho de 2026 morreu a Toja, a nossa cadela pug. Era quase sempre eu quem cuidava dela. Agora os nossos filhos querem um novo animal.",
             "Experimentamos um carro antes de o comprar. Um cão, nunca.",
             "Trabalho com software. Por isso, em vez de dizer sim ou não, criei-lhes um teste: 12 semanas a cuidar de um animal antes de chegar o verdadeiro.",
             "Em casa pegou depressa. Um amigo dos meus filhos, de visita, disse: «Podíamos ir passear o teu animal.» Agora é a nossa hashtag: [#walkyourpet](page:walkyourpet). Uma manhã, às 8h, um dos miúdos estava a calçar os sapatos. Perguntei: «Aonde vais?» «Passear. Com o cão.» Não temos cão. O cão vive no telemóvel. Os passos são reais.",

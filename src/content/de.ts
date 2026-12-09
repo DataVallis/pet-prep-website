@@ -1091,7 +1091,7 @@ const de: Dictionary = {
           id: "founder",
           heading: "Warum ich PetPrep gebaut habe",
           paragraphs: [
-            "Unser Mops wurde sechzehn Jahre alt. Jetzt wünschen sich unsere Kinder ein neues Haustier.",
+            "Im Juli 2026 ist unsere Mopsdame Toja gestorben. Die meiste Zeit habe ich mich um sie gekümmert. Jetzt wünschen sich unsere Kinder ein neues Haustier.",
             "Ein Auto fahren wir Probe, bevor wir es kaufen. Einen Hund nie.",
             "Ich entwickle Software. Statt Ja oder Nein zu sagen, habe ich ihnen deshalb einen Test gebaut: 12 Wochen Pflege für ein Haustier, bevor das echte kommt.",
             "Zu Hause hat es schnell eingeschlagen. Ein Freund meiner Kinder sagte bei einem Besuch: „Wir könnten doch mit deinem Haustier Gassi gehen.“ Jetzt ist das unser Hashtag: [#walkyourpet](page:walkyourpet). Eines Morgens um 8 Uhr zog eines der Kinder die Schuhe an. Ich fragte: „Wohin gehst du?“ „Spazieren. Mit dem Hund.“ Wir haben keinen Hund. Der Hund lebt auf dem Handy. Die Schritte sind echt.",

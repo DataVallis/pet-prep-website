@@ -1145,9 +1145,9 @@ const sl: Dictionary = {
           id: "founder",
           heading: "Zakaj sem naredil PetPrep",
           paragraphs: [
-            "Naš mops je živel šestnajst let. Zdaj si otroka želita novega ljubljenčka.",
+            "Julija 2026 nam je umrla naša psička Toja, mops. Večino časa sem jaz skrbel zanjo. Zdaj si otroka želita novega ljubljenčka.",
             "Avto pred nakupom preizkusimo. Psa nikoli.",
-            "Ukvarjam se s programsko opremo. Zato jima namesto „ja“ ali „ne“ nisem odgovoril, ampak sem jima naredil test: 12 tednov skrbi za ljubljenčka, preden pride pravi.",
+            "Ukvarjam se z razvojem programske opreme. Zato jima namesto „ja“ ali „ne“ nisem odgovoril, ampak sem jima naredil test: 12 tednov skrbi za ljubljenčka, preden pride pravi.",
             "Doma se je hitro prijelo. Prijatelj mojih otrok je na obisku rekel: „Lahko gremo sprehodit tvojega ljubljenčka.“ Zdaj je to naš ključnik [#walkyourpet](page:walkyourpet). Neko jutro ob osmih se je eden od otrok obuval. Vprašal sem, kam gre. „Na sprehod. S psom.“ Psa nimamo. Pes živi na telefonu. Koraki so pravi.",
             "Ko vam bo otrok naslednjič rekel „Obljubim“, mu odgovorite: „Pokaži mi. Dvanajst tednov.“",
           ],

@@ -1091,7 +1091,7 @@ const nb: Dictionary = {
           id: "founder",
           heading: "Hvorfor jeg laget PetPrep",
           paragraphs: [
-            "Mopsen vår ble seksten år. Nå ønsker barna våre seg et nytt kjæledyr.",
+            "I juli 2026 døde mopsen vår, Toja. Det var stort sett jeg som passet henne. Nå ønsker barna våre seg et nytt kjæledyr.",
             "En bil prøvekjører vi før vi kjøper den. En hund aldri.",
             "Jeg lager programvare. Så i stedet for å si ja eller nei laget jeg en test til dem: 12 uker med omsorg for et kjæledyr før det ekte kommer.",
             "Hjemme slo det raskt an. En venn av barna mine sa på besøk: «Vi kan gå tur med kjæledyret ditt.» Nå er det emneknaggen vår: [#walkyourpet](page:walkyourpet). En morgen klokka 8 holdt et av barna på å ta på seg skoene. Jeg spurte: «Hvor skal du?» «På tur. Med hunden.» Vi har ingen hund. Hunden bor i telefonen. Skrittene er ekte.",

@@ -1091,7 +1091,7 @@ const it: Dictionary = {
           id: "founder",
           heading: "Perché ho creato PetPrep",
           paragraphs: [
-            "Il nostro carlino è vissuto fino a sedici anni. Ora i nostri figli vogliono un nuovo animale.",
+            "A luglio 2026 è morta Toja, la nostra carlina. Ero quasi sempre io a prendermi cura di lei. Ora i nostri figli vogliono un nuovo animale.",
             "Un’auto la proviamo prima di comprarla. Un cane mai.",
             "Sviluppo software. Così, invece di dire sì o no, ho costruito per loro un test: 12 settimane di cura di un animale prima che arrivi quello vero.",
             "A casa ha preso piede subito. Un amico dei miei figli, venuto a trovarci, ha detto: «Potremmo portare a spasso il tuo animale.» Ora è il nostro hashtag: [#walkyourpet](page:walkyourpet). Una mattina alle 8, uno dei bambini si stava mettendo le scarpe. Ho chiesto: «Dove vai?» «A fare una passeggiata. Con il cane.» Non abbiamo un cane. Il cane vive nel telefono. I passi sono veri.",

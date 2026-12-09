@@ -1091,7 +1091,7 @@ const nl: Dictionary = {
           id: "founder",
           heading: "Waarom ik PetPrep heb gebouwd",
           paragraphs: [
-            "Onze mopshond werd zestien. Nu willen onze kinderen een nieuw huisdier.",
+            "In juli 2026 is ons mopshondje Toja overleden. Meestal zorgde ik voor haar. Nu willen onze kinderen een nieuw huisdier.",
             "Met een auto maken we een proefrit voordat we hem kopen. Met een hond nooit.",
             "Ik bouw software. Dus in plaats van ja of nee te zeggen, heb ik een test voor ze gebouwd: 12 weken voor een huisdier zorgen voordat het echte komt.",
             "Thuis sloeg het snel aan. Een vriendje van mijn kinderen zei toen hij op bezoek was: ‘We kunnen je huisdier uitlaten.’ Nu is dat onze hashtag: [#walkyourpet](page:walkyourpet). Op een ochtend om 8 uur deed een van de kinderen schoenen aan. Ik vroeg: ‘Waar ga je heen?’ ‘Wandelen. Met de hond.’ We hebben geen hond. De hond woont op de telefoon. De stappen zijn echt.",
