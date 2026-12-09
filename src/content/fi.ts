@@ -1091,7 +1091,7 @@ const fi: Dictionary = {
           id: "founder",
           heading: "Miksi tein PetPrepin",
           paragraphs: [
-            "Heinäkuussa 2026 mopsimme Toja kuoli. Useimmiten minä huolehdin hänestä. Nyt lapsemme haluavat uuden lemmikin.",
+            "Heinäkuussa 2026 mopsimme Toja kuoli. Hän oli 16-vuotias. Useimmiten minä huolehdin hänestä. Nyt lapsemme haluavat uuden lemmikin.",
             "Autolla teemme koeajon ennen ostoa. Koiralla emme koskaan.",
             "Teen ohjelmistoja. Siksi en vastannut kyllä tai ei, vaan tein heille testin: 12 viikkoa lemmikistä huolehtimista ennen kuin oikea tulee.",
             "Kotona se otti nopeasti tuulta alleen. Lasteni kaveri sanoi kylässä: ”Voitaisiin viedä sun lemmikki lenkille.” Nyt se on meidän aihetunnisteemme: [#walkyourpet](page:walkyourpet). Eräänä aamuna kello 8 yksi lapsista laittoi kenkiä jalkaan. Kysyin: ”Minne olet menossa?” ”Lenkille. Koiran kanssa.” Meillä ei ole koiraa. Koira asuu puhelimessa. Askeleet ovat oikeita.",

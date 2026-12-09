@@ -1091,7 +1091,7 @@ const pl: Dictionary = {
           id: "founder",
           heading: "Dlaczego stworzyłem PetPrep",
           paragraphs: [
-            "W lipcu 2026 roku odeszła nasza suczka Toja, mops. Najczęściej to ja się nią opiekowałem. Teraz nasze dzieci chcą nowego zwierzaka.",
+            "W lipcu 2026 roku odeszła nasza suczka Toja, mops. Miała 16 lat. Najczęściej to ja się nią opiekowałem. Teraz nasze dzieci chcą nowego zwierzaka.",
             "Samochód testujemy przed zakupem. Psa nigdy.",
             "Tworzę oprogramowanie. Dlatego zamiast powiedzieć tak albo nie, zrobiłem im test: 12 tygodni opieki nad zwierzakiem, zanim pojawi się prawdziwy.",
             "W domu szybko się przyjęło. Kolega moich dzieci powiedział podczas wizyty: „Moglibyśmy wyjść na spacer z twoim zwierzakiem”. Teraz to nasz hashtag: [#walkyourpet](page:walkyourpet). Pewnego ranka o 8 jedno z dzieci zakładało buty. Zapytałem: „Dokąd idziesz?”. „Na spacer. Z psem”. Nie mamy psa. Pies mieszka w telefonie. Kroki są prawdziwe.",

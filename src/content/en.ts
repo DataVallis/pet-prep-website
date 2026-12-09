@@ -1145,7 +1145,7 @@ const en: Dictionary = {
           id: "founder",
           heading: "Why I built PetPrep",
           paragraphs: [
-            "In July 2026 our pug Toja died. Most of the time, I was the one who looked after her. Now our kids want a new pet.",
+            "In July 2026 our pug Toja died. She was 16. Most of the time, I was the one who looked after her. Now our kids want a new pet.",
             "We test-drive a car before we buy it. We never test-drive a dog.",
             "I build software. So instead of saying yes or no, I built them a test: 12 weeks of caring for a pet before the real one comes.",
             "It caught on at home fast. A friend of my kids came over and said: “We could go walk your pet.” Now it's our hashtag: [#walkyourpet](page:walkyourpet). One morning at 8 a.m., one of the kids was putting on shoes. I asked: “Where are you going?” “For a walk. With the dog.” We don't have a dog. The dog lives on the phone. The steps are real.",

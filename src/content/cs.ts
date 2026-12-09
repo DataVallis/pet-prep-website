@@ -1091,7 +1091,7 @@ const cs: Dictionary = {
           id: "founder",
           heading: "Proč jsem vytvořil PetPrep",
           paragraphs: [
-            "V červenci 2026 nám umřela naše fenka Toja, mopsík. Většinu času jsem se o ni staral já. Teď si naše děti přejí nového mazlíčka.",
+            "V červenci 2026 nám umřela naše fenka Toja, mopsík. Bylo jí 16 let. Většinu času jsem se o ni staral já. Teď si naše děti přejí nového mazlíčka.",
             "Auto si před koupí vyzkoušíme. Psa nikdy.",
             "Vyvíjím software. Místo „ano“ nebo „ne“ jsem jim proto vytvořil test: 12 týdnů péče o mazlíčka, než přijde ten skutečný.",
             "Doma se to rychle uchytilo. Kamarád mých dětí na návštěvě řekl: „Můžeme jít venčit tvého mazlíčka.“ Teď je to náš hashtag: [#walkyourpet](page:walkyourpet). Jednou ráno v 8 se jedno z dětí obouvalo. Zeptal jsem se: „Kam jdeš?“ „Na procházku. Se psem.“ Psa nemáme. Pes žije v telefonu. Kroky jsou skutečné.",
