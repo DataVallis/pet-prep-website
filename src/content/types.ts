@@ -12,6 +12,8 @@ export type ScreenKey =
 
 export type Block =
   | { type: "prose"; id?: string; heading?: string; paragraphs: string[] }
+  /** Founder letter (David 2026-12-09): photo, a short personal story, signature. */
+  | { type: "letter"; id?: string; heading: string; paragraphs: string[]; signature: string; role: string; photo: { src: string; alt: string } }
   | { type: "list"; id?: string; heading?: string; intro?: string; items: string[] }
   | {
       type: "cards";

@@ -1087,6 +1087,21 @@ const fr: Dictionary = {
       lead: "PetPrep est conçu à Maribor, en Slovénie, par une petite entreprise de logiciels. Cette page explique qui nous sommes, pourquoi nous construisons PetPrep et comment nous décidons de ce que l’application et le registre des animaux disent des animaux.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Pourquoi j’ai créé PetPrep",
+          paragraphs: [
+            "Notre carlin a vécu jusqu’à seize ans. Aujourd’hui, nos enfants veulent un nouvel animal.",
+            "On essaie une voiture avant de l’acheter. Un chien, jamais.",
+            "Je crée des logiciels. Alors, au lieu de dire oui ou non, je leur ai créé un test : 12 semaines à s’occuper d’un animal avant l’arrivée du vrai.",
+            "À la maison, ça a vite pris. Un ami de mes enfants, en visite, a dit : « On pourrait aller promener ton animal. » C’est devenu notre hashtag : [#walkyourpet](page:walkyourpet). Un matin à 8 h, l’un des enfants mettait ses chaussures. J’ai demandé : « Tu vas où ? » « Me promener. Avec le chien. » Nous n’avons pas de chien. Le chien vit dans le téléphone. Les pas sont réels.",
+            "La prochaine fois qu’un enfant vous dit « Promis », répondez : « Montre-moi. Douze semaines. »",
+          ],
+          signature: "David Tacer",
+          role: "Fondateur de PetPrep",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, fondateur de PetPrep" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "L’entreprise",
@@ -1095,14 +1110,6 @@ const fr: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "Le fondateur",
-          paragraphs: [
-            "PetPrep a été fondé par David Tacer, développeur de logiciels et entrepreneur originaire de Maribor, en Slovénie.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

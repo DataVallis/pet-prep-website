@@ -1087,6 +1087,21 @@ const fi: Dictionary = {
       lead: "PetPrepin tekee pieni ohjelmistoyritys Mariborissa Sloveniassa. Tällä sivulla kerromme, keitä olemme, miksi rakennamme PetPrepiä ja miten päätämme, mitä sovellus ja eläinhakemisto sanovat eläimistä.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Miksi tein PetPrepin",
+          paragraphs: [
+            "Mopsimme eli kuusitoistavuotiaaksi. Nyt lapsemme haluavat uuden lemmikin.",
+            "Autolla teemme koeajon ennen ostoa. Koiralla emme koskaan.",
+            "Teen ohjelmistoja. Siksi en vastannut kyllä tai ei, vaan tein heille testin: 12 viikkoa lemmikistä huolehtimista ennen kuin oikea tulee.",
+            "Kotona se otti nopeasti tuulta alleen. Lasteni kaveri sanoi kylässä: ”Voitaisiin viedä sun lemmikki lenkille.” Nyt se on meidän aihetunnisteemme: [#walkyourpet](page:walkyourpet). Eräänä aamuna kello 8 yksi lapsista laittoi kenkiä jalkaan. Kysyin: ”Minne olet menossa?” ”Lenkille. Koiran kanssa.” Meillä ei ole koiraa. Koira asuu puhelimessa. Askeleet ovat oikeita.",
+            "Kun lapsi seuraavan kerran sanoo ”Lupaan”, vastaa: ”Näytä. Kaksitoista viikkoa.”",
+          ],
+          signature: "David Tacer",
+          role: "PetPrepin perustaja",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, PetPrepin perustaja" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Yritys",
@@ -1095,14 +1110,6 @@ const fi: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "Perustaja",
-          paragraphs: [
-            "PetPrepin perusti David Tacer, ohjelmistokehittäjä ja yrittäjä Mariborista Sloveniasta.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

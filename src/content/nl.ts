@@ -1087,6 +1087,21 @@ const nl: Dictionary = {
       lead: "PetPrep wordt gemaakt in Maribor, Slovenië, door een klein softwarebedrijf. Op deze pagina lees je wie we zijn, waarom we PetPrep bouwen en hoe we bepalen wat de app en de dierenencyclopedie over dieren zeggen.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Waarom ik PetPrep heb gebouwd",
+          paragraphs: [
+            "Onze mopshond werd zestien. Nu willen onze kinderen een nieuw huisdier.",
+            "Met een auto maken we een proefrit voordat we hem kopen. Met een hond nooit.",
+            "Ik bouw software. Dus in plaats van ja of nee te zeggen, heb ik een test voor ze gebouwd: 12 weken voor een huisdier zorgen voordat het echte komt.",
+            "Thuis sloeg het snel aan. Een vriendje van mijn kinderen zei toen hij op bezoek was: ‘We kunnen je huisdier uitlaten.’ Nu is dat onze hashtag: [#walkyourpet](page:walkyourpet). Op een ochtend om 8 uur deed een van de kinderen schoenen aan. Ik vroeg: ‘Waar ga je heen?’ ‘Wandelen. Met de hond.’ We hebben geen hond. De hond woont op de telefoon. De stappen zijn echt.",
+            "Zegt een kind de volgende keer ‘Ik beloof het’, zeg dan: ‘Laat maar zien. Twaalf weken.’",
+          ],
+          signature: "David Tacer",
+          role: "Oprichter van PetPrep",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, oprichter van PetPrep" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Het bedrijf",
@@ -1095,14 +1110,6 @@ const nl: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "De oprichter",
-          paragraphs: [
-            "PetPrep is opgericht door David Tacer, softwareontwikkelaar en ondernemer uit Maribor, Slovenië.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

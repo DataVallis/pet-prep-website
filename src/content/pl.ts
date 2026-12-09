@@ -1087,6 +1087,21 @@ const pl: Dictionary = {
       lead: "PetPrep powstaje w Mariborze w Słowenii, w małej firmie programistycznej. Na tej stronie piszemy, kim jesteśmy, dlaczego tworzymy PetPrep i jak decydujemy, co aplikacja i encyklopedia zwierząt mówią o zwierzętach.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Dlaczego stworzyłem PetPrep",
+          paragraphs: [
+            "Nasz mops dożył szesnastu lat. Teraz nasze dzieci chcą nowego zwierzaka.",
+            "Samochód testujemy przed zakupem. Psa nigdy.",
+            "Tworzę oprogramowanie. Dlatego zamiast powiedzieć tak albo nie, zrobiłem im test: 12 tygodni opieki nad zwierzakiem, zanim pojawi się prawdziwy.",
+            "W domu szybko się przyjęło. Kolega moich dzieci powiedział podczas wizyty: „Moglibyśmy wyjść na spacer z twoim zwierzakiem”. Teraz to nasz hashtag: [#walkyourpet](page:walkyourpet). Pewnego ranka o 8 jedno z dzieci zakładało buty. Zapytałem: „Dokąd idziesz?”. „Na spacer. Z psem”. Nie mamy psa. Pies mieszka w telefonie. Kroki są prawdziwe.",
+            "Kiedy następnym razem dziecko powie „Obiecuję”, odpowiedz: „Pokaż mi. Dwanaście tygodni”.",
+          ],
+          signature: "David Tacer",
+          role: "Założyciel PetPrep",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, założyciel PetPrep" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Firma",
@@ -1095,14 +1110,6 @@ const pl: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "Założyciel",
-          paragraphs: [
-            "PetPrep założył David Tacer, programista i przedsiębiorca z Mariboru w Słowenii.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",
