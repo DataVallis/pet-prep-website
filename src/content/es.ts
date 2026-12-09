@@ -1087,6 +1087,21 @@ const es: Dictionary = {
       lead: "PetPrep se hace en Maribor (Eslovenia), en una pequeña empresa de software. En esta página te contamos quiénes somos, por qué creamos PetPrep y cómo decidimos lo que la app y el registro de animales dicen sobre los animales.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Por qué creé PetPrep",
+          paragraphs: [
+            "En julio de 2026 murió Toja, nuestra perrita carlina. Tenía 16 años. Casi siempre era yo quien la cuidaba. Ahora nuestros hijos quieren una nueva mascota.",
+            "Probamos un coche antes de comprarlo. Un perro, nunca.",
+            "Me dedico al software. Así que, en vez de decir sí o no, les hice una prueba: 12 semanas cuidando de una mascota antes de que llegue la de verdad.",
+            "En casa enganchó enseguida. Un amigo de mis hijos vino de visita y dijo: «Podríamos sacar a pasear a tu mascota». Ahora es nuestro hashtag: [#walkyourpet](page:walkyourpet). Una mañana a las 8, uno de los niños se estaba poniendo los zapatos. Le pregunté: «¿Adónde vas?». «A pasear. Con el perro». No tenemos perro. El perro vive en el móvil. Los pasos son reales.",
+            "La próxima vez que un niño te diga «Te lo prometo», respóndele: «Demuéstramelo. Doce semanas».",
+          ],
+          signature: "David Tacer",
+          role: "Fundador de PetPrep",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, fundador de PetPrep" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "La empresa",
@@ -1095,14 +1110,6 @@ const es: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "El fundador",
-          paragraphs: [
-            "PetPrep lo fundó David Tacer, desarrollador de software y emprendedor de Maribor (Eslovenia).",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

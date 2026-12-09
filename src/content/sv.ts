@@ -1087,6 +1087,21 @@ const sv: Dictionary = {
       lead: "PetPrep görs i Maribor i Slovenien av ett litet mjukvaruföretag. Här berättar vi vilka vi är, varför vi bygger PetPrep och hur vi bestämmer vad appen och djurregistret säger om djur.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Varför jag byggde PetPrep",
+          paragraphs: [
+            "I juli 2026 dog vår mops Toja. Hon blev 16 år. Det var mest jag som tog hand om henne. Nu vill våra barn ha ett nytt husdjur.",
+            "En bil provkör vi innan vi köper den. En hund aldrig.",
+            "Jag bygger mjukvara. Så i stället för att säga ja eller nej byggde jag ett test åt dem: 12 veckor av omsorg om ett husdjur innan det riktiga kommer.",
+            "Hemma slog det an snabbt. En kompis till mina barn sa när han var på besök: ”Vi kan gå ut med ditt husdjur.” Nu är det vår hashtag: [#walkyourpet](page:walkyourpet). En morgon klockan 8 satte ett av barnen på sig skorna. Jag frågade: ”Vart ska du?” ”Ut på promenad. Med hunden.” Vi har ingen hund. Hunden bor i telefonen. Stegen är riktiga.",
+            "Nästa gång ett barn säger ”Jag lovar”, svara: ”Visa mig. Tolv veckor.”",
+          ],
+          signature: "David Tacer",
+          role: "Grundare av PetPrep",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, grundare av PetPrep" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Företaget",
@@ -1095,14 +1110,6 @@ const sv: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "Grundaren",
-          paragraphs: [
-            "PetPrep grundades av David Tacer, mjukvaruutvecklare och entreprenör från Maribor i Slovenien.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

@@ -1087,6 +1087,21 @@ const cs: Dictionary = {
       lead: "PetPrep vzniká v Mariboru ve Slovinsku v malé softwarové firmě. Na této stránce se dozvíte, kdo jsme, proč PetPrep stavíme a jak rozhodujeme, co aplikace a encyklopedie zvířat o zvířatech říkají.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Proč jsem vytvořil PetPrep",
+          paragraphs: [
+            "V červenci 2026 nám umřela naše fenka Toja, mopsík. Bylo jí 16 let. Většinu času jsem se o ni staral já. Teď si naše děti přejí nového mazlíčka.",
+            "Auto si před koupí vyzkoušíme. Psa nikdy.",
+            "Vyvíjím software. Místo „ano“ nebo „ne“ jsem jim proto vytvořil test: 12 týdnů péče o mazlíčka, než přijde ten skutečný.",
+            "Doma se to rychle uchytilo. Kamarád mých dětí na návštěvě řekl: „Můžeme jít venčit tvého mazlíčka.“ Teď je to náš hashtag: [#walkyourpet](page:walkyourpet). Jednou ráno v 8 se jedno z dětí obouvalo. Zeptal jsem se: „Kam jdeš?“ „Na procházku. Se psem.“ Psa nemáme. Pes žije v telefonu. Kroky jsou skutečné.",
+            "Až vám dítě příště řekne „Slibuju“, odpovězte: „Ukaž mi to. Dvanáct týdnů.“",
+          ],
+          signature: "David Tacer",
+          role: "Zakladatel PetPrep",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, zakladatel PetPrep" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Společnost",
@@ -1095,14 +1110,6 @@ const cs: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "Zakladatel",
-          paragraphs: [
-            "PetPrep založil David Tacer, vývojář softwaru a podnikatel z Mariboru ve Slovinsku.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

@@ -37,6 +37,8 @@ function blockMarkdownRaw(b: Block, locale: Locale): string {
   switch (b.type) {
     case "prose":
       return [b.heading ? `### ${b.heading}` : "", ...b.paragraphs].filter(Boolean).join("\n\n");
+    case "letter":
+      return [`### ${b.heading}`, ...b.paragraphs, `— ${b.signature}, ${b.role}`].join("\n\n");
     case "list":
       return [b.heading ? `### ${b.heading}` : "", b.intro ?? "", b.items.map((i) => `- ${i}`).join("\n")].filter(Boolean).join("\n\n");
     case "cards":

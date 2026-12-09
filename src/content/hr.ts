@@ -1087,6 +1087,21 @@ const hr: Dictionary = {
       lead: "PetPrep u Mariboru u Sloveniji izrađuje mala softverska tvrtka. Na ovoj stranici pišemo tko smo, zašto gradimo PetPrep i kako odlučujemo što aplikacija i enciklopedija životinja govore o životinjama.",
       blocks: [
         {
+          type: "letter",
+          id: "founder",
+          heading: "Zašto sam napravio PetPrep",
+          paragraphs: [
+            "U srpnju 2026. umrla nam je naša kujica Toja, mops. Imala je 16 godina. Većinu vremena ja sam se brinuo o njoj. Sada naša djeca žele novog ljubimca.",
+            "Automobil isprobamo prije kupnje. Psa nikad.",
+            "Bavim se softverom. Zato sam im umjesto „da“ ili „ne“ napravio test: 12 tjedana brige o ljubimcu prije nego što dođe pravi.",
+            "Kod kuće se brzo primilo. Prijatelj moje djece rekao je u posjetu: „Možemo prošetati tvog ljubimca.“ Sada je to naš hashtag: [#walkyourpet](page:walkyourpet). Jednog jutra u 8 jedno od djece obuvalo je cipele. Pitao sam: „Kamo ideš?“ „U šetnju. Sa psom.“ Nemamo psa. Pas živi na mobitelu. Koraci su stvarni.",
+            "Kad ti dijete sljedeći put kaže „Obećavam“, odgovori: „Pokaži mi. Dvanaest tjedana.“",
+          ],
+          signature: "David Tacer",
+          role: "Osnivač PetPrepa",
+          photo: { src: "/team/david-tacer.webp", alt: "David Tacer, osnivač PetPrepa" },
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Tvrtka",
@@ -1095,14 +1110,6 @@ const hr: Dictionary = {
           ],
         },
         { type: "company" },
-        {
-          type: "prose",
-          id: "founder",
-          heading: "Osnivač",
-          paragraphs: [
-            "PetPrep je osnovao David Tacer, programer i poduzetnik iz Maribora u Sloveniji.",
-          ],
-        },
         {
           type: "prose",
           id: "mission",

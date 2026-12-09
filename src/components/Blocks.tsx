@@ -80,6 +80,25 @@ export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Loca
                 </div>
               </section>
             );
+          case "letter":
+            return (
+              <section key={i} id={b.id} className="scroll-mt-24 rounded-[30px] border border-line bg-white px-6 py-10 sm:px-10">
+                <div className="grid max-w-4xl gap-8 sm:grid-cols-[140px_1fr] sm:gap-10">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={b.photo.src} alt={b.photo.alt} width={140} height={140} loading="lazy" className="h-[112px] w-[112px] rounded-full sm:h-[140px] sm:w-[140px]" />
+                  <div className="flex flex-col gap-4">
+                    <Heading>{b.heading}</Heading>
+                    <div className="flex max-w-3xl flex-col gap-4 text-[17px] leading-relaxed text-[#2a312d]">
+                      {b.paragraphs.map((p) => <p key={p}><RichText text={p} locale={locale} /></p>)}
+                    </div>
+                    <p className="mt-2 flex flex-col">
+                      <span className="font-display text-[20px] font-extrabold">{b.signature}</span>
+                      <span className="text-sm text-muted">{b.role}</span>
+                    </p>
+                  </div>
+                </div>
+              </section>
+            );
           case "list":
             return (
               <section key={i} id={b.id} className="flex scroll-mt-24 flex-col gap-5">
