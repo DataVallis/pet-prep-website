@@ -1,4 +1,4 @@
-// Groomer listings on breed pages (M6-P01): which towns to offer and which salons to show.
+// Groomer listings on breed pages (M6-G01): which towns to offer and which salons to show.
 // Rules: GROOMER_LISTINGS_SPEC.md §5 and §7 (pet-prep repo). Pure functions — no I/O, no tracking.
 
 /** What a breed needs from a groomer (`professional_grooming.kind` in the breed registry). */

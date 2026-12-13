@@ -116,7 +116,7 @@ export type RegistryCopy = {
   checklist: { items: Record<string, string>; tests: Record<string, string> };
   health: Record<string, string>;
   page: {
-    /** "Coat care" section on breeds that need a groomer (groomer listings, M6-P01). */
+    /** "Coat care" section on breeds that need a groomer (groomer listings, M6-G01). */
     coatCare: {
       title: string;
       intro: string;

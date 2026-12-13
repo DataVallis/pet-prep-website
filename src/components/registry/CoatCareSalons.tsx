@@ -17,7 +17,7 @@ export type CoatCareSalonStrings = {
 const STORE = "petprep.groomerTown";
 
 /**
- * Salons in the "Coat care" section (M6-P01, spec §5–§7): town buttons only for towns that have a
+ * Salons in the "Coat care" section (M6-G01, spec §5–§7): town buttons only for towns that have a
  * salon for this breed, no address field, no location lookup. The chosen town is kept in
  * localStorage on this device only. Renders nothing when no salon serves the breed.
  */

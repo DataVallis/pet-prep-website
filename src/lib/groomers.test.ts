@@ -1,4 +1,4 @@
-// Groomer listings (M6-P01) unit tests: `npm test` (node:test). Spec GROOMER_LISTINGS_SPEC.md §5–§7.
+// Groomer listings (M6-G01) unit tests: `npm test` (node:test). Spec GROOMER_LISTINGS_SPEC.md §5–§7.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";

@@ -1,5 +1,5 @@
 /**
- * Dog groomers listed in the "Coat care" section of breed pages (groomer listings, M6-P01).
+ * Dog groomers listed in the "Coat care" section of breed pages (groomer listings, M6-G01).
  *
  * Pilot: a hand-kept list of at most 10 salons (spec GROOMER_LISTINGS_SPEC.md §12, pet-prep repo).
  * Add a salon only after PetPrep has reviewed its entry (spec §4) and it has agreed to the terms;
