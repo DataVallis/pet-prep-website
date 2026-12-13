@@ -276,7 +276,7 @@ export type BreedView = {
     basis: SourceRef[];
   };
   /**
-   * "Coat care" (groomer listings, M6-P01): only for breeds with a sourced `professional_grooming`
+   * "Coat care" (groomer listings, M6-G01): only for breeds with a sourced `professional_grooming`
    * fact. `kinds` picks the salons that offer the matching service.
    */
   coatCare: null | { kinds: GroomingKind[]; pro: FactLine[]; home: FactLine[] };

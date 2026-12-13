@@ -343,7 +343,7 @@ export default async function BreedOrComparePage({ params }: PageProps<"/[locale
           </section>
 
           {v.coatCare ? (
-            // Groomer listings (M6-P01): advice always, salons only where they exist, never in the app.
+            // Groomer listings (M6-G01): advice always, salons only where they exist, never in the app.
             <section aria-labelledby="coat-care" className="flex flex-col gap-5">
               <div className="flex flex-col gap-2">
                 <h2 id="coat-care" className="h-card text-[28px] leading-tight sm:text-[34px]">{c.page.coatCare.title}</h2>
