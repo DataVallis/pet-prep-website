@@ -191,6 +191,14 @@ const pl: RegistryCopy = {
     shedding: { yes: "linieje", no: "nie linieje (to nie znaczy, że jest hipoalergiczny)", high: "mocno linieje", moderate: "umiarkowanie linieje", low: "słabo linieje", minimal: "linieje minimalnie" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Strzyżenie u groomera", "hand_strip": "Trymowanie (ręczne wyskubywanie martwej sierści) u groomera", "clip_or_strip": "Strzyżenie lub trymowanie u groomera", "deshed": "Wyczesywanie podszerstka w czasie linienia (groomer pomaga, ale nie jest konieczny)", "groom": "Regularna pielęgnacja u groomera"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "mniej więcej raz w tygodniu" : "mniej więcej raz w miesiącu") : `mniej więcej co ${t} ${wk ? (n <= 4 ? "tygodnie" : "tygodni") : n <= 4 ? "miesiące" : "miesięcy"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Jedzenie bardzo go motywuje – to pomaga w szkoleniu, ale pilnuj porcji.",
     coren_rank: (v) => `${String(v)}. miejsce w rankingu Stanleya Corena (inteligencja w pracy i posłuszeństwie).`,
     fci_standard: (v) => {
@@ -567,6 +575,20 @@ const pl: RegistryCopy = {
     dental_weight_problems: "Duże brytyjskie badanie wymienia choroby zębów i nadwagę jako szczególnie częste problemy tej rasy – problemy, którym właściciele mogą pomóc zapobiegać; występują też stłoczone zęby i mleczne zęby, które nie wypadają.",
   },
   page: {
+    coatCare: {
+      title: "Pielęgnacja sierści",
+      intro: "Czego potrzebuje sierść tej rasy, według naszych źródeł.",
+      pro: "U groomera",
+      home: "W domu",
+      salons: "Groomerzy, którzy pielęgnują tę rasę:",
+      allIn: (town, n) => `Wszyscy: ${town} (${n})`,
+      otherTown: "Inna miejscowość",
+      featured: "Wyróżniony",
+      label: "Partner · reklama",
+      join: "Jesteś groomerem? Dołącz do nas.",
+      call: "Zadzwoń",
+      website: "Strona",
+    },
     eyebrow: "Encyklopedia zwierząt",
     // Search terms people use ("kot ragdoll", "charakter"); "charakter" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

@@ -171,6 +171,14 @@ const it: RegistryCopy = {
     shedding: { yes: "perde pelo", no: "non perde pelo (il che non significa che sia ipoallergenico)", high: "perde molto pelo", moderate: "perde pelo in modo moderato", low: "perde poco pelo", minimal: "non perde quasi pelo" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Tosatura dal toelettatore", "hand_strip": "Stripping (rimozione a mano del pelo morto) dal toelettatore", "clip_or_strip": "Tosatura o stripping dal toelettatore", "deshed": "Spazzolatura del sottopelo durante la muta (il toelettatore aiuta, ma non è indispensabile)", "groom": "Toelettatura regolare dal toelettatore"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "circa una volta alla settimana" : "circa una volta al mese") : `circa ogni ${t} ${wk ? "settimane" : "mesi"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Molto motivato dal cibo: aiuta nell’addestramento, ma tieni d’occhio le porzioni.",
     coren_rank: (v) => `${String(v)}° posto nella classifica di Stanley Coren sull’intelligenza di lavoro e di obbedienza.`,
     fci_standard: (v) => {
@@ -554,6 +562,20 @@ const it: RegistryCopy = {
     dental_weight_problems: "Un ampio studio britannico indica le malattie dentali e il sovrappeso come problemi particolarmente comuni nella razza, problemi che i proprietari possono aiutare a prevenire; si riscontrano anche denti affollati e denti da latte che non cadono.",
   },
   page: {
+    coatCare: {
+      title: "Cura del pelo",
+      intro: "Di cosa ha bisogno il pelo di questa razza, secondo le nostre fonti.",
+      pro: "Dal toelettatore",
+      home: "A casa",
+      salons: "Toelettatori che curano questa razza:",
+      allIn: (town, n) => `Tutti a ${town} (${n})`,
+      otherTown: "Altra località",
+      featured: "In evidenza",
+      label: "Partner · messaggio pubblicitario",
+      join: "Sei un toelettatore? Unisciti a noi.",
+      call: "Chiama",
+      website: "Sito web",
+    },
     eyebrow: "Registro degli animali",
     // Search terms people use («gatto ragdoll», «carattere»); «carattere» only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

@@ -219,6 +219,14 @@ const cs: RegistryCopy = {
     shedding: { yes: "líná", no: "nelíná (to neznamená, že je hypoalergenní)", high: "hodně líná", moderate: "středně líná", low: "líná málo", minimal: "líná minimálně" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Stříhání u psího kadeřníka", "hand_strip": "Trimování (ruční vytrhávání odumřelé srsti) u psího kadeřníka", "clip_or_strip": "Stříhání nebo trimování u psího kadeřníka", "deshed": "Vyčesávání podsady při línání (kadeřník pomůže, ale není nutný)", "groom": "Pravidelná péče u psího kadeřníka"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "přibližně jednou týdně" : "přibližně jednou za měsíc") : n <= 4 ? `přibližně každé ${t} ${wk ? "týdny" : "měsíce"}` : `přibližně každých ${t} ${wk ? "týdnů" : "měsíců"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Plemeno silně motivuje jídlo – to usnadňuje výcvik, ale hlídejte porce.",
     coren_rank: (v) => `${String(v)}. místo v žebříčku Stanleyho Corena (pracovní a poslušnostní inteligence).`,
     fci_standard: (v) => {
@@ -599,6 +607,20 @@ const cs: RegistryCopy = {
     dental_weight_problems: "Rozsáhlá britská studie uvádí onemocnění zubů a nadváhu jako u plemene obzvlášť časté problémy – problémy, kterým mohou majitelé pomoci předejít; vyskytují se také natěsnané zuby a mléčné zuby, které nevypadnou.",
   },
   page: {
+    coatCare: {
+      title: "Péče o srst",
+      intro: "Co srst tohoto plemene potřebuje, podle našich zdrojů.",
+      pro: "U psího kadeřníka",
+      home: "Doma",
+      salons: "Psí kadeřníci, kteří pečují o toto plemeno:",
+      allIn: (town, n) => `Všichni: ${town} (${n})`,
+      otherTown: "Jiné místo",
+      featured: "Zvýrazněný",
+      label: "Partner · reklamní sdělení",
+      join: "Jste psí kadeřník? Přidejte se.",
+      call: "Zavolat",
+      website: "Web",
+    },
     eyebrow: "Encyklopedie zvířat",
     // Search terms people use ("kočka ragdoll", "povaha"); "povaha" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

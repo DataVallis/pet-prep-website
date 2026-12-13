@@ -158,6 +158,14 @@ const es: RegistryCopy = {
     shedding: { yes: "suelta pelo", no: "no suelta pelo (lo que no significa que sea hipoalergénico)", high: "suelta mucho pelo", moderate: "suelta pelo de forma moderada", low: "suelta poco pelo", minimal: "apenas suelta pelo" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Corte de pelo en la peluquería canina", "hand_strip": "Stripping (arrancado a mano del pelo muerto) en la peluquería canina", "clip_or_strip": "Corte o stripping en la peluquería canina", "deshed": "Cepillado del subpelo durante la muda (la peluquería ayuda, pero no es imprescindible)", "groom": "Cuidado regular en la peluquería canina"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "aproximadamente una vez a la semana" : "aproximadamente una vez al mes") : `aproximadamente cada ${t} ${wk ? "semanas" : "meses"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Muy motivado por la comida: ayuda en el adiestramiento, pero vigila las raciones.",
     coren_rank: (v) => `Puesto n.º ${String(v)} en la clasificación de Stanley Coren de inteligencia de trabajo y obediencia.`,
     fci_standard: (v) => {
@@ -541,6 +549,20 @@ const es: RegistryCopy = {
     dental_weight_problems: "Un amplio estudio británico señala las enfermedades dentales y el sobrepeso como problemas especialmente frecuentes en la raza, problemas que los dueños pueden ayudar a prevenir; también se dan dientes apiñados y dientes de leche que no se caen.",
   },
   page: {
+    coatCare: {
+      title: "Cuidado del pelo",
+      intro: "Lo que necesita el pelo de esta raza, según nuestras fuentes.",
+      pro: "En la peluquería",
+      home: "En casa",
+      salons: "Peluquerías caninas que atienden esta raza:",
+      allIn: (town, n) => `Todas en ${town} (${n})`,
+      otherTown: "Otra localidad",
+      featured: "Destacada",
+      label: "Socio · publicidad",
+      join: "¿Tiene una peluquería canina? Únase.",
+      call: "Llamar",
+      website: "Sitio web",
+    },
     eyebrow: "Registro de animales",
     // Search terms people use (« gato ragdoll », « carácter »); « carácter » only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

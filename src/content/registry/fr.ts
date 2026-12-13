@@ -162,6 +162,14 @@ const fr: RegistryCopy = {
     shedding: { yes: "perd ses poils", no: "ne perd pas ses poils (ce qui ne veut pas dire hypoallergénique)", high: "perd beaucoup de poils", moderate: "perd modérément ses poils", low: "perd peu de poils", minimal: "ne perd presque pas de poils" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Tonte chez le toiletteur", "hand_strip": "Trimming (épilation à la main du poil mort) chez le toiletteur", "clip_or_strip": "Tonte ou trimming chez le toiletteur", "deshed": "Brossage du sous-poil pendant la mue (un toiletteur aide, mais n’est pas indispensable)", "groom": "Toilettage régulier chez le toiletteur"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "environ une fois par semaine" : "environ une fois par mois") : `environ toutes les ${t} ${wk ? "semaines" : "mois"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Très motivé par la nourriture – un atout pour l’éducation, mais surveillez les portions.",
     coren_rank: (v) => `${String(v) === "1" ? "1re" : `${String(v)}e`} place du classement de Stanley Coren sur l’intelligence de travail et d’obéissance.`,
     fci_standard: (v) => {
@@ -546,6 +554,20 @@ const fr: RegistryCopy = {
     dental_weight_problems: "Une vaste étude britannique cite les maladies dentaires et le surpoids comme des problèmes particulièrement fréquents dans la race – des problèmes que les propriétaires peuvent aider à prévenir ; des dents trop serrées et des dents de lait qui ne tombent pas s’observent aussi.",
   },
   page: {
+    coatCare: {
+      title: "Entretien du pelage",
+      intro: "Ce dont le pelage de cette race a besoin, selon nos sources.",
+      pro: "Chez le toiletteur",
+      home: "À la maison",
+      salons: "Toiletteurs qui s’occupent de cette race :",
+      allIn: (town, n) => `Tous à ${town} (${n})`,
+      otherTown: "Autre ville",
+      featured: "Mis en avant",
+      label: "Partenaire · publicité",
+      join: "Vous êtes toiletteur ? Rejoignez-nous.",
+      call: "Appeler",
+      website: "Site web",
+    },
     eyebrow: "Registre des animaux",
     // Search terms people use (« chat ragdoll », « caractère »); « caractère » only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

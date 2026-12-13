@@ -248,6 +248,14 @@ const fi: RegistryCopy = {
     },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Turkin leikkaus koiratrimmaamossa", "hand_strip": "Trimmaus (kuolleen karvan nyppiminen käsin) koiratrimmaamossa", "clip_or_strip": "Turkin leikkaus tai trimmaus koiratrimmaamossa", "deshed": "Pohjavillan harjaaminen karvanvaihdon aikaan (trimmaaja auttaa, mutta ei ole välttämätön)", "groom": "Säännöllinen turkinhoito koiratrimmaamossa"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "noin kerran viikossa" : "noin kerran kuukaudessa") : `noin ${t} ${wk ? "viikon" : "kuukauden"} välein`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Erittäin ruokamotivoitunut – siitä on apua koulutuksessa, mutta pidä annokset kurissa.",
     coren_rank: (v) => `Sijalla ${String(v)} Stanley Corenin työ- ja tottelevaisuusälykkyyden listalla.`,
     fci_standard: (v) => {
@@ -689,6 +697,20 @@ const fi: RegistryCopy = {
       "Laajan brittiläisen tutkimuksen mukaan hammassairaudet ja ylipaino ovat rodulla erityisen yleisiä ongelmia – ongelmia, joiden ehkäisyyn omistaja voi itse vaikuttaa; rodulla esiintyy myös ahtaita hampaita ja maitohampaita, jotka eivät irtoa.",
   },
   page: {
+    coatCare: {
+      title: "Turkinhoito",
+      intro: "Mitä tämän rodun turkki tarvitsee lähteidemme mukaan.",
+      pro: "Trimmaamossa",
+      home: "Kotona",
+      salons: "Trimmaamot, jotka hoitavat tätä rotua:",
+      allIn: (town, n) => `Kaikki: ${town} (${n})`,
+      otherTown: "Muu paikkakunta",
+      featured: "Nostettu esiin",
+      label: "Kumppani · mainos",
+      join: "Oletko koiratrimmaaja? Liity mukaan.",
+      call: "Soita",
+      website: "Verkkosivut",
+    },
     eyebrow: "Eläinhakemisto",
     // Search terms people use ("ragdoll-kissa", "luonne"); "luonne" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
