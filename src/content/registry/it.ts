@@ -50,7 +50,7 @@ const it: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "razza", "razze")} nel registro`,
     open: "Vedi le razze",
     openA11y: (many) => `Vedi le razze: ${lc(many)}`,
-    freePlan: (name, activity) => `Piano gratuito: ${lc(name)} (${activity} da adulto); puoi aggiungere la sfida di 12 settimane più avanti. Non ha una pagina di razza.`,
+    freePlan: (name, activity) => `${name} (${activity} da adulto): disponibile nella sfida di 12 settimane come ogni razza. Non ha una pagina di razza.`,
     otherSpecies: "Altre specie sono in programma.",
     methodTitle: "Come costruiamo questo registro",
     method: [
@@ -94,7 +94,7 @@ const it: RegistryCopy = {
     compareMax: "Puoi confrontare fino a {max} razze.",
     azTitle: "Tutte le razze dalla A alla Z",
     azIntro: "Tutte le razze del registro, in ordine alfabetico.",
-    freePlanTitle: "Piano gratuito",
+    freePlanTitle: "Senza pedigree",
     guideTitle: "Come scegliere una razza",
     guide: () => [
       "Parti da ciò che la tua famiglia può offrire ogni giorno: tempo per il movimento e la toelettatura, e spazio. La pagina di ogni razza mostra queste esigenze a colpo d’occhio, con la fonte di ogni valore; quando le fonti non concordano, vengono mostrati tutti i valori.",
@@ -245,10 +245,10 @@ const it: RegistryCopy = {
       `Obiettivo di passi = minuti di movimento quotidiano × ${p.per_minute} passi: a un adulto servono ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${s(p.minutes / 60, "ora", "ore")}` : `${p.minutes} ${s(p.minutes, "minuto", "minuti")}`}, quindi ${f.num(p.steps)} passi al giorno.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Impara i comandi più lentamente del cane meticcio del piano gratuito (a una velocità pari a ${f.num(p.multiplier)} volte la sua).`
+        ? `Impara i comandi più lentamente del cane meticcio (a una velocità pari a ${f.num(p.multiplier)} volte la sua).`
         : p.multiplier === 1
-          ? "Impara i comandi alla stessa velocità del cane meticcio del piano gratuito."
-          : `Impara i comandi a una velocità pari a ${f.num(p.multiplier)} volte quella del cane meticcio del piano gratuito.`,
+          ? "Impara i comandi alla stessa velocità del cane meticcio."
+          : `Impara i comandi a una velocità pari a ${f.num(p.multiplier)} volte quella del cane meticcio.`,
     senior_share: (p, f) => `Diventa anziano al ${p.months}° mese (${f.num(p.months / 12, 1)} ${s(p.months / 12, "anno", "anni")}): l’ultimo quarto dell’aspettativa di vita prevista della razza.`,
     walk_sensor: () => "Le passeggiate contano i passi reali da Apple Salute o Health Connect (con autorizzazione, in sola lettura) e dal sensore di movimento del telefono, senza GPS.",
     play_instead_of_steps: (p, f) =>

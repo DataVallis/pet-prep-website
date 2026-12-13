@@ -122,7 +122,8 @@ export type Dictionary = {
     screensNote: string;
     perPet: string;
     free: string;
-    forever: string;
+    /** Shown after "Free" on the free-week pricing card (M6-T05), e.g. "for 7 days". */
+    trialPeriod: string;
     notFoundTitle: string;
     notFoundText: string;
     notFoundCta: string;

@@ -37,7 +37,7 @@ const es: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "raza", "razas")} en el registro`,
     open: "Ver razas",
     openA11y: (many) => `Ver razas: ${lc(many)}`,
-    freePlan: (name, activity) => `Plan gratuito: ${lc(name)} (${activity} en la edad adulta); puedes añadirle el reto de 12 semanas más adelante. No tiene página de raza.`,
+    freePlan: (name, activity) => `${name} (${activity} en la edad adulta): disponible en el reto de 12 semanas como cualquier raza. No tiene página de raza.`,
     otherSpecies: "Hay más especies previstas.",
     methodTitle: "Cómo construimos este registro",
     method: [
@@ -81,7 +81,7 @@ const es: RegistryCopy = {
     compareMax: "Puedes comparar hasta {max} razas.",
     azTitle: "Todas las razas de la A a la Z",
     azIntro: "Todas las razas del registro, por orden alfabético.",
-    freePlanTitle: "Plan gratuito",
+    freePlanTitle: "Sin pedigrí",
     guideTitle: "Cómo elegir una raza",
     guide: () => [
       "Empieza por lo que tu hogar puede ofrecer cada día: tiempo para el ejercicio y el cuidado del pelaje, y espacio. La página de cada raza muestra estas necesidades de un vistazo, con la fuente de cada valor; cuando las fuentes no coinciden, se muestran todos los valores.",
@@ -232,10 +232,10 @@ const es: RegistryCopy = {
       `Objetivo de pasos = minutos de ejercicio diario × ${p.per_minute} pasos: un adulto necesita ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${s(p.minutes / 60, "hora", "horas")}` : `${p.minutes} ${s(p.minutes, "minuto", "minutos")}`}, es decir, ${f.num(p.steps)} pasos al día.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Aprende las órdenes más despacio que el perro mestizo del plan gratuito (${f.num(p.multiplier)} veces su velocidad).`
+        ? `Aprende las órdenes más despacio que el perro mestizo (${f.num(p.multiplier)} veces su velocidad).`
         : p.multiplier === 1
-          ? "Aprende las órdenes tan rápido como el perro mestizo del plan gratuito."
-          : `Aprende las órdenes ${f.num(p.multiplier)} veces más rápido que el perro mestizo del plan gratuito.`,
+          ? "Aprende las órdenes tan rápido como el perro mestizo."
+          : `Aprende las órdenes ${f.num(p.multiplier)} veces más rápido que el perro mestizo.`,
     senior_share: (p, f) => `Pasa a ser sénior en el mes ${p.months} (${f.num(p.months / 12, 1)} ${s(p.months / 12, "año", "años")}): el último cuarto de la esperanza de vida prevista de la raza.`,
     walk_sensor: () => "Los paseos cuentan pasos reales de Apple Salud o Health Connect (con permiso, solo lectura) y del sensor de movimiento del móvil, sin GPS.",
     play_instead_of_steps: (p, f) =>

@@ -58,7 +58,7 @@ function blockMarkdownRaw(b: Block, locale: Locale): string {
     case "pricing": {
       const p = dict.pricingPlans;
       return [
-        `- **${p.free.name}:** ${dict.common.free} (${dict.common.forever}). ${p.free.features.join("; ")}.`,
+        `- **${p.free.name}:** ${dict.common.free} (${dict.common.trialPeriod}). ${p.free.features.join("; ")}.`,
         `- **${p.challenge.name}:** ${site.price.challenge} ${site.price.currency} ${p.challenge.unit}, ${p.challenge.badge}. ${p.challenge.features.join("; ")}.`,
         p.note,
       ].join("\n");
@@ -114,9 +114,9 @@ export function llmsIndex(): string {
     "- 12-week pet readiness challenge for families; children aged about 7–12 (up to 16) care for a photorealistic AI pet; parents see a live dashboard with a daily traffic light and a Care Score.",
     "- Also for adults who want a specific breed and want to try it first (\"is this breed really for me?\"): the adult creates the parent account, adds themselves as the carer profile and logs in with the 6-digit code; partner or children can be added later. Same pricing.",
     "- One real week = one month of the pet's life. Walks use real step counts from Apple Health (iPhone) or Health Connect (Android), read-only and with permission, plus the phone's motion sensor where available; no GPS.",
-    `- Pricing: mixed-breed pet free forever; the 12-week PetPrep Challenge costs ${site.price.challenge} ${site.price.currency} per pet as a one-time purchase (the 12 weeks start with the purchase; the free mixed-breed pet is the try-out).`,
+    `- Pricing: the family's first pet gets the full challenge free for 7 days (no card, no automatic charge; afterwards the pet sleeps until a purchase); the 12-week PetPrep Challenge costs ${site.price.challenge} ${site.price.currency} per pet as a one-time purchase, and the free week counts towards the 12 weeks. Families who already have a free mixed-breed dog or domestic cat keep it free.`,
     "- Children log in with a 6-digit code from a parent: no email, no password, no ads, no chat. Data stored in the EU.",
-    "- Species: dogs today (mixed breed in the free plan; Border Collie in the challenge; Labrador Retriever and Golden Retriever built and coming to the app soon); cats next (built, not yet in the app); more planned. Languages: English and Slovenian; more coming.",
+    "- Species: dogs today (any breed or a mixed breed in the challenge, such as the Border Collie; Labrador Retriever and Golden Retriever built and coming to the app soon); cats next (built, not yet in the app); more planned. Languages: English and Slovenian; more coming.",
     `- Animal register: species → searchable breed catalogue → one page per breed with sourced needs, who it suits, health notes (for information only, not vet-reviewed), every source linked, and the game rules PetPrep uses for that breed: ${absoluteUrl(pathFor("en", "animals"))}`,
     "- When it comes home (in development): an AI assistant for the real pet with smart-collar data, AI first contact routed to real vets, growth and nutrition. It never gives a diagnosis.",
     site.launchState === "live" ? "- Status: available on iPhone and Android." : "- Status: pre-launch; early access by email.",

@@ -93,7 +93,7 @@ const hr: RegistryCopy = {
     breedCount: (n) => `${n} ${form(n, "pasmina", "pasmine", "pasmina")} u enciklopediji`,
     open: "Pogledaj pasmine",
     openA11y: (many) => `Pogledaj pasmine ${gen(many)}`,
-    freePlan: (name, activity) => `Besplatni plan: ${lc(name)} (odrasla životinja: ${activity}); 12-tjedni izazov možeš dodati kasnije. Nema vlastitu stranicu u enciklopediji.`,
+    freePlan: (name, activity) => `${name} (odrasla životinja: ${activity}): dostupan u 12-tjednom izazovu kao i svaka pasmina. Nema vlastitu stranicu u enciklopediji.`,
     otherSpecies: "Planiramo još životinja.",
     methodTitle: "Kako gradimo ovu enciklopediju",
     method: [
@@ -137,7 +137,7 @@ const hr: RegistryCopy = {
     compareMax: "Možeš usporediti najviše {max} pasmine.",
     azTitle: "Sve pasmine od A do Ž",
     azIntro: "Sve pasmine u enciklopediji abecednim redom.",
-    freePlanTitle: "Besplatni plan",
+    freePlanTitle: "Bez rodovnika",
     guideTitle: "Kako odabrati pasminu",
     guide: () => [
       "Kreni od onoga što tvoje kućanstvo može dati svaki dan: vrijeme za kretanje, njegu dlake i prostor. Stranica svake pasmine te potrebe prikazuje pregledno, a uz svaku vrijednost naveden je izvor; kad se izvori razlikuju, prikazujemo sve vrijednosti.",
@@ -293,10 +293,10 @@ const hr: RegistryCopy = {
       `Cilj koraka = minute dnevnog kretanja × ${p.per_minute} koraka. Odrasla životinja: ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)}${NB}${hours(p.minutes / 60)}` : `${p.minutes}${NB}${form(p.minutes, "minuta", "minute", "minuta")}`} kretanja, dakle ${f.num(p.steps)} ${steps(p.steps)} dnevno.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Naredbe uči sporije od mješanca iz besplatnog plana (${f.num(p.multiplier)}× njegove brzine).`
+        ? `Naredbe uči sporije od mješanca (${f.num(p.multiplier)}× njegove brzine).`
         : p.multiplier === 1
-          ? "Naredbe uči jednako brzo kao mješanac iz besplatnog plana."
-          : `Naredbe uči ${f.num(p.multiplier)}× brže od mješanca iz besplatnog plana.`,
+          ? "Naredbe uči jednako brzo kao mješanac."
+          : `Naredbe uči ${f.num(p.multiplier)}× brže od mješanca.`,
     senior_share: (p, f) =>
       `U seniorsku dob ulazi u ${p.months}. mjesecu (${f.num(p.months / 12, 1)}${NB}${form(Number((p.months / 12).toFixed(1)), "godina", "godine", "godina")}) – u posljednjoj četvrtini očekivanog životnog vijeka pasmine.`,
     walk_sensor: () => "Šetnje broje stvarne korake iz aplikacije Apple Health ili Health Connect (uz dopuštenje, samo čitanje) i iz senzora pokreta u telefonu – bez GPS-a.",

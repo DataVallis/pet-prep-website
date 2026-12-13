@@ -54,7 +54,7 @@ const nl: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "ras", "rassen")} in het register`,
     open: "Bekijk de rassen",
     openA11y: (many) => `Bekijk de rassen: ${lc(many)}`,
-    freePlan: (name, activity) => `Gratis plan: ${lc(name)} (${activity} voor een volwassen huisdier); de challenge van 12 weken kun je later toevoegen. Hiervoor is geen raspagina.`,
+    freePlan: (name, activity) => `${name} (${activity} voor een volwassen huisdier): beschikbaar in de challenge van 12 weken, net als elk ras. Hiervoor is geen raspagina.`,
     otherSpecies: "Meer diersoorten staan gepland.",
     methodTitle: "Zo bouwen we dit register",
     method: [
@@ -98,7 +98,7 @@ const nl: RegistryCopy = {
     compareMax: "Je kunt maximaal {max} rassen vergelijken.",
     azTitle: "Alle rassen van A tot Z",
     azIntro: "Elk ras in het register, in alfabetische volgorde.",
-    freePlanTitle: "Gratis plan",
+    freePlanTitle: "Zonder stamboom",
     guideTitle: "Zo kies je een ras",
     guide: () => [
       "Begin bij wat je gezin elke dag kan geven: tijd voor beweging en verzorging, en ruimte. Op elke raspagina zie je die behoeften in één oogopslag, met de genoemde bron van elke waarde; waar bronnen verschillen, staan alle waarden erbij.",
@@ -241,10 +241,10 @@ const nl: RegistryCopy = {
       `Stappendoel = minuten dagelijkse beweging × ${p.per_minute} stappen: een volwassen huisdier krijgt ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} uur` : `${p.minutes} ${s(p.minutes, "minuut", "minuten")}`}, dus ${f.num(p.steps)} stappen per dag.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Leert commando’s langzamer dan de kruising uit het gratis plan (${f.num(p.multiplier)}× zo snel).`
+        ? `Leert commando’s langzamer dan de kruising (${f.num(p.multiplier)}× zo snel).`
         : p.multiplier === 1
-          ? "Leert commando’s even snel als de kruising uit het gratis plan."
-          : `Leert commando’s ${f.num(p.multiplier)}× zo snel als de kruising uit het gratis plan.`,
+          ? "Leert commando’s even snel als de kruising."
+          : `Leert commando’s ${f.num(p.multiplier)}× zo snel als de kruising.`,
     senior_share: (p, f) => `Wordt senior in maand ${p.months} (${f.num(p.months / 12, 1)} jaar) – het laatste kwart van de verwachte levensduur van het ras.`,
     walk_sensor: () => "Wandelingen tellen echte stappen uit Apple Gezondheid of Health Connect (met toestemming, alleen lezen) en uit de bewegingssensor van de telefoon – geen gps.",
     play_instead_of_steps: (p, f) =>

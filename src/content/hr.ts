@@ -23,7 +23,7 @@ const hr: Dictionary = {
   nav: { home: "Početna", menu: "Izbornik", close: "Zatvori izbornik", skip: "Preskoči na sadržaj" },
   lang: { label: "Jezik", switchTo: "Promijeni jezik" },
   cta: {
-    primary: "Počni besplatno s mješancem",
+    primary: "Isprobaj 7 dana besplatno",
     secondary: "Pogledaj kako funkcionira",
     earlyAccess: "Prijavi se za rani pristup",
     earlyAccessSubject: "PetPrep – rani pristup",
@@ -44,7 +44,7 @@ const hr: Dictionary = {
     screensNote: "Zasloni na ovoj stranici služe kao pregled proizvoda; konačna aplikacija može izgledati malo drukčije.",
     perPet: "po ljubimcu",
     free: "Besplatno",
-    forever: "zauvijek",
+    trialPeriod: "7 dana",
     notFoundTitle: "Ova se stranica otrgnula s povodca.",
     notFoundText: "Stranica koju tražiš ne postoji ili je premještena.",
     notFoundCta: "Natrag na početnu stranicu",
@@ -77,17 +77,18 @@ const hr: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Mješanac",
-      text: "Cijela simulacija s mješancem koji izgleda kao pravi.",
+      name: "Besplatni prvi tjedan",
+      text: "Prvi ljubimac u tvojoj obitelji počinje s cijelim izazovom, 7 dana besplatno. Kartica nije potrebna.",
       features: [
+        "Bilo koja pasmina i boja psa ili mačke, i mješanac",
         "Svakodnevna briga sa stvarnim posljedicama",
-        "Prave šetnje, izmjerene stvarnim koracima s mobitela",
+        "Prave šetnje, pravi koraci s mobitela",
         "Roditeljska nadzorna ploča, semafor i Care Score",
-        "Tihi sati i gumb za pauzu",
-        "Fotorealistična slika tvog ljubimca i kratki videozapisi",
-        "12-tjedni izazov možeš dodati kasnije, s istim ljubimcem",
+        "Sve slike i AI videozapisi tvog ljubimca",
+        "Izvještaj o tjednu i pregled certifikata",
+        "Bez automatske naplate: bez kupnje ljubimac jednostavno zaspi",
       ],
-      cta: "Počni besplatno",
+      cta: "Započni besplatni tjedan",
     },
     challenge: {
       name: "12-tjedni izazov PetPrep",
@@ -95,7 +96,7 @@ const hr: Dictionary = {
       unit: "po ljubimcu · 12 tjedana",
       text: "Za obitelji koje žele cjelovito iskustvo i certifikat na kraju.",
       features: [
-        "Sve što nudi Mješanac",
+        "Sve iz besplatnog tjedna, punih 12 tjedana",
         "Bilo koja pasmina, poput [border collieja](breed:border_collie), ili mješanac i domaća mačka",
         "Raspoloženja tvog ljubimca u AI videozapisima",
         "Certifikat o odgovornosti",
@@ -105,7 +106,7 @@ const hr: Dictionary = {
       cta: "Odaberi izazov",
     },
     note:
-      "Kupuješ u aplikaciji, putem trgovine App Store ili Google Play. Drugi ljubimac u istoj obitelji zaseban je izazov. Cijene uključuju PDV gdje se primjenjuje.",
+      "Kupnja se obavlja u aplikaciji preko App Storea ili Google Playa. Jedan besplatni tjedan po obitelji; drugi ljubimac u istoj obitelji je zaseban izazov. Obitelji koje već imaju besplatnog mješanca ili domaću mačku zadržavaju ga besplatno. Cijene uključuju PDV gdje se obračunava.",
   },
   earlyAccess: {
     title: "Prijavi se za rani pristup",
@@ -123,7 +124,7 @@ const hr: Dictionary = {
     forBreed: "Rani pristup za pasminu: {mid}",
   },
   appPrompt: {
-    default: { title: "Tvoje dijete želi kućnog ljubimca?", text: "Neka se prvo u aplikaciji PetPrep brine o realističnom AI psu ili mački: hranjenje, šetnje i čišćenje, svaki dan. Prvi ljubimac je besplatan." },
+    default: { title: "Tvoje dijete želi kućnog ljubimca?", text: "Neka se najprije brine o realističnom AI psu ili mački u aplikaciji PetPrep: hranjenje, šetnje i čišćenje, svaki dan. Prvih 7 dana je besplatno." },
     breed: { title: "Razmišljaš o ovoj pasmini?", text: "Prije odluke provedi s njom 12 tjedana u aplikaciji PetPrep: s njezinom stvarnom potrebom za kretanjem, njegom i dnevnom rutinom." },
     care: { title: "Planiraš ljubimca za svoju obitelj?", text: "Prvo isprobaj svakodnevnu brigu u aplikaciji PetPrep: realističan AI pas ili mačka kojima svaki dan trebaju hrana, šetnje i čišćenje." },
     button: "Javi mi kad izađe",
@@ -150,7 +151,7 @@ const hr: Dictionary = {
       title: "Spremni za ljubimca. Uz njega cijeli život.",
       lead:
         "Prije nego što pravi ljubimac stigne kući, tvoje se dijete 12 tjedana brine o AI ljubimcu koji izgleda kao pravi – hrani ga, čisti za njim i ide s njim u prave šetnje. Svaki dan vidiš je li doista spremno.",
-      trust: ["Mješanac zauvijek besplatan", "Bez oglasa, bez dopisivanja s nepoznatima", "Djeci ne treba e-pošta"],
+      trust: ["Prvih 7 dana besplatno, bez kartice", "Bez oglasa, bez dopisivanja s nepoznatima", "Djeci ne treba e-pošta"],
     },
     phone: {
       petName: "Luna",
@@ -238,7 +239,7 @@ const hr: Dictionary = {
         },
       ],
       how: "Kako početi: otvori račun kao roditelj, dodaj sebe kao profil njegovatelja i prijavi se šesteroznamenkastim kodom – na istom ili na drugom mobitelu.",
-      note: "Već danas dostupno: besplatni mješanac i domaća mačka te 12-tjedni izazov s jednim od njih ili sa svakom pasminom pasa i mačaka iz [enciklopedije životinja](page:animals).",
+      note: "Dostupno danas: 12-tjedni izazov s bilo kojom pasminom psa ili mačke iz [registra životinja](page:animals), i s mješancem i domaćom mačkom. Prvih 7 dana je besplatno.",
       link: "Kako PetPrep koristiti za sebe",
     },
     after: {
@@ -268,7 +269,7 @@ const hr: Dictionary = {
     },
     pricing: { eyebrow: "Cijene", title: "Jednostavne, poštene cijene." },
     faq: { title: "Pitanja koja roditelji postavljaju", link: "Sva pitanja" },
-    final: { title: "Spremni za ljubimca?", text: "Saznaj za 12 tjedana. Počni besplatno, na iPhoneu ili Androidu." },
+    final: { title: "Spremni za ljubimca?", text: "Saznaj za 12 tjedana. Prvih 7 dana je besplatno, na iPhoneu ili Androidu." },
   },
   pages: {
     howItWorks: {
@@ -287,7 +288,7 @@ const hr: Dictionary = {
           heading: "Od prvog dodira do certifikata",
           items: [
             { title: "Roditelj stvara obitelj", text: "Registriraš se Googleom, Appleom ili e-adresom. Svako dijete dodaš s nadimkom i po želji godinom rođenja. To je sve što pitamo o djetetu." },
-            { title: "Ti biraš ljubimca", text: "Odaberi pasminu (mješanac je besplatan), podrijetlo ljubimca – udomljen iz skloništa ili kupljen od uzgajivača – i dob pri dolasku: štene, mlad, odrastao ili senior." },
+            { title: "Ti biraš ljubimca", text: "Odabereš pasminu i boju (i mješanca s vlastitim izgledom) te odakle ljubimac dolazi – udomljen iz skloništa ili kupljen od uzgajivača. Svaki novi ljubimac dolazi kao štene ili mače. Prvi ljubimac u tvojoj obitelji besplatan je 7 dana." },
             { title: "Dijete se prijavljuje kodom", text: "Dobiješ šesteroznamenkasti kod koji vrijedi 15 minuta. Dijete ga upiše na svom mobitelu – bez e-pošte i bez lozinke. Izgubljen mobitel? Jednim dodirom odjavi dijete sa svih uređaja." },
             { title: "Ugovor o odgovornosti", text: "Dijete prstom potpisuje obećanje. Potpis je ljubimčevo rođenje: potrebe se počinju računati od tog trenutka, pa se ništa ne gubi ako potpiše kasnije." },
             { title: "Dvanaest tjedana brige", text: "Hranjenje u pravim terminima, svježa voda, čišćenje i svakodnevna šetnja s pravim koracima – uz to dresura, igra i njega koju pasmina treba. Kako ljubimac raste, mijenjaju se i njegove potrebe." },
@@ -412,7 +413,7 @@ const hr: Dictionary = {
             { title: "Ime za ljubimca", text: "Daj ljubimcu ime i promijeni ga kad god želiš – na primjer da odgovara pravoj životinji koju kasnije dovedete kući." },
             { title: "Jedan mobitel za obitelj", text: "S opcijom Igraj kao mobitel prelazi u djetetovu igru. Natrag u roditeljski prikaz uvijek se vraćaš samo svojom prijavom." },
             { title: "Prijava po tvom izboru", text: "Google, Apple ili e-adresa i lozinka. Djeca se uvijek prijavljuju kodom." },
-            { title: "Nadogradnja besplatnog ljubimca", text: "Pokreni 12-tjedni izazov s besplatnim ljubimcem kojeg dijete već ima i odaberi zadržava li se dosadašnji Care Score." },
+            { title: "Nadogradnja besplatnog ljubimca", text: "Već imaš besplatnog mješanca ili domaću mačku? Pokreni s njim 12-tjedni izazov i odaberi zadržava li se dosadašnji Care Score." },
           ],
         },
         {
@@ -482,13 +483,13 @@ const hr: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Cijene – s PetPrepom možeš početi besplatno, 12-tjedni izazov stoji 49,99 €",
+        title: "Cjenik – 7 dana besplatno, zatim 49,99 € za 12-tjedni izazov",
         description:
-          "Mješanac je zauvijek besplatan. 12-tjedni izazov PetPrep stoji 49,99 € po ljubimcu kao jednokratna kupnja. Jedna cijena za braću i sestre koji dijele ljubimca. Može i kao nadogradnja tvog besplatnog ljubimca.",
+          "Prvi ljubimac u tvojoj obitelji besplatan je 7 dana, bez kartice. 12-tjedni izazov PetPrep stoji 49,99 € po ljubimcu kao jednokratna kupnja, a besplatni tjedan se ubraja u njega. Jedna cijena za braću i sestre koji dijele ljubimca.",
       },
       eyebrow: "Cijene",
       title: "Jednostavne, poštene cijene.",
-      lead: "Počni besplatno s mješancem. Cijeli 12-tjedni izazov kupi kad budeš spreman – 12 tjedana počinje kupnjom. To vrijedi i za besplatnog ljubimca o kojem se tvoje dijete već brine.",
+      lead: "Počni sa 7 besplatnih dana, bez kartice. 12-tjedni izazov kupi kad budeš spreman: isti ljubimac nastavlja, a besplatni tjedan računa se kao prvi od 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -496,7 +497,7 @@ const hr: Dictionary = {
           id: "wishes",
           heading: "Želje – stvari za tvog ljubimca",
           intro:
-            "U aplikaciji dijete traži stvari za svog ljubimca; ti odlučuješ i kupuješ. Dijete nikad ne vidi cijenu. Predmeti služe samo za izgled: nikad ne mijenjaju potrebe, Care Score ni certifikat. Dostupno i za besplatnog mješanca i domaću mačku.",
+            "U aplikaciji dijete traži stvari za svog ljubimca; ti odlučuješ i kupuješ. Dijete nikad ne vidi cijenu. Stvari mijenjaju samo izgled: nikad potrebe, Care Score ni certifikat. Dostupno i u besplatnom tjednu te za besplatne ljubimce koje obitelji već imaju.",
           head: ["Predmet", "Cijena"],
           rows: [
             ["Ležaljka (mačka: košara)", "5,99 €"],
@@ -524,16 +525,17 @@ const hr: Dictionary = {
           type: "faq",
           heading: "Pitanja o cijenama",
           items: [
-            { q: "Je li besplatna verzija stvarno besplatna?", a: "Da. Mješanac je zauvijek besplatan, s cijelom simulacijom, pravim šetnjama i roditeljskom nadzornom pločom." },
+            { q: "Je li besplatni tjedan stvarno besplatan?", a: "Da. Prvi ljubimac u tvojoj obitelji dobiva cijeli 12-tjedni izazov besplatno prvih 7 dana: bilo koja pasmina, sve slike i videozapisi, prave šetnje i roditeljska nadzorna ploča. Kartica nije potrebna i ništa se ne naplaćuje automatski. Jedan besplatni tjedan po obitelji." },
+            { q: "Što se događa nakon 7 dana?", a: "Ako ne kupiš, ljubimac zaspi: potrebe mu stanu i ništa se ne gubi. Dijete nikad ne tražimo da plati. Kad kupiš izazov (49,99 €, jednokratno, bez pretplate), isti ljubimac se probudi i nastavlja, a besplatni tjedan računa se kao 1. od 12 tjedana. Na kraju tjedna dobivaš izvještaj i pregled certifikata." },
             { q: "Što uključuje izazov?", a: "Zahtjevne pasmine poput [border collieja](breed:border_collie), raspoloženja tvog ljubimca u AI videozapisima, Certifikat o odgovornosti na kraju i pristup za oba roditelja. Možeš ga odabrati i s mješancem ili domaćom mačkom." },
-            { q: "Možemo li besplatnog ljubimca kojeg moje dijete već ima nadograditi u izazov?", a: "Da, ako je besplatni mješanac ili domaća mačka još u igri. U roditeljskoj aplikaciji pokreni izazov s kartice djeteta. Ljubimac ostaje isti: ime, izgled, dob i naučene naredbe. 12 tjedana, Care Score i certifikat broje se od kupnje; raniji dani ostaju u povijesti, označeni kao dani prije izazova, i ne broje se. Cijena je ista: 49,99 € jednokratno, bez pretplate. Mješance stvorene u ranoj verziji aplikacije nije moguće nadograditi; aplikacija će ti reći odnosi li se to na tvog." },
+            { q: "Možemo li besplatnog ljubimca kojeg moje dijete već ima nadograditi u izazov?", a: "Da. Obitelji koje su dobile besplatnog mješanca ili domaću mačku prije nego što ga je zamijenio besplatni tjedan zadržavaju ga besplatno i mogu ga nadograditi dok je još u igri. U roditeljskoj aplikaciji pokreni izazov s kartice djeteta. Ljubimac ostaje isti: ime, izgled, dob i naučene naredbe. 12 tjedana, Care Score i certifikat računaju se od kupnje; raniji dani ostaju u povijesti označeni kao „prije izazova” i ne računaju se. Cijena je ista: 49,99 € jednokratno, bez pretplate. Mješance stvorene u ranoj verziji aplikacije nije moguće nadograditi; aplikacija će ti reći vrijedi li to za tvog." },
             { q: "Može li se ljubimac s izazova vratiti na besplatni plan?", a: "Ne na zahtjev. Mješanac ili domaća mačka vraća se na besplatni plan samo ako trgovina vrati novac za kupnju; izazov tada završava bez certifikata. Ako izazov kasnije ponovno kupiš, počinje novih 12 tjedana." },
-            { q: "Hoće li me aplikacija nagovarati na kupnju?", a: "Neće. Ako se tvoje dijete brinulo o besplatnom ljubimcu barem 5 od njegovih prvih 7 dana, dobit ćeš jednu obavijest i karticu na nadzornoj ploči o izazovu – jednom po ljubimcu i nikad u tihim satima. Dijete ne vidi ni cijene ni ovaj podsjetnik." },
+            { q: "Hoće li me aplikacija nagovarati na kupnju?", a: "Neće. Tijekom besplatnog tjedna u svojoj aplikaciji vidiš koliko je dana ostalo. Podsjetnici idu samo roditeljima: dan prije kraja tjedna, na kraju, 7 dana kasnije i 30 dana kasnije, zatim nikad više, i nikad u tihim satima. Dijete nikad ne vidi cijene, odbrojavanje ni podsjetnike." },
             { q: "Plaćaju li braća i sestre dvaput?", a: "Ne. Djeca koja dijele jednog ljubimca plaćaju jednu cijenu. Drugi ljubimac u obitelji zaseban je izazov." },
             { q: "Kako plaćam?", a: "U aplikaciji, putem trgovine App Store ili Google Play. Povrat novca rješava se preko tvog računa u trgovini." },
             { q: "Što su Želje i može li dijete samo nešto kupiti?", a: "Dijete može zatražiti ležaljku, zdjelice, igračku ili poslastice za svog ljubimca – najviše tri otvorena zahtjeva istodobno. Ti dobiješ obavijest i kupiš predmet ili odabereš „Ne sada“. Dijete nikad ne vidi cijene i u dječjoj aplikaciji ne može ništa kupiti." },
             { q: "Olakšavaju li kupljeni predmeti igru?", a: "Ne. Predmeti služe samo za izgled. Nikad ne mijenjaju potrebe, Care Score ni certifikat, a u Željama nema ni veterinara ni lijekova – nikad „plati da spasiš ljubimca“." },
-            { q: "Vrijedi li isto i za odrasle?", a: "Da. Ako PetPrep koristiš sam, da isprobaš pasminu, vrijedi isto: mješanac je zauvijek besplatan, a 12-tjedni izazov stoji 49,99 € po ljubimcu." },
+            { q: "Vrijedi li isto i za odrasle?", a: "Da. Ako PetPrep koristiš sam da isprobaš pasminu, vrijedi isto: prvih 7 dana je besplatno, a 12-tjedni izazov stoji 49,99 € po ljubimcu." },
           ],
         },
       ],
@@ -560,7 +562,7 @@ const hr: Dictionary = {
             { q: "Mogu li braća i sestre dijeliti ljubimca?", a: "Da. Svako dijete potpisuje vlastiti ugovor, svaka se radnja pripisuje onome tko ju je obavio i svako dijete dobiva svoj pravedni Care Score." },
             { q: "A škola i vrijeme za spavanje?", a: "Postavi tihe sate. Ljubimac usporava, ništa se ne šalje, a obroke koji u cijelosti padaju u tihe sate preuzimaš ti." },
             { q: "Je li djeci strašno?", a: "Nije. Posljedice su stvarne, ali nježne: ljubimac ide veterinaru ili u sklonište, nikad ništa uznemirujuće, i uvijek postoji novi početak." },
-            { q: "Koje su životinje dostupne?", a: "Danas [psi](species:dog) i [mačke](species:cat): besplatni mješanac i domaća mačka te 12-tjedni izazov s jednim od njih ili sa svakom pasminom iz [enciklopedije životinja](page:animals), u kojoj su navedene i njihove potrebe s izvorima. Druge vrste su u planu." },
+            { q: "Koje su životinje dostupne?", a: "Danas [psi](species:dog) i [mačke](species:cat): 12-tjedni izazov s bilo kojom pasminom iz [registra životinja](page:animals), koji navodi i njihove potrebe s izvorima, ili s mješancem ili domaćom mačkom. Prvi ljubimac u tvojoj obitelji besplatan je 7 dana. Druge vrste su u planu." },
             { q: "Na kojim jezicima?", a: "Aplikacija je na engleskom i slovenskom, a ova stranica na 15 jezika. Novi jezici aplikacije stižu kako PetPrep bude kretao u nove zemlje." },
             { q: "Što se događa kad dobijemo pravog ljubimca?", a: "„Moj pravi ljubimac“ bit će zaseban dio aplikacije za vašu pravu životinju. Moći ćete ga koristiti bez 12-tjednog izazova, a virtualni ljubimac ostaje. U planu je." },
             { q: "Može li se dijete igrati s ljubimcem?", a: "Da. U 12-tjednom izazovu dijete se može igrati loptom ili maziti ljubimca kad god želi, a mačka lovi štap s perjem. Igra popravlja raspoloženje ljubimca, ali nikad ne mijenja Care Score." },
@@ -599,9 +601,13 @@ const hr: Dictionary = {
           heading: "Poslovni model",
           head: ["Izvor prihoda", "Model", "Status"],
           rows: [
-            ["Mješanac", "Zauvijek besplatno (stjecanje korisnika)", "Odlučeno"],
+            [
+        "7-dnevna besplatna proba",
+        "Prvi ljubimac u obitelji, cijeli izazov, bez kartice; zatim 49,99 € (stjecanje korisnika)",
+        "U aplikaciji",
+      ],
             ["12-tjedni izazov PetPrep", "49,99 € po ljubimcu, jednokratna kupnja", "Odlučeno"],
-            ["Želje – stvari za ljubimca (samo izgled)", "Kupnje u aplikaciji: 5,99 € po predmetu, poslastice 2,99 € za 10, paket 15,99 €; i u besplatnoj verziji", "Izrađeno, kupnja u trgovini uskoro"],
+            ["Želje – stvari za ljubimca (samo izgled)", "Kupnje u aplikaciji: 5,99 € po stvari, poslastice 2,99 € za 10, paket 15,99 €; i u besplatnom tjednu", "Izrađeno, kupnja u trgovini uskoro"],
             ["Ponude partnera", "Provizije trgovina, osiguravatelja, veterinara i trenera", "U planu"],
             ["AI asistent za pravog ljubimca", "Pretplata", "U planu"],
             ["DNK testovi za pse i mačke", "Prodaja testova i provizija partnera", "U planu"],
@@ -842,7 +848,7 @@ const hr: Dictionary = {
             {
               heading: "3. 12-tjedni izazov, Care Score i certifikat",
               items: [
-                "Izazov traje 12 tjedana (84 dana programa) i počinje kupnjom; svaki njegovatelj ima vlastiti završetak. Vrijeme dok igra čeka na plaćanje ne ubraja se u 12 tjedana. Ako besplatnog ljubimca nadogradiš u izazov, 12 tjedana također počinje kupnjom; dob ljubimca se ne poništava, a dani prije kupnje ostaju vidljivi u povijesti, označeni kao dani prije izazova, ali se ne broje ni u 12 tjedana ni u Care Score ni za certifikat.",
+                "Izazov traje 12 tjedana (84 dana programa) i počinje kupnjom ili, za ljubimca s besplatnim tjednom, njegovim rođenjem (kad se potpiše ugovor); besplatni tjedan ubraja se u 12 tjedana. Svaki skrbnik ima svoj završetak. Vrijeme dok igra čeka plaćanje ne ubraja se u 12 tjedana. Ako besplatnog ljubimca nadogradiš u izazov, 12 tjedana počinje kupnjom; dob ljubimca se ne poništava, a dani prije kupnje ostaju vidljivi u povijesti, označeni kao „prije izazova”, ali se ne ubrajaju ni u 12 tjedana ni u Care Score ili certifikat.",
                 "Care Score (0–100) pokazuje koji je udio očekivanih rutina (hranjenje, voda, čišćenje, šetnja, vježba dresure) njegovatelj obavio sam; svaka bolest ljubimca snižava ga. Vrijeme dok je igra zaustavljena, dok je ljubimac kod veterinara te tihi sati nikad ne idu na štetu njegovatelja.",
                 "Nakon 12 tjedana bilježi se konačna ocjena koja se kasnije ne mijenja; briga nakon izazova na nju ne utječe. S ocjenom 70 ili višom u aplikaciji možeš izraditi Certifikat o odgovornosti (PDF); ispod 70 dobivaš izvješće o izazovu.",
                 "Ako hrana, voda ili čistoća 24 sata ostanu na 0 %, ljubimac se „odvodi u sklonište“ (kraj igre). Igra s tim ljubimcem završava, certifikata nema, a dobivaš izvješće o izazovu.",
@@ -853,12 +859,12 @@ const hr: Dictionary = {
             {
               heading: "4. Besplatne i plaćene funkcije, kupnje i povrati novca",
               items: [
-                "Mješanac i domaća mačka zauvijek su besplatni i način su da isprobaš PetPrep; besplatnog probnog razdoblja izazova nema. Besplatni ljubimac nema 12-tjedni program ni certifikat, roditelj vidi povijest posljednjih 7 dana, a ljubimac ima osnovni skup slika i videozapisa.",
+                "Prvi novi ljubimac u obitelji dobiva besplatni tjedan: cijeli izazov 7 dana od rođenja, sa svim slikama i videozapisima, bez podataka za plaćanje i bez automatske naplate. Besplatni tjedan je jedan po obitelji. Ako nitko ne kupi izazov, ljubimac nakon 7 dana spava: potrebe mu stanu i ništa se ne gubi, dok roditelj ne kupi izazov i isti ljubimac nastavi. Mješanci i domaće mačke stvoreni besplatno prije uvođenja besplatnog tjedna ostaju besplatni: besplatni ljubimac nema 12-tjedni program ni certifikat, roditelj vidi povijest posljednjih 7 dana, a ljubimac ima osnovni skup slika i videozapisa.",
                 "12-tjedni izazov PetPrep jednokratna je kupnja, a ne pretplata (49,99 € u Sloveniji; trgovina prikazuje cijenu za tvoju zemlju). U trenutačnoj verziji aplikacije možeš ga odabrati s bilo kojom pasminom, i s mješancem i domaćom mačkom. Jedna kupnja je jedan izazov za jednog ljubimca; svaki novi izazov s novim ljubimcem nova je kupnja. Braća i sestre koji se brinu o istom ljubimcu plaćaju jednom.",
                 "Roditelj može besplatnog mješanca ili domaću mačku o kojima se netko već brine nadograditi u izazov po istoj cijeni i s istim ljubimcem. Nadogradnja nije moguća nakon kraja igre ni za mješance stvorene u ranoj verziji aplikacije; aplikacija pokazuje kada to vrijedi. Ljubimac na izazovu (i nadograđeni ljubimac te mješanac ili domaća mačka odabrani za izazov) ne može se prebaciti natrag na besplatni plan; mješanca ili domaću mačku na njega vraća samo povrat novca (vidi niže).",
                 "Roditelj kupuje u vlastitoj aplikaciji putem trgovine App Store ili Google Play; u djetetovoj aplikaciji nema kupnji. Trgovina obrađuje plaćanje prema vlastitim uvjetima.",
                 "Ljubimca za izazov možeš izraditi i prije kupnje. Dok izazov nije plaćen, igra je pauzirana: ljubimac sigurno čeka, njegove potrebe ne padaju i ništa se ne pogoršava. Čim kupiš, igra se nastavlja ondje gdje je stala.",
-                "Povrate novca rješavaju App Store i Google Play prema vlastitim pravilima; povrat zatraži u trgovini u kojoj je kupnja obavljena. Ako trgovina vrati novac za kupnju prije nego što je izazov završen, igra s tim ljubimcem ponovno se pauzira. Slike i videozapisi izrađeni nakon kupnje ostaju. Mješanac ili domaća mačka pritom se ne pauzira, nego se vraća na besplatni plan: izazov završava bez certifikata, ponovno vrijede pravila besplatnog plana, a ljubimac opet ima osnovni skup slika i videozapisa. Ako za tog ljubimca kasnije ponovno kupiš izazov, novih 12 tjedana počinje od nove kupnje.",
+                "Povrate novca rješavaju App Store i Google Play prema svojim pravilima; zatraži ga u trgovini u kojoj si kupio. Ako trgovina vrati novac za kupnju prije kraja izazova, igra tog ljubimca ponovno se pauzira. Slike i videozapisi nastali nakon kupnje ostaju. Mješanac ili domaća mačka koji su prije kupnje bili besplatni ne pauziraju se, nego se vraćaju na besplatni plan: izazov završava bez certifikata, ponovno vrijede pravila besplatnog plana, a ljubimac ponovno prikazuje osnovni skup slika i videozapisa. Ako kasnije ponovno kupiš izazov za tog ljubimca, novom kupnjom počinje novih 12 tjedana.",
                 "Nakon kraja igre (sklonište) kupnja ne otključava ljubimca; novi izazov znači novog ljubimca i novu kupnju.",
                 "Želje (stvari za ljubimca, kad budu dostupne): dijete može tražiti, ali kupiti može samo roditelj, u vlastitoj aplikaciji. Kupljeni predmet pripada ljubimcu za kojeg je kupljen i služi samo za izgled – ne utječe na igru, ocjenu ni certifikat. Nakon kraja igre ili brisanja ljubimca kupnja ostaje iskorištena i novac se ne vraća. Ako trgovina vrati novac za kupnju, predmet se uklanja (kod poslastica – neiskorištene poslastice).",
                 "Ako izbrišeš ljubimca, dijete ili račun dok kupljeni izazov još traje, kupnja ostaje iskorištena: ne prenosi se na drugog ljubimca, a brisanje nije povrat novca. Aplikacija te najprije upozori i zatraži potvrdu.",
@@ -874,7 +880,7 @@ const hr: Dictionary = {
               items: [
                 "Slike i videozapise ljubimaca generira umjetna inteligencija (AI) isključivo na temelju opisa ljubimca (pasmina, boja, dlaka i slično), nikad na temelju podataka o tvojoj obitelji. To su ilustracije simuliranog ljubimca i ne moraju savršeno odgovarati nijednoj stvarnoj životinji ni standardu pasmine.",
                 "Gdje ih prikazujemo javno, primjerice portrete pasmina na ovoj mrežnoj stranici, označeni su kao sadržaj generiran umjetnom inteligencijom.",
-                "Izgled nije nužno jedinstven: ljubimci iste plaćene pasmine i boje mogu dijeliti iste slike i videozapise, a besplatni ljubimci dobivaju jedan od zajedničkih izgleda svoje pasmine. Plaćeni izazov uključuje veći skup videozapisa nego besplatni ljubimac.",
+                "Izgled nije nužno jedinstven: ljubimci iste pasmine i boje mogu dijeliti iste slike i videozapise, a besplatni ljubimci dobivaju jedan od zajedničkih izgleda svoje pasmine. Ljubimac u besplatnom tjednu ili na plaćenom izazovu ima više videozapisa od besplatnog ljubimca.",
                 "Nakon potpisivanja ugovora ili kupnje priprema slika i videozapisa može potrajati nekoliko minuta; u međuvremenu aplikacija pokazuje da se ljubimac priprema i označava ono što se još priprema.",
                 "Podaci o pasminama u aplikaciji i u enciklopediji životinja na ovoj mrežnoj stranici sažeti su iz javnih izvora koje navodimo i nije ih provjerio veterinar.",
               ],
@@ -891,7 +897,7 @@ const hr: Dictionary = {
             {
               heading: "7. Obavijesti",
               paragraphs: [
-                "Ako ih dopustiš na uređaju, aplikacija šalje push obavijesti: podsjetnike njegovatelju, upozorenja roditeljima kad ljubimac nema hrane, vode ili čistoće te vijesti o bolesti, kraju igre i završetku izazova. Naslov obavijesti može biti ime ljubimca, ako ga ima; obavijesti nikad ne sadrže ime djeteta i ne šalju se tijekom tihih sati. Dopuštenje možeš u svakom trenutku povući u postavkama uređaja; bez obavijesti njegovatelj može propustiti rutine, što utječe na igru i ocjenu. Roditelji osim toga najviše jednom po besplatnom ljubimcu dobivaju podsjetnik o izazovu kada se netko o njemu brinuo barem 5 od njegovih prvih 7 dana.",
+                "Ako ih dopustiš na uređaju, aplikacija šalje push obavijesti: podsjetnike skrbniku, upozorenja roditeljima kad ljubimcu nedostaje hrane, vode ili čistoće te vijesti o bolesti, kraju igre i kraju izazova. Naslov obavijesti može biti ime ljubimca, ako si mu ga dao; obavijesti nikad ne sadrže ime djeteta i ne šalju se u tihim satima. Dopuštenje možeš u bilo kojem trenutku povući u postavkama uređaja; bez obavijesti skrbnik može propustiti rutine, što utječe na igru i rezultat. Roditelji dobivaju i podsjetnike o besplatnom tjednu (dan prije kraja, na kraju, 7 i 30 dana kasnije) te najviše jednom po besplatnom ljubimcu podsjetnik o izazovu kad se netko brinuo o njemu barem 5 od prvih 7 dana.",
               ],
             },
             {

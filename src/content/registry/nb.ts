@@ -95,7 +95,7 @@ const nb: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "rase", "raser")} i leksikonet`,
     open: "Se rasene",
     openA11y: (many) => `Se rasene: ${lc(many)}`,
-    freePlan: (name, activity) => `Gratisplan: ${lc(name)} (${activity} som voksen); 12-ukersutfordringen kan legges til senere. Den har ingen egen raseside.`,
+    freePlan: (name, activity) => `${name} (${activity} som voksen): finnes i 12-ukersutfordringen som alle raser. Den har ingen egen raseside.`,
     otherSpecies: "Flere dyr er planlagt.",
     methodTitle: "Slik bygger vi leksikonet",
     method: [
@@ -139,7 +139,7 @@ const nb: RegistryCopy = {
     compareMax: "Du kan sammenligne opptil {max} raser.",
     azTitle: "Alle raser A–Å",
     azIntro: "Alle rasene i leksikonet i alfabetisk rekkefølge.",
-    freePlanTitle: "Gratisplan",
+    freePlanTitle: "Uten stamtavle",
     guideTitle: "Slik velger du rase",
     guide: () => [
       "Begynn med det husstanden din kan gi hver dag: tid til mosjon, pelsstell og plass. Hver raseside viser disse behovene i en oversikt med den navngitte kilden til hver verdi; der kildene er uenige, vises alle verdiene.",
@@ -290,10 +290,10 @@ const nb: RegistryCopy = {
       `Skrittmål = minutter daglig mosjon × ${p.per_minute}${NB}skritt: et voksent dyr får ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)}${NB}${hours(p.minutes / 60)}` : `${p.minutes}${NB}minutter`}, altså ${f.num(p.steps)}${NB}skritt om dagen.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Lærer kommandoer langsommere enn blandingshunden i gratisplanen (${f.num(p.multiplier)}× dens tempo).`
+        ? `Lærer kommandoer langsommere enn blandingshunden (${f.num(p.multiplier)}× dens tempo).`
         : p.multiplier === 1
-          ? "Lærer kommandoer like raskt som blandingshunden i gratisplanen."
-          : `Lærer kommandoer ${f.num(p.multiplier)}× så raskt som blandingshunden i gratisplanen.`,
+          ? "Lærer kommandoer like raskt som blandingshunden."
+          : `Lærer kommandoer ${f.num(p.multiplier)}× så raskt som blandingshunden.`,
     senior_share: (p, f) => `Blir senior i måned ${p.months} (${f.num(p.months / 12, 1)}${NB}år) – den siste fjerdedelen av rasens forventede levetid.`,
     walk_sensor: () => "Turene teller ekte skritt fra Apple Helse eller Health Connect (med tillatelse, bare lesetilgang) og telefonens bevegelsessensor – ingen GPS.",
     play_instead_of_steps: (p, f) =>

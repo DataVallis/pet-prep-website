@@ -22,7 +22,7 @@ const en: Dictionary = {
   nav: { home: "Home", menu: "Menu", close: "Close menu", skip: "Skip to content" },
   lang: { label: "Language", switchTo: "Switch language" },
   cta: {
-    primary: "Start free with a mixed breed",
+    primary: "Try it free for 7 days",
     secondary: "See how it works",
     earlyAccess: "Get early access",
     earlyAccessSubject: "PetPrep early access",
@@ -43,7 +43,7 @@ const en: Dictionary = {
     screensNote: "App screens shown on this site are product previews; the final app may look slightly different.",
     perPet: "per pet",
     free: "Free",
-    forever: "forever",
+    trialPeriod: "for 7 days",
     notFoundTitle: "This page ran off the leash.",
     notFoundText: "The page you are looking for does not exist or has moved.",
     notFoundCta: "Back to the home page",
@@ -76,17 +76,18 @@ const en: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Mixed breed",
-      text: "The full simulation with a lifelike mixed-breed pet.",
+      name: "Free first week",
+      text: "Your family's first pet starts with the full challenge, free for 7 days. No card needed.",
       features: [
+        "Any dog or cat breed and colour, also a mixed breed",
         "Daily care with real consequences",
         "Real walks counted in real steps from the phone",
         "Parent dashboard, traffic light and Care Score",
-        "Quiet hours and a pause button",
-        "Photorealistic image of your pet and short videos",
-        "Add the 12-week challenge later, with the same pet",
+        "Every image and AI video of your pet",
+        "A report on the week and a preview of the certificate",
+        "No automatic charge: without a purchase, the pet simply sleeps",
       ],
-      cta: "Start free",
+      cta: "Start the free week",
     },
     challenge: {
       name: "The 12-week PetPrep Challenge",
@@ -94,7 +95,7 @@ const en: Dictionary = {
       unit: "per pet · 12 weeks",
       text: "For families who want the full experience and a certificate at the end.",
       features: [
-        "Everything in Mixed breed",
+        "Everything in the free week, for the full 12 weeks",
         "Any breed, such as the [Border Collie](breed:border_collie), or the mixed breed and domestic cat",
         "Your pet's moods as AI videos",
         "Certificate of Responsibility",
@@ -104,7 +105,7 @@ const en: Dictionary = {
       cta: "Choose the challenge",
     },
     note:
-      "Purchases are made in the app through the App Store or Google Play. A second pet in the same family is a separate challenge. Prices include VAT where applicable.",
+      "Purchases are made in the app through the App Store or Google Play. One free week per family; a second pet in the same family is a separate challenge. Families who already have a free mixed-breed dog or domestic cat keep it free. Prices include VAT where applicable.",
   },
   earlyAccess: {
     title: "Get early access",
@@ -122,7 +123,7 @@ const en: Dictionary = {
     forBreed: "Early access for the breed: {mid}",
   },
   appPrompt: {
-    default: { title: "Is your child asking for a pet?", text: "Let them look after a realistic AI dog or cat in the PetPrep app first: feeding, walks and cleaning up, every day. The first pet is free." },
+    default: { title: "Is your child asking for a pet?", text: "Let them look after a realistic AI dog or cat in the PetPrep app first: feeding, walks and cleaning up, every day. The first 7 days are free." },
     breed: { title: "Thinking about this breed?", text: "Live with one in the PetPrep app for 12 weeks before you decide: its real exercise needs, care and daily routine." },
     care: { title: "Planning a pet for your family?", text: "Try the daily care in the PetPrep app first: a realistic AI dog or cat that needs feeding, walks and cleaning up every day." },
     button: "Tell me when it’s out",
@@ -149,7 +150,7 @@ const en: Dictionary = {
       title: "Ready for a pet. There for its whole life.",
       lead:
         "Before a real pet comes home, your child cares for a lifelike AI pet for 12 weeks — feeding, cleaning up and going on real walks. You see every day whether they are truly ready.",
-      trust: ["Mixed-breed pet free forever", "No ads, no chat with strangers", "No email needed for kids"],
+      trust: ["First 7 days free, no card", "No ads, no chat with strangers", "No email needed for kids"],
     },
     phone: {
       petName: "Luna",
@@ -237,7 +238,7 @@ const en: Dictionary = {
         },
       ],
       how: "How to start: create an account as a parent, add yourself as the carer profile and log in with the 6-digit code — on the same phone or another one.",
-      note: "Available today: the free mixed-breed dog and domestic cat, and the 12-week challenge with either of them or with any dog or cat breed in the [animal register](page:animals).",
+      note: "Available today: the 12-week challenge with any dog or cat breed in the [animal register](page:animals), also the mixed-breed dog and the domestic cat. The first 7 days are free.",
       link: "How to use PetPrep on your own",
     },
     after: {
@@ -267,7 +268,7 @@ const en: Dictionary = {
     },
     pricing: { eyebrow: "Pricing", title: "Simple, fair pricing." },
     faq: { title: "Questions parents ask", link: "All questions" },
-    final: { title: "Ready for a pet?", text: "Find out in 12 weeks. Start free, on iPhone or Android." },
+    final: { title: "Ready for a pet?", text: "Find out in 12 weeks. The first 7 days are free, on iPhone or Android." },
   },
   pages: {
     howItWorks: {
@@ -286,7 +287,7 @@ const en: Dictionary = {
           heading: "From first tap to certificate",
           items: [
             { title: "The parent creates the family", text: "You register with Google, Apple or your email. Add each child with a nickname and, optionally, a birth year. That is all we ask about your child." },
-            { title: "You choose the pet", text: "Pick the breed (the mixed breed is free), where the pet comes from — adopted from a shelter or bought from a breeder — and its age on arrival: puppy, young, adult or senior." },
+            { title: "You choose the pet", text: "Pick the breed and colour (also a mixed breed with its own look) and where the pet comes from — adopted from a shelter or bought from a breeder. Every new pet arrives as a puppy or kitten. Your family's first pet is free for 7 days." },
             { title: "Your child logs in with a code", text: "You get a 6-digit code valid for 15 minutes. Your child types it on their phone — no email and no password. A lost phone? Sign them out of every device with one tap." },
             { title: "The Responsibility Contract", text: "Your child signs a promise with a finger. Signing is the pet's birth: needs start counting from that moment, so nothing is lost if they sign later." },
             { title: "Twelve weeks of care", text: "Feeding in the right time windows, fresh water, cleaning up and a daily walk with real steps — plus training, play and the grooming the breed needs. As the pet grows, its needs change." },
@@ -411,7 +412,7 @@ const en: Dictionary = {
             { title: "A name for the pet", text: "Give the pet a name and change it anytime — for example to match the real pet you bring home later." },
             { title: "One phone for the family", text: "Play as switches the phone to your child's game. Getting back to the parent view always needs your sign-in." },
             { title: "Sign in your way", text: "Google, Apple or email and password. Children always log in with a code." },
-            { title: "Upgrade a free pet", text: "Start the 12-week challenge with the free pet your child already has, and choose whether the Care Score so far is kept." },
+            { title: "Upgrade a free pet", text: "Already have a free mixed-breed dog or domestic cat? Start the 12-week challenge with it and choose whether the Care Score so far is kept." },
           ],
         },
         {
@@ -481,13 +482,13 @@ const en: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Pricing — PetPrep is free to start, €49.99 for the 12-week challenge",
+        title: "Pricing — 7 days free, then €49.99 for the 12-week challenge",
         description:
-          "The mixed-breed pet is free forever. The 12-week PetPrep Challenge costs €49.99 per pet as a one-time purchase. One price for siblings sharing a pet. You can also upgrade your free pet.",
+          "Your family's first pet is free for 7 days, no card needed. The 12-week PetPrep Challenge costs €49.99 per pet as a one-time purchase, and the free week counts towards it. One price for siblings sharing a pet.",
       },
       eyebrow: "Pricing",
       title: "Simple, fair pricing.",
-      lead: "Start free with a mixed-breed pet. Buy the full 12-week challenge when you are ready — the 12 weeks start with the purchase. It also works with the free pet your child already looks after.",
+      lead: "Start with 7 free days, no card needed. Buy the 12-week challenge when you are ready: the same pet carries on, and the free week counts as the first of the 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -495,7 +496,7 @@ const en: Dictionary = {
           id: "wishes",
           heading: "Wishes — things for your pet",
           intro:
-            "In the app, your child asks for things for their pet; you decide and buy. Your child never sees a price. Items are looks only: they never change needs, the Care Score or the certificate. Also available for the free mixed-breed dog and domestic cat.",
+            "In the app, your child asks for things for their pet; you decide and buy. Your child never sees a price. Items are looks only: they never change needs, the Care Score or the certificate. Also available during the free week and for free pets families already have.",
           head: ["Item", "Price"],
           rows: [
             ["Bed (cat: basket)", "€5.99"],
@@ -523,16 +524,17 @@ const en: Dictionary = {
           type: "faq",
           heading: "Pricing questions",
           items: [
-            { q: "Is the free version really free?", a: "Yes. The mixed-breed pet is free forever, with the full simulation, real walks and the parent dashboard." },
+            { q: "Is the free week really free?", a: "Yes. Your family's first pet gets the full 12-week challenge free for its first 7 days: any breed, every image and video, real walks and the parent dashboard. No card is needed and nothing is charged automatically. One free week per family." },
+            { q: "What happens after the 7 days?", a: "If you do not buy, the pet falls asleep: its needs stop and nothing is lost. Your child is never asked to pay. When you buy the challenge (€49.99, one-time, no subscription), the same pet wakes up and carries on, and the free week counts as week 1 of the 12. At the end of the week you get a report and a preview of the certificate." },
             { q: "What does the challenge include?", a: "Demanding breeds such as the [Border Collie](breed:border_collie), your pet's moods as AI videos, the Certificate of Responsibility at the end and access for both parents. You can choose it with the mixed-breed dog or domestic cat too." },
-            { q: "Can we upgrade the free pet my child already has?", a: "Yes, as long as the free mixed-breed dog or domestic cat is still in the game. In the parent app, start the 12-week challenge from your child's card. The pet stays the same: name, look, age and learned commands. The 12 weeks, the Care Score and the certificate count from the purchase; earlier days stay in the history, marked “before the challenge”, and do not count. The price is the same: €49.99, one-time, no subscription. Mixed-breed dogs created in an early version of the app cannot be upgraded; the app tells you if this applies to yours." },
+            { q: "Can we upgrade the free pet my child already has?", a: "Yes. Families who got a free mixed-breed dog or domestic cat before the free week replaced it keep it free, and can upgrade it as long as it is still in the game. In the parent app, start the 12-week challenge from your child's card. The pet stays the same: name, look, age and learned commands. The 12 weeks, the Care Score and the certificate count from the purchase; earlier days stay in the history, marked “before the challenge”, and do not count. The price is the same: €49.99, one-time, no subscription. Mixed-breed dogs created in an early version of the app cannot be upgraded; the app tells you if this applies to yours." },
             { q: "Can a challenge pet go back to the free plan?", a: "Not by choice. A mixed-breed dog or domestic cat returns to the free plan only if the store refunds the purchase; the challenge then ends without a certificate. If you buy the challenge again later, a new 12 weeks start." },
-            { q: "Will the app push me to buy?", a: "No. If your child cared for a free pet on at least 5 of its first 7 days, you get one notification and a card on your dashboard about the challenge — once per pet, never during quiet hours. Your child never sees prices or this reminder." },
+            { q: "Will the app push me to buy?", a: "No. During the free week you see in your app how many days are left. Reminders go to parents only: the day before the week ends, when it ends, 7 days later and 30 days later, then never again, and never during quiet hours. Your child never sees prices, a countdown or a reminder." },
             { q: "Do siblings pay twice?", a: "No. Children who share one pet pay one price. A second pet in the family is a separate challenge." },
             { q: "How do I pay?", a: "In the app, through the App Store or Google Play. Refunds are handled by your store account." },
             { q: "What are Wishes, and can my child buy things alone?", a: "Your child can ask for a bed, bowls, a toy or treats for their pet — up to three open requests at a time. You get a notification and either buy it or choose \u201cNot now\u201d. Your child never sees prices and cannot buy anything in the child app." },
             { q: "Do bought items make the game easier?", a: "No. Items are looks only. They never change needs, the Care Score or the certificate, and there is no vet or medicine in Wishes — never \u201cpay to save your pet\u201d." },
-            { q: "Is it the same for adults?", a: "Yes. If you use PetPrep on your own to try a breed, the same applies: the mixed breed is free forever and the 12-week challenge costs €49.99 per pet." },
+            { q: "Is it the same for adults?", a: "Yes. If you use PetPrep on your own to try a breed, the same applies: the first 7 days are free and the 12-week challenge costs €49.99 per pet." },
           ],
         },
       ],
@@ -559,7 +561,7 @@ const en: Dictionary = {
             { q: "Can siblings share a pet?", a: "Yes. Each child signs their own contract, every action is credited to whoever did it and each child gets their own fair Care Score." },
             { q: "What about school and bedtime?", a: "Set quiet hours. The pet slows down, nothing is sent and meals that fall entirely in quiet hours are handled by you." },
             { q: "Is it scary for children?", a: "No. Consequences are real but gentle: the pet goes to the vet or the shelter, never anything graphic, and there is always a fresh start." },
-            { q: "Which animals are available?", a: "[Dogs](species:dog) and [cats](species:cat) today: a free mixed-breed dog and domestic cat, and the 12-week challenge with either of them or with any breed in the [animal register](page:animals), which also lists their sourced needs. More species are planned." },
+            { q: "Which animals are available?", a: "[Dogs](species:dog) and [cats](species:cat) today: the 12-week challenge with any breed in the [animal register](page:animals), which also lists their sourced needs, or with a mixed-breed dog or domestic cat. Your family's first pet is free for 7 days. More species are planned." },
             { q: "Which languages?", a: "The app is in English and Slovenian; this website is in 15 languages. More app languages are coming as PetPrep launches in new countries." },
             { q: "What happens after we get a real pet?", a: "“My real pet” will be a separate part of the app for your real animal. You will be able to use it without doing the 12-week challenge first, and the virtual pet stays. It is planned." },
             { q: "Can my child play with the pet?", a: "Yes. In the 12-week challenge your child can play ball or cuddle the pet whenever they like, and a cat chases a feather wand. Play lifts the pet's mood but never changes the Care Score." },
@@ -653,9 +655,13 @@ const en: Dictionary = {
           heading: "Business model",
           head: ["Stream", "Model", "Status"],
           rows: [
-            ["Mixed-breed pet", "Free forever (acquisition)", "Decided"],
+            [
+        "7-day free trial",
+        "Family's first pet, the full challenge, no card; then €49.99 (acquisition)",
+        "In the app",
+      ],
             ["12-week PetPrep Challenge", "€49.99 per pet, one-time purchase", "Decided"],
-            ["Wishes — things for the pet (looks only)", "In-app purchases: €5.99 per item, treats €2.99 for 10, bundle €15.99; also in the free version", "Built, store purchase coming soon"],
+            ["Wishes — things for the pet (looks only)", "In-app purchases: €5.99 per item, treats €2.99 for 10, bundle €15.99; also during the free week", "Built, store purchase coming soon"],
             ["Partner offers", "Commissions from stores, insurers, vets and trainers", "Planned"],
             ["AI assistant for the real pet", "Subscription", "Planned"],
             ["DNA tests for dogs and cats", "Test sales and partner commission", "Planned"],
@@ -896,7 +902,7 @@ const en: Dictionary = {
             {
               heading: "3. The 12-week challenge, Care Score and certificate",
               items: [
-                "The challenge lasts 12 weeks (84 programme days) and starts with the purchase; each carer has their own finish. Time while the game is waiting for payment does not count towards the 12 weeks. If you upgrade a free pet to the challenge, the 12 weeks also start with the purchase; the pet's age does not reset, and the days before the purchase stay visible in the history, marked “before the challenge”, but count neither towards the 12 weeks nor towards the Care Score or the certificate.",
+                "The challenge lasts 12 weeks (84 programme days) and starts with the purchase or, for a pet with the free week, at its birth (when the contract is signed); the free week counts towards the 12 weeks. Each carer has their own finish. Time while the game is waiting for payment does not count towards the 12 weeks. If you upgrade a free pet to the challenge, the 12 weeks start with the purchase; the pet's age does not reset, and the days before the purchase stay visible in the history, marked “before the challenge”, but count neither towards the 12 weeks nor towards the Care Score or the certificate.",
                 "The Care Score (0–100) shows what share of the expected routines (feeding, water, cleaning, the walk, a training session) the carer did themselves; each illness of the pet lowers it. Time while the game is stopped, while the pet is at the vet, and quiet hours never count against the carer.",
                 "After 12 weeks a final score is recorded and does not change later; care after the challenge does not affect it. With a score of 70 or more you can create a Responsibility Certificate (PDF) in the app; below 70 you get a challenge report.",
                 "If food, water or cleanliness stays at 0% for 24 hours, the pet is “taken to the shelter” (game over). The game with that pet ends, there is no certificate, and you get a challenge report.",
@@ -907,12 +913,12 @@ const en: Dictionary = {
             {
               heading: "4. Free and paid features, purchases and refunds",
               items: [
-                "The mixed-breed dog and the domestic cat are free forever and are the way to try PetPrep; there is no free trial of the challenge. A free pet has no 12-week programme and no certificate, the parent sees the last 7 days of history, and the pet has a basic set of images and videos.",
+                "The family's first new pet gets a free week: the full challenge for 7 days from its birth, with every image and video, no payment details and no automatic charge. There is one free week per family. If no one buys the challenge, the pet sleeps after the 7 days: its needs stop and nothing is lost, until a parent buys the challenge and the same pet carries on. Mixed-breed dogs and domestic cats created free before the free week was introduced stay free: a free pet has no 12-week programme and no certificate, the parent sees the last 7 days of history, and the pet has a basic set of images and videos.",
                 "The 12-week PetPrep Challenge is a one-time purchase, not a subscription (€49.99 in Slovenia; the store shows the price for your country). In the current version of the app you can choose it with any breed, including the mixed-breed dog and the domestic cat. One purchase is one challenge for one pet; each new challenge with a new pet is a new purchase. Siblings caring for the same pet pay once.",
                 "A parent can upgrade a free mixed-breed dog or domestic cat that someone already looks after to the challenge, at the same price and with the same pet. An upgrade is not possible after a game over or for mixed-breed dogs created in an early version of the app; the app shows when this applies. A pet on the challenge (including an upgraded pet and a mixed-breed dog or domestic cat chosen for the challenge) cannot be switched back to the free plan; only a refund returns a mixed-breed dog or domestic cat to it (see below).",
                 "A parent buys in their own app through the App Store or Google Play; there are no purchases in the child's app. The store processes the payment under its own terms.",
                 "You can create a challenge pet before buying. Until the challenge is paid, the game is paused: the pet waits safely, its needs do not drop and nothing gets worse. Once you buy, the game continues where it stopped.",
-                "Refunds are handled by the App Store and Google Play under their own rules; request one from the store where you bought. If the store refunds a purchase before the challenge is finished, that pet's game is paused again. Images and videos created after the purchase remain. A mixed-breed dog or domestic cat is not paused but returns to the free plan: the challenge ends without a certificate, the free-plan rules apply again and the pet shows its basic set of images and videos again. If you later buy the challenge again for that pet, a new 12 weeks start with the new purchase.",
+                "Refunds are handled by the App Store and Google Play under their own rules; request one from the store where you bought. If the store refunds a purchase before the challenge is finished, that pet's game is paused again. Images and videos created after the purchase remain. A mixed-breed dog or domestic cat that was free before the purchase is not paused but returns to the free plan: the challenge ends without a certificate, the free-plan rules apply again and the pet shows its basic set of images and videos again. If you later buy the challenge again for that pet, a new 12 weeks start with the new purchase.",
                 "After a game over (shelter), a purchase does not unlock the pet; a new challenge is a new pet and a new purchase.",
                 "Wishes (things for the pet, once available): a child can ask, but only a parent can buy, in their own app. A bought item belongs to the pet it was bought for and is looks only — it does not affect the game, the score or the certificate. After a game over or when the pet is deleted, the purchase stays used and is not refunded. If the store refunds the purchase, the item (for treats, the unused treats) is removed.",
                 "If you delete a pet, a child or the account while a purchased challenge is still running, the purchase stays used: it does not move to another pet and deleting is not a refund. The app warns you first and asks you to confirm.",
@@ -928,7 +934,7 @@ const en: Dictionary = {
               items: [
                 "Pet images and videos are generated by artificial intelligence (AI) only from a description of the pet (breed, colour, coat and so on), never from data about your family. They are illustrations of a simulated pet and may not perfectly match any real animal or breed standard.",
                 "Where we show them publicly, such as the breed portraits on this website, they are labelled as AI-generated.",
-                "A look is not necessarily unique: pets of the same paid breed and colour may share the same images and videos, and free pets get one of their breed's shared looks. A paid challenge includes a larger set of videos than a free pet.",
+                "A look is not necessarily unique: pets of the same breed and colour may share the same images and videos, and free pets get one of their breed's shared looks. A pet in the free week or on a paid challenge has a larger set of videos than a free pet.",
                 "After the contract is signed or a purchase is made, preparing the images and videos can take a few minutes; meanwhile the app shows that the pet is getting ready and marks whatever is still being prepared.",
                 "Breed facts in the app and in the animal register on this website are summarised from the public sources we cite and are not verified by a vet.",
               ],
@@ -945,7 +951,7 @@ const en: Dictionary = {
             {
               heading: "7. Notifications",
               paragraphs: [
-                "If you allow them on the device, the app sends push notifications: reminders to the carer, alerts to parents when a pet has no food, water or cleanliness, and news about illness, game over and the end of the challenge. A notification's title may be the pet's name, if you gave it one; notifications never contain the child's name and are not sent during quiet hours. You can withdraw permission at any time in the device settings; without notifications a carer may miss routines, which affects the game and the score. Parents also get, at most once per free pet, a reminder about the challenge when someone has looked after it on at least 5 of its first 7 days.",
+                "If you allow them on the device, the app sends push notifications: reminders to the carer, alerts to parents when a pet has no food, water or cleanliness, and news about illness, game over and the end of the challenge. A notification's title may be the pet's name, if you gave it one; notifications never contain the child's name and are not sent during quiet hours. You can withdraw permission at any time in the device settings; without notifications a carer may miss routines, which affects the game and the score. Parents also get reminders about the free week (the day before it ends, when it ends, 7 and 30 days later) and, at most once per free pet, a reminder about the challenge when someone has looked after it on at least 5 of its first 7 days.",
               ],
             },
             {

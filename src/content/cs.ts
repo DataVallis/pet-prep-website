@@ -23,7 +23,7 @@ const cs: Dictionary = {
   nav: { home: "Domů", menu: "Menu", close: "Zavřít menu", skip: "Přejít na obsah" },
   lang: { label: "Jazyk", switchTo: "Změnit jazyk" },
   cta: {
-    primary: "Začít zdarma s křížencem",
+    primary: "Vyzkoušejte 7 dní zdarma",
     secondary: "Podívat se, jak to funguje",
     earlyAccess: "Získat předběžný přístup",
     earlyAccessSubject: "PetPrep – předběžný přístup",
@@ -44,7 +44,7 @@ const cs: Dictionary = {
     screensNote: "Obrazovky aplikace na tomto webu jsou jen náhledy; hotová aplikace může vypadat trochu jinak.",
     perPet: "za mazlíčka",
     free: "Zdarma",
-    forever: "navždy",
+    trialPeriod: "na 7 dní",
     notFoundTitle: "Tahle stránka se utrhla z vodítka.",
     notFoundText: "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.",
     notFoundCta: "Zpět na úvodní stránku",
@@ -77,17 +77,18 @@ const cs: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Kříženec",
-      text: "Celá simulace s realistickým mazlíčkem – křížencem.",
+      name: "První týden zdarma",
+      text: "První zvíře ve vaší rodině začíná s celou výzvou, 7 dní zdarma. Bez karty.",
       features: [
+        "Jakékoli plemeno a barva psa nebo kočky, i kříženec",
         "Každodenní péče se skutečnými důsledky",
-        "Skutečné procházky, které se měří skutečnými kroky z telefonu",
-        "Rodičovský přehled, semafor a Care Score",
-        "Klidové hodiny a tlačítko pauzy",
-        "Fotorealistický obrázek vašeho mazlíčka a krátká videa",
-        "12týdenní výzvu můžete přidat později, se stejným zvířetem",
+        "Skutečné procházky počítané ve skutečných krocích z telefonu",
+        "Rodičovský přehled, semafor a Care Score",
+        "Všechny obrázky a AI videa vašeho zvířete",
+        "Shrnutí týdne a náhled certifikátu",
+        "Žádná automatická platba: bez nákupu zvíře prostě usne",
       ],
-      cta: "Začít zdarma",
+      cta: "Začít týden zdarma",
     },
     challenge: {
       name: "12týdenní výzva PetPrep",
@@ -95,7 +96,7 @@ const cs: Dictionary = {
       unit: "za mazlíčka · 12 týdnů",
       text: "Pro rodiny, které chtějí celý zážitek a na konci certifikát.",
       features: [
-        "Vše z plánu Kříženec",
+        "Vše z týdne zdarma, po celých 12 týdnů",
         "Jakékoli plemeno, například [border kolie](breed:border_collie), nebo kříženec a domácí kočka",
         "Nálady vašeho mazlíčka v podobě AI videí",
         "Certifikát odpovědnosti",
@@ -105,7 +106,7 @@ const cs: Dictionary = {
       cta: "Vybrat výzvu",
     },
     note:
-      "Platí se v aplikaci přes App Store nebo Google Play. Druhý mazlíček ve stejné rodině je samostatná výzva. Ceny jsou včetně DPH, pokud se uplatňuje.",
+      "Nákupy probíhají v aplikaci přes App Store nebo Google Play. Jeden týden zdarma na rodinu; druhé zvíře ve stejné rodině je samostatná výzva. Rodiny, které už mají psa křížence nebo domácí kočku zdarma, si je ponechají zdarma. Ceny včetně DPH, pokud se uplatňuje.",
   },
   earlyAccess: {
     title: "Získejte předběžný přístup",
@@ -123,7 +124,7 @@ const cs: Dictionary = {
     forBreed: "Předběžný přístup pro plemeno: {mid}",
   },
   appPrompt: {
-    default: { title: "Přeje si vaše dítě domácího mazlíčka?", text: "Nechte ho nejdřív v aplikaci PetPrep pečovat o realistického AI psa nebo kočku: krmení, procházky a úklid, každý den. První mazlíček je zdarma." },
+    default: { title: "Přeje si vaše dítě domácího mazlíčka?", text: "Ať se nejdřív stará o realistického AI psa nebo kočku v aplikaci PetPrep: krmení, procházky a uklízení, každý den. Prvních 7 dní je zdarma." },
     breed: { title: "Uvažujete o tomto plemeni?", text: "Než se rozhodnete, prožijte s ním 12 týdnů v aplikaci PetPrep: s jeho skutečnou potřebou pohybu, péčí a každodenním režimem." },
     care: { title: "Plánujete mazlíčka pro svou rodinu?", text: "Vyzkoušejte si nejdřív každodenní péči v aplikaci PetPrep: realistický AI pes nebo kočka, kteří každý den potřebují krmení, procházky a úklid." },
     button: "Dejte mi vědět, až vyjde",
@@ -150,7 +151,7 @@ const cs: Dictionary = {
       title: "Připraveni na mazlíčka. Po jeho boku celý život.",
       lead:
         "Než k vám domů přijde skutečný mazlíček, bude se o realistického AI mazlíčka 12 týdnů starat vaše dítě – krmit ho, uklízet po něm a chodit s ním na skutečné procházky. Každý den uvidíte, jestli je opravdu připravené.",
-      trust: ["Kříženec zdarma navždy", "Žádné reklamy, žádný chat s cizími lidmi", "Děti nepotřebují e-mail"],
+      trust: ["Prvních 7 dní zdarma, bez karty", "Žádné reklamy, žádný chat s cizími lidmi", "Děti nepotřebují e-mail"],
     },
     phone: {
       petName: "Luna",
@@ -238,7 +239,7 @@ const cs: Dictionary = {
         },
       ],
       how: "Jak na to: založte si účet rodiče, přidejte sebe jako profil pečovatele a přihlaste se šestimístným kódem – na stejném nebo jiném telefonu.",
-      note: "Už dnes si můžete vybrat křížence a domácí kočku zdarma a 12týdenní výzvu s jedním z nich nebo s kterýmkoli plemenem psa či kočky z [encyklopedie zvířat](page:animals).",
+      note: "Dostupné už dnes: 12týdenní výzva s jakýmkoli plemenem psa nebo kočky z [registru zvířat](page:animals), i se psem křížencem a domácí kočkou. Prvních 7 dní je zdarma.",
       link: "Jak používat PetPrep sami",
     },
     after: {
@@ -268,7 +269,7 @@ const cs: Dictionary = {
     },
     pricing: { eyebrow: "Ceník", title: "Jednoduché, férové ceny." },
     faq: { title: "Na co se rodiče ptají", link: "Všechny otázky" },
-    final: { title: "Připraveni na mazlíčka?", text: "Zjistěte to za 12 týdnů. Začněte zdarma na iPhonu nebo Androidu." },
+    final: { title: "Připraveni na mazlíčka?", text: "Zjistěte to za 12 týdnů. Prvních 7 dní je zdarma, na iPhonu nebo Androidu." },
   },
   pages: {
     howItWorks: {
@@ -287,7 +288,7 @@ const cs: Dictionary = {
           heading: "Od prvního klepnutí k certifikátu",
           items: [
             { title: "Rodič založí rodinu", text: "Zaregistrujete se přes Google, Apple nebo e-mail. Každé dítě přidáte s přezdívkou a případně rokem narození. Víc se na vaše dítě neptáme." },
-            { title: "Vyberete mazlíčka", text: "Zvolíte plemeno (kříženec je zdarma), původ – z útulku, nebo od chovatele – a věk při příchodu domů: štěně, mladý, dospělý nebo senior." },
+            { title: "Vyberete mazlíčka", text: "Vyberete plemeno a barvu (i křížence s vlastním vzhledem) a odkud zvíře pochází – adoptované z útulku, nebo koupené od chovatele. Každé nové zvíře přichází jako štěně nebo kotě. První zvíře ve vaší rodině je 7 dní zdarma." },
             { title: "Dítě se přihlásí kódem", text: "Dostanete šestimístný kód platný 15 minut. Dítě ho zadá do svého telefonu – bez e-mailu a bez hesla. Ztracený telefon? Jedním klepnutím ho odhlásíte ze všech zařízení." },
             { title: "Smlouva o odpovědnosti", text: "Dítě slib podepíše prstem. Podpisem se mazlíček narodí: jeho potřeby se začnou počítat až od té chvíle, takže pozdější podpis nic neubere." },
             { title: "Dvanáct týdnů péče", text: "Krmení ve správných časech, čerstvá voda, uklízení a denní procházka se skutečnými kroky – k tomu výcvik, hra a péče, kterou plemeno potřebuje. Jak mazlíček roste, mění se jeho potřeby." },
@@ -412,7 +413,7 @@ const cs: Dictionary = {
             { title: "Jméno pro mazlíčka", text: "Dejte mazlíčkovi jméno a změňte ho, kdykoli chcete – třeba aby odpovídalo skutečnému zvířeti, které si později přivedete domů." },
             { title: "Jeden telefon pro celou rodinu", text: "Volbou Hrát jako přepnete telefon do hry dítěte. Zpět do rodičovského přehledu se vždy dostanete jen se svým přihlášením." },
             { title: "Přihlášení podle vás", text: "Google, Apple nebo e-mail a heslo. Děti se vždy přihlašují kódem." },
-            { title: "Upgrade mazlíčka zdarma", text: "Spusťte 12týdenní výzvu s mazlíčkem zdarma, kterého už dítě má, a zvolte, jestli se dosavadní Care Score zachová." },
+            { title: "Upgrade mazlíčka zdarma", text: "Už máte psa křížence nebo domácí kočku zdarma? Spusťte s ním 12týdenní výzvu a zvolte, jestli se dosavadní Care Score zachová." },
           ],
         },
         {
@@ -482,13 +483,13 @@ const cs: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Ceník – PetPrep začíná zdarma, 12týdenní výzva za 49,99 €",
+        title: "Ceník – 7 dní zdarma, pak 49,99 € za 12týdenní výzvu",
         description:
-          "Kříženec je zdarma navždy. 12týdenní výzva PetPrep stojí 49,99 € za mazlíčka jako jednorázový nákup. Sourozenci, kteří se o mazlíčka dělí, platí jednu cenu. Také jako upgrade vašeho bezplatného zvířete.",
+          "První zvíře ve vaší rodině je 7 dní zdarma, bez karty. 12týdenní výzva PetPrep stojí 49,99 € za zvíře jako jednorázový nákup a týden zdarma se do ní počítá. Jedna cena pro sourozence, kteří sdílejí zvíře.",
       },
       eyebrow: "Ceník",
       title: "Jednoduché, férové ceny.",
-      lead: "Začněte zdarma s křížencem. Celou 12týdenní výzvu si kupte, až budete chtít – 12 týdnů začne běžet až nákupem. Funguje to i se zvířetem zdarma, o které se vaše dítě už stará.",
+      lead: "Začněte 7 dny zdarma, bez karty. 12týdenní výzvu si kupte, až budete připraveni: stejné zvíře pokračuje a týden zdarma se počítá jako první z 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -496,7 +497,7 @@ const cs: Dictionary = {
           id: "wishes",
           heading: "Přání – věci pro vašeho mazlíčka",
           intro:
-            "Dítě si v aplikaci řekne o věci pro svého mazlíčka; vy rozhodnete a koupíte. Dítě cenu nikdy nevidí. Předměty mění jen vzhled: nikdy neovlivní potřeby, Care Score ani certifikát. Dostupné i u bezplatného křížence a domácí kočky.",
+            "V aplikaci si dítě žádá věci pro své zvíře; vy rozhodnete a koupíte. Dítě nikdy nevidí cenu. Věci mění jen vzhled: nikdy potřeby, Care Score ani certifikát. Dostupné i během týdne zdarma a pro zvířata zdarma, která rodiny už mají.",
           head: ["Předmět", "Cena"],
           rows: [
             ["Pelíšek (kočka: košík)", "5,99 €"],
@@ -524,16 +525,17 @@ const cs: Dictionary = {
           type: "faq",
           heading: "Otázky o cenách",
           items: [
-            { q: "Je verze zdarma opravdu zdarma?", a: "Ano. Kříženec je zdarma navždy, a to s celou simulací, skutečnými procházkami i rodičovským přehledem." },
+            { q: "Je týden zdarma opravdu zdarma?", a: "Ano. První zvíře ve vaší rodině dostane celou 12týdenní výzvu prvních 7 dní zdarma: jakékoli plemeno, všechny obrázky a videa, skutečné procházky a rodičovský přehled. Karta není potřeba a nic se automaticky neúčtuje. Jeden týden zdarma na rodinu." },
+            { q: "Co se stane po 7 dnech?", a: "Pokud nekoupíte, zvíře usne: jeho potřeby se zastaví a nic se neztratí. Dítě nikdy nežádáme o zaplacení. Když výzvu koupíte (49,99 €, jednorázově, bez předplatného), stejné zvíře se probudí a pokračuje a týden zdarma se počítá jako 1. z 12 týdnů. Na konci týdne dostanete shrnutí a náhled certifikátu." },
             { q: "Co výzva zahrnuje?", a: "Náročná plemena, jako je [border kolie](breed:border_collie), nálady vašeho mazlíčka v podobě AI videí, na konci Certifikát odpovědnosti a přístup pro oba rodiče. Vybrat si ji můžete i s křížencem nebo domácí kočkou." },
-            { q: "Můžeme převést na výzvu bezplatné zvíře, které už naše dítě má?", a: "Ano, pokud je bezplatný kříženec nebo domácí kočka ještě ve hře. V rodičovské aplikaci spusťte výzvu z karty dítěte. Zvíře zůstává stejné: jméno, vzhled, věk i naučené povely. 12 týdnů, Care Score i certifikát se počítají od nákupu; dřívější dny zůstávají v historii, označené jako dny před výzvou, a nepočítají se. Cena je stejná: 49,99 € jednorázově, bez předplatného. Křížence vytvořené v rané verzi aplikace převést nelze; aplikace vám řekne, jestli se to týká toho vašeho." },
+            { q: "Můžeme převést na výzvu bezplatné zvíře, které už naše dítě má?", a: "Ano. Rodiny, které dostaly psa křížence nebo domácí kočku zdarma dřív, než je nahradil týden zdarma, si je ponechají zdarma a mohou je upgradovat, dokud jsou ve hře. V rodičovské aplikaci spusťte výzvu z karty dítěte. Zvíře zůstává stejné: jméno, vzhled, věk a naučené povely. 12 týdnů, Care Score a certifikát se počítají od nákupu; dřívější dny zůstanou v historii označené „před výzvou“ a nepočítají se. Cena je stejná: 49,99 € jednorázově, bez předplatného. Křížence vytvořené v rané verzi aplikace upgradovat nelze; aplikace vám řekne, jestli se to týká toho vašeho." },
             { q: "Může se zvíře z výzvy vrátit do bezplatného plánu?", a: "Ne na přání. Kříženec nebo domácí kočka se do bezplatného plánu vrátí jen tehdy, když obchod vrátí peníze za nákup; výzva pak skončí bez certifikátu. Když si výzvu později koupíte znovu, začne nových 12 týdnů." },
-            { q: "Bude mě aplikace tlačit do nákupu?", a: "Ne. Pokud se vaše dítě staralo o bezplatné zvíře alespoň 5 z jeho prvních 7 dnů, dostanete jedno oznámení a kartu v přehledu s informací o výzvě – jednou na zvíře a nikdy v klidových hodinách. Dítě nevidí ceny ani tuto připomínku." },
+            { q: "Bude mě aplikace tlačit do nákupu?", a: "Ne. Během týdne zdarma ve své aplikaci vidíte, kolik dní zbývá. Připomínky chodí jen rodičům: den před koncem týdne, na jeho konci, o 7 dní a o 30 dní později, pak už nikdy, a nikdy v klidových hodinách. Dítě nevidí ceny, odpočet ani připomínky." },
             { q: "Platí sourozenci dvakrát?", a: "Ne. Děti, které se dělí o jednoho mazlíčka, platí jednu cenu. Druhý mazlíček v rodině je samostatná výzva." },
             { q: "Jak zaplatím?", a: "Přímo v aplikaci přes App Store nebo Google Play. Vrácení peněz vyřizuje obchod, ve kterém jste nakupovali." },
             { q: "Co jsou Přání a může dítě něco koupit samo?", a: "Dítě může pro svého mazlíčka požádat o pelíšek, misky, hračku nebo pamlsky – najednou může mít otevřené až tři žádosti. Dostanete oznámení a věc buď koupíte, nebo zvolíte „Teď ne“. Dítě ceny nikdy nevidí a v dětské aplikaci nemůže nic koupit." },
             { q: "Usnadní koupené předměty hru?", a: "Ne. Předměty mění jen vzhled. Nikdy neovlivní potřeby, Care Score ani certifikát a v Přáních není žádný veterinář ani lék – nikdy tu nenajdete „zaplať a zachraň svého mazlíčka“." },
-            { q: "Platí to stejně pro dospělé?", a: "Ano. Pokud PetPrep používáte sami k vyzkoušení plemene, platí totéž: kříženec je zdarma navždy a 12týdenní výzva stojí 49,99 € za mazlíčka." },
+            { q: "Platí to stejně pro dospělé?", a: "Ano. Pokud PetPrep používáte sami, abyste si vyzkoušeli plemeno, platí totéž: prvních 7 dní je zdarma a 12týdenní výzva stojí 49,99 € za zvíře." },
           ],
         },
       ],
@@ -560,7 +562,7 @@ const cs: Dictionary = {
             { q: "Mohou se sourozenci o mazlíčka dělit?", a: "Ano. Každé dítě podepíše vlastní smlouvu, každý úkon se připíše tomu, kdo ho udělal, a každé dítě dostane vlastní spravedlivé Care Score." },
             { q: "A co škola a večerka?", a: "Nastavte si klidové hodiny. Mazlíček zvolní, nic se neposílá a krmení, které celé vyjde na klidové hodiny, zajistíte vy." },
             { q: "Není to pro děti strašidelné?", a: "Ne. Důsledky jsou skutečné, ale šetrné: mazlíček jde k veterináři nebo do útulku, nikdy se neděje nic drastického a vždy je možné začít znovu." },
-            { q: "Která zvířata jsou k dispozici?", a: "Dnes [psi](species:dog) a [kočky](species:cat): kříženec a domácí kočka jsou zdarma a 12týdenní výzvu si můžete vybrat s jedním z nich nebo s kterýmkoli plemenem z [encyklopedie zvířat](page:animals), kde najdete i jeho doložené potřeby. Další druhy plánujeme." },
+            { q: "Která zvířata jsou k dispozici?", a: "Dnes [psi](species:dog) a [kočky](species:cat): 12týdenní výzva s jakýmkoli plemenem z [registru zvířat](page:animals), který uvádí i jejich potřeby se zdroji, nebo se psem křížencem či domácí kočkou. První zvíře ve vaší rodině je 7 dní zdarma. Další druhy plánujeme." },
             { q: "V jakých jazycích?", a: "Aplikace je v angličtině a slovinštině, tento web v 15 jazycích. Další jazyky aplikace přibudou, až PetPrep spustíme v nových zemích." },
             { q: "Co se stane, až si pořídíme skutečného mazlíčka?", a: "„Můj skutečný mazlíček“ bude samostatná část aplikace pro vaše skutečné zvíře. Budete ji moct používat i bez dvanáctitýdenní výzvy a virtuální mazlíček zůstane. Je v plánu." },
             { q: "Může si dítě s mazlíčkem hrát?", a: "Ano. Ve 12týdenní výzvě si dítě může hrát s míčkem nebo se mazlit, kdykoli chce, a kočka honí udičku s peříčky. Hra zlepší náladu mazlíčka, ale Care Score nikdy nezmění." },
@@ -599,9 +601,13 @@ const cs: Dictionary = {
           heading: "Obchodní model",
           head: ["Zdroj příjmů", "Model", "Stav"],
           rows: [
-            ["Kříženec", "Zdarma navždy (získávání uživatelů)", "Rozhodnuto"],
+            [
+        "7denní zkušební verze zdarma",
+        "První zvíře v rodině, celá výzva, bez karty; pak 49,99 € (získávání uživatelů)",
+        "V aplikaci",
+      ],
             ["12týdenní výzva PetPrep", "49,99 € za mazlíčka, jednorázový nákup", "Rozhodnuto"],
-            ["Přání – věci pro mazlíčka (jen vzhled)", "Nákupy v aplikaci: 5,99 € za předmět, pamlsky 2,99 € za 10 kusů, balíček 15,99 €; i ve verzi zdarma", "Hotovo, nákup v obchodě brzy"],
+            ["Přání – věci pro mazlíčka (jen vzhled)", "Nákupy v aplikaci: 5,99 € za věc, pamlsky 2,99 € za 10, balíček 15,99 €; i během týdne zdarma", "Hotovo, nákup v obchodě brzy"],
             ["Nabídky partnerů", "Provize od obchodů, pojišťoven, veterinářů a trenérů", "Plánováno"],
             ["AI asistent pro skutečného mazlíčka", "Předplatné", "Plánováno"],
             ["DNA testy pro psy a kočky", "Prodej testů a provize od partnerů", "Plánováno"],
@@ -842,7 +848,7 @@ const cs: Dictionary = {
             {
               heading: "3. 12týdenní výzva, Care Score a certifikát",
               items: [
-                "Výzva trvá 12 týdnů (84 dnů programu) a začíná nákupem; každý pečovatel má svůj vlastní konec. Doba, kdy hra čeká na platbu, se do 12 týdnů nezapočítává. Pokud bezplatné zvíře převedete na výzvu, začne 12 týdnů rovněž nákupem; věk zvířete se nevynuluje a dny před nákupem zůstávají viditelné v historii, označené jako dny před výzvou, ale nepočítají se do 12 týdnů, do Care Score ani do certifikátu.",
+                "Výzva trvá 12 týdnů (84 dní programu) a začíná nákupem, nebo u zvířete s týdnem zdarma jeho narozením (podpisem smlouvy); týden zdarma se do 12 týdnů počítá. Každý pečovatel má vlastní konec. Doba, kdy hra čeká na platbu, se do 12 týdnů nepočítá. Pokud zvíře zdarma upgradujete na výzvu, 12 týdnů začíná nákupem; věk zvířete se nenuluje a dny před nákupem zůstávají viditelné v historii s označením „před výzvou“, ale nepočítají se do 12 týdnů ani do Care Score či certifikátu.",
                 "Care Score (0–100) ukazuje, jaký podíl očekávaných povinností (krmení, voda, úklid, procházka, výcvik) pečovatel splnil sám; každé onemocnění zvířete ho snižuje. Doba, kdy je hra zastavená nebo je zvíře u veterináře, i klidové hodiny se pečovateli nikdy nepočítají.",
                 "Po 12 týdnech se zapíše konečné skóre, které se už nemění; péče po skončení výzvy ho neovlivní. Při skóre 70 a více můžete v aplikaci vytvořit Certifikát odpovědnosti (PDF); při nižším skóre dostanete přehled výzvy.",
                 "Pokud jídlo, voda nebo čistota zůstanou 24 hodin na 0 %, zvíře je „odvezeno do útulku“ (konec hry). Hra s tímto zvířetem končí, certifikát se nevydává a dostanete přehled výzvy.",
@@ -853,12 +859,12 @@ const cs: Dictionary = {
             {
               heading: "4. Funkce zdarma a placené, nákupy a vrácení peněz",
               items: [
-                "Pes kříženec a domácí kočka jsou zdarma navždy a slouží k vyzkoušení PetPrepu; bezplatná zkušební verze výzvy neexistuje. Bezplatné zvíře nemá 12týdenní program ani certifikát, rodič vidí historii posledních 7 dnů a zvíře má základní sadu obrázků a videí.",
+                "První nové zvíře v rodině dostane týden zdarma: celou výzvu na 7 dní od narození, se všemi obrázky a videi, bez platebních údajů a bez automatické platby. Na rodinu připadá jeden týden zdarma. Pokud výzvu nikdo nekoupí, zvíře po 7 dnech spí: jeho potřeby se zastaví a nic se neztratí, dokud rodič výzvu nekoupí a stejné zvíře nepokračuje. Psi kříženci a domácí kočky vytvoření zdarma před zavedením týdne zdarma zůstávají zdarma: bezplatné zvíře nemá 12týdenní program ani certifikát, rodič vidí historii posledních 7 dnů a zvíře má základní sadu obrázků a videí.",
                 "12týdenní výzva PetPrep je jednorázový nákup, ne předplatné (49,99 € ve Slovinsku; obchod ukazuje cenu pro vaši zemi). V aktuální verzi aplikace si ji můžete vybrat s jakýmkoli plemenem, také s křížencem a domácí kočkou. Jeden nákup je jedna výzva pro jedno zvíře; každá nová výzva s novým zvířetem je nový nákup. Sourozenci, kteří se starají o stejné zvíře, platí jednou.",
                 "Rodič může bezplatného křížence nebo domácí kočku, o které se už někdo stará, převést na výzvu za stejnou cenu a se stejným zvířetem. Po konci hry a u kříženců vytvořených v rané verzi aplikace to možné není; aplikace ukáže, kdy to platí. Zvíře ve výzvě (také převedené zvíře a kříženec nebo domácí kočka vybraní pro výzvu) nelze přepnout zpět do bezplatného plánu; křížence nebo domácí kočku tam vrátí jen vrácení peněz (viz níže).",
                 "Rodič nakupuje ve své aplikaci přes App Store nebo Google Play; v aplikaci dítěte se nakupovat nedá. Platbu zpracuje obchod podle svých vlastních podmínek.",
                 "Zvíře pro výzvu můžete vytvořit ještě před nákupem. Dokud výzva není zaplacená, je hra pozastavená: zvíře bezpečně čeká, jeho potřeby neklesají a nic se nezhoršuje. Po nákupu hra pokračuje tam, kde se zastavila.",
-                "Vrácení peněz řeší App Store a Google Play podle svých vlastních pravidel; požádejte o ně v obchodě, kde jste nakoupili. Pokud obchod vrátí peníze za nákup dřív, než výzva skončí, hra s tímto zvířetem se znovu pozastaví. Obrázky a videa vytvořené po nákupu zůstávají. Kříženec nebo domácí kočka se přitom nepozastaví, ale vrátí se do bezplatného plánu: výzva skončí bez certifikátu, znovu platí pravidla bezplatného plánu a zvíře má opět základní sadu obrázků a videí. Pokud si pro toto zvíře výzvu později koupíte znovu, začne nových 12 týdnů od nového nákupu.",
+                "Vrácení peněz řeší App Store a Google Play podle svých pravidel; požádejte o ně v obchodě, kde jste nakoupili. Pokud obchod vrátí peníze za nákup dřív, než výzva skončí, hra tohoto zvířete se znovu pozastaví. Obrázky a videa vytvořené po nákupu zůstávají. Pes kříženec nebo domácí kočka, kteří byli před nákupem zdarma, se nepozastaví, ale vrátí se do bezplatného plánu: výzva skončí bez certifikátu, znovu platí pravidla bezplatného plánu a zvíře znovu ukazuje svou základní sadu obrázků a videí. Pokud výzvu pro toto zvíře později koupíte znovu, novým nákupem začne nových 12 týdnů.",
                 "Po konci hry (útulek) nákup zvíře neodemkne; nová výzva znamená nové zvíře a nový nákup.",
                 "Přání (věci pro zvíře, až budou k dispozici): dítě může požádat, ale koupit může jen rodič, ve své aplikaci. Koupený předmět patří zvířeti, pro které byl koupen, a mění jen vzhled – neovlivňuje hru, skóre ani certifikát. Po konci hry nebo smazání zvířete zůstává nákup využitý a peníze se nevracejí. Pokud obchod peníze za nákup vrátí, předmět (u pamlsků nevyužité pamlsky) se odebere.",
                 "Pokud smažete zvíře, dítě nebo účet, zatímco koupená výzva ještě běží, nákup zůstává využitý: nepřesouvá se na jiné zvíře a smazání neznamená vrácení peněz. Aplikace vás nejprve upozorní a požádá o potvrzení.",
@@ -874,7 +880,7 @@ const cs: Dictionary = {
               items: [
                 "Obrázky a videa zvířat generuje umělá inteligence (AI) jen z popisu zvířete (plemeno, barva, srst a podobně), nikdy z údajů o vaší rodině. Jsou to ilustrace simulovaného zvířete a nemusejí přesně odpovídat žádnému skutečnému zvířeti ani standardu plemene.",
                 "Tam, kde je zobrazujeme veřejně, například portréty plemen na tomto webu, jsou označené jako vytvořené AI.",
-                "Vzhled nemusí být jedinečný: zvířata stejného placeného plemene a zbarvení mohou sdílet stejné obrázky a videa a zvířata zdarma dostanou jeden ze sdílených vzhledů svého plemene. Placená výzva zahrnuje větší sadu videí než zvíře zdarma.",
+                "Vzhled nemusí být jedinečný: zvířata stejného plemene a barvy mohou sdílet stejné obrázky a videa a zvířata zdarma dostanou jeden ze sdílených vzhledů svého plemene. Zvíře v týdnu zdarma nebo v placené výzvě má více videí než zvíře zdarma.",
                 "Po podpisu smlouvy nebo nákupu může příprava obrázků a videí trvat několik minut; mezitím aplikace ukazuje, že se zvíře připravuje, a označuje vše, co se ještě připravuje.",
                 "Informace o plemenech v aplikaci a v encyklopedii zvířat na tomto webu jsou shrnuté z veřejných zdrojů, které uvádíme, a veterinář je neověřoval.",
               ],
@@ -891,7 +897,7 @@ const cs: Dictionary = {
             {
               heading: "7. Oznámení",
               paragraphs: [
-                "Pokud je v zařízení povolíte, aplikace posílá push oznámení: připomínky pečovateli, upozornění rodičům, když zvíře nemá jídlo, vodu nebo čistotu, a zprávy o nemoci, konci hry a konci výzvy. Názvem oznámení může být jméno zvířete, pokud jste mu ho dali; jméno dítěte oznámení nikdy neobsahují a během klidových hodin se neposílají. Povolení můžete kdykoli odvolat v nastavení zařízení; bez oznámení může pečovatel zmeškat povinnosti, což ovlivní hru i skóre. Rodiče navíc dostanou nejvýše jednou na bezplatné zvíře připomínku výzvy, když se o ně někdo staral alespoň 5 z jeho prvních 7 dnů.",
+                "Pokud je na zařízení povolíte, aplikace posílá push oznámení: připomínky pečovateli, upozornění rodičům, když zvířeti chybí jídlo, voda nebo čistota, a zprávy o nemoci, konci hry a konci výzvy. Názvem oznámení může být jméno zvířete, pokud jste mu ho dali; oznámení nikdy neobsahují jméno dítěte a neposílají se v klidových hodinách. Povolení můžete kdykoli odvolat v nastavení zařízení; bez oznámení může pečovatel zmeškat rutiny, což ovlivní hru i skóre. Rodiče dostávají také připomínky k týdnu zdarma (den před koncem, na konci, o 7 a 30 dní později) a nejvýše jednou na bezplatné zvíře připomínku výzvy, když se o něj někdo staral alespoň 5 z jeho prvních 7 dnů.",
               ],
             },
             {
