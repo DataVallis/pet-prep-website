@@ -41,7 +41,7 @@ const fr: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "race", "races")} dans le registre`,
     open: "Voir les races",
     openA11y: (many) => `Voir les races : ${lc(many)}`,
-    freePlan: (name, activity) => `Formule gratuite : ${lc(name)} (${activity} à l’âge adulte) ; le Challenge de 12 semaines peut être ajouté plus tard. Il n’a pas de page de race.`,
+    freePlan: (name, activity) => `${name} (${activity} à l’âge adulte) : disponible dans le Challenge de 12 semaines comme toute race. Il n’a pas de page de race.`,
     otherSpecies: "D’autres espèces sont prévues.",
     methodTitle: "Comment nous construisons ce registre",
     method: [
@@ -85,7 +85,7 @@ const fr: RegistryCopy = {
     compareMax: "Vous pouvez comparer jusqu’à {max} races.",
     azTitle: "Toutes les races de A à Z",
     azIntro: "Toutes les races du registre, par ordre alphabétique.",
-    freePlanTitle: "Formule gratuite",
+    freePlanTitle: "Sans pedigree",
     guideTitle: "Comment choisir une race",
     guide: () => [
       "Partez de ce que votre foyer peut offrir chaque jour : du temps pour l’exercice et le toilettage, et de l’espace. Chaque page de race présente ces besoins en un coup d’œil, avec la source nommée de chaque valeur ; lorsque les sources divergent, toutes les valeurs sont indiquées.",
@@ -237,10 +237,10 @@ const fr: RegistryCopy = {
       `Objectif de pas = minutes d’exercice quotidien × ${p.per_minute} pas : ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${s(p.minutes / 60, "heure", "heures")}` : `${p.minutes} ${s(p.minutes, "minute", "minutes")}`} pour un adulte, soit ${f.num(p.steps)} pas par jour.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Apprend les ordres plus lentement que le chien croisé de la formule gratuite (${f.num(p.multiplier)} fois sa vitesse).`
+        ? `Apprend les ordres plus lentement que le chien croisé (${f.num(p.multiplier)} fois sa vitesse).`
         : p.multiplier === 1
-          ? "Apprend les ordres aussi vite que le chien croisé de la formule gratuite."
-          : `Apprend les ordres ${f.num(p.multiplier)} fois plus vite que le chien croisé de la formule gratuite.`,
+          ? "Apprend les ordres aussi vite que le chien croisé."
+          : `Apprend les ordres ${f.num(p.multiplier)} fois plus vite que le chien croisé.`,
     senior_share: (p, f) => `Devient senior au ${ord(p.months)} mois (${f.num(p.months / 12, 1)} ${s(p.months / 12, "an", "ans")}) – le dernier quart de l’espérance de vie attendue de la race.`,
     walk_sensor: () => "Les promenades comptent de vrais pas, issus d’Apple Santé ou de Health Connect (avec autorisation, en lecture seule) et du capteur de mouvement du téléphone – sans GPS.",
     play_instead_of_steps: (p, f) =>

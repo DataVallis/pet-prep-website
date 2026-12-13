@@ -70,7 +70,7 @@ const pl: RegistryCopy = {
     breedCount: (n) => `${n} ${form(n, "rasa", "rasy", "ras")} w encyklopedii`,
     open: "Zobacz rasy",
     openA11y: (many) => `Zobacz rasy ${gen(many)}`,
-    freePlan: (name, activity) => `Plan bezpłatny: ${lc(name)} (dorosłe zwierzę: ${activity}); 12-tygodniowe wyzwanie można dodać później. Nie ma osobnej strony w encyklopedii.`,
+    freePlan: (name, activity) => `${name} (dorosłe zwierzę: ${activity}): dostępny w 12-tygodniowym wyzwaniu jak każda rasa. Nie ma osobnej strony w encyklopedii.`,
     otherSpecies: "Kolejne zwierzęta są w planach.",
     methodTitle: "Jak powstaje ta encyklopedia",
     method: [
@@ -114,7 +114,7 @@ const pl: RegistryCopy = {
     compareMax: "Możesz porównać maksymalnie {max} rasy.",
     azTitle: "Wszystkie rasy od A do Z",
     azIntro: "Wszystkie rasy w encyklopedii w kolejności alfabetycznej.",
-    freePlanTitle: "Plan bezpłatny",
+    freePlanTitle: "Bez rodowodu",
     guideTitle: "Jak wybrać rasę",
     guide: () => [
       "Zacznij od tego, co twój dom może dać każdego dnia: czas na ruch, pielęgnację i przestrzeń. Na stronie każdej rasy te potrzeby są zebrane w skrócie, a przy każdej wartości podane jest źródło; gdy źródła się różnią, pokazujemy wszystkie wartości.",
@@ -260,10 +260,10 @@ const pl: RegistryCopy = {
       `Cel kroków = minuty ruchu dziennie × ${p.per_minute} ${form(p.per_minute, "krok", "kroki", "kroków")}: dla dorosłego psa to ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${hours(p.minutes / 60)}` : `${p.minutes} ${form(p.minutes, "minuta", "minuty", "minut")}`}, czyli ${f.num(p.steps)} ${form(p.steps, "krok", "kroki", "kroków")} dziennie.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Uczy się komend wolniej niż mieszaniec z planu bezpłatnego (${f.num(p.multiplier)} × jego tempa).`
+        ? `Uczy się komend wolniej niż mieszaniec (${f.num(p.multiplier)} × jego tempa).`
         : p.multiplier === 1
-          ? "Uczy się komend tak samo szybko jak mieszaniec z planu bezpłatnego."
-          : `Uczy się komend ${f.num(p.multiplier)} razy szybciej niż mieszaniec z planu bezpłatnego.`,
+          ? "Uczy się komend tak samo szybko jak mieszaniec."
+          : `Uczy się komend ${f.num(p.multiplier)} razy szybciej niż mieszaniec.`,
     senior_share: (p, f) =>
       `Seniorem staje się w ${p.months}. miesiącu życia (${f.num(p.months / 12, 1)} ${form(p.months / 12, "rok", "lata", "lat", "roku")}) – w ostatniej ćwiartce oczekiwanej długości życia rasy.`,
     walk_sensor: () => "Spacery liczą prawdziwe kroki z aplikacji Apple Health lub Health Connect (za zgodą, tylko odczyt) i z czujnika ruchu w telefonie – bez GPS.",

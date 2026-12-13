@@ -41,7 +41,7 @@ const sl: RegistryCopy = {
     breedCount: (n) => `${n} ${form(n, "pasma", "pasmi", "pasme", "pasem")} v registru`,
     open: "Oglejte si pasme",
     openA11y: (many) => `Oglejte si pasme: ${many.toLowerCase()}`,
-    freePlan: (name, activity) => `Brezplačna različica: ${name.toLowerCase()} (pri odraslem: ${activity}); 12-tedenski izziv lahko dodate pozneje. Nima strani v registru.`,
+    freePlan: (name, activity) => `${name} (pri odraslem: ${activity}): na voljo v 12-tedenskem izzivu kot vsaka pasma. Nima strani v registru.`,
     otherSpecies: "Druge živali so v načrtu.",
     methodTitle: "Kako nastaja ta register",
     method: [
@@ -85,7 +85,7 @@ const sl: RegistryCopy = {
     compareMax: "Primerjate lahko največ {max} pasme.",
     azTitle: "Vse pasme od A do Ž",
     azIntro: "Vse pasme v registru po abecedi.",
-    freePlanTitle: "Brezplačna različica",
+    freePlanTitle: "Brez rodovnika",
     guideTitle: "Kako izbrati pasmo",
     guide: () => [
       "Začnite pri tem, kar lahko vaše gospodinjstvo vsak dan ponudi: čas za gibanje in nego ter prostor. Na strani vsake pasme so te potrebe povzete na kratko, pri vsaki vrednosti je naveden vir, kjer se viri razlikujejo, pa so prikazane vse vrednosti.",
@@ -229,10 +229,10 @@ const sl: RegistryCopy = {
       `Cilj korakov = minute gibanja na dan × ${p.per_minute} korakov: odrasel pes potrebuje ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${form(p.minutes / 60, "uro", "uri", "ure", "ur")}` : `${p.minutes} ${form(p.minutes, "minuto", "minuti", "minute", "minut")}`} gibanja, kar je ${f.num(p.steps)} korakov na dan.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Ukaze se uči počasneje kot mešanček iz brezplačne različice (${f.num(p.multiplier)} njegove hitrosti).`
+        ? `Ukaze se uči počasneje kot mešanček (${f.num(p.multiplier)} njegove hitrosti).`
         : p.multiplier === 1
-          ? "Ukaze se uči enako hitro kot mešanček iz brezplačne različice."
-          : `Ukaze se uči ${f.num(p.multiplier)}-krat hitreje kot mešanček iz brezplačne različice.`,
+          ? "Ukaze se uči enako hitro kot mešanček."
+          : `Ukaze se uči ${f.num(p.multiplier)}-krat hitreje kot mešanček.`,
     senior_share: (p, f) => `Za starejšega velja od ${p.months}. meseca (${f.num(p.months / 12, 1)} ${form(p.months / 12, "leto", "leti", "leta", "let")}) – to je zadnja četrtina pričakovane življenjske dobe pasme.`,
     walk_sensor: () => "Pri sprehodih se štejejo pravi koraki iz aplikacije Apple Zdravje ali Health Connect (z dovoljenjem, samo za branje) in iz senzorja gibanja v telefonu – brez GPS.",
     play_instead_of_steps: (p, f) =>

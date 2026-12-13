@@ -98,7 +98,7 @@ const cs: RegistryCopy = {
     breedCount: (n) => `${n}${NB}${form(n, "plemeno", "plemena", "plemen")} v encyklopedii`,
     open: "Zobrazit plemena",
     openA11y: (many) => `Zobrazit plemena ${gen(many)}`,
-    freePlan: (name, activity) => `Bezplatný plán: ${lc(name)} (dospělé zvíře: ${activity}); 12týdenní výzvu lze přidat později. Nemá vlastní stránku v encyklopedii.`,
+    freePlan: (name, activity) => `${name} (dospělé zvíře: ${activity}): k dispozici ve 12týdenní výzvě jako každé plemeno. Nemá vlastní stránku v encyklopedii.`,
     otherSpecies: "Další druhy zvířat plánujeme.",
     methodTitle: "Jak tuto encyklopedii tvoříme",
     method: [
@@ -142,7 +142,7 @@ const cs: RegistryCopy = {
     compareMax: "Porovnat můžete nejvýše {max} plemena.",
     azTitle: "Všechna plemena od A do Z",
     azIntro: "Všechna plemena v encyklopedii podle abecedy.",
-    freePlanTitle: "Bezplatný plán",
+    freePlanTitle: "Bez průkazu původu",
     guideTitle: "Jak vybrat plemeno",
     guide: () => [
       "Začněte tím, co může vaše domácnost nabídnout každý den: čas na pohyb, péči o srst a prostor. Na stránce každého plemene jsou tyto potřeby přehledně shrnuté, u každé hodnoty je uvedený zdroj, a když se zdroje liší, ukazujeme všechny hodnoty.",
@@ -288,10 +288,10 @@ const cs: RegistryCopy = {
       `Cíl kroků = minuty pohybu denně × ${p.per_minute}${NB}${steps(p.per_minute)}. Dospělé zvíře: ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)}${NB}${hours(p.minutes / 60)}` : `${p.minutes}${NB}${form(p.minutes, "minuta", "minuty", "minut")}`} pohybu, tedy ${f.num(p.steps)}${NB}${steps(p.steps)} denně.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Učí se povely pomaleji než kříženec z bezplatného plánu (jeho tempo × ${f.num(p.multiplier)}).`
+        ? `Učí se povely pomaleji než kříženec (jeho tempo × ${f.num(p.multiplier)}).`
         : p.multiplier === 1
-          ? "Učí se povely stejně rychle jako kříženec z bezplatného plánu."
-          : `Učí se povely ${f.num(p.multiplier)}× rychleji než kříženec z bezplatného plánu.`,
+          ? "Učí se povely stejně rychle jako kříženec."
+          : `Učí se povely ${f.num(p.multiplier)}× rychleji než kříženec.`,
     senior_share: (p, f) =>
       `Seniorem se stává v ${p.months}. měsíci věku (${f.num(p.months / 12, 1)}${NB}${form(p.months / 12, "rok", "roky", "let", "roku")}) – v poslední čtvrtině očekávané délky života plemene.`,
     walk_sensor: () => "Procházky počítají skutečné kroky z Apple Health nebo Health Connect (se souhlasem, jen ke čtení) a ze senzoru pohybu v telefonu – bez GPS.",

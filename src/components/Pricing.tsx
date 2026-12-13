@@ -26,7 +26,7 @@ export function Pricing({ locale, dict, headingLevel = 3 }: { locale: Locale; di
           <H id="plan-free" className="h-card text-2xl">{free.name}</H>
           <p className="flex flex-wrap items-baseline gap-2">
             <span className="font-display text-[clamp(40px,11vw,56px)] font-extrabold leading-none tracking-[-0.04em]">{dict.common.free}</span>
-            <span className="text-[15px] text-muted">{dict.common.forever}</span>
+            <span className="text-[15px] text-muted">{dict.common.trialPeriod}</span>
           </p>
           <p className="text-muted">{free.text}</p>
           <ul className="flex flex-col gap-2.5 text-[15px]">

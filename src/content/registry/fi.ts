@@ -102,7 +102,7 @@ const fi: RegistryCopy = {
     breedCount: (n) => `${n}${NB}${s(n, "rotu", "rotua")} hakemistossa`,
     open: "Katso rodut",
     openA11y: (many) => `Katso rodut: ${lc(many)}`,
-    freePlan: (name, activity) => `Ilmaisversio: ${lc(name)} (aikuisena ${activity}); 12 viikon haasteen voi lisätä myöhemmin. Sillä ei ole omaa rotusivua.`,
+    freePlan: (name, activity) => `${name} (aikuisena ${activity}): saatavilla 12 viikon haasteessa kuten mikä tahansa rotu. Sillä ei ole omaa rotusivua.`,
     otherSpecies: "Lisää eläimiä on suunnitteilla.",
     methodTitle: "Näin kokoamme hakemiston",
     method: [
@@ -148,7 +148,7 @@ const fi: RegistryCopy = {
     compareMax: "Voit verrata enintään {max} rotua.",
     azTitle: "Kaikki rodut A–Ö",
     azIntro: "Kaikki hakemiston rodut aakkosjärjestyksessä.",
-    freePlanTitle: "Ilmaisversio",
+    freePlanTitle: "Ilman rekisterikirjaa",
     guideTitle: "Näin valitset rodun",
     guide: () => [
       "Aloita siitä, mitä kotitaloutesi pystyy antamaan joka päivä: aikaa liikuntaan ja turkinhoitoon sekä tilaa. Jokaisella rotusivulla nämä tarpeet näkyvät yhdellä silmäyksellä, ja jokaisen arvon lähde on nimetty; kun lähteet ovat eri mieltä, kaikki arvot näytetään.",
@@ -328,10 +328,10 @@ const fi: RegistryCopy = {
       `Askeltavoite = päivittäisen liikunnan minuutit × ${p.per_minute}${NB}askelta: aikuisen liikunnan määrä on ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)}${NB}${hours(p.minutes / 60)}` : `${p.minutes}${NB}minuuttia`}, joten tavoite on ${f.num(p.steps)}${NB}askelta päivässä.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Oppii käskyt hitaammin kuin ilmaisversion sekarotuinen koira (${f.num(p.multiplier)}-kertaisella nopeudella).`
+        ? `Oppii käskyt hitaammin kuin sekarotuinen koira (${f.num(p.multiplier)}-kertaisella nopeudella).`
         : p.multiplier === 1
-          ? "Oppii käskyt yhtä nopeasti kuin ilmaisversion sekarotuinen koira."
-          : `Oppii käskyt ${f.num(p.multiplier)} kertaa niin nopeasti kuin ilmaisversion sekarotuinen koira.`,
+          ? "Oppii käskyt yhtä nopeasti kuin sekarotuinen koira."
+          : `Oppii käskyt ${f.num(p.multiplier)} kertaa niin nopeasti kuin sekarotuinen koira.`,
     senior_share: (p, f) =>
       `Siirtyy senioriksi ${ord(p.months)} ikäkuukautena (${f.num(p.months / 12, 1)}${NB}${s(p.months / 12, "vuosi", "vuotta")}) – siitä alkaa rodun odotetun eliniän viimeinen neljännes.`,
     walk_sensor: () =>

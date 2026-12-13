@@ -23,7 +23,7 @@ const pt: Dictionary = {
   nav: { home: "Início", menu: "Menu", close: "Fechar menu", skip: "Saltar para o conteúdo" },
   lang: { label: "Idioma", switchTo: "Mudar de idioma" },
   cta: {
-    primary: "Começa grátis com um cão sem raça definida",
+    primary: "Experimenta grátis durante 7 dias",
     secondary: "Vê como funciona",
     earlyAccess: "Pede acesso antecipado",
     earlyAccessSubject: "Acesso antecipado ao PetPrep",
@@ -44,7 +44,7 @@ const pt: Dictionary = {
     screensNote: "Os ecrãs da aplicação mostrados neste site são pré-visualizações do produto; a aplicação final pode ter um aspeto ligeiramente diferente.",
     perPet: "por animal",
     free: "Gratuito",
-    forever: "para sempre",
+    trialPeriod: "durante 7 dias",
     notFoundTitle: "Esta página fugiu da trela.",
     notFoundText: "A página que procuras não existe ou mudou de sítio.",
     notFoundCta: "Voltar à página inicial",
@@ -77,17 +77,18 @@ const pt: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Cão sem raça definida",
-      text: "A simulação completa com um cão sem raça definida realista.",
+      name: "Primeira semana grátis",
+      text: "O primeiro animal da tua família começa com o desafio completo, grátis durante 7 dias. Sem cartão.",
       features: [
+        "Qualquer raça e cor de cão ou gato, também um sem raça definida",
         "Cuidados diários com consequências reais",
-        "Passeios reais, contados em passos reais pelo telemóvel",
+        "Passeios reais, contados em passos reais do telemóvel",
         "Painel dos pais, semáforo e Care Score",
-        "Horas de silêncio e botão de pausa",
-        "Imagem fotorrealista do teu animal e vídeos curtos",
-        "Junta o desafio de 12 semanas mais tarde, com o mesmo animal",
+        "Todas as imagens e vídeos de IA do teu animal",
+        "Um resumo da semana e uma pré-visualização do certificado",
+        "Sem cobrança automática: sem compra, o animal simplesmente adormece",
       ],
-      cta: "Começa grátis",
+      cta: "Começar a semana grátis",
     },
     challenge: {
       name: "O Desafio PetPrep de 12 semanas",
@@ -95,7 +96,7 @@ const pt: Dictionary = {
       unit: "por animal · 12 semanas",
       text: "Para as famílias que querem a experiência completa e um certificado no fim.",
       features: [
-        "Tudo o que está incluído no Cão sem raça definida",
+        "Tudo o que a semana grátis tem, durante as 12 semanas",
         "Qualquer raça, como o [border collie](breed:border_collie), ou o cão sem raça definida e o gato doméstico",
         "Os estados de espírito do teu animal em vídeos de IA",
         "Certificado de responsabilidade",
@@ -105,7 +106,7 @@ const pt: Dictionary = {
       cta: "Escolhe o desafio",
     },
     note:
-      "As compras são feitas na aplicação, através da App Store ou do Google Play. Um segundo animal na mesma família é um desafio à parte. Os preços incluem IVA, quando aplicável.",
+      "As compras são feitas na app através da App Store ou do Google Play. Uma semana grátis por família; um segundo animal na mesma família é um desafio à parte. As famílias que já têm um cão sem raça definida ou um gato doméstico gratuito mantêm-no gratuito. Preços com IVA incluído, quando aplicável.",
   },
   earlyAccess: {
     title: "Pede acesso antecipado",
@@ -123,7 +124,7 @@ const pt: Dictionary = {
     forBreed: "Acesso antecipado para a raça: {mid}",
   },
   appPrompt: {
-    default: { title: "Os teus filhos pedem-te um animal de estimação?", text: "Deixa-os primeiro cuidar de um cão ou gato realista criado com IA na app PetPrep: comida, passeios e limpeza, todos os dias. O primeiro animal é gratuito." },
+    default: { title: "Os teus filhos pedem-te um animal de estimação?", text: "Deixa-o primeiro cuidar de um cão ou gato de IA realista na app PetPrep: comida, passeios e limpeza, todos os dias. Os primeiros 7 dias são grátis." },
     breed: { title: "Estás a pensar nesta raça?", text: "Vive com ela 12 semanas na app PetPrep antes de decidires: com a sua necessidade real de exercício, os seus cuidados e a sua rotina diária." },
     care: { title: "Estás a planear um animal para a tua família?", text: "Experimenta primeiro os cuidados diários na app PetPrep: um cão ou gato realista criado com IA que precisa de comida, passeios e limpeza todos os dias." },
     button: "Avisa-me quando sair",
@@ -150,7 +151,7 @@ const pt: Dictionary = {
       title: "Prontos para um animal de estimação. Presentes durante toda a vida dele.",
       lead:
         "Antes de um animal a sério chegar a casa, o teu filho cuida durante 12 semanas de um animal de IA realista – dá-lhe de comer, limpa o que ele suja e leva-o a passeios reais. Vês todos os dias se está mesmo preparado.",
-      trust: ["Cão sem raça definida gratuito para sempre", "Sem anúncios nem conversas com desconhecidos", "As crianças não precisam de e-mail"],
+      trust: ["Primeiros 7 dias grátis, sem cartão", "Sem anúncios nem conversas com desconhecidos", "As crianças não precisam de e-mail"],
     },
     phone: {
       petName: "Luna",
@@ -238,7 +239,7 @@ const pt: Dictionary = {
         },
       ],
       how: "Como começar: cria uma conta como pai ou mãe, adiciona-te como perfil de cuidador e entra com o código de 6 dígitos – no mesmo telemóvel ou noutro.",
-      note: "Disponível hoje: o cão sem raça definida e o gato doméstico gratuitos, e o desafio de 12 semanas com qualquer um deles ou com qualquer raça de cães e gatos do [registo de animais](page:animals).",
+      note: "Disponível hoje: o desafio de 12 semanas com qualquer raça de cão ou gato do [registo de animais](page:animals), também com o cão sem raça definida e o gato doméstico. Os primeiros 7 dias são grátis.",
       link: "Como usar o PetPrep só para ti",
     },
     after: {
@@ -268,7 +269,7 @@ const pt: Dictionary = {
     },
     pricing: { eyebrow: "Preços", title: "Preços simples e justos." },
     faq: { title: "Perguntas que os pais fazem", link: "Todas as perguntas" },
-    final: { title: "Prontos para um animal de estimação?", text: "Descobre em 12 semanas. Começa grátis, no iPhone ou no Android." },
+    final: { title: "Prontos para um animal de estimação?", text: "Descobre em 12 semanas. Os primeiros 7 dias são grátis, no iPhone ou Android." },
   },
   pages: {
     howItWorks: {
@@ -287,7 +288,7 @@ const pt: Dictionary = {
           heading: "Do primeiro toque ao certificado",
           items: [
             { title: "O pai ou a mãe cria a família", text: "Registas-te com Google, Apple ou o teu e-mail. Adicionas cada filho com uma alcunha e, se quiseres, o ano de nascimento. É tudo o que perguntamos sobre o teu filho." },
-            { title: "Tu escolhes o animal", text: "Escolhes a raça (o cão sem raça definida é gratuito), a origem do animal – adotado num abrigo ou comprado a um criador – e a idade à chegada: cachorro, jovem, adulto ou sénior." },
+            { title: "Tu escolhes o animal", text: "Escolhes a raça e a cor (também um sem raça definida com o seu próprio aspeto) e de onde vem o animal – adotado num abrigo ou comprado a um criador. Cada animal novo chega como cachorro ou gatinho. O primeiro animal da tua família é grátis durante 7 dias." },
             { title: "O teu filho entra com um código", text: "Recebes um código de 6 dígitos válido durante 15 minutos. O teu filho escreve-o no telemóvel dele – sem e-mail nem palavra-passe. Se o telemóvel se perder, termina a sessão em todos os dispositivos com um toque." },
             { title: "O Contrato de responsabilidade", text: "O teu filho assina uma promessa com o dedo. A assinatura é o nascimento do animal: as necessidades começam a contar a partir desse momento, por isso não se perde nada se assinar mais tarde." },
             { title: "Doze semanas de cuidados", text: "Refeições nos horários certos, água fresca, limpeza e um passeio diário com passos reais – e ainda treino, brincadeira e os cuidados de que a raça precisa. À medida que o animal cresce, as necessidades mudam." },
@@ -412,7 +413,7 @@ const pt: Dictionary = {
             { title: "Um nome para o animal", text: "Dá um nome ao animal e muda-o quando quiseres – por exemplo, para coincidir com o animal verdadeiro que levarem para casa mais tarde." },
             { title: "Um telemóvel para a família", text: "Com Jogar como, o telemóvel passa para o jogo do teu filho. Para voltar à vista dos pais é sempre preciso o teu início de sessão." },
             { title: "Entra como preferires", text: "Google, Apple ou e-mail e palavra-passe. As crianças entram sempre com um código." },
-            { title: "Passar o animal gratuito para o desafio", text: "Começa o desafio de 12 semanas com o animal gratuito que o teu filho já tem e escolhe se o Care Score até agora se mantém." },
+            { title: "Passar o animal gratuito para o desafio", text: "Já tens um cão sem raça definida ou um gato doméstico gratuito? Começa com ele o desafio de 12 semanas e escolhe se o Care Score até agora se mantém." },
           ],
         },
         {
@@ -482,13 +483,13 @@ const pt: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Preços – o PetPrep é gratuito para começar, 49,99\u00a0€ pelo desafio de 12 semanas",
+        title: "Preços – 7 dias grátis, depois 49,99 € pelo desafio de 12 semanas",
         description:
-          "O cão sem raça definida é gratuito para sempre. O Desafio PetPrep de 12 semanas custa 49,99\u00a0€ por animal, numa compra única. Um só preço para os irmãos que partilham um animal. Também como upgrade do teu animal gratuito.",
+          "O primeiro animal da tua família é grátis durante 7 dias, sem cartão. O Desafio PetPrep de 12 semanas custa 49,99 € por animal numa compra única, e a semana grátis conta para ele. Um só preço para irmãos que partilham um animal.",
       },
       eyebrow: "Preços",
       title: "Preços simples e justos.",
-      lead: "Começa grátis com um cão sem raça definida. Compra o desafio completo de 12 semanas quando for o momento certo – as 12 semanas começam com a compra. Também funciona com o animal gratuito de que o teu filho já cuida.",
+      lead: "Começa com 7 dias grátis, sem cartão. Compra o desafio de 12 semanas quando estiveres pronto: o mesmo animal continua e a semana grátis conta como a primeira das 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -496,7 +497,7 @@ const pt: Dictionary = {
           id: "wishes",
           heading: "Desejos – coisas para o teu animal",
           intro:
-            "Na aplicação, o teu filho pede coisas para o animal; tu decides e compras. O teu filho nunca vê preços. Os artigos são só estéticos: nunca alteram as necessidades, o Care Score nem o certificado. Também disponíveis para o cão sem raça definida e o gato doméstico gratuitos.",
+            "Na app, o teu filho pede coisas para o seu animal; tu decides e compras. O teu filho nunca vê um preço. As coisas são só aspeto: nunca mudam as necessidades, o Care Score nem o certificado. Também disponível durante a semana grátis e para os animais gratuitos que as famílias já têm.",
           head: ["Artigo", "Preço"],
           rows: [
             ["Cama (gato: cesto)", "5,99\u00a0€"],
@@ -524,16 +525,17 @@ const pt: Dictionary = {
           type: "faq",
           heading: "Perguntas sobre preços",
           items: [
-            { q: "A versão gratuita é mesmo gratuita?", a: "Sim. O cão sem raça definida é gratuito para sempre, com a simulação completa, passeios reais e o painel dos pais." },
+            { q: "A semana grátis é mesmo grátis?", a: "Sim. O primeiro animal da tua família recebe o desafio completo de 12 semanas grátis nos primeiros 7 dias: qualquer raça, todas as imagens e vídeos, passeios reais e o painel dos pais. Não é preciso cartão e nada é cobrado automaticamente. Uma semana grátis por família." },
+            { q: "O que acontece depois dos 7 dias?", a: "Se não comprares, o animal adormece: as suas necessidades param e nada se perde. Nunca se pede ao teu filho que pague. Quando compras o desafio (49,99 €, compra única, sem subscrição), o mesmo animal acorda e continua, e a semana grátis conta como a semana 1 das 12. No fim da semana recebes um resumo e uma pré-visualização do certificado." },
             { q: "O que inclui o desafio?", a: "Raças exigentes como o [border collie](breed:border_collie), os estados de espírito do teu animal em vídeos de IA, o Certificado de responsabilidade no fim e acesso para o pai e para a mãe. Também o podes escolher com o cão sem raça definida ou o gato doméstico." },
-            { q: "Podemos passar ao desafio com o animal gratuito que o meu filho já tem?", a: "Sim, desde que o cão sem raça definida ou o gato doméstico gratuito ainda esteja em jogo. Na aplicação dos pais, inicia o desafio a partir do cartão do teu filho. O animal continua o mesmo: nome, aspeto, idade e comandos aprendidos. As 12 semanas, o Care Score e o certificado contam a partir da compra; os dias anteriores ficam no histórico, marcados como anteriores ao desafio, e não contam. O preço é o mesmo: 49,99\u00a0€ numa compra única, sem subscrição. Os cães sem raça definida criados numa primeira versão da aplicação não podem passar ao desafio; a aplicação diz-te se é o teu caso." },
+            { q: "Podemos passar ao desafio com o animal gratuito que o meu filho já tem?", a: "Sim. As famílias que receberam um cão sem raça definida ou um gato doméstico gratuito antes de a semana grátis o substituir mantêm-no gratuito e podem passá-lo para o desafio enquanto ainda estiver no jogo. Na app dos pais, começa o desafio a partir do cartão do teu filho. O animal continua o mesmo: nome, aspeto, idade e comandos aprendidos. As 12 semanas, o Care Score e o certificado contam a partir da compra; os dias anteriores ficam no histórico, marcados como «antes do desafio», e não contam. O preço é o mesmo: 49,99 €, compra única, sem subscrição. Os cães sem raça definida criados numa versão inicial da app não podem passar para o desafio; a app diz-te se é o caso do teu." },
             { q: "Um animal do desafio pode voltar ao plano gratuito?", a: "Não por escolha. Um cão sem raça definida ou um gato doméstico só volta ao plano gratuito se a loja reembolsar a compra; o desafio termina então, sem certificado. Se voltares a comprar o desafio mais tarde, começam 12 semanas novas." },
-            { q: "A aplicação vai pressionar-me a comprar?", a: "Não. Se o teu filho cuidou de um animal gratuito em pelo menos 5 dos seus primeiros 7 dias, recebes uma notificação e um cartão no teu painel sobre o desafio – uma só vez por animal e nunca nas horas de silêncio. O teu filho não vê preços nem este lembrete." },
+            { q: "A aplicação vai pressionar-me a comprar?", a: "Não. Durante a semana grátis vês na tua app quantos dias faltam. Os lembretes vão só para os pais: no dia antes do fim da semana, no fim, 7 dias depois e 30 dias depois, e depois nunca mais, e nunca durante as horas de silêncio. O teu filho nunca vê preços, contagens decrescentes nem lembretes." },
             { q: "Os irmãos pagam duas vezes?", a: "Não. As crianças que partilham um animal pagam um só preço. Um segundo animal na família é um desafio à parte." },
             { q: "Como pago?", a: "Na aplicação, através da App Store ou do Google Play. Os reembolsos são tratados pela tua conta da loja." },
             { q: "O que são os Desejos, e o meu filho pode comprar coisas sozinho?", a: "O teu filho pode pedir uma cama, tigelas, um brinquedo ou guloseimas para o animal – até três pedidos abertos de cada vez. Recebes uma notificação e compras ou escolhes «Agora não». O teu filho nunca vê preços e não pode comprar nada na aplicação da criança." },
             { q: "Os artigos comprados tornam o jogo mais fácil?", a: "Não. Os artigos são só estéticos. Nunca alteram as necessidades, o Care Score nem o certificado, e nos Desejos não há veterinário nem medicamentos – nunca «paga para salvar o teu animal»." },
-            { q: "É igual para adultos?", a: "Sim. Se usares o PetPrep sozinho para experimentar uma raça, aplica-se o mesmo: o cão sem raça definida é gratuito para sempre e o desafio de 12 semanas custa 49,99\u00a0€ por animal." },
+            { q: "É igual para adultos?", a: "Sim. Se usares o PetPrep sozinho para experimentar uma raça, aplica-se o mesmo: os primeiros 7 dias são grátis e o desafio de 12 semanas custa 49,99 € por animal." },
           ],
         },
       ],
@@ -560,7 +562,7 @@ const pt: Dictionary = {
             { q: "Os irmãos podem partilhar um animal?", a: "Sim. Cada criança assina o seu próprio contrato, cada ação é atribuída a quem a fez e cada criança tem o seu próprio Care Score, justo." },
             { q: "E a escola e a hora de dormir?", a: "Define horas de silêncio. O animal abranda, não é enviado nada e as refeições que calham totalmente nas horas de silêncio ficam a teu cargo." },
             { q: "É assustador para as crianças?", a: "Não. As consequências são reais, mas suaves: o animal vai ao veterinário ou para o abrigo, nunca há nada chocante e há sempre um novo começo." },
-            { q: "Que animais estão disponíveis?", a: "[Cães](species:dog) e [gatos](species:cat) hoje: um cão sem raça definida e um gato doméstico gratuitos e o desafio de 12 semanas com qualquer um deles ou com todas as raças do [registo de animais](page:animals), que indica também as suas necessidades com fontes. Estão planeadas mais espécies." },
+            { q: "Que animais estão disponíveis?", a: "Hoje [cães](species:dog) e [gatos](species:cat): o desafio de 12 semanas com qualquer raça do [registo de animais](page:animals), que também lista as suas necessidades com fontes, ou com um cão sem raça definida ou um gato doméstico. O primeiro animal da tua família é grátis durante 7 dias. Estão previstas mais espécies." },
             { q: "Em que idiomas?", a: "A aplicação está em inglês e esloveno; este site está em 15 línguas. Chegam mais línguas à aplicação à medida que o PetPrep for lançado em novos países." },
             { q: "O que acontece depois de termos um animal a sério?", a: "«O meu animal a sério» vai ser uma parte separada da app para o vosso animal verdadeiro. Vão poder usá-la sem fazer o desafio de 12 semanas, e o animal virtual fica. Está planeado." },
             { q: "O meu filho pode brincar com o animal?", a: "Sim. No desafio de 12 semanas, o teu filho pode brincar com a bola ou dar mimos sempre que quiser, e um gato persegue uma vara com penas. A brincadeira melhora o humor do animal, mas nunca muda o Care Score." },
@@ -599,9 +601,13 @@ const pt: Dictionary = {
           heading: "Modelo de negócio",
           head: ["Fonte de receita", "Modelo", "Estado"],
           rows: [
-            ["Cão sem raça definida", "Gratuito para sempre (aquisição)", "Decidido"],
+            [
+        "Experiência grátis de 7 dias",
+        "Primeiro animal da família, desafio completo, sem cartão; depois 49,99 € (aquisição)",
+        "Na app",
+      ],
             ["Desafio PetPrep de 12 semanas", "49,99\u00a0€ por animal, compra única", "Decidido"],
-            ["Desejos – coisas para o animal (só estéticas)", "Compras na aplicação: 5,99\u00a0€ por artigo, guloseimas a 2,99\u00a0€ por 10, pacote a 15,99\u00a0€; também na versão gratuita", "Desenvolvido; compra na loja em breve"],
+            ["Desejos – coisas para o animal (só estéticas)", "Compras na app: 5,99 € por artigo, guloseimas 2,99 € por 10, pacote 15,99 €; também durante a semana grátis", "Desenvolvido; compra na loja em breve"],
             ["Ofertas de parceiros", "Comissões de lojas, seguradoras, veterinários e treinadores", "Planeado"],
             ["Assistente de IA para o animal a sério", "Subscrição", "Planeado"],
             ["Testes de ADN para cães e gatos", "Venda de testes e comissão de parceiros", "Planeado"],
@@ -842,7 +848,7 @@ const pt: Dictionary = {
             {
               heading: "3. O desafio de 12 semanas, o Care Score e o certificado",
               items: [
-                "O desafio dura 12 semanas (84 dias de programa) e começa com a compra; cada cuidador tem o seu próprio fim. O tempo em que o jogo está à espera de pagamento não conta para as 12 semanas. Se passares um animal gratuito ao desafio, as 12 semanas também começam com a compra; a idade do animal não é reposta, e os dias anteriores à compra ficam visíveis no histórico, marcados como anteriores ao desafio, mas não contam para as 12 semanas, para o Care Score nem para o certificado.",
+                "O desafio dura 12 semanas (84 dias de programa) e começa com a compra ou, para um animal com a semana grátis, no seu nascimento (quando o contrato é assinado); a semana grátis conta para as 12 semanas. Cada cuidador tem o seu próprio fim. O tempo em que o jogo espera por um pagamento não conta para as 12 semanas. Se passares um animal gratuito para o desafio, as 12 semanas começam com a compra; a idade do animal não é reposta, e os dias antes da compra continuam visíveis no histórico, marcados como «antes do desafio», mas não contam nem para as 12 semanas nem para o Care Score ou o certificado.",
                 "O Care Score (0–100) mostra que parte das rotinas previstas (alimentação, água, limpeza, o passeio, uma sessão de treino) o cuidador cumpriu sozinho; cada doença do animal fá-lo descer. O tempo em que o jogo está parado, em que o animal está no veterinário e as horas de silêncio nunca contam contra o cuidador.",
                 "Ao fim de 12 semanas é registada uma pontuação final que não muda depois; os cuidados após o desafio não a afetam. Com uma pontuação de 70 ou mais, podes criar na aplicação um Certificado de responsabilidade (PDF); abaixo de 70 recebes um relatório do desafio.",
                 "Se a comida, a água ou a limpeza ficarem a 0% durante 24 horas, o animal é «levado para o abrigo» (fim do jogo). O jogo com esse animal termina, não há certificado e recebes um relatório do desafio.",
@@ -853,12 +859,12 @@ const pt: Dictionary = {
             {
               heading: "4. Funcionalidades gratuitas e pagas, compras e reembolsos",
               items: [
-                "O cão sem raça definida e o gato doméstico são gratuitos para sempre e são a forma de experimentar o PetPrep; não há período experimental gratuito do desafio. Um animal gratuito não tem programa de 12 semanas nem certificado, os pais veem o histórico dos últimos 7 dias e o animal tem um conjunto básico de imagens e vídeos.",
+                "O primeiro animal novo de uma família recebe uma semana grátis: o desafio completo durante 7 dias a partir do nascimento, com todas as imagens e vídeos, sem dados de pagamento e sem cobrança automática. Há uma semana grátis por família. Se ninguém comprar o desafio, o animal dorme depois dos 7 dias: as suas necessidades param e nada se perde, até que um dos pais compre o desafio e o mesmo animal continue. Os cães sem raça definida e os gatos domésticos criados gratuitamente antes da introdução da semana grátis continuam gratuitos: um animal gratuito não tem programa de 12 semanas nem certificado, os pais veem o histórico dos últimos 7 dias e o animal tem um conjunto básico de imagens e vídeos.",
                 "O Desafio PetPrep de 12 semanas é uma compra única, não uma subscrição (49,99\u00a0€ na Eslovénia; a loja mostra o preço do teu país). Na versão atual da aplicação, podes escolhê-lo com qualquer raça, incluindo o cão sem raça definida e o gato doméstico. Uma compra é um desafio para um animal; cada novo desafio com um novo animal é uma nova compra. Os irmãos que cuidam do mesmo animal pagam uma só vez.",
                 "Um pai ou uma mãe pode passar ao desafio um cão sem raça definida ou um gato doméstico gratuito de que alguém já cuida, pelo mesmo preço e com o mesmo animal. Não é possível depois de um fim de jogo nem com cães sem raça definida criados numa primeira versão da aplicação; a aplicação indica-o quando for o caso. Um animal do desafio (incluindo um que passou ao desafio e um cão sem raça definida ou gato doméstico escolhido para o desafio) não pode voltar ao plano gratuito; só um reembolso faz um cão sem raça definida ou um gato doméstico regressar a ele (ver abaixo).",
                 "O pai ou a mãe compra na sua própria aplicação através da App Store ou do Google Play; não há compras na aplicação da criança. A loja processa o pagamento segundo os seus próprios termos.",
                 "Podes criar um animal do desafio antes de comprar. Até o desafio estar pago, o jogo está em pausa: o animal espera em segurança, as suas necessidades não descem e nada piora. Depois de comprares, o jogo continua onde parou.",
-                "Os reembolsos são tratados pela App Store e pelo Google Play segundo as suas próprias regras; pede-o à loja onde compraste. Se a loja reembolsar uma compra antes de o desafio terminar, o jogo desse animal volta a ficar em pausa. As imagens e os vídeos criados depois da compra mantêm-se. Um cão sem raça definida ou um gato doméstico não é posto em pausa, mas volta ao plano gratuito: o desafio termina sem certificado, voltam a aplicar-se as regras do plano gratuito e o animal volta a mostrar o conjunto básico de imagens e vídeos. Se mais tarde voltares a comprar o desafio para esse animal, começam 12 semanas novas a partir da nova compra.",
+                "Os reembolsos são tratados pela App Store e pelo Google Play segundo as suas próprias regras; pede-o na loja onde compraste. Se a loja reembolsar uma compra antes de o desafio terminar, o jogo desse animal volta a ficar em pausa. As imagens e vídeos criados depois da compra mantêm-se. Um cão sem raça definida ou um gato doméstico que era gratuito antes da compra não fica em pausa, mas volta ao plano gratuito: o desafio termina sem certificado, voltam a aplicar-se as regras do plano gratuito e o animal volta a mostrar o seu conjunto básico de imagens e vídeos. Se mais tarde voltares a comprar o desafio para esse animal, começam 12 semanas novas com a nova compra.",
                 "Depois de um fim de jogo (abrigo), uma compra não desbloqueia o animal; um novo desafio é um novo animal e uma nova compra.",
                 "Desejos (coisas para o animal, quando estiverem disponíveis): uma criança pode pedir, mas só um pai ou uma mãe pode comprar, na sua própria aplicação. Um artigo comprado pertence ao animal para o qual foi comprado e é só estético – não afeta o jogo, a pontuação nem o certificado. Depois de um fim de jogo ou quando o animal é eliminado, a compra fica usada e não é reembolsada. Se a loja reembolsar a compra, o artigo (no caso das guloseimas, as guloseimas não usadas) é removido.",
                 "Se eliminares um animal, um filho ou a conta enquanto um desafio comprado ainda está a decorrer, a compra fica usada: não passa para outro animal e eliminar não é um reembolso. A aplicação avisa-te primeiro e pede-te confirmação.",
@@ -874,7 +880,7 @@ const pt: Dictionary = {
               items: [
                 "As imagens e os vídeos dos animais são gerados por inteligência artificial (IA) apenas a partir de uma descrição do animal (raça, cor, pelagem, etc.), nunca a partir de dados sobre a tua família. São ilustrações de um animal simulado e podem não corresponder perfeitamente a nenhum animal real nem a nenhum padrão de raça.",
                 "Quando os mostramos publicamente, como os retratos de raças neste site, estão identificados como gerados por IA.",
-                "Um aspeto não é necessariamente único: animais da mesma raça paga e da mesma cor podem partilhar as mesmas imagens e vídeos, e os animais gratuitos recebem um dos aspetos partilhados da sua raça. Um desafio pago inclui um conjunto maior de vídeos do que um animal gratuito.",
+                "Um aspeto não é necessariamente único: animais da mesma raça e cor podem partilhar as mesmas imagens e vídeos, e os animais gratuitos recebem um dos aspetos partilhados da sua raça. Um animal na semana grátis ou num desafio pago tem mais vídeos do que um animal gratuito.",
                 "Depois de o contrato ser assinado ou de ser feita uma compra, a preparação das imagens e dos vídeos pode demorar alguns minutos; entretanto, a aplicação mostra que o animal se está a preparar e assinala o que ainda está em preparação.",
                 "As informações sobre raças na aplicação e no registo de animais deste site são resumidas a partir das fontes públicas que citamos e não são verificadas por um veterinário.",
               ],
@@ -891,7 +897,7 @@ const pt: Dictionary = {
             {
               heading: "7. Notificações",
               paragraphs: [
-                "Se as permitires no dispositivo, a aplicação envia notificações push: lembretes ao cuidador, alertas aos pais quando um animal não tem comida, água ou limpeza, e avisos sobre doença, fim do jogo e fim do desafio. O título de uma notificação pode ser o nome do animal, se lhe deste um; as notificações nunca contêm o nome da criança e não são enviadas durante as horas de silêncio. Podes retirar a autorização a qualquer momento nas definições do dispositivo; sem notificações, um cuidador pode falhar rotinas, o que afeta o jogo e a pontuação. Além disso, os pais recebem, no máximo uma vez por animal gratuito, um lembrete sobre o desafio quando alguém cuidou dele em pelo menos 5 dos seus primeiros 7 dias.",
+                "Se as permitires no dispositivo, a app envia notificações push: lembretes ao cuidador, alertas aos pais quando falta comida, água ou limpeza a um animal, e notícias sobre doença, fim do jogo e fim do desafio. O título de uma notificação pode ser o nome do animal, se lhe deste um; as notificações nunca contêm o nome da criança e não são enviadas durante as horas de silêncio. Podes retirar a permissão a qualquer momento nas definições do dispositivo; sem notificações, um cuidador pode falhar rotinas, o que afeta o jogo e a pontuação. Os pais recebem também lembretes sobre a semana grátis (no dia antes do fim, no fim, 7 e 30 dias depois) e, no máximo uma vez por animal gratuito, um lembrete sobre o desafio quando alguém cuidou dele em pelo menos 5 dos seus primeiros 7 dias.",
               ],
             },
             {

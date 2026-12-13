@@ -23,7 +23,7 @@ const pl: Dictionary = {
   nav: { home: "Strona główna", menu: "Menu", close: "Zamknij menu", skip: "Przejdź do treści" },
   lang: { label: "Język", switchTo: "Zmień język" },
   cta: {
-    primary: "Zacznij za darmo z mieszańcem",
+    primary: "Wypróbuj za darmo przez 7 dni",
     secondary: "Zobacz, jak to działa",
     earlyAccess: "Zapisz się na wczesny dostęp",
     earlyAccessSubject: "PetPrep – wczesny dostęp",
@@ -44,7 +44,7 @@ const pl: Dictionary = {
     screensNote: "Ekrany aplikacji pokazane na tej stronie to podgląd produktu; ostateczna wersja aplikacji może wyglądać nieco inaczej.",
     perPet: "za zwierzę",
     free: "Za darmo",
-    forever: "na zawsze",
+    trialPeriod: "przez 7 dni",
     notFoundTitle: "Ta strona zerwała się ze smyczy.",
     notFoundText: "Strona, której szukasz, nie istnieje lub została przeniesiona.",
     notFoundCta: "Wróć na stronę główną",
@@ -77,17 +77,18 @@ const pl: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Mieszaniec",
-      text: "Pełna symulacja z realistycznym mieszańcem.",
+      name: "Darmowy pierwszy tydzień",
+      text: "Pierwsze zwierzę w twojej rodzinie zaczyna od pełnego wyzwania, za darmo przez 7 dni. Bez karty.",
       features: [
-        "Codzienna opieka z prawdziwymi konsekwencjami",
-        "Prawdziwe spacery liczone w prawdziwych krokach z telefonu",
-        "Panel rodzica, sygnalizator i Care Score",
-        "Godziny ciszy i przycisk pauzy",
-        "Fotorealistyczne zdjęcie twojego zwierzaka i krótkie filmy",
-        "12-tygodniowe wyzwanie możesz dodać później, z tym samym zwierzęciem",
+        "Dowolna rasa i umaszczenie psa lub kota, także mieszaniec",
+        "Codzienna opieka z prawdziwymi konsekwencjami",
+        "Prawdziwe spacery liczone w prawdziwych krokach z telefonu",
+        "Panel rodzica, sygnalizator i Care Score",
+        "Wszystkie obrazy i filmy AI twojego zwierzęcia",
+        "Podsumowanie tygodnia i podgląd certyfikatu",
+        "Bez automatycznej płatności: bez zakupu zwierzę po prostu zasypia",
       ],
-      cta: "Zacznij za darmo",
+      cta: "Zacznij darmowy tydzień",
     },
     challenge: {
       name: "12-tygodniowe wyzwanie PetPrep",
@@ -95,7 +96,7 @@ const pl: Dictionary = {
       unit: "za zwierzę · 12 tygodni",
       text: "Dla rodzin, które chcą pełnego doświadczenia i certyfikatu na końcu.",
       features: [
-        "Wszystko, co w planie Mieszaniec",
+        "Wszystko z darmowego tygodnia, przez pełne 12 tygodni",
         "Każda rasa, np. [border collie](breed:border_collie), albo pies mieszaniec i kot domowy",
         "Nastroje twojego zwierzęcia jako filmy AI",
         "Certyfikat odpowiedzialności",
@@ -105,7 +106,7 @@ const pl: Dictionary = {
       cta: "Wybierz wyzwanie",
     },
     note:
-      "Zakupów dokonuje się w aplikacji przez App Store lub Google Play. Drugie zwierzę w tej samej rodzinie to osobne wyzwanie. Ceny zawierają VAT tam, gdzie obowiązuje.",
+      "Zakupy odbywają się w aplikacji przez App Store lub Google Play. Jeden darmowy tydzień na rodzinę; drugie zwierzę w tej samej rodzinie to osobne wyzwanie. Rodziny, które już mają darmowego psa mieszańca lub kota domowego, zachowują go za darmo. Ceny zawierają VAT, jeśli ma zastosowanie.",
   },
   earlyAccess: {
     title: "Zapisz się na wczesny dostęp",
@@ -123,7 +124,7 @@ const pl: Dictionary = {
     forBreed: "Wczesny dostęp dla rasy: {mid}",
   },
   appPrompt: {
-    default: { title: "Twoje dziecko prosi o zwierzaka?", text: "Niech najpierw zaopiekuje się realistycznym psem lub kotem AI w aplikacji PetPrep: karmienie, spacery i sprzątanie, codziennie. Pierwszy zwierzak jest za darmo." },
+    default: { title: "Twoje dziecko prosi o zwierzaka?", text: "Niech najpierw zaopiekuje się realistycznym psem lub kotem AI w aplikacji PetPrep: karmienie, spacery i sprzątanie, codziennie. Pierwsze 7 dni jest za darmo." },
     breed: { title: "Myślisz o tej rasie?", text: "Zanim podejmiesz decyzję, spędź z nią 12 tygodni w aplikacji PetPrep: z jej prawdziwą potrzebą ruchu, pielęgnacją i codzienną rutyną." },
     care: { title: "Planujesz zwierzaka dla swojej rodziny?", text: "Najpierw wypróbuj codzienną opiekę w aplikacji PetPrep: realistyczny pies lub kot AI, który każdego dnia potrzebuje jedzenia, spacerów i sprzątania." },
     button: "Daj mi znać o premierze",
@@ -150,7 +151,7 @@ const pl: Dictionary = {
       title: "Gotowi na zwierzaka. Przy nim przez całe jego życie.",
       lead:
         "Zanim w domu pojawi się prawdziwe zwierzę, twoje dziecko przez 12 tygodni opiekuje się realistycznym zwierzęciem AI – karmi je, sprząta po nim i chodzi z nim na prawdziwe spacery. Codziennie widzisz, czy naprawdę jest gotowe.",
-      trust: ["Mieszaniec za darmo na zawsze", "Bez reklam, bez czatu z obcymi", "Dzieci nie potrzebują e-maila"],
+      trust: ["Pierwsze 7 dni za darmo, bez karty", "Bez reklam, bez czatu z obcymi", "Dzieci nie potrzebują e-maila"],
     },
     phone: {
       petName: "Luna",
@@ -238,7 +239,7 @@ const pl: Dictionary = {
         },
       ],
       how: "Jak zacząć: załóż konto jako rodzic, dodaj siebie jako profil opiekuna i zaloguj się 6-cyfrowym kodem – na tym samym telefonie albo na innym.",
-      note: "Dostępne już dziś: darmowy pies mieszaniec i kot domowy, a także 12-tygodniowe wyzwanie z jednym z nich lub z każdą rasą psa i kota z [encyklopedii zwierząt](page:animals).",
+      note: "Dostępne już dziś: 12-tygodniowe wyzwanie z dowolną rasą psa lub kota z [rejestru zwierząt](page:animals), także z psem mieszańcem i kotem domowym. Pierwsze 7 dni jest za darmo.",
       link: "Jak korzystać z PetPrep samodzielnie",
     },
     after: {
@@ -268,7 +269,7 @@ const pl: Dictionary = {
     },
     pricing: { eyebrow: "Cennik", title: "Proste, uczciwe ceny." },
     faq: { title: "Pytania, które zadają rodzice", link: "Wszystkie pytania" },
-    final: { title: "Gotowi na zwierzaka?", text: "Sprawdź to w 12 tygodni. Zacznij za darmo, na iPhonie lub Androidzie." },
+    final: { title: "Gotowi na zwierzaka?", text: "Sprawdź to w 12 tygodni. Pierwsze 7 dni jest za darmo, na iPhonie lub Androidzie." },
   },
   pages: {
     howItWorks: {
@@ -287,7 +288,7 @@ const pl: Dictionary = {
           heading: "Od pierwszego stuknięcia do certyfikatu",
           items: [
             { title: "Rodzic zakłada rodzinę", text: "Rejestrujesz się przez Google, Apple albo e-mail. Dodajesz każde dziecko z pseudonimem i opcjonalnie rokiem urodzenia. To wszystko, o co pytamy w sprawie dziecka." },
-            { title: "Wybierasz zwierzę", text: "Wybierz rasę (mieszaniec jest za darmo), pochodzenie zwierzęcia – adoptowane ze schroniska albo z hodowli – i jego wiek w chwili przybycia: szczeniak, młody, dorosły lub senior." },
+            { title: "Wybierasz zwierzę", text: "Wybierasz rasę i umaszczenie (także mieszańca z własnym wyglądem) oraz skąd pochodzi zwierzę – adoptowane ze schroniska czy kupione od hodowcy. Każde nowe zwierzę przychodzi jako szczeniak lub kocię. Pierwsze zwierzę w twojej rodzinie jest za darmo przez 7 dni." },
             { title: "Dziecko loguje się kodem", text: "Dostajesz 6-cyfrowy kod ważny 15 minut. Dziecko wpisuje go na swoim telefonie – bez e-maila i bez hasła. Telefon zginął? Jednym stuknięciem wylogujesz dziecko ze wszystkich urządzeń." },
             { title: "Umowa odpowiedzialności", text: "Dziecko podpisuje obietnicę palcem. Podpis to narodziny zwierzęcia: potrzeby zaczynają się liczyć od tej chwili, więc nic nie przepada, jeśli dziecko podpisze później." },
             { title: "Dwanaście tygodni opieki", text: "Karmienie w odpowiednich porach, świeża woda, sprzątanie i codzienny spacer z prawdziwymi krokami – do tego szkolenie, zabawa i pielęgnacja, jakiej potrzebuje rasa. Gdy zwierzę rośnie, jego potrzeby się zmieniają." },
@@ -412,7 +413,7 @@ const pl: Dictionary = {
             { title: "Imię dla zwierzęcia", text: "Nadaj zwierzęciu imię i zmień je, kiedy chcesz – na przykład tak, by pasowało do prawdziwego zwierzęcia, które kiedyś zamieszka w domu." },
             { title: "Jeden telefon dla rodziny", text: "Opcja Graj jako przełącza telefon na grę dziecka. Powrót do widoku rodzica zawsze wymaga twojego logowania." },
             { title: "Logowanie, jak wolisz", text: "Google, Apple albo e-mail i hasło. Dzieci zawsze logują się kodem." },
-            { title: "Ulepszenie darmowego zwierzęcia", text: "Rozpocznij 12-tygodniowe wyzwanie z darmowym zwierzęciem, które dziecko już ma, i wybierz, czy dotychczasowy Care Score zostaje." },
+            { title: "Ulepszenie darmowego zwierzęcia", text: "Masz już darmowego psa mieszańca lub kota domowego? Rozpocznij z nim 12-tygodniowe wyzwanie i wybierz, czy dotychczasowy Care Score zostaje." },
           ],
         },
         {
@@ -482,13 +483,13 @@ const pl: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Cennik – PetPrep na start za darmo, 49,99 € za 12-tygodniowe wyzwanie",
+        title: "Cennik – 7 dni za darmo, potem 49,99 € za 12-tygodniowe wyzwanie",
         description:
-          "Mieszaniec jest za darmo na zawsze. 12-tygodniowe wyzwanie PetPrep kosztuje 49,99 € za zwierzę, w jednorazowym zakupie. Jedna cena dla rodzeństwa, które dzieli zwierzę. Także jako ulepszenie twojego darmowego zwierzęcia.",
+          "Pierwsze zwierzę w twojej rodzinie jest za darmo przez 7 dni, bez karty. 12-tygodniowe wyzwanie PetPrep kosztuje 49,99 € za zwierzę jako jednorazowy zakup, a darmowy tydzień się do niego wlicza. Jedna cena dla rodzeństwa, które dzieli zwierzę.",
       },
       eyebrow: "Cennik",
       title: "Proste, uczciwe ceny.",
-      lead: "Zacznij za darmo z mieszańcem. Pełne 12-tygodniowe wyzwanie kupisz, kiedy zechcesz – 12 tygodni liczy się od chwili zakupu. Możesz je też dodać do darmowego zwierzęcia, którym twoje dziecko już się opiekuje.",
+      lead: "Zacznij od 7 darmowych dni, bez karty. Kup 12-tygodniowe wyzwanie, kiedy będziesz gotowy: to samo zwierzę idzie dalej, a darmowy tydzień liczy się jako pierwszy z 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -496,7 +497,7 @@ const pl: Dictionary = {
           id: "wishes",
           heading: "Życzenia – rzeczy dla twojego zwierzęcia",
           intro:
-            "W aplikacji dziecko prosi o rzeczy dla swojego zwierzęcia; ty decydujesz i kupujesz. Dziecko nigdy nie widzi ceny. Przedmioty są wyłącznie ozdobne: nigdy nie zmieniają potrzeb, Care Score ani certyfikatu. Dostępne także dla darmowego psa mieszańca i kota domowego.",
+            "W aplikacji dziecko prosi o rzeczy dla swojego zwierzęcia; ty decydujesz i kupujesz. Dziecko nigdy nie widzi ceny. Rzeczy zmieniają tylko wygląd: nigdy potrzeby, Care Score ani certyfikat. Dostępne też w darmowym tygodniu i dla darmowych zwierząt, które rodziny już mają.",
           head: ["Przedmiot", "Cena"],
           rows: [
             ["Legowisko (kot: koszyk)", "5,99 €"],
@@ -524,16 +525,17 @@ const pl: Dictionary = {
           type: "faq",
           heading: "Pytania o ceny",
           items: [
-            { q: "Czy wersja darmowa jest naprawdę darmowa?", a: "Tak. Zwierzę mieszaniec jest za darmo na zawsze – z pełną symulacją, prawdziwymi spacerami i panelem rodzica." },
+            { q: "Czy darmowy tydzień jest naprawdę darmowy?", a: "Tak. Pierwsze zwierzę w twojej rodzinie dostaje pełne 12-tygodniowe wyzwanie za darmo przez pierwsze 7 dni: dowolna rasa, wszystkie obrazy i filmy, prawdziwe spacery i panel rodzica. Karta nie jest potrzebna i nic nie jest pobierane automatycznie. Jeden darmowy tydzień na rodzinę." },
+            { q: "Co się dzieje po 7 dniach?", a: "Jeśli nie kupisz, zwierzę zasypia: jego potrzeby się zatrzymują i nic nie przepada. Dziecko nigdy nie jest proszone o zapłatę. Gdy kupisz wyzwanie (49,99 €, jednorazowo, bez subskrypcji), to samo zwierzę się budzi i idzie dalej, a darmowy tydzień liczy się jako 1. z 12 tygodni. Na koniec tygodnia dostajesz podsumowanie i podgląd certyfikatu." },
             { q: "Co obejmuje wyzwanie?", a: "Wymagające rasy, takie jak [border collie](breed:border_collie), nastroje twojego zwierzęcia jako filmy AI, Certyfikat odpowiedzialności na końcu i dostęp dla obojga rodziców. Możesz je wybrać także z psem mieszańcem lub kotem domowym." },
-            { q: "Czy możemy przejść na wyzwanie z darmowym zwierzęciem, które moje dziecko już ma?", a: "Tak, jeśli darmowy pies mieszaniec lub kot domowy jest nadal w grze. W aplikacji rodzica rozpocznij wyzwanie z karty dziecka. Zwierzę pozostaje to samo: imię, wygląd, wiek i nauczone komendy. 12 tygodni, Care Score i certyfikat liczą się od zakupu; wcześniejsze dni zostają w historii, oznaczone jako dni przed wyzwaniem, i się nie liczą. Cena jest taka sama: 49,99 € jednorazowo, bez subskrypcji. Psów mieszańców utworzonych we wczesnej wersji aplikacji nie można przenieść do wyzwania; aplikacja powie ci, czy dotyczy to twojego psa." },
+            { q: "Czy możemy przejść na wyzwanie z darmowym zwierzęciem, które moje dziecko już ma?", a: "Tak. Rodziny, które dostały darmowego psa mieszańca lub kota domowego, zanim zastąpił go darmowy tydzień, zachowują go za darmo i mogą go ulepszyć, dopóki jest w grze. W aplikacji rodzica rozpocznij wyzwanie z karty dziecka. Zwierzę pozostaje to samo: imię, wygląd, wiek i nauczone komendy. 12 tygodni, Care Score i certyfikat liczą się od zakupu; wcześniejsze dni zostają w historii oznaczone jako „przed wyzwaniem” i się nie liczą. Cena jest ta sama: 49,99 € jednorazowo, bez subskrypcji. Mieszańców utworzonych we wczesnej wersji aplikacji nie można ulepszyć; aplikacja powie ci, czy dotyczy to twojego." },
             { q: "Czy zwierzę z wyzwania może wrócić do planu bezpłatnego?", a: "Nie na życzenie. Pies mieszaniec lub kot domowy wraca do planu bezpłatnego tylko wtedy, gdy sklep zwróci pieniądze za zakup; wyzwanie kończy się wtedy bez certyfikatu. Jeśli później kupisz wyzwanie ponownie, zacznie się nowe 12 tygodni." },
-            { q: "Czy aplikacja będzie mnie namawiać do zakupu?", a: "Nie. Jeśli twoje dziecko opiekowało się darmowym zwierzęciem w co najmniej 5 z jego pierwszych 7 dni, dostaniesz jedno powiadomienie i kartę w panelu z informacją o wyzwaniu – raz na zwierzę i nigdy w godzinach ciszy. Dziecko nie widzi cen ani tego przypomnienia." },
+            { q: "Czy aplikacja będzie mnie namawiać do zakupu?", a: "Nie. W darmowym tygodniu widzisz w swojej aplikacji, ile dni zostało. Przypomnienia trafiają tylko do rodziców: dzień przed końcem tygodnia, na jego koniec, 7 dni później i 30 dni później, a potem już nigdy, i nigdy w godzinach ciszy. Dziecko nigdy nie widzi cen, odliczania ani przypomnień." },
             { q: "Czy rodzeństwo płaci podwójnie?", a: "Nie. Dzieci, które dzielą jedno zwierzę, płacą jedną cenę. Drugie zwierzę w rodzinie to osobne wyzwanie." },
             { q: "Jak zapłacić?", a: "W aplikacji, przez App Store lub Google Play. Zwrotami zajmuje się sklep, w którym masz konto." },
             { q: "Czym są Życzenia i czy moje dziecko może samo coś kupić?", a: "Twoje dziecko może poprosić o legowisko, miski, zabawkę lub smakołyki dla swojego zwierzęcia – maksymalnie trzy otwarte prośby naraz. Dostajesz powiadomienie i albo kupujesz, albo wybierasz „Nie teraz”. Dziecko nigdy nie widzi cen i w aplikacji dla dzieci nie może niczego kupić." },
             { q: "Czy kupione przedmioty ułatwiają grę?", a: "Nie. Przedmioty są wyłącznie ozdobne. Nigdy nie zmieniają potrzeb, Care Score ani certyfikatu, a w Życzeniach nie ma weterynarza ani leków – nigdy „zapłać, żeby uratować zwierzę”." },
-            { q: "Czy dla dorosłych jest tak samo?", a: "Tak. Jeśli używasz PetPrep samodzielnie, żeby wypróbować rasę, obowiązuje to samo: mieszaniec jest za darmo na zawsze, a 12-tygodniowe wyzwanie kosztuje 49,99 € za zwierzę." },
+            { q: "Czy dla dorosłych jest tak samo?", a: "Tak. Jeśli korzystasz z PetPrep sam, żeby wypróbować rasę, obowiązuje to samo: pierwsze 7 dni jest za darmo, a 12-tygodniowe wyzwanie kosztuje 49,99 € za zwierzę." },
           ],
         },
       ],
@@ -560,7 +562,7 @@ const pl: Dictionary = {
             { q: "Czy rodzeństwo może dzielić jedno zwierzę?", a: "Tak. Każde dziecko podpisuje własną umowę, każda czynność jest przypisywana temu, kto ją wykonał, a każde dziecko dostaje własny, sprawiedliwy Care Score." },
             { q: "A co ze szkołą i porą snu?", a: "Ustaw godziny ciszy. Zwierzę zwalnia, nic nie jest wysyłane, a posiłkami, które w całości wypadają w godzinach ciszy, zajmujesz się ty." },
             { q: "Czy to nie jest straszne dla dzieci?", a: "Nie. Konsekwencje są prawdziwe, ale łagodne: zwierzę trafia do weterynarza albo do schroniska, nigdy nie ma drastycznych scen i zawsze można zacząć od nowa." },
-            { q: "Jakie zwierzęta są dostępne?", a: "Dziś [psy](species:dog) i [koty](species:cat): darmowy pies mieszaniec i kot domowy, a także 12-tygodniowe wyzwanie z jednym z nich lub z każdą rasą z [encyklopedii zwierząt](page:animals), która podaje też ich potrzeby ze źródłami. Kolejne gatunki są planowane." },
+            { q: "Jakie zwierzęta są dostępne?", a: "Dziś [psy](species:dog) i [koty](species:cat): 12-tygodniowe wyzwanie z dowolną rasą z [rejestru zwierząt](page:animals), który podaje też ich potrzeby ze źródłami, albo z psem mieszańcem lub kotem domowym. Pierwsze zwierzę w twojej rodzinie jest za darmo przez 7 dni. Kolejne gatunki są w planach." },
             { q: "W jakich językach?", a: "Aplikacja jest po angielsku i słoweńsku, a ta strona w 15 językach. Kolejne języki aplikacji pojawią się, gdy PetPrep wystartuje w nowych krajach." },
             { q: "Co się dzieje, gdy już mamy prawdziwe zwierzę?", a: "„Moje prawdziwe zwierzę” będzie osobną częścią aplikacji dla waszego prawdziwego zwierzęcia. Będzie można z niej korzystać bez 12-tygodniowego wyzwania, a wirtualne zwierzę zostaje. Jest w planach." },
             { q: "Czy dziecko może bawić się ze zwierzęciem?", a: "Tak. W 12-tygodniowym wyzwaniu dziecko może bawić się piłką lub przytulać zwierzę, kiedy chce, a kot goni wędkę z piórkami. Zabawa poprawia nastrój zwierzęcia, ale nigdy nie zmienia Care Score." },
@@ -599,9 +601,13 @@ const pl: Dictionary = {
           heading: "Model biznesowy",
           head: ["Źródło przychodu", "Model", "Status"],
           rows: [
-            ["Zwierzę mieszaniec", "Za darmo na zawsze (pozyskiwanie użytkowników)", "Ustalone"],
+            [
+        "7-dniowy darmowy okres próbny",
+        "Pierwsze zwierzę w rodzinie, pełne wyzwanie, bez karty; potem 49,99 € (pozyskiwanie użytkowników)",
+        "W aplikacji",
+      ],
             ["12-tygodniowe wyzwanie PetPrep", "49,99 € za zwierzę, jednorazowy zakup", "Ustalone"],
-            ["Życzenia – rzeczy dla zwierzęcia (wyłącznie ozdobne)", "Zakupy w aplikacji: 5,99 € za przedmiot, smakołyki 2,99 € za 10, zestaw 15,99 €; także w wersji darmowej", "Zbudowane, zakup w sklepie wkrótce"],
+            ["Życzenia – rzeczy dla zwierzęcia (wyłącznie ozdobne)", "Zakupy w aplikacji: 5,99 € za rzecz, przysmaki 2,99 € za 10, zestaw 15,99 €; także w darmowym tygodniu", "Zbudowane, zakup w sklepie wkrótce"],
             ["Oferty partnerów", "Prowizje od sklepów, ubezpieczycieli, weterynarzy i trenerów", "Planowane"],
             ["Asystent AI dla prawdziwego zwierzęcia", "Subskrypcja", "Planowane"],
             ["Testy DNA dla psów i kotów", "Sprzedaż testów i prowizja partnerska", "Planowane"],
@@ -842,7 +848,7 @@ const pl: Dictionary = {
             {
               heading: "3. 12-tygodniowe wyzwanie, Care Score i certyfikat",
               items: [
-                "Wyzwanie trwa 12 tygodni (84 dni programu) i zaczyna się z chwilą zakupu; każdy opiekun ma własny termin zakończenia. Czas, w którym gra czeka na płatność, nie wlicza się do 12 tygodni. Jeśli przeniesiesz darmowe zwierzę do wyzwania, 12 tygodni również liczy się od zakupu; wiek zwierzęcia się nie zeruje, a dni przed zakupem pozostają widoczne w historii, oznaczone jako dni przed wyzwaniem, ale nie liczą się ani do 12 tygodni, ani do Care Score, ani do certyfikatu.",
+                "Wyzwanie trwa 12 tygodni (84 dni programu) i zaczyna się od zakupu albo, w przypadku zwierzęcia z darmowym tygodniem, od jego narodzin (podpisania umowy); darmowy tydzień wlicza się do 12 tygodni. Każdy opiekun ma własne zakończenie. Czas, w którym gra czeka na płatność, nie wlicza się do 12 tygodni. Jeśli ulepszysz darmowe zwierzę do wyzwania, 12 tygodni zaczyna się od zakupu; wiek zwierzęcia się nie zeruje, a dni przed zakupem pozostają widoczne w historii, oznaczone jako „przed wyzwaniem”, ale nie wliczają się ani do 12 tygodni, ani do Care Score czy certyfikatu.",
                 "Care Score (0–100) pokazuje, jaką część oczekiwanych obowiązków (karmienie, woda, sprzątanie, spacer, sesja treningowa) opiekun wykonał sam; każda choroba zwierzęcia go obniża. Czas, w którym gra jest zatrzymana, zwierzę jest u weterynarza, oraz godziny ciszy nigdy nie liczą się na niekorzyść opiekuna.",
                 "Po 12 tygodniach zapisywany jest wynik końcowy, który później się nie zmienia; opieka po zakończeniu wyzwania na niego nie wpływa. Przy wyniku 70 lub wyższym możesz utworzyć w aplikacji Certyfikat odpowiedzialności (PDF); poniżej 70 otrzymujesz raport z wyzwania.",
                 "Jeśli jedzenie, woda lub czystość pozostają na poziomie 0% przez 24 godziny, zwierzę zostaje „oddane do schroniska” (koniec gry). Gra z tym zwierzęciem się kończy, nie ma certyfikatu, a ty otrzymujesz raport z wyzwania.",
@@ -853,12 +859,12 @@ const pl: Dictionary = {
             {
               heading: "4. Funkcje darmowe i płatne, zakupy i zwroty",
               items: [
-                "Pies mieszaniec i kot domowy są za darmo na zawsze i są sposobem na wypróbowanie PetPrep; nie ma darmowego okresu próbnego wyzwania. Darmowe zwierzę nie ma 12-tygodniowego programu ani certyfikatu, rodzic widzi historię z ostatnich 7 dni, a zwierzę ma podstawowy zestaw obrazów i filmów.",
+                "Pierwsze nowe zwierzę w rodzinie dostaje darmowy tydzień: pełne wyzwanie przez 7 dni od narodzin, ze wszystkimi obrazami i filmami, bez danych płatniczych i bez automatycznej płatności. Przysługuje jeden darmowy tydzień na rodzinę. Jeśli nikt nie kupi wyzwania, po 7 dniach zwierzę śpi: jego potrzeby się zatrzymują i nic nie przepada, dopóki rodzic nie kupi wyzwania i to samo zwierzę nie pójdzie dalej. Psy mieszańce i koty domowe utworzone za darmo przed wprowadzeniem darmowego tygodnia pozostają darmowe: darmowe zwierzę nie ma 12-tygodniowego programu ani certyfikatu, rodzic widzi historię z ostatnich 7 dni, a zwierzę ma podstawowy zestaw obrazów i filmów.",
                 "12-tygodniowe wyzwanie PetPrep to jednorazowy zakup, a nie subskrypcja (49,99 € w Słowenii; sklep pokazuje cenę dla twojego kraju). W aktualnej wersji aplikacji możesz je wybrać z każdą rasą, także z psem mieszańcem i kotem domowym. Jeden zakup to jedno wyzwanie dla jednego zwierzęcia; każde nowe wyzwanie z nowym zwierzęciem to nowy zakup. Rodzeństwo opiekujące się tym samym zwierzęciem płaci raz.",
                 "Rodzic może przenieść do wyzwania darmowego psa mieszańca lub kota domowego, którym ktoś już się opiekuje – za tę samą cenę i z tym samym zwierzęciem. Nie jest to możliwe po zakończeniu gry ani w przypadku psów mieszańców utworzonych we wczesnej wersji aplikacji; aplikacja pokazuje, kiedy tak jest. Zwierzęcia w wyzwaniu (także przeniesionego do wyzwania oraz psa mieszańca lub kota domowego wybranego do wyzwania) nie można przełączyć z powrotem na plan bezpłatny; psa mieszańca lub kota domowego przywraca do niego tylko zwrot pieniędzy (poniżej).",
                 "Rodzic kupuje we własnej aplikacji przez App Store lub Google Play; w aplikacji dziecka nie ma zakupów. Płatność obsługuje sklep na własnych warunkach.",
                 "Zwierzę do wyzwania możesz utworzyć przed zakupem. Dopóki wyzwanie nie zostanie opłacone, gra jest wstrzymana: zwierzę bezpiecznie czeka, jego potrzeby nie spadają i nic się nie pogarsza. Po zakupie gra toczy się dalej tam, gdzie się zatrzymała.",
-                "Zwrotami zajmują się App Store i Google Play według własnych zasad; o zwrot poproś w sklepie, w którym dokonano zakupu. Jeśli sklep zwróci pieniądze za zakup przed zakończeniem wyzwania, gra z tym zwierzęciem zostaje ponownie wstrzymana. Obrazy i filmy utworzone po zakupie pozostają. Pies mieszaniec lub kot domowy nie zostaje wstrzymany, tylko wraca do planu bezpłatnego: wyzwanie kończy się bez certyfikatu, znów obowiązują zasady planu bezpłatnego, a zwierzę znów ma podstawowy zestaw zdjęć i filmów. Jeśli później ponownie kupisz wyzwanie dla tego zwierzęcia, nowe 12 tygodni zacznie się od nowego zakupu.",
+                "Zwrotami zajmują się App Store i Google Play według własnych zasad; poproś o zwrot w sklepie, w którym kupiłeś. Jeśli sklep zwróci pieniądze za zakup przed końcem wyzwania, gra tego zwierzęcia znów zostaje wstrzymana. Obrazy i filmy utworzone po zakupie zostają. Pies mieszaniec lub kot domowy, który przed zakupem był darmowy, nie zostaje wstrzymany, lecz wraca do planu bezpłatnego: wyzwanie kończy się bez certyfikatu, znów obowiązują zasady planu bezpłatnego, a zwierzę znów pokazuje podstawowy zestaw obrazów i filmów. Jeśli później ponownie kupisz wyzwanie dla tego zwierzęcia, z nowym zakupem zaczyna się nowe 12 tygodni.",
                 "Po zakończeniu gry (schronisko) zakup nie odblokowuje zwierzęcia; nowe wyzwanie to nowe zwierzę i nowy zakup.",
                 "Życzenia (rzeczy dla zwierzęcia, gdy będą dostępne): dziecko może poprosić, ale kupić może tylko rodzic, we własnej aplikacji. Kupiony przedmiot należy do zwierzęcia, dla którego go kupiono, i jest wyłącznie ozdobny – nie wpływa na grę, wynik ani certyfikat. Po zakończeniu gry lub usunięciu zwierzęcia zakup pozostaje wykorzystany i nie podlega zwrotowi. Jeśli sklep zwróci pieniądze za zakup, przedmiot (w przypadku smakołyków – niewykorzystane smakołyki) zostaje usunięty.",
                 "Jeśli usuniesz zwierzę, dziecko lub konto, gdy kupione wyzwanie wciąż trwa, zakup pozostaje wykorzystany: nie przechodzi na inne zwierzę, a usunięcie nie jest zwrotem. Aplikacja najpierw cię ostrzega i prosi o potwierdzenie.",
@@ -874,7 +880,7 @@ const pl: Dictionary = {
               items: [
                 "Obrazy i filmy zwierząt generuje sztuczna inteligencja (AI) wyłącznie na podstawie opisu zwierzęcia (rasa, kolor, sierść itp.), nigdy na podstawie danych o twojej rodzinie. Są ilustracjami symulowanego zwierzęcia i mogą nie odpowiadać dokładnie żadnemu prawdziwemu zwierzęciu ani wzorcowi rasy.",
                 "Tam, gdzie pokazujemy je publicznie, na przykład jako portrety ras na tej stronie, oznaczamy je jako wygenerowane przez AI.",
-                "Wygląd nie musi być niepowtarzalny: zwierzęta tej samej płatnej rasy i tego samego koloru mogą mieć te same obrazy i filmy, a darmowe zwierzęta otrzymują jeden ze wspólnych wyglądów swojej rasy. Płatne wyzwanie obejmuje większy zestaw filmów niż darmowe zwierzę.",
+                "Wygląd nie musi być unikalny: zwierzęta tej samej rasy i umaszczenia mogą mieć te same obrazy i filmy, a darmowe zwierzęta dostają jeden ze wspólnych wyglądów swojej rasy. Zwierzę w darmowym tygodniu lub w płatnym wyzwaniu ma więcej filmów niż darmowe zwierzę.",
                 "Po podpisaniu umowy lub dokonaniu zakupu przygotowanie obrazów i filmów może potrwać kilka minut; w tym czasie aplikacja pokazuje, że zwierzę się szykuje, i oznacza to, co jest jeszcze przygotowywane.",
                 "Informacje o rasach w aplikacji i w encyklopedii zwierząt na tej stronie są streszczeniem cytowanych przez nas publicznych źródeł i nie zostały zweryfikowane przez weterynarza.",
               ],
@@ -891,7 +897,7 @@ const pl: Dictionary = {
             {
               heading: "7. Powiadomienia",
               paragraphs: [
-                "Jeśli pozwolisz na to na urządzeniu, aplikacja wysyła powiadomienia push: przypomnienia dla opiekuna, alerty dla rodziców, gdy zwierzę nie ma jedzenia, wody lub czystości, oraz informacje o chorobie, końcu gry i zakończeniu wyzwania. Tytułem powiadomienia może być imię zwierzęcia, jeśli zostało mu nadane; powiadomienia nigdy nie zawierają imienia dziecka i nie są wysyłane w godzinach ciszy. Zgodę możesz w każdej chwili cofnąć w ustawieniach urządzenia; bez powiadomień opiekun może przegapić obowiązki, co wpływa na grę i wynik. Rodzice dostają też, najwyżej raz na darmowe zwierzę, przypomnienie o wyzwaniu, gdy ktoś opiekował się nim w co najmniej 5 z jego pierwszych 7 dni.",
+                "Jeśli na to pozwolisz na urządzeniu, aplikacja wysyła powiadomienia push: przypomnienia dla opiekuna, alerty dla rodziców, gdy zwierzęciu brakuje jedzenia, wody lub czystości, oraz wiadomości o chorobie, końcu gry i końcu wyzwania. Tytułem powiadomienia może być imię zwierzęcia, jeśli je nadałeś; powiadomienia nigdy nie zawierają imienia dziecka i nie są wysyłane w godzinach ciszy. Zgodę możesz w każdej chwili wycofać w ustawieniach urządzenia; bez powiadomień opiekun może przegapić rutyny, co wpływa na grę i wynik. Rodzice dostają też przypomnienia o darmowym tygodniu (dzień przed końcem, na koniec, 7 i 30 dni później) oraz, najwyżej raz na darmowe zwierzę, przypomnienie o wyzwaniu, gdy ktoś opiekował się nim co najmniej 5 z pierwszych 7 dni.",
               ],
             },
             {

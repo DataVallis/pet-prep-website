@@ -30,7 +30,7 @@ const en: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "breed", "breeds")} in the register`,
     open: "See breeds",
     openA11y: (many) => `See breeds: ${many.toLowerCase()}`,
-    freePlan: (name, activity) => `Free plan: ${name.toLowerCase()} (${activity} as an adult); you can add the 12-week challenge later. It has no breed page.`,
+    freePlan: (name, activity) => `${name} (${activity} as an adult): available in the 12-week challenge like any breed. It has no breed page.`,
     otherSpecies: "More animals are planned.",
     methodTitle: "How we build this register",
     method: [
@@ -74,7 +74,7 @@ const en: RegistryCopy = {
     compareMax: "You can compare up to {max} breeds.",
     azTitle: "All breeds A–Z",
     azIntro: "Every breed in the register, alphabetically.",
-    freePlanTitle: "Free plan",
+    freePlanTitle: "No pedigree",
     guideTitle: "How to choose a breed",
     guide: () => [
       "Start with what your household can give every day: time for exercise, grooming and space. Each breed page lists these needs at a glance, with the named source of every value; where sources differ, all values are shown.",
@@ -217,10 +217,10 @@ const en: RegistryCopy = {
       `Step goal = minutes of daily exercise × ${p.per_minute} steps: an adult gets ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${s(p.minutes / 60, "hour", "hours")}` : `${p.minutes} minutes`}, so ${f.num(p.steps)} steps a day.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Learns commands more slowly than the mixed breed of the free plan (${f.num(p.multiplier)}× its speed).`
+        ? `Learns commands more slowly than the mixed breed (${f.num(p.multiplier)}× its speed).`
         : p.multiplier === 1
-          ? "Learns commands as fast as the mixed breed of the free plan."
-          : `Learns commands ${f.num(p.multiplier)}× as fast as the mixed breed of the free plan.`,
+          ? "Learns commands as fast as the mixed breed."
+          : `Learns commands ${f.num(p.multiplier)}× as fast as the mixed breed.`,
     senior_share: (p, f) => `Becomes a senior in month ${p.months} (${f.num(p.months / 12, 1)} years) — the last quarter of the breed's expected lifespan.`,
     walk_sensor: () => "Walks count real steps from Apple Health or Health Connect (with permission, read-only) and the phone's motion sensor — no GPS.",
     play_instead_of_steps: (p, f) =>

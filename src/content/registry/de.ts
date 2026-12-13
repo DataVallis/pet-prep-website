@@ -32,7 +32,7 @@ const de: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "Rasse", "Rassen")} im Register`,
     open: "Rassen ansehen",
     openA11y: (many) => `Rassen ansehen: ${many}`,
-    freePlan: (name, activity) => `Kostenloser Plan: ${name} (erwachsen: ${activity}); die 12-wöchige Challenge können Sie später hinzufügen. Dafür gibt es keine eigene Rassenseite.`,
+    freePlan: (name, activity) => `${name} (erwachsen: ${activity}): in der 12-wöchigen Challenge wie jede Rasse verfügbar. Dafür gibt es keine eigene Rassenseite.`,
     otherSpecies: "Weitere Tierarten sind geplant.",
     methodTitle: "Wie wir dieses Register erstellen",
     method: [
@@ -76,7 +76,7 @@ const de: RegistryCopy = {
     compareMax: "Sie können bis zu {max} Rassen vergleichen.",
     azTitle: "Alle Rassen von A bis Z",
     azIntro: "Alle Rassen im Register, alphabetisch.",
-    freePlanTitle: "Kostenloser Plan",
+    freePlanTitle: "Ohne Stammbaum",
     guideTitle: "Wie Sie eine Rasse auswählen",
     guide: () => [
       "Beginnen Sie mit dem, was Ihr Haushalt jeden Tag geben kann: Zeit für Bewegung, Fellpflege und Platz. Jede Rassenseite zeigt diese Bedürfnisse auf einen Blick, mit der genannten Quelle jedes Werts; wo Quellen voneinander abweichen, werden alle Werte gezeigt.",
@@ -219,10 +219,10 @@ const de: RegistryCopy = {
       `Schrittziel = Minuten täglicher Bewegung × ${p.per_minute} Schritte: Ein erwachsener Hund bekommt ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${s(p.minutes / 60, "Stunde", "Stunden")}` : `${p.minutes} Minuten`} Bewegung, also ${f.num(p.steps)} Schritte pro Tag.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Lernt Kommandos langsamer als der Mischling im kostenlosen Plan (${f.num(p.multiplier)}-fache Geschwindigkeit).`
+        ? `Lernt Kommandos langsamer als der Mischling (${f.num(p.multiplier)}-fache Geschwindigkeit).`
         : p.multiplier === 1
-          ? "Lernt Kommandos so schnell wie der Mischling im kostenlosen Plan."
-          : `Lernt Kommandos ${f.num(p.multiplier)}-mal so schnell wie der Mischling im kostenlosen Plan.`,
+          ? "Lernt Kommandos so schnell wie der Mischling."
+          : `Lernt Kommandos ${f.num(p.multiplier)}-mal so schnell wie der Mischling.`,
     senior_share: (p, f) => `Wird im ${p.months}. Monat zum Senior (${f.num(p.months / 12, 1)} ${s(p.months / 12, "Jahr", "Jahre")}) – im letzten Viertel der erwarteten Lebensdauer der Rasse.`,
     walk_sensor: () => "Spaziergänge zählen echte Schritte aus Apple Health oder Health Connect (mit Erlaubnis, nur lesend) und vom Bewegungssensor des Handys – ohne GPS.",
     play_instead_of_steps: (p, f) =>

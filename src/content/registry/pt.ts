@@ -43,7 +43,7 @@ const pt: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "raça", "raças")} no registo`,
     open: "Ver raças",
     openA11y: (many) => `Ver raças: ${lc(many)}`,
-    freePlan: (name, activity) => `Plano gratuito: ${lc(name)} (${activity} em adulto); podes juntar-lhe o desafio de 12 semanas mais tarde. Não tem página de raça.`,
+    freePlan: (name, activity) => `${name} (${activity} em adulto): disponível no desafio de 12 semanas como qualquer raça. Não tem página de raça.`,
     otherSpecies: "Estão previstas mais espécies.",
     methodTitle: "Como construímos este registo",
     method: [
@@ -87,7 +87,7 @@ const pt: RegistryCopy = {
     compareMax: "Podes comparar até {max} raças.",
     azTitle: "Todas as raças de A a Z",
     azIntro: "Todas as raças do registo, por ordem alfabética.",
-    freePlanTitle: "Plano gratuito",
+    freePlanTitle: "Sem pedigree",
     guideTitle: "Como escolher uma raça",
     guide: () => [
       "Começa pelo que a tua família pode dar todos os dias: tempo para o exercício e a higiene, e espaço. A página de cada raça mostra estas necessidades num relance, com a fonte de cada valor; quando as fontes divergem, são mostrados todos os valores.",
@@ -238,10 +238,10 @@ const pt: RegistryCopy = {
       `Objetivo de passos = minutos de exercício diário × ${p.per_minute} passos: um adulto precisa de ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)} ${s(p.minutes / 60, "hora", "horas")}` : `${p.minutes} ${s(p.minutes, "minuto", "minutos")}`}, ou seja, ${f.num(p.steps)} passos por dia.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Aprende os comandos mais devagar do que o cão sem raça definida do plano gratuito (a ${f.num(p.multiplier)} vezes a velocidade dele).`
+        ? `Aprende os comandos mais devagar do que o cão sem raça definida (a ${f.num(p.multiplier)} vezes a velocidade dele).`
         : p.multiplier === 1
-          ? "Aprende os comandos à mesma velocidade do cão sem raça definida do plano gratuito."
-          : `Aprende os comandos ${f.num(p.multiplier)} vezes mais depressa do que o cão sem raça definida do plano gratuito.`,
+          ? "Aprende os comandos à mesma velocidade do cão sem raça definida."
+          : `Aprende os comandos ${f.num(p.multiplier)} vezes mais depressa do que o cão sem raça definida.`,
     senior_share: (p, f) => `Torna-se sénior no ${p.months}.º mês (${f.num(p.months / 12, 1)} ${s(p.months / 12, "ano", "anos")}): o último quarto da esperança de vida prevista da raça.`,
     walk_sensor: () => "Os passeios contam passos reais do Apple Health ou do Health Connect (com autorização, só leitura) e do sensor de movimento do telemóvel, sem GPS.",
     play_instead_of_steps: (p, f) =>

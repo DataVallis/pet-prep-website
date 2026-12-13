@@ -23,7 +23,7 @@ const de: Dictionary = {
   nav: { home: "Startseite", menu: "Menü", close: "Menü schließen", skip: "Zum Inhalt springen" },
   lang: { label: "Sprache", switchTo: "Sprache wechseln" },
   cta: {
-    primary: "Kostenlos starten – mit einem Mischling",
+    primary: "7 Tage kostenlos testen",
     secondary: "So funktioniert es",
     earlyAccess: "Frühen Zugang sichern",
     earlyAccessSubject: "PetPrep – früher Zugang",
@@ -44,7 +44,7 @@ const de: Dictionary = {
     screensNote: "Die App-Bildschirme auf dieser Website sind Produktvorschauen; die fertige App kann leicht anders aussehen.",
     perPet: "pro Haustier",
     free: "Kostenlos",
-    forever: "für immer",
+    trialPeriod: "7 Tage lang",
     notFoundTitle: "Diese Seite hat sich von der Leine gerissen.",
     notFoundText: "Die gesuchte Seite gibt es nicht oder sie ist umgezogen.",
     notFoundCta: "Zurück zur Startseite",
@@ -77,17 +77,18 @@ const de: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Mischling",
-      text: "Die vollständige Simulation mit einem lebensechten Mischling.",
+      name: "Kostenlose erste Woche",
+      text: "Das erste Haustier Ihrer Familie startet mit der vollständigen Challenge, 7 Tage kostenlos. Keine Karte nötig.",
       features: [
+        "Jede Hunde- oder Katzenrasse und Farbe, auch ein Mischling",
         "Tägliche Pflege mit echten Konsequenzen",
         "Echte Spaziergänge, gezählt in echten Schritten vom Handy",
         "Eltern-Dashboard, Ampel und Care Score",
-        "Ruhezeiten und eine Pause-Taste",
-        "Fotorealistisches Bild Ihres Haustiers und kurze Videos",
-        "Die 12-wöchige Challenge später hinzufügen – mit demselben Haustier",
+        "Alle Bilder und KI-Videos Ihres Haustiers",
+        "Ein Bericht über die Woche und eine Vorschau des Zertifikats",
+        "Keine automatische Abbuchung: ohne Kauf schläft das Haustier einfach",
       ],
-      cta: "Kostenlos starten",
+      cta: "Kostenlose Woche starten",
     },
     challenge: {
       name: "Die 12-wöchige PetPrep Challenge",
@@ -95,7 +96,7 @@ const de: Dictionary = {
       unit: "pro Haustier · 12 Wochen",
       text: "Für Familien, die das volle Erlebnis und am Ende ein Zertifikat möchten.",
       features: [
-        "Alles aus dem Mischling-Tarif",
+        "Alles aus der kostenlosen Woche, für volle 12 Wochen",
         "Jede Rasse wie der [Border Collie](breed:border_collie) – oder der Mischling und die Hauskatze",
         "Die Stimmungen Ihres Haustiers als KI-Videos",
         "Verantwortungszertifikat",
@@ -105,7 +106,7 @@ const de: Dictionary = {
       cta: "Challenge wählen",
     },
     note:
-      "Käufe erfolgen in der App über den App Store oder Google Play. Ein zweites Haustier in derselben Familie ist eine eigene Challenge. Preise inklusive Mehrwertsteuer, sofern anwendbar.",
+      "Käufe erfolgen in der App über den App Store oder Google Play. Eine kostenlose Woche pro Familie; ein zweites Haustier in derselben Familie ist eine eigene Challenge. Familien, die schon einen kostenlosen Mischling oder eine Hauskatze haben, behalten ihn kostenlos. Preise inklusive Mehrwertsteuer, sofern anwendbar.",
   },
   earlyAccess: {
     title: "Frühen Zugang sichern",
@@ -123,7 +124,7 @@ const de: Dictionary = {
     forBreed: "Früher Zugang für die Rasse: {mid}",
   },
   appPrompt: {
-    default: { title: "Wünscht sich Ihr Kind ein Haustier?", text: "Lassen Sie es zuerst in der PetPrep-App für einen realistischen KI-Hund oder eine KI-Katze sorgen: füttern, Gassi gehen und sauber machen, jeden Tag. Das erste Tier ist kostenlos." },
+    default: { title: "Wünscht sich Ihr Kind ein Haustier?", text: "Lassen Sie es zuerst in der PetPrep-App für einen realistischen KI-Hund oder eine KI-Katze sorgen: füttern, Gassi gehen und sauber machen, jeden Tag. Die ersten 7 Tage sind kostenlos." },
     breed: { title: "Denken Sie über diese Rasse nach?", text: "Leben Sie in der PetPrep-App 12 Wochen mit ihr, bevor Sie sich entscheiden: mit ihrem echten Bewegungsbedarf, ihrer Pflege und ihrem Tagesablauf." },
     care: { title: "Planen Sie ein Haustier für Ihre Familie?", text: "Probieren Sie die tägliche Pflege zuerst in der PetPrep-App aus: ein realistischer KI-Hund oder eine KI-Katze, die jeden Tag Futter, Auslauf und Sauberkeit braucht." },
     button: "Zum Start benachrichtigen",
@@ -150,7 +151,7 @@ const de: Dictionary = {
       title: "Bereit für ein Haustier. An seiner Seite – sein ganzes Leben lang.",
       lead:
         "Bevor ein echtes Haustier einzieht, kümmert sich Ihr Kind 12 Wochen lang um ein lebensechtes KI-Haustier – mit Füttern, Saubermachen und echten Spaziergängen. Sie sehen jeden Tag, ob es wirklich bereit ist.",
-      trust: ["Mischling für immer kostenlos", "Keine Werbung, kein Chat mit Fremden", "Kinder brauchen keine E-Mail"],
+      trust: ["Erste 7 Tage kostenlos, ohne Karte", "Keine Werbung, kein Chat mit Fremden", "Kinder brauchen keine E-Mail"],
     },
     phone: {
       petName: "Luna",
@@ -238,7 +239,7 @@ const de: Dictionary = {
         },
       ],
       how: "So starten Sie: Legen Sie ein Konto als Elternteil an, fügen Sie sich selbst als Betreuerprofil hinzu und melden Sie sich mit dem 6-stelligen Code an – auf demselben oder einem anderen Handy.",
-      note: "Heute verfügbar: der kostenlose Mischling und die Hauskatze sowie die 12-wöchige Challenge mit einem der beiden oder mit jeder Hunde- und Katzenrasse aus dem [Tierregister](page:animals).",
+      note: "Heute verfügbar: die 12-wöchige Challenge mit jeder Hunde- oder Katzenrasse aus dem [Tierregister](page:animals), auch mit dem Mischling und der Hauskatze. Die ersten 7 Tage sind kostenlos.",
       link: "So nutzen Sie PetPrep allein",
     },
     after: {
@@ -268,7 +269,7 @@ const de: Dictionary = {
     },
     pricing: { eyebrow: "Preise", title: "Einfache, faire Preise." },
     faq: { title: "Fragen, die Eltern stellen", link: "Alle Fragen" },
-    final: { title: "Bereit für ein Haustier?", text: "Finden Sie es in 12 Wochen heraus. Kostenlos starten, auf iPhone oder Android." },
+    final: { title: "Bereit für ein Haustier?", text: "Finden Sie es in 12 Wochen heraus. Die ersten 7 Tage sind kostenlos, auf iPhone oder Android." },
   },
   pages: {
     howItWorks: {
@@ -287,7 +288,7 @@ const de: Dictionary = {
           heading: "Vom ersten Tippen bis zum Zertifikat",
           items: [
             { title: "Die Eltern legen die Familie an", text: "Sie registrieren sich mit Google, Apple oder Ihrer E-Mail-Adresse. Fügen Sie jedes Kind mit einem Spitznamen und optional einem Geburtsjahr hinzu. Mehr fragen wir über Ihr Kind nicht." },
-            { title: "Sie wählen das Haustier", text: "Wählen Sie die Rasse (der Mischling ist kostenlos), die Herkunft des Haustiers – aus dem Tierheim adoptiert oder vom Züchter gekauft – und sein Alter beim Einzug: Welpe, jung, erwachsen oder Senior." },
+            { title: "Sie wählen das Haustier", text: "Wählen Sie Rasse und Farbe (auch einen Mischling mit eigenem Aussehen) und woher das Haustier kommt – aus dem Tierheim adoptiert oder beim Züchter gekauft. Jedes neue Haustier kommt als Welpe oder Kitten. Das erste Haustier Ihrer Familie ist 7 Tage kostenlos." },
             { title: "Ihr Kind meldet sich mit einem Code an", text: "Sie erhalten einen 6-stelligen Code, der 15 Minuten gilt. Ihr Kind gibt ihn auf seinem Handy ein – ohne E-Mail und ohne Passwort. Handy verloren? Mit einem Tippen melden Sie es auf allen Geräten ab." },
             { title: "Der Verantwortungsvertrag", text: "Ihr Kind unterschreibt ein Versprechen mit dem Finger. Die Unterschrift ist die Geburt des Haustiers: Erst ab diesem Moment zählen die Bedürfnisse, es geht also nichts verloren, wenn es später unterschreibt." },
             { title: "Zwölf Wochen Pflege", text: "Füttern in den richtigen Zeitfenstern, frisches Wasser, Saubermachen und ein täglicher Spaziergang mit echten Schritten – dazu Training, Spiel und die Pflege, die die Rasse braucht. Während das Haustier wächst, ändern sich seine Bedürfnisse." },
@@ -412,7 +413,7 @@ const de: Dictionary = {
             { title: "Ein Name für das Haustier", text: "Geben Sie dem Haustier einen Namen und ändern Sie ihn jederzeit – etwa passend zum echten Tier, das später einzieht." },
             { title: "Ein Handy für die Familie", text: "Mit „Spielen als“ wechselt das Handy in das Spiel Ihres Kindes. Zurück zur Elternansicht geht es immer nur mit Ihrer Anmeldung." },
             { title: "Anmelden, wie Sie möchten", text: "Google, Apple oder E-Mail und Passwort. Kinder melden sich immer mit einem Code an." },
-            { title: "Kostenloses Haustier upgraden", text: "Starten Sie die 12-Wochen-Challenge mit dem kostenlosen Haustier, das Ihr Kind schon hat, und wählen Sie, ob der bisherige Care Score erhalten bleibt." },
+            { title: "Kostenloses Haustier upgraden", text: "Sie haben schon einen kostenlosen Mischling oder eine Hauskatze? Starten Sie damit die 12-wöchige Challenge und wählen Sie, ob der bisherige Care Score erhalten bleibt." },
           ],
         },
         {
@@ -482,13 +483,13 @@ const de: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Preise – PetPrep kostenlos starten, 49,99 € für die 12-wöchige Challenge",
+        title: "Preise – 7 Tage kostenlos, dann 49,99 € für die 12-wöchige Challenge",
         description:
-          "Der Mischling ist für immer kostenlos. Die 12-wöchige PetPrep Challenge kostet 49,99 € pro Haustier als Einmalkauf. Ein Preis für Geschwister, die sich ein Haustier teilen. Auch als Upgrade Ihres kostenlosen Haustiers.",
+          "Das erste Haustier Ihrer Familie ist 7 Tage kostenlos, ohne Karte. Die 12-wöchige PetPrep Challenge kostet 49,99 € pro Haustier als Einmalkauf, und die kostenlose Woche zählt dazu. Ein Preis für Geschwister mit einem gemeinsamen Haustier.",
       },
       eyebrow: "Preise",
       title: "Einfache, faire Preise.",
-      lead: "Starten Sie kostenlos mit einem Mischling. Kaufen Sie die vollständige 12-wöchige Challenge, wenn Sie bereit sind – die 12 Wochen beginnen mit dem Kauf. Das geht auch mit dem kostenlosen Haustier, um das sich Ihr Kind schon kümmert.",
+      lead: "Starten Sie mit 7 kostenlosen Tagen, ohne Karte. Kaufen Sie die 12-wöchige Challenge, wenn Sie bereit sind: Dasselbe Haustier macht weiter, und die kostenlose Woche zählt als erste der 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -496,7 +497,7 @@ const de: Dictionary = {
           id: "wishes",
           heading: "Wünsche – Dinge für Ihr Haustier",
           intro:
-            "In der App wünscht sich Ihr Kind Dinge für sein Haustier; Sie entscheiden und kaufen. Ihr Kind sieht nie einen Preis. Die Artikel sind rein optisch: Sie ändern nie die Bedürfnisse, den Care Score oder das Zertifikat. Auch für den kostenlosen Mischling und die Hauskatze erhältlich.",
+            "In der App wünscht sich Ihr Kind Dinge für sein Haustier; Sie entscheiden und kaufen. Ihr Kind sieht nie einen Preis. Die Dinge sind nur Aussehen: Sie ändern nie Bedürfnisse, Care Score oder Zertifikat. Auch in der kostenlosen Woche und für kostenlose Haustiere verfügbar, die Familien schon haben.",
           head: ["Artikel", "Preis"],
           rows: [
             ["Bett (Katze: Körbchen)", "5,99 €"],
@@ -524,16 +525,17 @@ const de: Dictionary = {
           type: "faq",
           heading: "Fragen zu den Preisen",
           items: [
-            { q: "Ist die kostenlose Version wirklich kostenlos?", a: "Ja. Der Mischling ist für immer kostenlos, mit der vollständigen Simulation, echten Spaziergängen und dem Eltern-Dashboard." },
+            { q: "Ist die kostenlose Woche wirklich kostenlos?", a: "Ja. Das erste Haustier Ihrer Familie bekommt die vollständige 12-wöchige Challenge in den ersten 7 Tagen kostenlos: jede Rasse, alle Bilder und Videos, echte Spaziergänge und das Eltern-Dashboard. Es ist keine Karte nötig, und nichts wird automatisch abgebucht. Eine kostenlose Woche pro Familie." },
+            { q: "Was passiert nach den 7 Tagen?", a: "Wenn Sie nicht kaufen, schläft das Haustier ein: Seine Bedürfnisse stehen still, und nichts geht verloren. Ihr Kind wird nie um Geld gebeten. Wenn Sie die Challenge kaufen (49,99 €, einmalig, kein Abo), wacht dasselbe Haustier auf und macht weiter, und die kostenlose Woche zählt als Woche 1 der 12. Am Ende der Woche erhalten Sie einen Bericht und eine Vorschau des Zertifikats." },
             { q: "Was ist in der Challenge enthalten?", a: "Anspruchsvolle Rassen wie der [Border Collie](breed:border_collie), die Stimmungen Ihres Haustiers als KI-Videos, das Verantwortungszertifikat am Ende und Zugang für beide Elternteile. Sie können sie auch mit dem Mischling oder der Hauskatze wählen." },
-            { q: "Können wir das kostenlose Haustier, das mein Kind schon hat, upgraden?", a: "Ja, solange der kostenlose Mischling oder die Hauskatze noch im Spiel ist. Starten Sie die Challenge in der Eltern-App auf der Karte Ihres Kindes. Das Haustier bleibt dasselbe: Name, Aussehen, Alter und gelernte Kommandos. Die 12 Wochen, der Care Score und das Zertifikat zählen ab dem Kauf; frühere Tage bleiben im Verlauf, als Tage vor der Challenge markiert, und zählen nicht. Der Preis ist derselbe: 49,99 € einmalig, kein Abo. Mischlinge, die in einer frühen App-Version angelegt wurden, lassen sich nicht upgraden; die App sagt Ihnen, ob das auf Ihren zutrifft." },
+            { q: "Können wir das kostenlose Haustier, das mein Kind schon hat, upgraden?", a: "Ja. Familien, die einen kostenlosen Mischling oder eine Hauskatze bekommen haben, bevor die kostenlose Woche ihn ersetzt hat, behalten ihn kostenlos und können ihn upgraden, solange er noch im Spiel ist. Starten Sie die Challenge in der Eltern-App auf der Karte Ihres Kindes. Das Haustier bleibt dasselbe: Name, Aussehen, Alter und gelernte Kommandos. Die 12 Wochen, der Care Score und das Zertifikat zählen ab dem Kauf; frühere Tage bleiben im Verlauf, als Tage vor der Challenge markiert, und zählen nicht. Der Preis ist derselbe: 49,99 € einmalig, kein Abo. Mischlinge, die in einer frühen App-Version angelegt wurden, lassen sich nicht upgraden; die App sagt Ihnen, ob das auf Ihren zutrifft." },
             { q: "Kann ein Challenge-Haustier zurück in den kostenlosen Plan?", a: "Nicht auf Wunsch. Ein Mischling oder eine Hauskatze kehrt nur dann in den kostenlosen Plan zurück, wenn der Store den Kauf erstattet; die Challenge endet dann ohne Zertifikat. Kaufen Sie die Challenge später erneut, beginnen neue 12 Wochen." },
-            { q: "Drängt mich die App zum Kauf?", a: "Nein. Hat sich Ihr Kind an mindestens 5 der ersten 7 Tage um ein kostenloses Haustier gekümmert, erhalten Sie eine Benachrichtigung und eine Karte in Ihrer Übersicht zur Challenge – einmal pro Haustier, nie während der Ruhezeiten. Ihr Kind sieht weder Preise noch diese Erinnerung." },
+            { q: "Drängt mich die App zum Kauf?", a: "Nein. Während der kostenlosen Woche sehen Sie in Ihrer App, wie viele Tage noch übrig sind. Erinnerungen gehen nur an Eltern: am Tag vor dem Ende der Woche, an ihrem Ende, 7 Tage und 30 Tage später, danach nie wieder, und nie während der Ruhezeiten. Ihr Kind sieht weder Preise noch einen Countdown noch eine Erinnerung." },
             { q: "Zahlen Geschwister doppelt?", a: "Nein. Kinder, die sich ein Haustier teilen, zahlen einen Preis. Ein zweites Haustier in der Familie ist eine eigene Challenge." },
             { q: "Wie bezahle ich?", a: "In der App, über den App Store oder Google Play. Erstattungen laufen über Ihr Store-Konto." },
             { q: "Was sind Wünsche, und kann mein Kind allein etwas kaufen?", a: "Ihr Kind kann sich ein Bett, Näpfe, ein Spielzeug oder Leckerlis für sein Haustier wünschen – bis zu drei offene Wünsche gleichzeitig. Sie bekommen eine Benachrichtigung und kaufen den Artikel oder wählen „Jetzt nicht“. Ihr Kind sieht nie Preise und kann in der Kinder-App nichts kaufen." },
             { q: "Machen gekaufte Artikel das Spiel leichter?", a: "Nein. Die Artikel sind rein optisch. Sie ändern nie die Bedürfnisse, den Care Score oder das Zertifikat, und unter den Wünschen gibt es weder Tierarzt noch Medizin – niemals „Zahl, um dein Haustier zu retten“." },
-            { q: "Gilt das auch für Erwachsene?", a: "Ja. Wenn Sie PetPrep allein nutzen, um eine Rasse auszuprobieren, gilt dasselbe: Der Mischling ist für immer kostenlos, und die 12-wöchige Challenge kostet 49,99 € pro Haustier." },
+            { q: "Gilt das auch für Erwachsene?", a: "Ja. Wenn Sie PetPrep allein nutzen, um eine Rasse auszuprobieren, gilt dasselbe: Die ersten 7 Tage sind kostenlos, und die 12-wöchige Challenge kostet 49,99 € pro Haustier." },
           ],
         },
       ],
@@ -560,7 +562,7 @@ const de: Dictionary = {
             { q: "Können Geschwister sich ein Haustier teilen?", a: "Ja. Jedes Kind unterschreibt seinen eigenen Vertrag, jede Handlung wird dem Kind gutgeschrieben, das sie erledigt hat, und jedes Kind bekommt seinen eigenen fairen Care Score." },
             { q: "Was ist mit Schule und Schlafenszeit?", a: "Legen Sie Ruhezeiten fest. Das Haustier wird ruhiger, es wird nichts gesendet, und Mahlzeiten, die ganz in die Ruhezeiten fallen, übernehmen Sie." },
             { q: "Macht es Kindern Angst?", a: "Nein. Die Konsequenzen sind echt, aber behutsam: Das Haustier kommt zum Tierarzt oder ins Tierheim, nie etwas Drastisches, und es gibt immer einen Neuanfang." },
-            { q: "Welche Tiere gibt es?", a: "Heute [Hunde](species:dog) und [Katzen](species:cat): einen kostenlosen Mischling und eine Hauskatze sowie die 12-wöchige Challenge mit einem der beiden oder mit jeder Rasse aus dem [Tierregister](page:animals), in dem auch ihre belegten Bedürfnisse stehen. Weitere Tierarten sind geplant." },
+            { q: "Welche Tiere gibt es?", a: "Heute [Hunde](species:dog) und [Katzen](species:cat): die 12-wöchige Challenge mit jeder Rasse aus dem [Tierregister](page:animals), das auch ihre belegten Bedürfnisse aufführt, oder mit einem Mischling oder einer Hauskatze. Das erste Haustier Ihrer Familie ist 7 Tage kostenlos. Weitere Tierarten sind geplant." },
             { q: "In welchen Sprachen?", a: "Die App gibt es auf Englisch und Slowenisch, diese Website in 15 Sprachen. Weitere App-Sprachen folgen, wenn PetPrep in neuen Ländern startet." },
             { q: "Was passiert, wenn wir ein echtes Haustier bekommen?", a: "„Mein echtes Haustier“ wird ein eigener Bereich der App für Ihr echtes Tier. Sie können ihn ohne die 12-Wochen-Challenge nutzen, und das virtuelle Haustier bleibt. Er ist geplant." },
             { q: "Kann mein Kind mit dem Haustier spielen?", a: "Ja. In der 12-Wochen-Challenge kann Ihr Kind jederzeit Ball spielen oder kuscheln, und eine Katze jagt eine Federangel. Spielen hebt die Laune des Haustiers, ändert aber nie den Care Score." },
@@ -599,9 +601,13 @@ const de: Dictionary = {
           heading: "Geschäftsmodell",
           head: ["Einnahmequelle", "Modell", "Status"],
           rows: [
-            ["Mischling", "Für immer kostenlos (Kundengewinnung)", "Beschlossen"],
+            [
+        "7 Tage kostenlos testen",
+        "Erstes Haustier der Familie, vollständige Challenge, ohne Karte; danach 49,99 € (Kundengewinnung)",
+        "In der App",
+      ],
             ["12-wöchige PetPrep Challenge", "49,99 € pro Haustier, Einmalkauf", "Beschlossen"],
-            ["Wünsche – Dinge für das Haustier (rein optisch)", "In-App-Käufe: 5,99 € pro Artikel, Leckerlis 2,99 € für 10, Paket 15,99 €; auch in der kostenlosen Version", "Gebaut, Store-Kauf folgt in Kürze"],
+            ["Wünsche – Dinge für das Haustier (rein optisch)", "In-App-Käufe: 5,99 € pro Gegenstand, Leckerlis 2,99 € für 10, Paket 15,99 €; auch in der kostenlosen Woche", "Gebaut, Store-Kauf folgt in Kürze"],
             ["Partnerangebote", "Provisionen von Shops, Versicherern, Tierärzten und Trainern", "Geplant"],
             ["KI-Assistent für das echte Haustier", "Abonnement", "Geplant"],
             ["DNA-Tests für Hunde und Katzen", "Testverkauf und Partnerprovision", "Geplant"],
@@ -842,7 +848,7 @@ const de: Dictionary = {
             {
               heading: "3. Die 12-wöchige Challenge, der Care Score und das Zertifikat",
               items: [
-                "Die Challenge dauert 12 Wochen (84 Programmtage) und beginnt mit dem Kauf; jede betreuende Person hat ihr eigenes Enddatum. Zeit, in der das Spiel auf die Zahlung wartet, zählt nicht zu den 12 Wochen. Wenn Sie ein kostenloses Haustier auf die Challenge upgraden, beginnen die 12 Wochen ebenfalls mit dem Kauf; das Alter des Haustiers wird nicht zurückgesetzt, und die Tage vor dem Kauf bleiben im Verlauf sichtbar, als Tage vor der Challenge markiert, zählen aber weder zu den 12 Wochen noch zum Care Score oder Zertifikat.",
+                "Die Challenge dauert 12 Wochen (84 Programmtage) und beginnt mit dem Kauf oder, bei einem Haustier mit der kostenlosen Woche, mit seiner Geburt (wenn der Vertrag unterschrieben wird); die kostenlose Woche zählt zu den 12 Wochen. Jede betreuende Person hat ihren eigenen Abschluss. Zeit, in der das Spiel auf eine Zahlung wartet, zählt nicht zu den 12 Wochen. Wenn Sie ein kostenloses Haustier auf die Challenge upgraden, beginnen die 12 Wochen mit dem Kauf; das Alter des Haustiers wird nicht zurückgesetzt, und die Tage vor dem Kauf bleiben im Verlauf sichtbar, als „vor der Challenge“ markiert, zählen aber weder zu den 12 Wochen noch zum Care Score oder zum Zertifikat.",
                 "Der Care Score (0–100) zeigt, welchen Anteil der erwarteten Routinen (Füttern, Wasser, Saubermachen, Spaziergang, eine Trainingseinheit) die betreuende Person selbst erledigt hat; jede Krankheit des Haustiers senkt ihn. Zeiten, in denen das Spiel angehalten ist oder das Haustier beim Tierarzt ist, sowie Ruhezeiten zählen nie gegen die betreuende Person.",
                 "Nach 12 Wochen wird ein Endergebnis festgehalten, das sich später nicht mehr ändert; Pflege nach der Challenge wirkt sich nicht darauf aus. Mit einem Score von 70 oder mehr können Sie in der App ein Verantwortungszertifikat (PDF) erstellen; unter 70 erhalten Sie einen Challenge-Bericht.",
                 "Bleibt Futter, Wasser oder Sauberkeit 24 Stunden lang bei 0 %, wird das Haustier „ins Tierheim gebracht“ (Spielende). Das Spiel mit diesem Haustier endet, es gibt kein Zertifikat, und Sie erhalten einen Challenge-Bericht.",
@@ -853,12 +859,12 @@ const de: Dictionary = {
             {
               heading: "4. Kostenlose und kostenpflichtige Funktionen, Käufe und Erstattungen",
               items: [
-                "Der Mischling und die Hauskatze sind für immer kostenlos und der Weg, PetPrep auszuprobieren; eine kostenlose Testphase der Challenge gibt es nicht. Ein kostenloses Haustier hat kein 12-wöchiges Programm und kein Zertifikat, die Eltern sehen den Verlauf der letzten 7 Tage, und das Haustier hat einen Grundbestand an Bildern und Videos.",
+                "Das erste neue Haustier einer Familie bekommt eine kostenlose Woche: die vollständige Challenge für 7 Tage ab seiner Geburt, mit allen Bildern und Videos, ohne Zahlungsdaten und ohne automatische Abbuchung. Es gibt eine kostenlose Woche pro Familie. Kauft niemand die Challenge, schläft das Haustier nach den 7 Tagen: Seine Bedürfnisse stehen still, und nichts geht verloren, bis ein Elternteil die Challenge kauft und dasselbe Haustier weitermacht. Mischlinge und Hauskatzen, die vor Einführung der kostenlosen Woche kostenlos angelegt wurden, bleiben kostenlos: Ein kostenloses Haustier hat kein 12-wöchiges Programm und kein Zertifikat, die Eltern sehen den Verlauf der letzten 7 Tage, und das Haustier hat einen Grundbestand an Bildern und Videos.",
                 "Die 12-wöchige PetPrep Challenge ist ein Einmalkauf, kein Abonnement (49,99 € in Slowenien; der Store zeigt den Preis für Ihr Land). In der aktuellen App-Version können Sie sie mit jeder Rasse wählen, auch mit dem Mischling und der Hauskatze. Ein Kauf ist eine Challenge für ein Haustier; jede neue Challenge mit einem neuen Haustier ist ein neuer Kauf. Geschwister, die sich um dasselbe Haustier kümmern, zahlen einmal.",
                 "Ein Elternteil kann einen kostenlosen Mischling oder eine kostenlose Hauskatze, um die sich bereits jemand kümmert, zum selben Preis und mit demselben Haustier auf die Challenge upgraden. Nach einem Spielende und bei Mischlingen, die in einer frühen App-Version angelegt wurden, ist kein Upgrade möglich; die App zeigt an, wenn das zutrifft. Ein Haustier in der Challenge (auch ein upgegradetes Haustier sowie ein für die Challenge gewählter Mischling oder eine Hauskatze) kann nicht in den kostenlosen Plan zurückgestellt werden; nur eine Erstattung bringt einen Mischling oder eine Hauskatze dorthin zurück (siehe unten).",
                 "Ein Elternteil kauft in der eigenen App über den App Store oder Google Play; in der App des Kindes gibt es keine Käufe. Der Store wickelt die Zahlung nach seinen eigenen Bedingungen ab.",
                 "Sie können ein Challenge-Haustier vor dem Kauf anlegen. Bis die Challenge bezahlt ist, ist das Spiel pausiert: Das Haustier wartet sicher, seine Bedürfnisse sinken nicht und nichts wird schlechter. Nach dem Kauf geht das Spiel dort weiter, wo es angehalten hat.",
-                "Erstattungen wickeln der App Store und Google Play nach ihren eigenen Regeln ab; beantragen Sie sie in dem Store, in dem Sie gekauft haben. Erstattet der Store einen Kauf, bevor die Challenge abgeschlossen ist, wird das Spiel dieses Haustiers wieder pausiert. Bilder und Videos, die nach dem Kauf erstellt wurden, bleiben erhalten. Ein Mischling oder eine Hauskatze wird dabei nicht pausiert, sondern kehrt in den kostenlosen Plan zurück: Die Challenge endet ohne Zertifikat, es gelten wieder die Regeln des kostenlosen Plans, und das Haustier zeigt wieder den Grundbestand an Bildern und Videos. Kaufen Sie die Challenge für dieses Haustier später erneut, beginnen neue 12 Wochen ab dem neuen Kauf.",
+                "Erstattungen wickeln der App Store und Google Play nach ihren eigenen Regeln ab; beantragen Sie sie bei dem Store, in dem Sie gekauft haben. Erstattet der Store einen Kauf, bevor die Challenge beendet ist, wird das Spiel dieses Haustiers wieder pausiert. Nach dem Kauf erstellte Bilder und Videos bleiben erhalten. Ein Mischling oder eine Hauskatze, die vor dem Kauf kostenlos waren, wird nicht pausiert, sondern kehrt zum kostenlosen Plan zurück: Die Challenge endet ohne Zertifikat, es gelten wieder die Regeln des kostenlosen Plans, und das Haustier zeigt wieder seinen Grundbestand an Bildern und Videos. Kaufen Sie die Challenge für dieses Haustier später erneut, beginnen mit dem neuen Kauf neue 12 Wochen.",
                 "Nach einem Spielende (Tierheim) schaltet ein Kauf das Haustier nicht frei; eine neue Challenge ist ein neues Haustier und ein neuer Kauf.",
                 "Wünsche (Dinge für das Haustier, sobald verfügbar): Ein Kind kann sich etwas wünschen, aber nur ein Elternteil kann es kaufen, in der eigenen App. Ein gekaufter Artikel gehört zu dem Haustier, für das er gekauft wurde, und ist rein optisch – er beeinflusst weder das Spiel noch den Score oder das Zertifikat. Nach einem Spielende oder wenn das Haustier gelöscht wird, bleibt der Kauf verbraucht und wird nicht erstattet. Erstattet der Store den Kauf, wird der Artikel entfernt (bei Leckerlis die nicht verbrauchten Leckerlis).",
                 "Wenn Sie ein Haustier, ein Kind oder das Konto löschen, während eine gekaufte Challenge noch läuft, bleibt der Kauf verbraucht: Er geht nicht auf ein anderes Haustier über, und Löschen ist keine Erstattung. Die App warnt Sie vorher und bittet um Bestätigung.",
@@ -874,7 +880,7 @@ const de: Dictionary = {
               items: [
                 "Bilder und Videos der Haustiere werden von künstlicher Intelligenz (KI) ausschließlich aus einer Beschreibung des Haustiers (Rasse, Farbe, Fell usw.) erzeugt, nie aus Daten über Ihre Familie. Sie sind Illustrationen eines simulierten Haustiers und entsprechen möglicherweise nicht genau einem echten Tier oder einem Rassestandard.",
                 "Wo wir sie öffentlich zeigen, etwa die Rasseporträts auf dieser Website, sind sie als KI-generiert gekennzeichnet.",
-                "Ein Erscheinungsbild ist nicht unbedingt einzigartig: Haustiere derselben kostenpflichtigen Rasse und Farbe können dieselben Bilder und Videos haben, und kostenlose Haustiere bekommen eines der gemeinsamen Erscheinungsbilder ihrer Rasse. Eine kostenpflichtige Challenge enthält mehr Videos als ein kostenloses Haustier.",
+                "Ein Aussehen ist nicht unbedingt einzigartig: Haustiere derselben Rasse und Farbe können dieselben Bilder und Videos teilen, und kostenlose Haustiere bekommen eines der gemeinsamen Aussehen ihrer Rasse. Ein Haustier in der kostenlosen Woche oder in einer bezahlten Challenge hat mehr Videos als ein kostenloses Haustier.",
                 "Nach der Vertragsunterschrift oder einem Kauf kann die Vorbereitung der Bilder und Videos einige Minuten dauern; in der Zwischenzeit zeigt die App, dass sich das Haustier bereit macht, und markiert, was noch vorbereitet wird.",
                 "Rasseangaben in der App und im Tierregister auf dieser Website sind aus den von uns zitierten öffentlichen Quellen zusammengefasst und nicht von einem Tierarzt geprüft.",
               ],
@@ -891,7 +897,7 @@ const de: Dictionary = {
             {
               heading: "7. Benachrichtigungen",
               paragraphs: [
-                "Wenn Sie es auf dem Gerät erlauben, sendet die App Push-Benachrichtigungen: Erinnerungen an die betreuende Person, Hinweise an die Eltern, wenn ein Haustier kein Futter, kein Wasser oder keine Sauberkeit hat, sowie Nachrichten über Krankheit, Spielende und das Ende der Challenge. Der Titel einer Benachrichtigung kann der Name des Haustiers sein, wenn Sie ihm einen gegeben haben; Benachrichtigungen enthalten nie den Namen des Kindes und werden während der Ruhezeiten nicht gesendet. Sie können die Berechtigung jederzeit in den Geräteeinstellungen widerrufen; ohne Benachrichtigungen verpasst eine betreuende Person möglicherweise Routinen, was sich auf das Spiel und den Score auswirkt. Eltern erhalten außerdem für ein kostenloses Haustier höchstens einmal eine Erinnerung an die Challenge, wenn sich jemand an mindestens 5 seiner ersten 7 Tage darum gekümmert hat.",
+                "Wenn Sie sie auf dem Gerät erlauben, sendet die App Push-Benachrichtigungen: Erinnerungen an die betreuende Person, Hinweise an Eltern, wenn einem Haustier Futter, Wasser oder Sauberkeit fehlt, sowie Nachrichten über Krankheit, Spielende und das Ende der Challenge. Der Titel einer Benachrichtigung kann der Name des Haustiers sein, wenn Sie ihm einen gegeben haben; Benachrichtigungen enthalten nie den Namen des Kindes und werden während der Ruhezeiten nicht gesendet. Sie können die Erlaubnis jederzeit in den Geräteeinstellungen widerrufen; ohne Benachrichtigungen kann eine betreuende Person Routinen verpassen, was sich auf das Spiel und die Punktzahl auswirkt. Eltern erhalten außerdem Erinnerungen zur kostenlosen Woche (am Tag vor ihrem Ende, an ihrem Ende, 7 und 30 Tage später) und höchstens einmal pro kostenlosem Haustier eine Erinnerung an die Challenge, wenn jemand sich an mindestens 5 seiner ersten 7 Tage darum gekümmert hat.",
               ],
             },
             {

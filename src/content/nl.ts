@@ -23,7 +23,7 @@ const nl: Dictionary = {
   nav: { home: "Home", menu: "Menu", close: "Menu sluiten", skip: "Naar de inhoud" },
   lang: { label: "Taal", switchTo: "Andere taal kiezen" },
   cta: {
-    primary: "Begin gratis met een kruising",
+    primary: "Probeer het 7 dagen gratis",
     secondary: "Bekijk hoe het werkt",
     earlyAccess: "Vroege toegang aanvragen",
     earlyAccessSubject: "PetPrep vroege toegang",
@@ -44,7 +44,7 @@ const nl: Dictionary = {
     screensNote: "De schermen van de app op deze site zijn voorbeelden; de definitieve app kan er iets anders uitzien.",
     perPet: "per huisdier",
     free: "Gratis",
-    forever: "voor altijd",
+    trialPeriod: "7 dagen lang",
     notFoundTitle: "Deze pagina is er zonder riem vandoor.",
     notFoundText: "De pagina die je zoekt bestaat niet of is verhuisd.",
     notFoundCta: "Terug naar de homepage",
@@ -77,17 +77,18 @@ const nl: Dictionary = {
   },
   pricingPlans: {
     free: {
-      name: "Kruising",
-      text: "De volledige simulatie met een levensechte kruising.",
+      name: "Gratis eerste week",
+      text: "Het eerste huisdier van je gezin begint met de volledige challenge, 7 dagen gratis. Geen kaart nodig.",
       features: [
-        "Dagelijkse zorg met echte gevolgen",
-        "Echte wandelingen, geteld aan de hand van de stappen op de telefoon",
+        "Elk honden- of kattenras en elke kleur, ook een kruising",
+        "Dagelijkse verzorging met echte gevolgen",
+        "Echte wandelingen, geteld in echte stappen van de telefoon",
         "Ouderdashboard, stoplicht en Care Score",
-        "Stille uren en een pauzeknop",
-        "Fotorealistische beelden van je huisdier en korte video’s",
-        "Voeg later de challenge van 12 weken toe, met hetzelfde huisdier",
+        "Alle afbeeldingen en AI-video’s van je huisdier",
+        "Een verslag van de week en een voorproefje van het certificaat",
+        "Geen automatische afschrijving: zonder aankoop valt het huisdier gewoon in slaap",
       ],
-      cta: "Begin gratis",
+      cta: "Start de gratis week",
     },
     challenge: {
       name: "De PetPrep Challenge van 12 weken",
@@ -95,7 +96,7 @@ const nl: Dictionary = {
       unit: "per huisdier · 12 weken",
       text: "Voor gezinnen die de volledige ervaring willen, met een certificaat aan het eind.",
       features: [
-        "Alles uit Kruising",
+        "Alles uit de gratis week, de volle 12 weken lang",
         "Elk ras, zoals de [border collie](breed:border_collie), of de kruisingshond en huiskat",
         "De stemmingen van je huisdier als AI-video’s",
         "Verantwoordelijkheidscertificaat",
@@ -105,7 +106,7 @@ const nl: Dictionary = {
       cta: "Kies de challenge",
     },
     note:
-      "Aankopen doe je in de app via de App Store of Google Play. Een tweede huisdier in hetzelfde gezin is een aparte challenge. Prijzen zijn inclusief btw, voor zover van toepassing.",
+      "Aankopen doe je in de app via de App Store of Google Play. Eén gratis week per gezin; een tweede huisdier in hetzelfde gezin is een aparte challenge. Gezinnen die al een gratis kruisingshond of huiskat hebben, houden die gratis. Prijzen inclusief btw waar van toepassing.",
   },
   earlyAccess: {
     title: "Vroege toegang aanvragen",
@@ -123,7 +124,7 @@ const nl: Dictionary = {
     forBreed: "Vroege toegang voor het ras: {mid}",
   },
   appPrompt: {
-    default: { title: "Vraagt je kind om een huisdier?", text: "Laat je kind eerst in de PetPrep-app zorgen voor een realistische AI-hond of AI-kat: voeren, uitlaten en opruimen, elke dag. Het eerste huisdier is gratis." },
+    default: { title: "Vraagt je kind om een huisdier?", text: "Laat je kind eerst zorgen voor een realistische AI-hond of -kat in de PetPrep-app: eten geven, uitlaten en opruimen, elke dag. De eerste 7 dagen zijn gratis." },
     breed: { title: "Denk je aan dit ras?", text: "Leef er 12 weken mee in de PetPrep-app voordat je beslist: met de echte beweegbehoefte, verzorging en dagelijkse routine van het ras." },
     care: { title: "Wil je een huisdier voor je gezin?", text: "Probeer de dagelijkse verzorging eerst in de PetPrep-app: een realistische AI-hond of AI-kat die elke dag eten, beweging en schoonmaak nodig heeft." },
     button: "Mail me bij de lancering",
@@ -150,7 +151,7 @@ const nl: Dictionary = {
       title: "Klaar voor een huisdier. Er voor zijn hele leven.",
       lead:
         "Voordat er een echt huisdier in huis komt, zorgt je kind 12 weken voor een levensecht AI-huisdier – eten geven, opruimen en echte wandelingen maken. Jij ziet elke dag of je kind er echt klaar voor is.",
-      trust: ["Kruising voor altijd gratis", "Geen advertenties, geen chat met vreemden", "Kinderen hebben geen e-mailadres nodig"],
+      trust: ["Eerste 7 dagen gratis, zonder kaart", "Geen advertenties, geen chat met vreemden", "Kinderen hebben geen e-mailadres nodig"],
     },
     phone: {
       petName: "Luna",
@@ -238,7 +239,7 @@ const nl: Dictionary = {
         },
       ],
       how: "Zo begin je: maak een account aan als ouder, voeg jezelf toe als verzorger en log in met de 6-cijferige code – op dezelfde telefoon of een andere.",
-      note: "Nu beschikbaar: de gratis kruisingshond en huiskat, en de challenge van 12 weken met een van beide of met elk honden- en kattenras uit de [dierenencyclopedie](page:animals).",
+      note: "Nu beschikbaar: de challenge van 12 weken met elk honden- of kattenras uit het [dierenregister](page:animals), ook met de kruisingshond en de huiskat. De eerste 7 dagen zijn gratis.",
       link: "Zo gebruik je PetPrep in je eentje",
     },
     after: {
@@ -268,7 +269,7 @@ const nl: Dictionary = {
     },
     pricing: { eyebrow: "Prijzen", title: "Eenvoudige, eerlijke prijzen." },
     faq: { title: "Vragen die ouders stellen", link: "Alle vragen" },
-    final: { title: "Klaar voor een huisdier?", text: "Ontdek het in 12 weken. Begin gratis, op iPhone of Android." },
+    final: { title: "Klaar voor een huisdier?", text: "Ontdek het in 12 weken. De eerste 7 dagen zijn gratis, op iPhone of Android." },
   },
   pages: {
     howItWorks: {
@@ -287,7 +288,7 @@ const nl: Dictionary = {
           heading: "Van de eerste tik tot het certificaat",
           items: [
             { title: "De ouder maakt het gezin aan", text: "Je registreert je met Google, Apple of je e-mailadres. Voeg elk kind toe met een bijnaam en eventueel een geboortejaar. Meer vragen we niet over je kind." },
-            { title: "Jij kiest het huisdier", text: "Kies het ras (de kruising is gratis), de herkomst van het huisdier – geadopteerd uit een asiel of gekocht bij een fokker – en de leeftijd bij thuiskomst: pup, jong, volwassen of senior." },
+            { title: "Jij kiest het huisdier", text: "Kies het ras en de kleur (ook een kruising met een eigen uiterlijk) en waar het huisdier vandaan komt: geadopteerd uit een asiel of gekocht bij een fokker. Elk nieuw huisdier komt als puppy of kitten. Het eerste huisdier van je gezin is 7 dagen gratis." },
             { title: "Je kind logt in met een code", text: "Je krijgt een 6-cijferige code die 15 minuten geldig is. Je kind typt die in op de eigen telefoon – geen e-mailadres en geen wachtwoord. Telefoon kwijt? Met één tik log je je kind uit op alle apparaten." },
             { title: "Het Verantwoordelijkheidscontract", text: "Je kind tekent een belofte met een vinger. Met die handtekening wordt het huisdier geboren: de behoeften tellen vanaf dat moment, dus er gaat niets verloren als je kind later tekent." },
             { title: "Twaalf weken verzorging", text: "Voeren op de juiste tijden, vers water, opruimen en een dagelijkse wandeling met echte stappen – plus training, spelen en de verzorging die het ras nodig heeft. Terwijl het huisdier groeit, veranderen zijn behoeften." },
@@ -412,7 +413,7 @@ const nl: Dictionary = {
             { title: "Een naam voor het huisdier", text: "Geef het huisdier een naam en verander hem wanneer je wilt – bijvoorbeeld zodat hij past bij het echte dier dat later thuiskomt." },
             { title: "Eén telefoon voor het gezin", text: "Met Spelen als schakelt de telefoon naar het spel van je kind. Terug naar de oudervisie kan altijd alleen met jouw aanmelding." },
             { title: "Aanmelden zoals jij wilt", text: "Google, Apple of e-mail en wachtwoord. Kinderen melden zich altijd aan met een code." },
-            { title: "Gratis huisdier upgraden", text: "Start de 12-wekenchallenge met het gratis huisdier dat je kind al heeft, en kies of de Care Score tot nu toe behouden blijft." },
+            { title: "Gratis huisdier upgraden", text: "Heb je al een gratis kruisingshond of huiskat? Start er de 12-wekenchallenge mee en kies of de Care Score tot nu toe behouden blijft." },
           ],
         },
         {
@@ -482,13 +483,13 @@ const nl: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Prijzen – PetPrep is gratis om mee te beginnen, € 49,99 voor de challenge van 12 weken",
+        title: "Prijzen – 7 dagen gratis, daarna € 49,99 voor de challenge van 12 weken",
         description:
-          "De kruising is voor altijd gratis. De PetPrep Challenge van 12 weken kost € 49,99 per huisdier, als eenmalige aankoop. Eén prijs voor broers en zussen die een huisdier delen. Ook als upgrade van je gratis huisdier.",
+          "Het eerste huisdier van je gezin is 7 dagen gratis, zonder kaart. De PetPrep Challenge van 12 weken kost € 49,99 per huisdier als eenmalige aankoop, en de gratis week telt mee. Eén prijs voor broers en zussen die een huisdier delen.",
       },
       eyebrow: "Prijzen",
       title: "Eenvoudige, eerlijke prijzen.",
-      lead: "Begin gratis met een kruising. Koop de volledige challenge van 12 weken wanneer je eraan toe bent – de 12 weken gaan in bij de aankoop. Dat kan ook met het gratis huisdier waar je kind al voor zorgt.",
+      lead: "Begin met 7 gratis dagen, zonder kaart. Koop de challenge van 12 weken wanneer je eraan toe bent: hetzelfde huisdier gaat door, en de gratis week telt als de eerste van de 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -496,7 +497,7 @@ const nl: Dictionary = {
           id: "wishes",
           heading: "Wensen – spullen voor je huisdier",
           intro:
-            "In de app vraagt je kind om spullen voor het eigen huisdier; jij beslist en koopt. Je kind ziet nooit een prijs. Spullen zijn alleen voor de sier: ze veranderen nooit de behoeften, de Care Score of het certificaat. Ook beschikbaar voor de gratis kruisingshond en huiskat.",
+            "In de app vraagt je kind om spullen voor het huisdier; jij beslist en koopt. Je kind ziet nooit een prijs. Spullen veranderen alleen het uiterlijk: nooit de behoeften, de Care Score of het certificaat. Ook beschikbaar in de gratis week en voor gratis huisdieren die gezinnen al hebben.",
           head: ["Artikel", "Prijs"],
           rows: [
             ["Mand (kat: kattenmand)", "€ 5,99"],
@@ -524,16 +525,17 @@ const nl: Dictionary = {
           type: "faq",
           heading: "Vragen over prijzen",
           items: [
-            { q: "Is de gratis versie echt gratis?", a: "Ja. De kruising is voor altijd gratis, met de volledige simulatie, echte wandelingen en het ouderdashboard." },
+            { q: "Is de gratis week echt gratis?", a: "Ja. Het eerste huisdier van je gezin krijgt de volledige challenge van 12 weken de eerste 7 dagen gratis: elk ras, alle afbeeldingen en video’s, echte wandelingen en het ouderdashboard. Er is geen kaart nodig en er wordt niets automatisch afgeschreven. Eén gratis week per gezin." },
+            { q: "Wat gebeurt er na de 7 dagen?", a: "Als je niet koopt, valt het huisdier in slaap: de behoeften staan stil en er gaat niets verloren. Je kind wordt nooit gevraagd te betalen. Koop je de challenge (€ 49,99, eenmalig, geen abonnement), dan wordt hetzelfde huisdier wakker en gaat het door, en de gratis week telt als week 1 van de 12. Aan het eind van de week krijg je een verslag en een voorproefje van het certificaat." },
             { q: "Wat zit er in de challenge?", a: "Veeleisende rassen zoals de [border collie](breed:border_collie), de stemmingen van je huisdier als AI-video’s, aan het eind het Verantwoordelijkheidscertificaat en toegang voor beide ouders. Je kunt de challenge ook kiezen met de kruisingshond of huiskat." },
-            { q: "Kunnen we het gratis huisdier dat mijn kind al heeft upgraden naar de challenge?", a: "Ja, zolang de gratis kruisingshond of huiskat nog in het spel is. Start de challenge in de ouder-app vanaf de kaart van je kind. Het huisdier blijft hetzelfde: naam, uiterlijk, leeftijd en geleerde commando’s. De 12 weken, de Care Score en het certificaat tellen vanaf de aankoop; eerdere dagen blijven in de geschiedenis staan, gemarkeerd als vóór de challenge, en tellen niet mee. De prijs is dezelfde: € 49,99 eenmalig, geen abonnement. Kruisingshonden die in een vroege versie van de app zijn aangemaakt, kunnen niet worden geüpgraded; de app laat je weten of dat voor jouw hond geldt." },
+            { q: "Kunnen we het gratis huisdier dat mijn kind al heeft upgraden naar de challenge?", a: "Ja. Gezinnen die een gratis kruisingshond of huiskat kregen voordat de gratis week die verving, houden hem gratis en kunnen hem upgraden zolang hij nog in het spel is. Start de challenge in de ouder-app vanaf de kaart van je kind. Het huisdier blijft hetzelfde: naam, uiterlijk, leeftijd en geleerde commando’s. De 12 weken, de Care Score en het certificaat tellen vanaf de aankoop; eerdere dagen blijven in de geschiedenis staan, gemarkeerd als „vóór de challenge”, en tellen niet mee. De prijs is dezelfde: € 49,99, eenmalig, geen abonnement. Kruisingshonden die in een vroege versie van de app zijn aangemaakt, kunnen niet worden geüpgraded; de app laat het je weten als dat voor de jouwe geldt." },
             { q: "Kan een challenge-huisdier terug naar het gratis plan?", a: "Niet op verzoek. Een kruisingshond of huiskat gaat alleen terug naar het gratis plan als de store de aankoop terugbetaalt; de challenge stopt dan, zonder certificaat. Koop je de challenge later opnieuw, dan beginnen er 12 nieuwe weken." },
-            { q: "Zet de app me onder druk om te kopen?", a: "Nee. Als je kind in minstens 5 van de eerste 7 dagen voor een gratis huisdier heeft gezorgd, krijg je één melding en een kaart op je dashboard over de challenge – één keer per huisdier, nooit tijdens de stille uren. Je kind ziet geen prijzen en ook deze herinnering niet." },
+            { q: "Zet de app me onder druk om te kopen?", a: "Nee. Tijdens de gratis week zie je in je app hoeveel dagen er nog over zijn. Herinneringen gaan alleen naar ouders: de dag voordat de week afloopt, bij het einde, 7 dagen later en 30 dagen later, daarna nooit meer, en nooit tijdens de stille uren. Je kind ziet nooit prijzen, een aftelling of een herinnering." },
             { q: "Betalen broers en zussen dubbel?", a: "Nee. Kinderen die één huisdier delen, betalen één prijs. Een tweede huisdier in het gezin is een aparte challenge." },
             { q: "Hoe betaal ik?", a: "In de app, via de App Store of Google Play. Terugbetalingen verlopen via je account bij de App Store of Google Play." },
             { q: "Wat zijn Wensen, en kan mijn kind zelf iets kopen?", a: "Je kind kan om een mand, bakken, een speeltje of snoepjes voor het eigen huisdier vragen – tot drie open verzoeken tegelijk. Jij krijgt een melding en koopt het, of kiest “Nu niet”. Je kind ziet nooit prijzen en kan in de kinderapp niets kopen." },
             { q: "Maken gekochte spullen het spel makkelijker?", a: "Nee. Spullen zijn alleen voor de sier. Ze veranderen nooit de behoeften, de Care Score of het certificaat, en in Wensen zit geen dierenarts of medicijn – dus nooit “betalen om je huisdier te redden”." },
-            { q: "Is het voor volwassenen hetzelfde?", a: "Ja. Gebruik je PetPrep in je eentje om een ras uit te proberen, dan geldt hetzelfde: de kruising is voor altijd gratis en de challenge van 12 weken kost € 49,99 per huisdier." },
+            { q: "Is het voor volwassenen hetzelfde?", a: "Ja. Gebruik je PetPrep alleen om een ras uit te proberen, dan geldt hetzelfde: de eerste 7 dagen zijn gratis en de challenge van 12 weken kost € 49,99 per huisdier." },
           ],
         },
       ],
@@ -560,7 +562,7 @@ const nl: Dictionary = {
             { q: "Kunnen broers en zussen een huisdier delen?", a: "Ja. Elk kind tekent een eigen contract, wat een kind doet telt voor dat kind en ieder kind krijgt een eigen, eerlijke Care Score." },
             { q: "En school en bedtijd?", a: "Stel stille uren in. Het huisdier doet dan rustiger aan, er wordt niets gestuurd en maaltijden die helemaal in de stille uren vallen, regel jij." },
             { q: "Is het eng voor kinderen?", a: "Nee. De gevolgen zijn echt, maar zacht: het huisdier gaat naar de dierenarts of het asiel, nooit iets naars om te zien, en er is altijd een nieuwe start." },
-            { q: "Welke dieren zijn er?", a: "Nu [honden](species:dog) en [katten](species:cat): een gratis kruisingshond en huiskat, en de challenge van 12 weken met een van beide of met elk ras uit de [dierenencyclopedie](page:animals), waarin ook hun onderbouwde behoeften staan. Meer diersoorten zijn gepland." },
+            { q: "Welke dieren zijn er?", a: "Nu [honden](species:dog) en [katten](species:cat): de challenge van 12 weken met elk ras uit het [dierenregister](page:animals), dat ook hun behoeften met bronnen vermeldt, of met een kruisingshond of huiskat. Het eerste huisdier van je gezin is 7 dagen gratis. Meer diersoorten zijn gepland." },
             { q: "Welke talen?", a: "De app is in het Engels en Sloveens; deze website in 15 talen. Er komen meer talen in de app zodra PetPrep in nieuwe landen start." },
             { q: "Wat gebeurt er als we een echt huisdier nemen?", a: "“Mijn echte huisdier” wordt een apart deel van de app voor je echte dier. Je kunt het gebruiken zonder de 12-wekenchallenge, en het virtuele huisdier blijft. Het is gepland." },
             { q: "Kan mijn kind met het huisdier spelen?", a: "Ja. In de 12-wekenchallenge kan je kind met de bal spelen of knuffelen wanneer het wil, en een kat jaagt op een hengel met veren. Spelen verbetert de stemming van het huisdier, maar verandert nooit de Care Score." },
@@ -599,9 +601,13 @@ const nl: Dictionary = {
           heading: "Verdienmodel",
           head: ["Inkomstenbron", "Model", "Status"],
           rows: [
-            ["Kruising", "Voor altijd gratis (klantwerving)", "Vastgesteld"],
+            [
+        "7 dagen gratis proberen",
+        "Eerste huisdier van het gezin, volledige challenge, zonder kaart; daarna € 49,99 (klantwerving)",
+        "In de app",
+      ],
             ["PetPrep Challenge van 12 weken", "€ 49,99 per huisdier, eenmalige aankoop", "Vastgesteld"],
-            ["Wensen – spullen voor het huisdier (alleen voor de sier)", "In-app-aankopen: € 5,99 per artikel, snoepjes € 2,99 voor 10, pakket € 15,99; ook in de gratis versie", "Gebouwd, aankoop in de store volgt binnenkort"],
+            ["Wensen – spullen voor het huisdier (alleen voor de sier)", "In-app-aankopen: € 5,99 per item, snoepjes € 2,99 voor 10, pakket € 15,99; ook in de gratis week", "Gebouwd, aankoop in de store volgt binnenkort"],
             ["Aanbiedingen van partners", "Commissies van winkels, verzekeraars, dierenartsen en trainers", "Gepland"],
             ["AI-assistent voor het echte huisdier", "Abonnement", "Gepland"],
             ["DNA-tests voor honden en katten", "Verkoop van tests en commissie van partners", "Gepland"],
@@ -842,7 +848,7 @@ const nl: Dictionary = {
             {
               heading: "3. De challenge van 12 weken, de Care Score en het certificaat",
               items: [
-                "De challenge duurt 12 weken (84 programmadagen) en begint bij de aankoop; elke verzorger heeft een eigen einddatum. Tijd waarin het spel op betaling wacht, telt niet mee voor de 12 weken. Upgrade je een gratis huisdier naar de challenge, dan beginnen de 12 weken ook bij de aankoop; de leeftijd van het huisdier wordt niet gereset, en de dagen vóór de aankoop blijven zichtbaar in de geschiedenis, gemarkeerd als vóór de challenge, maar tellen niet mee voor de 12 weken, de Care Score of het certificaat.",
+                "De challenge duurt 12 weken (84 programmadagen) en begint met de aankoop of, bij een huisdier met de gratis week, bij zijn geboorte (wanneer het contract wordt getekend); de gratis week telt mee voor de 12 weken. Elke verzorger heeft een eigen einde. Tijd waarin het spel op betaling wacht, telt niet mee voor de 12 weken. Als je een gratis huisdier naar de challenge upgradet, beginnen de 12 weken bij de aankoop; de leeftijd van het huisdier wordt niet teruggezet, en de dagen vóór de aankoop blijven zichtbaar in de geschiedenis, gemarkeerd als „vóór de challenge”, maar tellen niet mee voor de 12 weken, de Care Score of het certificaat.",
                 "De Care Score (0–100) laat zien welk deel van de verwachte routines (eten geven, water, opruimen, de wandeling, een trainingssessie) de verzorger zelf heeft gedaan; elke ziekte van het huisdier verlaagt de score. Tijd waarin het spel is gestopt of het huisdier bij de dierenarts is, en stille uren tellen nooit mee tegen de verzorger.",
                 "Na 12 weken wordt een eindscore vastgelegd die later niet meer verandert; zorg na de challenge heeft hier geen invloed op. Met een score van 70 of hoger kun je in de app een Verantwoordelijkheidscertificaat (pdf) maken; onder de 70 krijg je een rapport van de challenge.",
                 "Als eten, water of netheid 24 uur op 0% blijft, wordt het huisdier “naar het asiel gebracht” (game over). Het spel met dat huisdier eindigt, er is geen certificaat en je krijgt een rapport van de challenge.",
@@ -853,12 +859,12 @@ const nl: Dictionary = {
             {
               heading: "4. Gratis en betaalde functies, aankopen en terugbetalingen",
               items: [
-                "De kruisingshond en de huiskat zijn voor altijd gratis en daarmee probeer je PetPrep uit; er is geen gratis proefperiode van de challenge. Een gratis huisdier heeft geen programma van 12 weken en geen certificaat; de ouder ziet de geschiedenis van de afgelopen 7 dagen en het huisdier heeft een basisset aan afbeeldingen en video’s.",
+                "Het eerste nieuwe huisdier van een gezin krijgt een gratis week: de volledige challenge gedurende 7 dagen vanaf de geboorte, met alle afbeeldingen en video’s, zonder betaalgegevens en zonder automatische afschrijving. Er is één gratis week per gezin. Als niemand de challenge koopt, slaapt het huisdier na de 7 dagen: de behoeften staan stil en er gaat niets verloren, totdat een ouder de challenge koopt en hetzelfde huisdier doorgaat. Kruisingshonden en huiskatten die gratis zijn aangemaakt voordat de gratis week werd ingevoerd, blijven gratis: een gratis huisdier heeft geen programma van 12 weken en geen certificaat; de ouder ziet de geschiedenis van de afgelopen 7 dagen en het huisdier heeft een basisset aan afbeeldingen en video’s.",
                 "De PetPrep Challenge van 12 weken is een eenmalige aankoop, geen abonnement (€ 49,99 in Slovenië; de store toont de prijs voor jouw land). In de huidige versie van de app kun je de challenge met elk ras kiezen, ook met de kruisingshond en de huiskat. Eén aankoop is één challenge voor één huisdier; elke nieuwe challenge met een nieuw huisdier is een nieuwe aankoop. Broers en zussen die voor hetzelfde huisdier zorgen, betalen één keer.",
                 "Een ouder kan een gratis kruisingshond of huiskat waar al iemand voor zorgt, voor dezelfde prijs en met hetzelfde huisdier upgraden naar de challenge. Na een game over en voor kruisingshonden die in een vroege versie van de app zijn aangemaakt, is een upgrade niet mogelijk; de app laat zien wanneer dat geldt. Een huisdier in de challenge (ook een geüpgraded huisdier en een kruisingshond of huiskat die voor de challenge is gekozen) kan niet terug naar het gratis plan; alleen een terugbetaling brengt een kruisingshond of huiskat daar terug (zie hieronder).",
                 "Een ouder koopt in de eigen app via de App Store of Google Play; in de app van het kind zijn geen aankopen mogelijk. De store verwerkt de betaling volgens de eigen voorwaarden.",
                 "Je kunt een challenge-huisdier aanmaken voordat je koopt. Zolang de challenge niet is betaald, is het spel gepauzeerd: het huisdier wacht veilig, zijn behoeften dalen niet en er gaat niets achteruit. Zodra je koopt, gaat het spel verder waar het was gestopt.",
-                "Terugbetalingen worden door de App Store en Google Play afgehandeld volgens hun eigen regels; vraag een terugbetaling aan bij de store waar je hebt gekocht. Als de store een aankoop terugbetaalt voordat de challenge klaar is, wordt het spel van dat huisdier weer gepauzeerd. Afbeeldingen en video’s die na de aankoop zijn gemaakt, blijven bestaan. Een kruisingshond of huiskat wordt dan niet gepauzeerd, maar gaat terug naar het gratis plan: de challenge stopt zonder certificaat, de regels van het gratis plan gelden weer en het huisdier toont weer de basisset beelden en video’s. Koop je de challenge later opnieuw voor dat huisdier, dan beginnen er 12 nieuwe weken vanaf de nieuwe aankoop.",
+                "Terugbetalingen worden door de App Store en Google Play volgens hun eigen regels afgehandeld; vraag ze aan in de winkel waar je hebt gekocht. Als de winkel een aankoop terugbetaalt voordat de challenge klaar is, wordt het spel van dat huisdier opnieuw gepauzeerd. Afbeeldingen en video’s die na de aankoop zijn gemaakt, blijven bestaan. Een kruisingshond of huiskat die vóór de aankoop gratis was, wordt niet gepauzeerd maar gaat terug naar het gratis plan: de challenge eindigt zonder certificaat, de regels van het gratis plan gelden weer en het huisdier toont weer zijn basisset aan afbeeldingen en video’s. Koop je later opnieuw de challenge voor dat huisdier, dan beginnen met de nieuwe aankoop nieuwe 12 weken.",
                 "Na een game over (asiel) ontgrendelt een aankoop het huisdier niet meer; een nieuwe challenge is een nieuw huisdier en een nieuwe aankoop.",
                 "Wensen (spullen voor het huisdier, zodra beschikbaar): een kind kan erom vragen, maar alleen een ouder kan ze kopen, in de eigen app. Een gekocht artikel hoort bij het huisdier waarvoor het is gekocht en is alleen voor de sier – het heeft geen invloed op het spel, de score of het certificaat. Na een game over of als het huisdier wordt verwijderd, geldt de aankoop als gebruikt en wordt die niet terugbetaald. Als de store de aankoop terugbetaalt, wordt het artikel verwijderd (bij snoepjes de ongebruikte snoepjes).",
                 "Als je een huisdier, een kind of het account verwijdert terwijl een gekochte challenge nog loopt, geldt de aankoop als gebruikt: die gaat niet over naar een ander huisdier en verwijderen is geen terugbetaling. De app waarschuwt je vooraf en vraagt om bevestiging.",
@@ -874,7 +880,7 @@ const nl: Dictionary = {
               items: [
                 "Afbeeldingen en video’s van huisdieren worden met kunstmatige intelligentie (AI) gemaakt, uitsluitend op basis van een beschrijving van het huisdier (ras, kleur, vacht enzovoort), nooit op basis van gegevens over je gezin. Het zijn illustraties van een gesimuleerd huisdier en ze komen niet noodzakelijk exact overeen met een echt dier of een rasstandaard.",
                 "Waar we ze openbaar tonen, zoals de rasportretten op deze website, zijn ze gemarkeerd als door AI gegenereerd.",
-                "Een uiterlijk is niet per se uniek: huisdieren van hetzelfde betaalde ras en dezelfde kleur kunnen dezelfde afbeeldingen en video’s delen, en gratis huisdieren krijgen een van de gedeelde uiterlijken van hun ras. Een betaalde challenge bevat een grotere set video’s dan een gratis huisdier.",
+                "Een uiterlijk is niet per se uniek: huisdieren van hetzelfde ras en dezelfde kleur kunnen dezelfde afbeeldingen en video’s delen, en gratis huisdieren krijgen een van de gedeelde uiterlijken van hun ras. Een huisdier in de gratis week of in een betaalde challenge heeft meer video’s dan een gratis huisdier.",
                 "Nadat het contract is ondertekend of een aankoop is gedaan, kan het maken van de afbeeldingen en video’s een paar minuten duren; intussen laat de app zien dat het huisdier zich klaarmaakt en geeft aan wat nog wordt voorbereid.",
                 "Rasinformatie in de app en in de dierenencyclopedie op deze website is een samenvatting van de openbare bronnen die we vermelden en is niet door een dierenarts gecontroleerd.",
               ],
@@ -891,7 +897,7 @@ const nl: Dictionary = {
             {
               heading: "7. Meldingen",
               paragraphs: [
-                "Als je dat op het apparaat toestaat, stuurt de app pushmeldingen: herinneringen aan de verzorger, waarschuwingen aan ouders als een huisdier geen eten of water heeft of niet schoon is, en berichten over ziekte, game over en het einde van de challenge. De titel van een melding kan de naam van het huisdier zijn, als je het een naam hebt gegeven; meldingen bevatten nooit de naam van het kind en worden niet tijdens stille uren verstuurd. Je kunt de toestemming op elk moment intrekken in de instellingen van het apparaat; zonder meldingen kan een verzorger routines missen, en dat heeft invloed op het spel en de score. Ouders krijgen daarnaast hoogstens één keer per gratis huisdier een herinnering over de challenge, wanneer iemand er in minstens 5 van de eerste 7 dagen voor heeft gezorgd.",
+                "Als je ze op het apparaat toestaat, stuurt de app pushmeldingen: herinneringen aan de verzorger, waarschuwingen aan ouders wanneer een huisdier geen eten, water of schoonheid heeft, en nieuws over ziekte, game over en het einde van de challenge. De titel van een melding kan de naam van het huisdier zijn, als je het een naam hebt gegeven; meldingen bevatten nooit de naam van het kind en worden niet tijdens de stille uren verstuurd. Je kunt de toestemming altijd intrekken in de instellingen van het apparaat; zonder meldingen kan een verzorger routines missen, wat het spel en de score beïnvloedt. Ouders krijgen ook herinneringen over de gratis week (de dag voor het einde, bij het einde, 7 en 30 dagen later) en, hoogstens één keer per gratis huisdier, een herinnering over de challenge wanneer iemand er op minstens 5 van de eerste 7 dagen voor heeft gezorgd.",
               ],
             },
             {

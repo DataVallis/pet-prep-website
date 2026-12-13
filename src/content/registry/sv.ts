@@ -83,7 +83,7 @@ const sv: RegistryCopy = {
     breedCount: (n) => `${n} ${s(n, "ras", "raser")} i registret`,
     open: "Se raserna",
     openA11y: (many) => `Se raserna: ${lc(many)}`,
-    freePlan: (name, activity) => `Gratisversion: ${lc(name)} (${activity} som vuxen); 12-veckorsutmaningen kan läggas till senare. Den har ingen egen rassida.`,
+    freePlan: (name, activity) => `${name} (${activity} som vuxen): finns i 12-veckorsutmaningen precis som alla raser. Den har ingen egen rassida.`,
     otherSpecies: "Fler djur är planerade.",
     methodTitle: "Så bygger vi registret",
     method: [
@@ -127,7 +127,7 @@ const sv: RegistryCopy = {
     compareMax: "Du kan jämföra högst {max} raser.",
     azTitle: "Alla raser A–Ö",
     azIntro: "Alla raser i registret i bokstavsordning.",
-    freePlanTitle: "Gratisversion",
+    freePlanTitle: "Utan stamtavla",
     guideTitle: "Så väljer du ras",
     guide: () => [
       "Börja med vad ditt hushåll kan ge varje dag: tid för motion, pälsvård och utrymme. Varje rassida visar de här behoven i korthet, med den namngivna källan till varje värde; när källorna skiljer sig åt visas alla värden.",
@@ -277,10 +277,10 @@ const sv: RegistryCopy = {
       `Stegmål = minuter daglig motion × ${p.per_minute}${NB}steg: ett vuxet djur får ${p.minutes % 60 === 0 ? `${f.num(p.minutes / 60)}${NB}${hours(p.minutes / 60)}` : `${p.minutes}${NB}minuter`}, alltså ${f.num(p.steps)}${NB}steg om dagen.`,
     learning: (p, f) =>
       p.multiplier < 1
-        ? `Lär sig kommandon långsammare än gratisversionens blandras (${f.num(p.multiplier)}× dess tempo).`
+        ? `Lär sig kommandon långsammare än blandrasen (${f.num(p.multiplier)}× dess tempo).`
         : p.multiplier === 1
-          ? "Lär sig kommandon lika snabbt som gratisversionens blandras."
-          : `Lär sig kommandon ${f.num(p.multiplier)}× så snabbt som gratisversionens blandras.`,
+          ? "Lär sig kommandon lika snabbt som blandrasen."
+          : `Lär sig kommandon ${f.num(p.multiplier)}× så snabbt som blandrasen.`,
     senior_share: (p, f) => `Blir senior i månad ${p.months} (${f.num(p.months / 12, 1)}${NB}år) – den sista fjärdedelen av rasens förväntade livslängd.`,
     walk_sensor: () => "Promenaderna räknar verkliga steg från Apple Hälsa eller Health Connect (med tillstånd, endast läsning) och mobilens rörelsesensor – ingen GPS.",
     play_instead_of_steps: (p, f) =>
