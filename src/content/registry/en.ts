@@ -151,6 +151,14 @@ const en: RegistryCopy = {
     shedding: { yes: "sheds", no: "does not shed (not the same as hypoallergenic)", high: "sheds a lot", moderate: "sheds moderately", low: "sheds little", minimal: "sheds minimally" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Clipping by a dog groomer", "hand_strip": "Hand-stripping (plucking out the dead coat) by a dog groomer", "clip_or_strip": "Clipping or hand-stripping by a dog groomer", "deshed": "Brushing out the undercoat when the coat changes (a groomer helps, but is not a must)", "groom": "Regular grooming by a dog groomer"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "about once a week" : "about once a month") : `about every ${t} ${wk ? "weeks" : "months"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Strongly motivated by food — helpful in training, but watch the portions.",
     coren_rank: (v) => `No. ${String(v)} in Stanley Coren's ranking of working and obedience intelligence.`,
     fci_standard: (v) => {
@@ -522,6 +530,20 @@ const en: RegistryCopy = {
     dental_weight_problems: "A large UK study names dental disease and being overweight as particularly common problems in the breed — problems owners can help prevent; crowded teeth and puppy teeth that do not fall out also occur.",
   },
   page: {
+    coatCare: {
+      title: "Coat care",
+      intro: "What this breed's coat needs, from our sources.",
+      pro: "At the groomer",
+      home: "At home",
+      salons: "Groomers who care for this breed:",
+      allIn: (town, n) => `All in ${town} (${n})`,
+      otherTown: "Other town",
+      featured: "Featured",
+      label: "Partner · advertisement",
+      join: "Are you a dog groomer? Join us.",
+      call: "Call",
+      website: "Website",
+    },
     eyebrow: "Animal register",
     // Search terms people use ("ragdoll cat", "temperament"); "temperament" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

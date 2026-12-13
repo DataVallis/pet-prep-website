@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { compareSlug, localeMeta, locales, pathFor, pathForBreed, pathForSpecies, type Locale } from "@/i18n/config";
+import type { GroomingKind } from "@/lib/groomers";
 import en from "@/content/registry/en";
 import sl from "@/content/registry/sl";
 import de from "@/content/registry/de";
@@ -274,6 +275,11 @@ export type BreedView = {
     rules: string[];
     basis: SourceRef[];
   };
+  /**
+   * "Coat care" (groomer listings, M6-P01): only for breeds with a sourced `professional_grooming`
+   * fact. `kinds` picks the salons that offer the matching service.
+   */
+  coatCare: null | { kinds: GroomingKind[]; pro: FactLine[]; home: FactLine[] };
   health: FactLine[];
   checklist: {
     general: FactLine[];
@@ -319,7 +325,7 @@ const FAQ_TOPICS: { topic: "exercise" | "lifespan" | "size" | "grooming"; fields
   { topic: "exercise", fields: ["exercise"] },
   { topic: "lifespan", fields: ["lifespan"] },
   { topic: "size", fields: ["size", "weight"] },
-  { topic: "grooming", fields: ["grooming_frequency", "grooming_sources_differ", "grooming_level", "shedding", "coat"] },
+  { topic: "grooming", fields: ["grooming_frequency", "grooming_sources_differ", "grooming_level", "shedding", "coat", "professional_grooming"] },
 ];
 
 /**
@@ -490,6 +496,15 @@ export function ownerMistakes(locale: Locale, b: Breed): Mistake[] {
   return out;
 }
 
+
+/** Sourced professional grooming of a breed + its home brushing facts, or null (no groomer needed). */
+function coatCareView(b: Breed, line: (item: FactItem) => FactLine): BreedView["coatCare"] {
+  const pro = b.facts.filter((x) => x.field === "professional_grooming");
+  if (!pro.length) return null;
+  const kinds = [...new Set(pro.map((x) => (x.value as { kind: GroomingKind }).kind))];
+  return { kinds, pro: pro.map(line), home: b.facts.filter((x) => x.field === "grooming_frequency").map(line) };
+}
+
 export function buildBreedView(locale: Locale, b: Breed): BreedView {
   const c = copies[locale];
   const f = fmt(locale);
@@ -518,7 +533,8 @@ export function buildBreedView(locale: Locale, b: Breed): BreedView {
       .map((key) => ({
         key,
         title: need(c.groups, key, "group"),
-        lines: b.facts.filter((x) => x.group === key).map(line),
+        // The groomer fact has its own "Coat care" section (coatCare) instead of a line in the card.
+        lines: b.facts.filter((x) => x.group === key && x.field !== "professional_grooming").map(line),
         general: sp.general_facts.filter((x) => x.group === key).map(line),
       }))
       .filter((grp) => grp.lines.length || grp.general.length),
@@ -538,6 +554,7 @@ export function buildBreedView(locale: Locale, b: Breed): BreedView {
           basis: refs(g.basis_source_ids),
         }
       : null,
+    coatCare: coatCareView(b, line),
     health: b.health.map((h) => ({ text: need(c.health, h.key, "health item"), sources: refs(h.source_ids) })),
     checklist: checklistView(locale, b),
     sources: visibleSourceIds(locale, b).map(getSource),

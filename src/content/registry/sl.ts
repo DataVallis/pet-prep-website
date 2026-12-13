@@ -162,6 +162,14 @@ const sl: RegistryCopy = {
     shedding: { yes: "dlaka izpada", no: "dlaka ne izpada (to ne pomeni, da je pasma hipoalergena)", high: "dlaka močno izpada", moderate: "dlaka zmerno izpada", low: "dlaka malo izpada", minimal: "dlaka zelo malo izpada" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Striženje pri pasjem frizerju", "hand_strip": "Trimanje (ročno puljenje odmrle dlake) pri pasjem frizerju", "clip_or_strip": "Striženje ali trimanje pri pasjem frizerju", "deshed": "Izčesavanje podlanke ob menjavi dlake (frizer pomaga, ni pa nujen)", "groom": "Redna nega pri pasjem frizerju"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "približno enkrat na teden" : "približno enkrat na mesec") : `približno na ${t} ${wk ? (n === 2 ? "tedna" : n <= 4 ? "tedne" : "tednov") : n === 2 ? "meseca" : n <= 4 ? "mesece" : "mesecev"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Hrana ga zelo motivira – to je v pomoč pri šolanju, a pazite na količino.",
     coren_rank: (v) => `${String(v)}. mesto na lestvici delovne in poslušnostne inteligence Stanleyja Corena.`,
     fci_standard: (v) => {
@@ -543,6 +551,20 @@ const sl: RegistryCopy = {
     dental_weight_problems: "Velika britanska raziskava navaja bolezni zob in prekomerno težo kot posebej pogosti težavi pri pasmi – lastniki ju lahko preprečujejo; pojavljajo se tudi prenatrpani zobje in mlečni zobje, ki ne izpadejo.",
   },
   page: {
+    coatCare: {
+      title: "Nega dlake",
+      intro: "Kaj potrebuje dlaka te pasme, po naših virih.",
+      pro: "Pri frizerju",
+      home: "Doma",
+      salons: "Frizerji, ki negujejo to pasmo:",
+      allIn: (town, n) => `Vsi v kraju ${town} (${n})`,
+      otherTown: "Drug kraj",
+      featured: "Izpostavljen",
+      label: "Partner · oglasno sporočilo",
+      join: "Ste pasji frizer? Pridružite se.",
+      call: "Pokliči",
+      website: "Spletna stran",
+    },
     eyebrow: "Register živali",
     // Search terms people use ("ragdoll mačka", "značaj"); "značaj" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

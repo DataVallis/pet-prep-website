@@ -175,6 +175,14 @@ const nl: RegistryCopy = {
     shedding: { yes: "verhaart", no: "verhaart niet (dat is niet hetzelfde als hypoallergeen)", high: "verhaart veel", moderate: "verhaart matig", low: "verhaart weinig", minimal: "verhaart nauwelijks" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Knippen bij de hondentrimmer", "hand_strip": "Trimmen (met de hand uitplukken van dood haar) bij de hondentrimmer", "clip_or_strip": "Knippen of trimmen bij de hondentrimmer", "deshed": "Uitborstelen van de ondervacht tijdens de rui (een trimmer helpt, maar is geen must)", "groom": "Regelmatige verzorging bij de hondentrimmer"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "ongeveer eens per week" : "ongeveer eens per maand") : `ongeveer elke ${t} ${wk ? "weken" : "maanden"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Sterk gemotiveerd door eten – handig bij de training, maar let op de porties.",
     coren_rank: (v) => `Nr. ${String(v)} in de ranglijst van Stanley Coren voor werk- en gehoorzaamheidsintelligentie.`,
     fci_standard: (v) => {
@@ -550,6 +558,20 @@ const nl: RegistryCopy = {
     dental_weight_problems: "Een groot Brits onderzoek noemt gebitsproblemen en overgewicht als bijzonder vaak voorkomende problemen bij het ras – problemen die eigenaren kunnen helpen voorkomen; ook een te vol gebit en melktanden die niet uitvallen komen voor.",
   },
   page: {
+    coatCare: {
+      title: "Vachtverzorging",
+      intro: "Wat de vacht van dit ras nodig heeft, volgens onze bronnen.",
+      pro: "Bij de trimmer",
+      home: "Thuis",
+      salons: "Trimmers die dit ras verzorgen:",
+      allIn: (town, n) => `Alle in ${town} (${n})`,
+      otherTown: "Andere plaats",
+      featured: "Uitgelicht",
+      label: "Partner · advertentie",
+      join: "Bent u hondentrimmer? Doe mee.",
+      call: "Bellen",
+      website: "Website",
+    },
     eyebrow: "Dierenencyclopedie",
     // Search terms people use ("ragdoll kat", "karakter"); "karakter" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

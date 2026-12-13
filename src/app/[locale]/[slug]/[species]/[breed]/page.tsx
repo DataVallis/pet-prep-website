@@ -25,6 +25,9 @@ import { PortraitColours } from "@/components/registry/PortraitColours";
 import { absoluteUrl } from "@/lib/site";
 import { CareFoodLink, CareFoodPage, careFoodMetadata, careFoodParams, resolveCareFood } from "@/components/care/CarePages";
 import { isCareSlug } from "@/content/care/care";
+import { groomers } from "@/content/groomers";
+import { groomersFor, salonLocale, townsOf } from "@/lib/groomers";
+import { CoatCareSalons } from "@/components/registry/CoatCareSalons";
 
 export const dynamicParams = false;
 
@@ -172,6 +175,8 @@ export default async function BreedOrComparePage({ params }: PageProps<"/[locale
   }
 
   const v = buildBreedView(locale, r.breed);
+  // Build-time date filter (the site is rebuilt daily); the client filters again on the visitor's day.
+  const coatSalons = v.coatCare && salonLocale(locale) ? groomersFor(groomers, r.breed.id, v.coatCare.kinds, new Date().toISOString().slice(0, 10)) : [];
   const related = relatedBreeds(r.breed);
   const labels = registry.suitability_labels[locale];
   const cite = c.page.sourceLabel;
@@ -336,6 +341,50 @@ export default async function BreedOrComparePage({ params }: PageProps<"/[locale
               <p className="text-[15px] text-muted">{c.page.suitabilityNone}</p>
             )}
           </section>
+
+          {v.coatCare ? (
+            // Groomer listings (M6-P01): advice always, salons only where they exist, never in the app.
+            <section aria-labelledby="coat-care" className="flex flex-col gap-5">
+              <div className="flex flex-col gap-2">
+                <h2 id="coat-care" className="h-card text-[28px] leading-tight sm:text-[34px]">{c.page.coatCare.title}</h2>
+                <p className="max-w-3xl text-[17px] leading-relaxed text-muted">{c.page.coatCare.intro}</p>
+              </div>
+              <div className="flex max-w-4xl flex-col gap-4 rounded-[22px] border border-line bg-white p-6">
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <div className="flex flex-col gap-2">
+                    <h3 className="text-sm font-semibold">{c.page.coatCare.pro}</h3>
+                    <FactList lines={v.coatCare.pro} empty={c.page.noData} sourceLabel={cite} />
+                  </div>
+                  {v.coatCare.home.length ? (
+                    <div className="flex flex-col gap-2">
+                      <h3 className="text-sm font-semibold">{c.page.coatCare.home}</h3>
+                      <FactList lines={v.coatCare.home} empty={c.page.noData} sourceLabel={cite} />
+                    </div>
+                  ) : null}
+                </div>
+                {coatSalons.length ? (
+                  <CoatCareSalons
+                    groomers={coatSalons}
+                    locale={locale}
+                    strings={{
+                      salons: c.page.coatCare.salons,
+                      otherTown: c.page.coatCare.otherTown,
+                      featured: c.page.coatCare.featured,
+                      label: c.page.coatCare.label,
+                      call: c.page.coatCare.call,
+                      website: c.page.coatCare.website,
+                      allIn: Object.fromEntries(townsOf(coatSalons, locale).map((t) => [t.town, c.page.coatCare.allIn(t.town, t.count)])),
+                    }}
+                  />
+                ) : null}
+                <p className="text-sm text-muted">
+                  <Link href={pathFor(locale, "partners")} className="underline underline-offset-4 hover:text-graphite">
+                    {c.page.coatCare.join}
+                  </Link>
+                </p>
+              </div>
+            </section>
+          ) : null}
 
           <section aria-labelledby="needs" className="flex flex-col gap-5">
             <div className="flex flex-col gap-2">

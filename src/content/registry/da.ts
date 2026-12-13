@@ -214,6 +214,14 @@ const da: RegistryCopy = {
     shedding: { yes: "fælder", no: "fælder ikke (det er ikke det samme som allergivenlig)", high: "fælder meget", moderate: "fælder moderat", low: "fælder lidt", minimal: "fælder minimalt" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Klipning hos hundefrisør", "hand_strip": "Trimning (håndplukning af død pels) hos hundefrisør", "clip_or_strip": "Klipning eller trimning hos hundefrisør", "deshed": "Udredning af underulden i fældeperioden (en hundefrisør hjælper, men er ikke et must)", "groom": "Regelmæssig pelspleje hos hundefrisør"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "cirka en gang om ugen" : "cirka en gang om måneden") : `med cirka ${t} ${wk ? "ugers" : "måneders"} mellemrum`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Meget madmotiveret – en hjælp i træningen, men hold øje med portionerne.",
     coren_rank: (v) => `Nr. ${String(v)} på Stanley Corens rangliste over arbejds- og lydighedsintelligens.`,
     fci_standard: (v) => {
@@ -629,6 +637,20 @@ const da: RegistryCopy = {
       "Et stort britisk studie nævner tandsygdom og overvægt som særligt hyppige problemer i racen – problemer som ejere kan være med til at forebygge; tænder der står for tæt, og mælketænder der ikke falder ud, forekommer også.",
   },
   page: {
+    coatCare: {
+      title: "Pelspleje",
+      intro: "Hvad racens pels har brug for, ifølge vores kilder.",
+      pro: "Hos hundefrisøren",
+      home: "Derhjemme",
+      salons: "Hundefrisører, der plejer racen:",
+      allIn: (town, n) => `Alle i ${town} (${n})`,
+      otherTown: "Anden by",
+      featured: "Fremhævet",
+      label: "Partner · annonce",
+      join: "Er du hundefrisør? Vær med.",
+      call: "Ring",
+      website: "Hjemmeside",
+    },
     eyebrow: "Dyreleksikon",
     // Search terms people use ("ragdollkat", "temperament"); "temperament" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

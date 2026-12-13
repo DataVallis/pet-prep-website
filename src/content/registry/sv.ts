@@ -211,6 +211,14 @@ const sv: RegistryCopy = {
     shedding: { yes: "fäller", no: "fäller inte (det är inte samma sak som allergivänlig)", high: "fäller mycket", moderate: "fäller måttligt", low: "fäller lite", minimal: "fäller minimalt" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Klippning hos hundfrisör", "hand_strip": "Trimning (handplockning av död päls) hos hundfrisör", "clip_or_strip": "Klippning eller trimning hos hundfrisör", "deshed": "Utborstning av underullen under fällningen (en hundfrisör hjälper men är inget måste)", "groom": "Regelbunden pälsvård hos hundfrisör"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "ungefär en gång i veckan" : "ungefär en gång i månaden") : `med ungefär ${t} ${wk ? "veckors" : "månaders"} mellanrum`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Mycket matmotiverad – det hjälper i träningen, men håll koll på portionerna.",
     coren_rank: (v) => `Nr ${String(v)} i Stanley Corens rangordning av arbets- och lydnadsintelligens.`,
     fci_standard: (v) => {
@@ -627,6 +635,20 @@ const sv: RegistryCopy = {
       "En stor brittisk studie nämner tandsjukdom och övervikt som särskilt vanliga problem i rasen – problem som ägare kan bidra till att förebygga; trångt ställda tänder och mjölktänder som inte faller ut förekommer också.",
   },
   page: {
+    coatCare: {
+      title: "Pälsvård",
+      intro: "Vad rasens päls behöver, enligt våra källor.",
+      pro: "Hos hundfrisören",
+      home: "Hemma",
+      salons: "Hundfrisörer som tar hand om rasen:",
+      allIn: (town, n) => `Alla i ${town} (${n})`,
+      otherTown: "Annan ort",
+      featured: "Utvald",
+      label: "Partner · annons",
+      join: "Är du hundfrisör? Gå med.",
+      call: "Ring",
+      website: "Webbplats",
+    },
     eyebrow: "Djurregister",
     // Search terms people use ("ragdollkatt", "temperament"); "temperament" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

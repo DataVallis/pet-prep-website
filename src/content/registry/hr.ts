@@ -221,6 +221,14 @@ const hr: RegistryCopy = {
     shedding: { yes: "linja se", no: "ne linja se (to nije isto što i hipoalergenost)", high: "jako se linja", moderate: "umjereno se linja", low: "malo se linja", minimal: "linja se minimalno" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Šišanje kod frizera za pse", "hand_strip": "Trimanje (ručno čupanje odumrle dlake) kod frizera za pse", "clip_or_strip": "Šišanje ili trimanje kod frizera za pse", "deshed": "Iščetkavanje poddlake pri mijenjanju dlake (frizer pomaže, ali nije nužan)", "groom": "Redovita njega kod frizera za pse"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "otprilike jednom tjedno" : "otprilike jednom mjesečno") : n <= 4 ? `otprilike svaka ${t} ${wk ? "tjedna" : "mjeseca"}` : `otprilike svakih ${t} ${wk ? "tjedana" : "mjeseci"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Hrana ga jako motivira – to pomaže u dresuri, ali pazi na porcije.",
     coren_rank: (v) => `${String(v)}. mjesto na ljestvici radne i poslušne inteligencije Stanleyja Corena.`,
     fci_standard: (v) => {
@@ -649,6 +657,20 @@ const hr: RegistryCopy = {
       "Velika britanska studija navodi bolesti zubi i prekomjernu težinu kao osobito česte probleme u pasmini – probleme koje vlasnici mogu pomoći spriječiti; javljaju se i zbijeni zubi te mliječni zubi koji ne ispadnu.",
   },
   page: {
+    coatCare: {
+      title: "Njega dlake",
+      intro: "Što treba dlaka ove pasmine, prema našim izvorima.",
+      pro: "Kod frizera",
+      home: "Kod kuće",
+      salons: "Frizeri za pse koji njeguju ovu pasminu:",
+      allIn: (town, n) => `Svi: ${town} (${n})`,
+      otherTown: "Drugo mjesto",
+      featured: "Istaknuto",
+      label: "Partner · oglas",
+      join: "Jeste li frizer za pse? Pridružite se.",
+      call: "Nazovi",
+      website: "Web stranica",
+    },
     eyebrow: "Enciklopedija životinja",
     // Search terms people use ("ragdoll mačka", "narav"); "narav" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

@@ -153,6 +153,14 @@ const de: RegistryCopy = {
     shedding: { yes: "haart", no: "haart nicht (das bedeutet nicht hypoallergen)", high: "haart stark", moderate: "haart mäßig", low: "haart wenig", minimal: "haart kaum" },
   },
   statements: {
+    professional_grooming: (v, f) => {
+      const x = v as { kind: string; every: null | { unit: "weeks" | "months"; min: number; max: number } };
+      const kinds: Record<string, string> = {"clip": "Scheren beim Hundefriseur", "hand_strip": "Trimmen (Auszupfen des abgestorbenen Haars) beim Hundefriseur", "clip_or_strip": "Scheren oder Trimmen beim Hundefriseur", "deshed": "Auskämmen der Unterwolle beim Fellwechsel (ein Hundefriseur hilft, ist aber kein Muss)", "groom": "Regelmäßige Pflege beim Hundefriseur"};
+      const every = (t: string, n: number, wk: boolean): string => (n === 1 ? (wk ? "etwa einmal pro Woche" : "etwa einmal im Monat") : `etwa alle ${t} ${wk ? "Wochen" : "Monate"}`);
+      const r = x.every;
+      const t = r ? (r.min === r.max ? f.num(r.min) : `${f.num(r.min)}–${f.num(r.max)}`) : "";
+      return `${kinds[x.kind] ?? kinds.groom}${r ? `, ${every(t, r.max, r.unit === "weeks")}` : ""}.`;
+    },
     food_motivated: () => "Stark futtermotiviert – hilfreich bei der Erziehung, aber achten Sie auf die Portionen.",
     coren_rank: (v) => `Platz ${String(v)} in Stanley Corens Rangliste der Arbeits- und Gehorsamsintelligenz.`,
     fci_standard: (v) => {
@@ -524,6 +532,20 @@ const de: RegistryCopy = {
     dental_weight_problems: "Eine große britische Studie nennt Zahnerkrankungen und Übergewicht als besonders häufige Probleme der Rasse – Probleme, denen Halter vorbeugen können; auch eng stehende Zähne und Milchzähne, die nicht ausfallen, kommen vor.",
   },
   page: {
+    coatCare: {
+      title: "Fellpflege",
+      intro: "Was das Fell dieser Rasse braucht, laut unseren Quellen.",
+      pro: "Beim Hundefriseur",
+      home: "Zu Hause",
+      salons: "Hundefriseure, die diese Rasse pflegen:",
+      allIn: (town, n) => `Alle in ${town} (${n})`,
+      otherTown: "Anderer Ort",
+      featured: "Hervorgehoben",
+      label: "Partner · Anzeige",
+      join: "Sie sind Hundefriseur? Machen Sie mit.",
+      call: "Anrufen",
+      website: "Website",
+    },
     eyebrow: "Tierregister",
     // Search terms people use ("Ragdoll Katze", "Wesen"); "Wesen" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>

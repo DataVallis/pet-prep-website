@@ -116,6 +116,22 @@ export type RegistryCopy = {
   checklist: { items: Record<string, string>; tests: Record<string, string> };
   health: Record<string, string>;
   page: {
+    /** "Coat care" section on breeds that need a groomer (groomer listings, M6-P01). */
+    coatCare: {
+      title: string;
+      intro: string;
+      pro: string;
+      home: string;
+      salons: string;
+      allIn: (town: string, n: number) => string;
+      otherTown: string;
+      featured: string;
+      /** Ad label required on every listing (»Partner · oglasno sporočilo«). */
+      label: string;
+      join: string;
+      call: string;
+      website: string;
+    };
     eyebrow: string;
     /** Search-intent title per species ("Labrador Retriever: exercise, size, lifespan & care | PetPrep"). */
     metaTitle: (name: string, speciesOne: string, speciesId: string, hasIntro: boolean) => string;
