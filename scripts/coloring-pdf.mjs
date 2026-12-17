@@ -14,7 +14,7 @@ import { join, resolve } from "node:path";
 const src = resolve("assets/coloring");
 const out = resolve("public/coloring");
 // Book order = page order on petprep.si (src/content/coloring/coloring.ts); any other PNG goes last.
-const order = ["curio-hello", "golden-retriever-ball", "golden-retriever-bed", "labrador-lake", "labrador-puppy-bowls", "border-collie-frisbee", "border-collie-puzzle", "mixed-puppy-sleeping", "mixed-dog-water", "kitten-yarn", "cat-box", "curio-park"];
+const order = ["curio-hello", "golden-retriever-ball", "golden-retriever-bed", "labrador-lake", "labrador-puppy-bowls", "border-collie-frisbee", "border-collie-puzzle", "mixed-puppy-sleeping", "mixed-dog-water", "kitten-yarn", "cat-box", "corgi-garden", "beagle-forest", "husky-snow", "dachshund-rug", "australian-shepherd-agility", "bernese-meadow", "cat-window", "kitten-basket", "curio-park"];
 const files = readdirSync(src).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4));
 const ids = [...order.filter((id) => files.includes(id)), ...files.filter((id) => !order.includes(id)).sort()];
 const tmp = mkdtempSync(join(tmpdir(), "coloring-"));
