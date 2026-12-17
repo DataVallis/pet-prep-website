@@ -11,7 +11,7 @@ import { buildPathMetadata } from "@/lib/seo";
 import { breadcrumbsLd, collectionLd, graph, splitSourcePublisher } from "@/lib/jsonld";
 import { absoluteUrl, site } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
-import { PrintButton } from "@/components/coloring/PrintButton";
+import { DownloadLink, PrintButton } from "@/components/coloring/PrintButton";
 
 /* ─── paths ──────────────────────────────────────────────────────────────── */
 
@@ -151,10 +151,10 @@ export function ColoringPageView({ locale, page: p }: { locale: Locale; page: Co
               <p className="max-w-xl text-[18px] leading-relaxed text-muted">{c.page.lead}</p>
             </header>
             <div className="flex flex-wrap gap-3">
-              <PrintButton label={c.page.print} />
-              <a href={file(p, "a4.pdf")} download className={btn}>{c.page.pdfA4}</a>
-              <a href={file(p, "letter.pdf")} download className={btn}>{c.page.pdfLetter}</a>
-              <a href={file(p, "png")} download className={btn}>{c.page.png}</a>
+              <PrintButton label={c.page.print} page={p.id} locale={locale} />
+              <DownloadLink href={file(p, "a4.pdf")} format="pdf_a4" page={p.id} locale={locale} className={btn}>{c.page.pdfA4}</DownloadLink>
+              <DownloadLink href={file(p, "letter.pdf")} format="pdf_letter" page={p.id} locale={locale} className={btn}>{c.page.pdfLetter}</DownloadLink>
+              <DownloadLink href={file(p, "png")} format="png" page={p.id} locale={locale} className={btn}>{c.page.png}</DownloadLink>
             </div>
             {tip ? (
               <aside className="flex max-w-xl flex-col gap-2 rounded-[22px] bg-mint-tint p-5">
@@ -215,8 +215,8 @@ function Book({ locale }: { locale: Locale }) {
         <p className="leading-relaxed">{c.all.text}</p>
       </div>
       <div className="flex flex-wrap gap-3">
-        <a href={bookFile("a4")} download className="inline-flex h-12 items-center rounded-xl bg-graphite px-5 font-semibold text-white hover:opacity-90">{c.all.a4}</a>
-        <a href={bookFile("letter")} download className="inline-flex h-12 items-center rounded-xl border border-graphite px-5 font-semibold hover:bg-white">{c.all.letter}</a>
+        <DownloadLink href={bookFile("a4")} format="pdf_a4" page="book" locale={locale} className="inline-flex h-12 items-center rounded-xl bg-graphite px-5 font-semibold text-white hover:opacity-90">{c.all.a4}</DownloadLink>
+        <DownloadLink href={bookFile("letter")} format="pdf_letter" page="book" locale={locale} className="inline-flex h-12 items-center rounded-xl border border-graphite px-5 font-semibold hover:bg-white">{c.all.letter}</DownloadLink>
       </div>
     </section>
   );
