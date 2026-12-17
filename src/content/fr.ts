@@ -126,7 +126,7 @@ const fr: Dictionary = {
   appPrompt: {
     default: { title: "Votre enfant réclame un animal ?", text: "Laissez-le d’abord s’occuper d’un chien ou d’un chat IA réaliste dans l’app PetPrep : nourrir, promener et nettoyer, chaque jour. Les 7 premiers jours sont gratuits." },
     breed: { title: "Vous pensez à cette race ?", text: "Vivez 12 semaines avec elle dans l’application PetPrep avant de vous décider : son vrai besoin d’exercice, ses soins et sa routine quotidienne." },
-    care: { title: "Vous prévoyez un animal pour votre famille ?", text: "Essayez d’abord les soins quotidiens dans l’application PetPrep : un chien ou un chat IA réaliste à nourrir, promener et nettoyer chaque jour." },
+    care: { title: "Vous avez des enfants ? Qu’ils s’entraînent à s’occuper d’un animal.", text: "Dans l’app PetPrep, votre enfant s’occupe chaque jour d’un chien ou d’un chat IA réaliste : la bonne nourriture, l’eau, les promenades et le nettoyage. Il apprend ce qu’un animal peut manger avant de lui glisser quelque chose sous la table. Les 7 premiers jours sont gratuits." },
     button: "Prévenez-moi à la sortie",
     barText: "Votre enfant réclame un animal ?",
     barButton: "Cliquez ici",

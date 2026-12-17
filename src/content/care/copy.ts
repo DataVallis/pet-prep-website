@@ -41,6 +41,10 @@ export type CareCopy = {
     simulates: string;
     simulatesText: (w: SpeciesWords) => string;
     backTo: string;
+    /** Search-result title after the question, by risk level (what the page adds to the bare answer). */
+    metaTitle: Record<Level, string>;
+    /** Search-result description after the one-sentence verdict: what only the page has (never the whole answer). */
+    metaMore: Record<Level, string>;
   };
   breadcrumb: string;
 };
@@ -84,6 +88,8 @@ const en: CareCopy = {
     simulates: "How kids practise this in PetPrep",
     simulatesText: (w) => `In PetPrep a child looks after a realistic ${w.pet}: meals at the right times, water, walks and care. Knowing what is safe to share is part of being ready for a real pet.`,
     backTo: "All foods",
+    metaTitle: { toxic: "Signs and what to do", dangerous: "Risks and what to do", not_recommended: "Why not, and what to do", small_amounts: "How much and how to serve it" },
+    metaMore: { toxic: "Why it is toxic, the signs to watch for and what to do right away.", dangerous: "Why it is dangerous, the signs to watch for and what to do right away.", not_recommended: "Why it is better not to, what to watch for and what to do if it was eaten.", small_amounts: "How much is safe, how to serve it and when to call the vet." },
   },
   breadcrumb: "Care",
 };
@@ -127,6 +133,8 @@ const sl: CareCopy = {
     simulates: "Kako to otroci vadijo v PetPrepu",
     simulatesText: (w) => `V PetPrepu otrok skrbi za realističnega ${w.pet}: obroki ob pravem času, voda, sprehodi in nega. Vedeti, katero hrano je varno deliti z njim, je del priprave na pravega ljubljenčka.`,
     backTo: "Vsa živila",
+    metaTitle: { toxic: "Znaki in kaj storiti", dangerous: "Tveganja in kaj storiti", not_recommended: "Zakaj ne in kaj storiti", small_amounts: "Koliko in kako ponuditi" },
+    metaMore: { toxic: "Zakaj je strupeno, znaki, na katere bodite pozorni, in kaj takoj storiti.", dangerous: "Zakaj je nevarno, znaki, na katere bodite pozorni, in kaj takoj storiti.", not_recommended: "Zakaj raje ne, na kaj bodite pozorni in kaj storiti, če je žival že pojedla.", small_amounts: "Koliko je varno, kako ponuditi in kdaj poklicati veterinarja." },
   },
   breadcrumb: "Skrb",
 };
@@ -171,6 +179,8 @@ const de: CareCopy = {
     simulates: "So üben Kinder das in PetPrep",
     simulatesText: (w) => `In PetPrep kümmert sich ein Kind um ${w.pet} – realistisch simuliert: Mahlzeiten zur richtigen Zeit, Wasser, Spaziergänge und Pflege. Zu wissen, was man vom eigenen Essen gefahrlos abgeben darf, gehört dazu, wenn man bereit für ein echtes Haustier sein will.`,
     backTo: "Alle Lebensmittel",
+    metaTitle: { toxic: "Symptome und was zu tun ist", dangerous: "Risiken und was zu tun ist", not_recommended: "Warum nicht und was zu tun ist", small_amounts: "Wie viel und wie füttern" },
+    metaMore: { toxic: "Warum es giftig ist, auf welche Anzeichen Sie achten sollten und was sofort zu tun ist.", dangerous: "Warum es gefährlich ist, auf welche Anzeichen Sie achten sollten und was sofort zu tun ist.", not_recommended: "Warum besser nicht, worauf Sie achten sollten und was zu tun ist, wenn das Tier davon gefressen hat.", small_amounts: "Wie viel unbedenklich ist, wie Sie es füttern und wann Sie zum Tierarzt sollten." },
   },
   breadcrumb: "Ratgeber",
 };
@@ -215,6 +225,8 @@ const fr: CareCopy = {
     simulates: "Comment les enfants s’y entraînent dans PetPrep",
     simulatesText: (w) => `Dans PetPrep, un enfant s’occupe d’${w.pet} simulé de façon réaliste : repas aux bonnes heures, eau, promenades et soins. Savoir ce que l’on peut partager sans danger avec lui fait partie de la préparation à l’arrivée d’un vrai animal.`,
     backTo: "Tous les aliments",
+    metaTitle: { toxic: "Symptômes et que faire", dangerous: "Risques et que faire", not_recommended: "Pourquoi éviter et que faire", small_amounts: "Quantité sûre et comment servir" },
+    metaMore: { toxic: "Pourquoi c’est toxique, les signes à surveiller et que faire tout de suite.", dangerous: "Pourquoi c’est dangereux, les signes à surveiller et que faire tout de suite.", not_recommended: "Pourquoi mieux vaut éviter, ce qu’il faut surveiller et que faire s’il en a mangé.", small_amounts: "La quantité sans risque, la façon de servir et quand appeler le vétérinaire." },
   },
   breadcrumb: "Conseils",
 };
@@ -259,6 +271,8 @@ const es: CareCopy = {
     simulates: "Cómo lo practican los niños en PetPrep",
     simulatesText: (w) => `En PetPrep, un niño cuida de ${w.pet} simulado y muy realista: comidas a la hora adecuada, agua, paseos y cuidados. Saber qué se puede compartir con él sin riesgo forma parte de estar preparado para una mascota real.`,
     backTo: "Todos los alimentos",
+    metaTitle: { toxic: "Síntomas y qué hacer", dangerous: "Riesgos y qué hacer", not_recommended: "Por qué no y qué hacer", small_amounts: "Cantidad segura y cómo servir" },
+    metaMore: { toxic: "Por qué es tóxico, los signos a vigilar y qué hacer enseguida.", dangerous: "Por qué es peligroso, los signos a vigilar y qué hacer enseguida.", not_recommended: "Por qué es mejor evitarlo, qué vigilar y qué hacer en caso de ingestión.", small_amounts: "La cantidad segura, cómo servir y cuándo llamar al veterinario." },
   },
   breadcrumb: "Consejos",
 };
@@ -303,6 +317,8 @@ const it: CareCopy = {
     simulates: "Come lo mettono in pratica i bambini in PetPrep",
     simulatesText: (w) => `In PetPrep un bambino si prende cura di ${w.pet} simulato in modo realistico: pasti all’ora giusta, acqua, passeggiate e cure. Sapere cosa si può condividere senza rischi fa parte dell’essere pronti per un animale vero.`,
     backTo: "Tutti gli alimenti",
+    metaTitle: { toxic: "Sintomi e cosa fare", dangerous: "Rischi e cosa fare", not_recommended: "Perché no e cosa fare", small_amounts: "Quantità sicura e come servire" },
+    metaMore: { toxic: "Perché è tossico, i segnali da tenere d’occhio e cosa fare subito.", dangerous: "Perché è pericoloso, i segnali da tenere d’occhio e cosa fare subito.", not_recommended: "Perché è meglio evitarlo, a cosa fare attenzione e cosa fare in caso di ingestione.", small_amounts: "La quantità sicura, come servire e quando chiamare il veterinario." },
   },
   breadcrumb: "Consigli",
 };
@@ -347,6 +363,8 @@ const pt: CareCopy = {
     simulates: "Como as crianças praticam isto no PetPrep",
     simulatesText: (w) => `No PetPrep, uma criança cuida de ${w.pet} simulado de forma realista: refeições à hora certa, água, passeios e cuidados. Saber o que se pode partilhar com ele sem riscos faz parte de estar preparado para um animal de estimação a sério.`,
     backTo: "Todos os alimentos",
+    metaTitle: { toxic: "Sintomas e o que fazer", dangerous: "Riscos e o que fazer", not_recommended: "Porque não e o que fazer", small_amounts: "Quanto e como dar" },
+    metaMore: { toxic: "Porque é tóxico, os sinais a vigiar e o que fazer de imediato.", dangerous: "Porque é perigoso, os sinais a vigiar e o que fazer de imediato.", not_recommended: "Porque é melhor evitar, o que vigiar e o que fazer em caso de ingestão.", small_amounts: "Quanto é seguro, como dar e quando ligar ao veterinário." },
   },
   breadcrumb: "Conselhos",
 };
@@ -391,6 +409,8 @@ const nl: CareCopy = {
     simulates: "Zo oefenen kinderen dit in PetPrep",
     simulatesText: (w) => `In PetPrep zorgt een kind voor ${w.pet} die levensecht is nagebootst: maaltijden op het juiste moment, water, wandelingen en verzorging. Weten wat je veilig kunt delen, hoort erbij als je klaar wilt zijn voor een echt huisdier.`,
     backTo: "Alle voedingsmiddelen",
+    metaTitle: { toxic: "Signalen en wat te doen", dangerous: "Risico’s en wat te doen", not_recommended: "Waarom niet en wat te doen", small_amounts: "Hoeveel en hoe geef je het" },
+    metaMore: { toxic: "Waarom het giftig is, op welke signalen je let en wat je meteen doet.", dangerous: "Waarom het gevaarlijk is, op welke signalen je let en wat je meteen doet.", not_recommended: "Waarom je het beter niet geeft, waar je op let en wat je doet als het al is opgegeten.", small_amounts: "Hoeveel veilig is, hoe je het geeft en wanneer je de dierenarts belt." },
   },
   breadcrumb: "Verzorging",
 };
@@ -442,6 +462,8 @@ const pl: CareCopy = {
     simulates: "Jak dzieci ćwiczą to w aplikacji PetPrep",
     simulatesText: (w) => `W aplikacji PetPrep dziecko opiekuje się realistycznym ${w.pet}: posiłki o właściwych porach, woda, spacery i pielęgnacja. Wiedza o tym, co można bezpiecznie dawać zwierzęciu, to część gotowości na prawdziwe zwierzę domowe.`,
     backTo: "Wszystkie produkty",
+    metaTitle: { toxic: "Objawy i co robić", dangerous: "Zagrożenia i co robić", not_recommended: "Dlaczego nie i co robić", small_amounts: "Ile i jak podawać" },
+    metaMore: { toxic: "Dlaczego jest trujące, na jakie objawy uważać i co zrobić od razu.", dangerous: "Dlaczego jest niebezpieczne, na jakie objawy uważać i co zrobić od razu.", not_recommended: "Dlaczego lepiej nie, na co uważać i co zrobić, jeśli zwierzę już to zjadło.", small_amounts: "Ile jest bezpieczne, jak podawać i kiedy zadzwonić do weterynarza." },
   },
   breadcrumb: "Opieka",
 };
@@ -492,6 +514,8 @@ const cs: CareCopy = {
     simulates: "Jak si to děti procvičují v PetPrepu",
     simulatesText: (w) => `V PetPrepu se dítě stará o ${w.pet} v realistické simulaci: krmení ve správný čas, voda, procházky a péče. Vědět, jaké jídlo můžete mazlíčkovi bezpečně dát, patří k přípravě na život s vlastním mazlíčkem.`,
     backTo: "Všechny potraviny",
+    metaTitle: { toxic: "Příznaky a co dělat", dangerous: "Rizika a co dělat", not_recommended: "Proč ne a co dělat", small_amounts: "Kolik a jak podávat" },
+    metaMore: { toxic: "Proč je to jedovaté, jakých příznaků si všímat a co udělat hned.", dangerous: "Proč je to nebezpečné, jakých příznaků si všímat a co udělat hned.", not_recommended: "Proč raději ne, čeho si všímat a co dělat, když to zvíře už snědlo.", small_amounts: "Kolik je bezpečné, jak to podávat a kdy volat veterináře." },
   },
   breadcrumb: "Péče",
 };
@@ -543,6 +567,8 @@ const hr: CareCopy = {
     simulates: "Kako djeca to vježbaju u PetPrepu",
     simulatesText: (w) => `U PetPrepu se dijete u realističnoj simulaciji brine o ${w.pet}: obroci u pravo vrijeme, voda, šetnje i njega. Znati koju je hranu sigurno podijeliti s ljubimcem dio je pripreme za pravog kućnog ljubimca.`,
     backTo: "Sve namirnice",
+    metaTitle: { toxic: "Simptomi i što učiniti", dangerous: "Rizici i što učiniti", not_recommended: "Zašto ne i što učiniti", small_amounts: "Koliko i kako dati" },
+    metaMore: { toxic: "Zašto je otrovno, na koje znakove paziti i što odmah učiniti.", dangerous: "Zašto je opasno, na koje znakove paziti i što odmah učiniti.", not_recommended: "Zašto je bolje ne, na što paziti i što učiniti ako je životinja već pojela.", small_amounts: "Koliko je sigurno, kako dati i kada nazvati veterinara." },
   },
   breadcrumb: "Njega",
 };
@@ -587,6 +613,8 @@ const sv: CareCopy = {
     simulates: "Så övar barn på det här i PetPrep",
     simulatesText: (w) => `I PetPrep tar ett barn hand om en realistisk ${w.pet}: måltider vid rätt tid, vatten, promenader och skötsel. Att veta vad man säkert kan dela med djuret är en del av att vara redo för ett riktigt husdjur.`,
     backTo: "Alla livsmedel",
+    metaTitle: { toxic: "Symtom och vad du gör", dangerous: "Risker och vad du gör", not_recommended: "Varför inte och vad du gör", small_amounts: "Hur mycket och hur du ger det" },
+    metaMore: { toxic: "Varför det är giftigt, vilka tecken du ska hålla koll på och vad du gör direkt.", dangerous: "Varför det är farligt, vilka tecken du ska hålla koll på och vad du gör direkt.", not_recommended: "Varför det är bättre att låta bli, vad du ska hålla koll på och vad du gör om djuret redan har ätit det.", small_amounts: "Hur mycket som är säkert, hur du ger det och när du ska ringa veterinären." },
   },
   breadcrumb: "Skötsel",
 };
@@ -631,6 +659,8 @@ const da: CareCopy = {
     simulates: "Sådan øver børn det i PetPrep",
     simulatesText: (w) => `I PetPrep passer et barn en naturtro ${w.pet}: måltider til de rigtige tider, vand, gåture og pleje. At vide hvad det er sikkert at dele med dyret, er en del af at være klar til et rigtigt kæledyr.`,
     backTo: "Alle fødevarer",
+    metaTitle: { toxic: "Symptomer og hvad du gør", dangerous: "Risici og hvad du gør", not_recommended: "Hvorfor ikke og hvad du gør", small_amounts: "Hvor meget og hvordan du giver det" },
+    metaMore: { toxic: "Hvorfor det er giftigt, hvilke tegn du skal holde øje med, og hvad du gør med det samme.", dangerous: "Hvorfor det er farligt, hvilke tegn du skal holde øje med, og hvad du gør med det samme.", not_recommended: "Hvorfor du hellere bør lade være, hvad du skal holde øje med, og hvad du gør, hvis dyret allerede har spist det.", small_amounts: "Hvor meget der er sikkert, hvordan du giver det, og hvornår du skal ringe til dyrlægen." },
   },
   breadcrumb: "Pleje",
 };
@@ -678,6 +708,8 @@ const fi: CareCopy = {
     simulates: "Näin lapset harjoittelevat tätä PetPrepissä",
     simulatesText: (w) => `PetPrepissä lapsi hoitaa aidonnäköistä ${w.pet}: ateriat oikeaan aikaan, vesi, lenkit ja huolenpito. Tieto siitä, mitä lemmikin kanssa voi turvallisesti jakaa, on osa valmiutta oikeaan lemmikkiin.`,
     backTo: "Kaikki ruoat",
+    metaTitle: { toxic: "Oireet ja mitä tehdä", dangerous: "Riskit ja mitä tehdä", not_recommended: "Miksi ei ja mitä tehdä", small_amounts: "Kuinka paljon ja miten antaa" },
+    metaMore: { toxic: "Miksi se on myrkyllistä, mitä oireita seurata ja mitä tehdä heti.", dangerous: "Miksi se on vaarallista, mitä oireita seurata ja mitä tehdä heti.", not_recommended: "Miksi sitä kannattaa välttää, mitä seurata ja mitä tehdä, jos eläin on jo syönyt sitä.", small_amounts: "Kuinka paljon on turvallista, miten sitä annetaan ja milloin soittaa eläinlääkärille." },
   },
   breadcrumb: "Hoito",
 };
@@ -725,6 +757,8 @@ const nb: CareCopy = {
     simulates: "Slik øver barn på dette i PetPrep",
     simulatesText: (w) => `I PetPrep passer et barn på en realistisk ${w.pet}: måltider til riktig tid, vann, turer og stell. Å vite hva som er trygt å dele med dyret, er en del av å være klar for et ekte kjæledyr.`,
     backTo: "Alle matvarer",
+    metaTitle: { toxic: "Symptomer og hva du gjør", dangerous: "Risiko og hva du gjør", not_recommended: "Hvorfor ikke og hva du gjør", small_amounts: "Hvor mye og hvordan du gir det" },
+    metaMore: { toxic: "Hvorfor det er giftig, hvilke tegn du skal følge med på, og hva du gjør med en gang.", dangerous: "Hvorfor det er farlig, hvilke tegn du skal følge med på, og hva du gjør med en gang.", not_recommended: "Hvorfor du bør la være, hva du skal følge med på, og hva du gjør hvis dyret allerede har spist det.", small_amounts: "Hvor mye som er trygt, hvordan du gir det, og når du bør ringe veterinæren." },
   },
   breadcrumb: "Stell",
 };

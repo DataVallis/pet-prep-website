@@ -126,7 +126,7 @@ const hr: Dictionary = {
   appPrompt: {
     default: { title: "Tvoje dijete želi kućnog ljubimca?", text: "Neka se najprije brine o realističnom AI psu ili mački u aplikaciji PetPrep: hranjenje, šetnje i čišćenje, svaki dan. Prvih 7 dana je besplatno." },
     breed: { title: "Razmišljaš o ovoj pasmini?", text: "Prije odluke provedi s njom 12 tjedana u aplikaciji PetPrep: s njezinom stvarnom potrebom za kretanjem, njegom i dnevnom rutinom." },
-    care: { title: "Planiraš ljubimca za svoju obitelj?", text: "Prvo isprobaj svakodnevnu brigu u aplikaciji PetPrep: realističan AI pas ili mačka kojima svaki dan trebaju hrana, šetnje i čišćenje." },
+    care: { title: "Imaš djecu? Neka vježbaju brigu o ljubimcu.", text: "U aplikaciji PetPrep tvoje dijete svaki dan brine o realističnom AI psu ili mački: prava hrana, voda, šetnje i čišćenje. Tako nauči što životinja smije jesti prije nego joj nešto doda ispod stola. Prvih 7 dana je besplatno." },
     button: "Javi mi kad izađe",
     barText: "Tvoje dijete želi kućnog ljubimca?",
     barButton: "Klikni ovdje",

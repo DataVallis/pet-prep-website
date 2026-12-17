@@ -126,7 +126,7 @@ const nl: Dictionary = {
   appPrompt: {
     default: { title: "Vraagt je kind om een huisdier?", text: "Laat je kind eerst zorgen voor een realistische AI-hond of -kat in de PetPrep-app: eten geven, uitlaten en opruimen, elke dag. De eerste 7 dagen zijn gratis." },
     breed: { title: "Denk je aan dit ras?", text: "Leef er 12 weken mee in de PetPrep-app voordat je beslist: met de echte beweegbehoefte, verzorging en dagelijkse routine van het ras." },
-    care: { title: "Wil je een huisdier voor je gezin?", text: "Probeer de dagelijkse verzorging eerst in de PetPrep-app: een realistische AI-hond of AI-kat die elke dag eten, beweging en schoonmaak nodig heeft." },
+    care: { title: "Heb je kinderen? Laat ze oefenen met de zorg voor een huisdier.", text: "In de PetPrep-app zorgt je kind elke dag voor een realistische AI-hond of -kat: het juiste eten, water, uitlaten en opruimen. Zo leert het wat een dier mag eten, voordat het iets onder tafel toestopt. De eerste 7 dagen zijn gratis." },
     button: "Mail me bij de lancering",
     barText: "Vraagt je kind om een huisdier?",
     barButton: "Klik hier",

@@ -126,7 +126,7 @@ const fi: Dictionary = {
   appPrompt: {
     default: { title: "Toivooko lapsesi lemmikkiä?", text: "Anna lapsen ensin hoitaa realistista tekoälykoiraa tai -kissaa PetPrep-sovelluksessa: ruokinta, lenkit ja siivous, joka päivä. Ensimmäiset 7 päivää ovat maksuttomia." },
     breed: { title: "Harkitsetko tätä rotua?", text: "Elä sen kanssa PetPrep-sovelluksessa 12 viikkoa ennen kuin päätät: rodun todellinen liikunnantarve, hoito ja päivärytmi." },
-    care: { title: "Suunnitteletko lemmikkiä perheeseesi?", text: "Kokeile päivittäistä hoitoa ensin PetPrep-sovelluksessa: realistinen tekoälykoira tai -kissa, joka tarvitsee ruokaa, ulkoilua ja siivousta joka päivä." },
+    care: { title: "Onko sinulla lapsia? Anna heidän harjoitella lemmikin hoitoa.", text: "PetPrep-sovelluksessa lapsesi hoitaa joka päivä realistista tekoälykoiraa tai -kissaa: oikea ruoka, vesi, lenkit ja siivous. Näin hän oppii, mitä eläin saa syödä, ennen kuin antaa sille jotain pöydän alta. Ensimmäiset 7 päivää ovat maksuttomia." },
     button: "Ilmoita, kun sovellus julkaistaan",
     barText: "Toivooko lapsesi lemmikkiä?",
     barButton: "Napsauta tästä",

@@ -72,6 +72,8 @@ export function AppPrompt({
   const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
   const [bar, setBar] = useState(false);
+  /** The bar repeats the page's own trigger on care pages (owners: »Got kids?«), the parent trigger elsewhere. */
+  const [barCare, setBarCare] = useState(false);
   const [opened, setOpened] = useState<Opened | null>(null);
   const [done, setDone] = useState(false);
   const popupShown = useRef(false);
@@ -95,6 +97,7 @@ export function AppPrompt({
       const memory = readMemory(storage());
       const quiet = cookieBannerOpen() || !!document.querySelector("dialog[open]");
       setBar(!quiet && barAllowed(variant, memory, now) && window.scrollY >= BAR_SCROLL_PX && !ownFormVisible());
+      setBarCare(variant === "care");
       if (quiet || popupShown.current || typing() || ownFormVisible() || now - arrivedAt.current < POPUP_MIN_MS || !popupAllowed(variant, memory, now)) return;
       if (scrolledEnough(window.scrollY, window.innerHeight, document.documentElement.scrollHeight)) open("popup");
     };
@@ -160,7 +163,7 @@ export function AppPrompt({
         <div role="region" aria-label={copy.barLabel} className="app-bar fixed inset-x-0 bottom-0 z-40 border-t border-graphite-3 bg-graphite text-fog shadow-[0_-8px_30px_rgba(18,22,20,0.18)]">
           <div className="container-page flex items-center gap-2 py-2 sm:gap-3 sm:py-2.5">
             <div className="flex min-w-0 flex-1 items-center gap-3 sm:justify-center sm:gap-5 sm:pl-11">
-              <p className="min-w-0 flex-1 text-[14px] font-medium leading-tight sm:flex-none sm:text-base">{copy.barText}</p>
+              <p className="min-w-0 flex-1 text-[14px] font-medium leading-tight sm:flex-none sm:text-base">{barCare ? copy.care.title : copy.barText}</p>
               <button type="button" onClick={() => open("bar")} className="btn btn-mint !min-h-11 shrink-0 !px-3.5 !text-[14px] sm:!px-5 sm:!text-[15px]">
                 {stores ? stores.barLabel : copy.barButton}
               </button>

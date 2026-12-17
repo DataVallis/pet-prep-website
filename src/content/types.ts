@@ -170,11 +170,11 @@ export type Dictionary = {
     default: { title: string; text: string };
     /** Breed pages; the breed's name is shown above the title in its dictionary form, so the title never declines it. */
     breed: { title: string; text: string };
-    /** Care knowledge and food pages. */
+    /** Care knowledge and food pages: their visitors already have a pet (Search Console 2026-12-17), so it speaks to owners with children; the title is also the bar's line there. */
     care: { title: string; text: string };
     /** Submit button of the pop-up's e-mail form. */
     button: string;
-    /** The bar's one line: the parent trigger, same sentence as `default.title` (David 2026-11-27). */
+    /** The bar's one line: the parent trigger, same sentence as `default.title` (David 2026-11-27); care pages show `care.title` instead. */
     barText: string;
     /** »Click here« — opens the pop-up (David 2026-11-27). */
     barButton: string;

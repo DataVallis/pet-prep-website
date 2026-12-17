@@ -15,6 +15,8 @@ import { breadcrumbsLd, collectionLd, faqLd, graph } from "@/lib/jsonld";
 import { absoluteUrl } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
 import { StoreButtons } from "@/components/Cta";
+import { quizCopy } from "@/content/quiz";
+import { quizHubPath, quizPath } from "@/content/quiz/slugs";
 import { VetDirectory } from "@/components/care/VetDirectory";
 import { contacts, emergencyCopy, emergencySlug, emergencyUpdated, steps, type Contact } from "@/content/care/emergency";
 
@@ -165,6 +167,7 @@ export function CareSpeciesPage({ locale, species }: { locale: Locale; species: 
           );
         })}
         <p className="max-w-3xl text-sm leading-relaxed text-muted">{c.food.notVetReviewed}</p>
+        {species.id === "dog" ? <PlanningLinks locale={locale} /> : null}
         <AppCta locale={locale} speciesId={species.id} />
       </div>
     </>
@@ -180,12 +183,25 @@ export function resolveCareFood(locale: Locale, speciesSlug: string, foodSlug: s
   return food ? { species, food } : undefined;
 }
 
+/**
+ * Search snippet of a food page (Search Console 2026-12-17: positions 5–9 but ~0.6 % CTR, because the description was
+ * the whole answer): the one-sentence verdict, then what only the page has, then who it is sourced from.
+ */
+export function careFoodDescription(locale: Locale, f: Food): string {
+  const c = getCareCopy(locale);
+  // Only short publisher names (ASPCA, VCA Animal Hospitals …): a long credit line would push the rest out of the snippet.
+  const publishers = [...new Set(sourcesOf(f).map((s) => s.publisher))].filter((p) => p.length <= 32).slice(0, 2);
+  const cited = publishers.length ? ` ${c.food.sources}: ${publishers.join(", ")}.` : "";
+  return `${summary(f.answer[locale]!)} ${c.food.metaMore[f.level]}${cited}`;
+}
+
 export function careFoodMetadata(locale: Locale, f: Food): Metadata {
+  const c = getCareCopy(locale);
   return buildPathMetadata({
     locale,
     paths: foodPaths(f),
-    title: `${f.question[locale]} — PetPrep`,
-    description: f.answer[locale]!,
+    title: `${f.question[locale]} ${c.food.metaTitle[f.level]}`,
+    description: careFoodDescription(locale, f),
     image: { path: `/og/care/${f.species}-${f.slug}.${locale}.png`, width: 1200, height: 630, alt: f.question[locale]! },
   });
 }
@@ -298,9 +314,42 @@ export function CareFoodPage({ locale, species, food: f }: { locale: Locale; spe
           <p className="rounded-[14px] bg-warn-tint px-4 py-3 text-sm leading-relaxed">{c.food.notVetReviewed}</p>
         </section>
 
+        {species.id === "dog" ? <PlanningLinks locale={locale} /> : null}
         <AppCta locale={locale} speciesId={species.id} />
       </article>
     </>
+  );
+}
+
+/* ─── links to "Before you get a dog" (Search Console 2026-12-17) ───────────── */
+
+/**
+ * Dog food pages bring most of the site's search traffic, while the hub and the breed quiz rank at positions 30–60:
+ * two in-content links pass that weight on (the header link alone did not). Words are the hub's own card copy.
+ */
+function PlanningLinks({ locale }: { locale: Locale }) {
+  const q = quizCopy[locale];
+  const cards = [
+    { href: quizPath(locale), title: q.cardQuizTitle, text: q.cardQuizText, cta: q.cardQuizCta },
+    { href: quizHubPath(locale), title: q.cardWorkTitle, text: q.cardWorkText, cta: q.cardWorkCta },
+  ];
+  return (
+    <section aria-labelledby="before-a-dog" className="flex max-w-3xl flex-col gap-3">
+      <h2 id="before-a-dog" className="h-card text-[24px] leading-tight">
+        <Link href={quizHubPath(locale)} className="hover:underline">{q.nav}</Link>
+      </h2>
+      <ul className="grid gap-3 sm:grid-cols-2">
+        {cards.map((card) => (
+          <li key={card.href}>
+            <Link href={card.href} className="group flex h-full flex-col gap-2 rounded-[20px] border border-line bg-white p-4 hover:border-graphite">
+              <span className="font-display text-[19px] font-bold group-hover:underline">{card.title}</span>
+              <span className="text-[15px] leading-relaxed text-muted">{card.text}</span>
+              <span className="mt-auto text-sm font-semibold">{card.cta} →</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

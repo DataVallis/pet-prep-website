@@ -126,7 +126,7 @@ const sv: Dictionary = {
   appPrompt: {
     default: { title: "Önskar sig ditt barn ett husdjur?", text: "Låt barnet först ta hand om en realistisk AI-hund eller AI-katt i PetPrep-appen: mat, promenader och städning, varje dag. De första 7 dagarna är gratis." },
     breed: { title: "Funderar du på den här rasen?", text: "Lev med den i PetPrep-appen i 12 veckor innan du bestämmer dig: med rasens verkliga motionsbehov, skötsel och dagliga rutiner." },
-    care: { title: "Planerar du ett husdjur till familjen?", text: "Prova den dagliga skötseln i PetPrep-appen först: en realistisk AI-hund eller AI-katt som behöver mat, promenader och städning varje dag." },
+    care: { title: "Har du barn? Låt dem öva på att ta hand om ett husdjur.", text: "I PetPrep-appen tar ditt barn hand om en realistisk AI-hund eller AI-katt varje dag: rätt mat, vatten, promenader och städning. Så lär sig barnet vad ett djur får äta innan det smyger åt det något under bordet. De första 7 dagarna är gratis." },
     button: "Meddela mig när appen släpps",
     barText: "Önskar sig ditt barn ett husdjur?",
     barButton: "Klicka här",

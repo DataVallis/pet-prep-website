@@ -125,7 +125,7 @@ const sl: Dictionary = {
   appPrompt: {
     default: { title: "Vaš otrok si želi hišnega ljubljenčka?", text: "Naj najprej skrbi za realističnega AI psa ali mačko v aplikaciji PetPrep: hranjenje, sprehodi in čiščenje, vsak dan. Prvih 7 dni je brezplačnih." },
     breed: { title: "Razmišljate o tej pasmi?", text: "Preden se odločite, živite z njo 12 tednov v aplikaciji PetPrep: z njeno resnično potrebo po gibanju, nego in dnevno rutino." },
-    care: { title: "Načrtujete ljubljenčka za družino?", text: "Najprej preizkusite vsakodnevno skrb v aplikaciji PetPrep: realističen AI pes ali mačka, ki vsak dan potrebuje hrano, sprehode in čiščenje." },
+    care: { title: "Imate otroke? Naj vadijo skrb za ljubljenčka.", text: "V aplikaciji PetPrep otrok vsak dan skrbi za realističnega AI psa ali mačko: prava hrana, voda, sprehodi in čiščenje. Tako se nauči, kaj žival sme jesti, še preden ji kaj podtakne pod mizo. Prvih 7 dni je brezplačnih." },
     button: "Obvestite me ob izidu",
     barText: "Vaš otrok si želi hišnega ljubljenčka?",
     barButton: "Kliknite tukaj",
