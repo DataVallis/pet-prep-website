@@ -27,9 +27,14 @@ page's own e-mail forms is on screen. The pop-up is never a full-screen wall on 
 |---|---|---|---|
 | any page without a marker (home, how it works, for kids, colouring pages, register lists …) | – (`default`) | Is your child asking for a pet? | app screen |
 | breed page | `breed` + the breed | *Breed name* · Thinking about this breed? | that breed's own portrait (without one: default wording) |
-| care knowledge, species care page, food page | `care` | Planning a pet for your family? | app screen |
+| care knowledge, species care page, food page | `care` | Got kids? Let them practise caring for a pet. (the bar shows the same line instead of the parent trigger) | app screen |
 | breed quiz, »How much work is a dog?« | `quiet` | bar only (the visitor is mid-tool) | – |
 | emergency page, gift / redeem / kit and their thank-you pages, privacy, terms, child safety, delete account, accessibility, contact, partners, investors, groups, `/auth/return` | `none` | nothing | – |
+
+**Care pages speak to owners (Search Console 2026-12-17, David chose it the same day):** about 80 % of search clicks
+land on »Can dogs / cats eat …?« pages, whose visitors already have a pet. »Is your child asking for a pet?« and
+»Planning a pet for your family?« did not fit them, so on `care` pages the pop-up and the bar say »Got kids? Let them
+practise caring for a pet.« and the text adds that the child learns what a pet may eat. Same offer, same form.
 
 A new page that must stay quiet renders `<AppPromptHint variant="none" />`; nothing else to maintain (no URL lists).
 The breed name is shown above the headline in its dictionary form, so no language has to decline it.

@@ -125,7 +125,7 @@ const en: Dictionary = {
   appPrompt: {
     default: { title: "Is your child asking for a pet?", text: "Let them look after a realistic AI dog or cat in the PetPrep app first: feeding, walks and cleaning up, every day. The first 7 days are free." },
     breed: { title: "Thinking about this breed?", text: "Live with one in the PetPrep app for 12 weeks before you decide: its real exercise needs, care and daily routine." },
-    care: { title: "Planning a pet for your family?", text: "Try the daily care in the PetPrep app first: a realistic AI dog or cat that needs feeding, walks and cleaning up every day." },
+    care: { title: "Got kids? Let them practise caring for a pet.", text: "In the PetPrep app your child looks after a realistic AI dog or cat every day: the right food, water, walks and cleaning up. They learn what a pet may eat before slipping it something under the table. The first 7 days are free." },
     button: "Tell me when it’s out",
     barText: "Is your child asking for a pet?",
     barButton: "Click here",

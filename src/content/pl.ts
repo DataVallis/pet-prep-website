@@ -126,7 +126,7 @@ const pl: Dictionary = {
   appPrompt: {
     default: { title: "Twoje dziecko prosi o zwierzaka?", text: "Niech najpierw zaopiekuje się realistycznym psem lub kotem AI w aplikacji PetPrep: karmienie, spacery i sprzątanie, codziennie. Pierwsze 7 dni jest za darmo." },
     breed: { title: "Myślisz o tej rasie?", text: "Zanim podejmiesz decyzję, spędź z nią 12 tygodni w aplikacji PetPrep: z jej prawdziwą potrzebą ruchu, pielęgnacją i codzienną rutyną." },
-    care: { title: "Planujesz zwierzaka dla swojej rodziny?", text: "Najpierw wypróbuj codzienną opiekę w aplikacji PetPrep: realistyczny pies lub kot AI, który każdego dnia potrzebuje jedzenia, spacerów i sprzątania." },
+    care: { title: "Masz dzieci? Niech poćwiczą opiekę nad zwierzakiem.", text: "W aplikacji PetPrep dziecko codziennie opiekuje się realistycznym psem lub kotem AI: właściwe jedzenie, woda, spacery i sprzątanie. Uczy się, co zwierzak może jeść, zanim podsunie mu coś pod stołem. Pierwsze 7 dni jest za darmo." },
     button: "Daj mi znać o premierze",
     barText: "Twoje dziecko prosi o zwierzaka?",
     barButton: "Kliknij tutaj",

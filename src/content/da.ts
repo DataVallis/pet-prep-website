@@ -126,7 +126,7 @@ const da: Dictionary = {
   appPrompt: {
     default: { title: "Ønsker dit barn sig et kæledyr?", text: "Lad barnet først passe en realistisk AI-hund eller -kat i PetPrep-appen: mad, gåture og oprydning, hver dag. De første 7 dage er gratis." },
     breed: { title: "Overvejer du denne race?", text: "Lev med den i PetPrep-appen i 12 uger, før du beslutter dig: med racens reelle motionsbehov, pleje og daglige rutine." },
-    care: { title: "Planlægger du et kæledyr til familien?", text: "Prøv den daglige pasning i PetPrep-appen først: en realistisk AI-hund eller AI-kat, der har brug for mad, gåture og oprydning hver dag." },
+    care: { title: "Har du børn? Lad dem øve sig i at passe et kæledyr.", text: "I PetPrep-appen passer dit barn hver dag en realistisk AI-hund eller AI-kat: den rigtige mad, vand, gåture og oprydning. Så lærer barnet, hvad et dyr må spise, før det stikker det noget under bordet. De første 7 dage er gratis." },
     button: "Giv mig besked ved lanceringen",
     barText: "Ønsker dit barn sig et kæledyr?",
     barButton: "Klik her",

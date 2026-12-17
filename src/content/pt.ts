@@ -126,7 +126,7 @@ const pt: Dictionary = {
   appPrompt: {
     default: { title: "Os teus filhos pedem-te um animal de estimação?", text: "Deixa-o primeiro cuidar de um cão ou gato de IA realista na app PetPrep: comida, passeios e limpeza, todos os dias. Os primeiros 7 dias são grátis." },
     breed: { title: "Estás a pensar nesta raça?", text: "Vive com ela 12 semanas na app PetPrep antes de decidires: com a sua necessidade real de exercício, os seus cuidados e a sua rotina diária." },
-    care: { title: "Estás a planear um animal para a tua família?", text: "Experimenta primeiro os cuidados diários na app PetPrep: um cão ou gato realista criado com IA que precisa de comida, passeios e limpeza todos os dias." },
+    care: { title: "Tens filhos? Deixa-os praticar o cuidado de um animal.", text: "Na app PetPrep, o teu filho cuida todos os dias de um cão ou gato de IA realista: a comida certa, água, passeios e limpeza. Assim aprende o que um animal pode comer antes de lhe dar alguma coisa por baixo da mesa. Os primeiros 7 dias são grátis." },
     button: "Avisa-me quando sair",
     barText: "Os teus filhos pedem-te um animal de estimação?",
     barButton: "Clica aqui",

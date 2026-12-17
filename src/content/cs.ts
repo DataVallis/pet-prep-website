@@ -126,7 +126,7 @@ const cs: Dictionary = {
   appPrompt: {
     default: { title: "Přeje si vaše dítě domácího mazlíčka?", text: "Ať se nejdřív stará o realistického AI psa nebo kočku v aplikaci PetPrep: krmení, procházky a uklízení, každý den. Prvních 7 dní je zdarma." },
     breed: { title: "Uvažujete o tomto plemeni?", text: "Než se rozhodnete, prožijte s ním 12 týdnů v aplikaci PetPrep: s jeho skutečnou potřebou pohybu, péčí a každodenním režimem." },
-    care: { title: "Plánujete mazlíčka pro svou rodinu?", text: "Vyzkoušejte si nejdřív každodenní péči v aplikaci PetPrep: realistický AI pes nebo kočka, kteří každý den potřebují krmení, procházky a úklid." },
+    care: { title: "Máte děti? Ať si vyzkouší péči o mazlíčka.", text: "V aplikaci PetPrep se vaše dítě každý den stará o realistického AI psa nebo kočku: správné krmení, voda, procházky a úklid. Naučí se, co zvíře smí jíst, dřív než mu něco podstrčí pod stolem. Prvních 7 dní je zdarma." },
     button: "Dejte mi vědět, až vyjde",
     barText: "Přeje si vaše dítě domácího mazlíčka?",
     barButton: "Klikněte zde",

@@ -126,7 +126,7 @@ const de: Dictionary = {
   appPrompt: {
     default: { title: "Wünscht sich Ihr Kind ein Haustier?", text: "Lassen Sie es zuerst in der PetPrep-App für einen realistischen KI-Hund oder eine KI-Katze sorgen: füttern, Gassi gehen und sauber machen, jeden Tag. Die ersten 7 Tage sind kostenlos." },
     breed: { title: "Denken Sie über diese Rasse nach?", text: "Leben Sie in der PetPrep-App 12 Wochen mit ihr, bevor Sie sich entscheiden: mit ihrem echten Bewegungsbedarf, ihrer Pflege und ihrem Tagesablauf." },
-    care: { title: "Planen Sie ein Haustier für Ihre Familie?", text: "Probieren Sie die tägliche Pflege zuerst in der PetPrep-App aus: ein realistischer KI-Hund oder eine KI-Katze, die jeden Tag Futter, Auslauf und Sauberkeit braucht." },
+    care: { title: "Haben Sie Kinder? Lassen Sie sie Tierpflege üben.", text: "In der PetPrep-App versorgt Ihr Kind jeden Tag einen realistischen KI-Hund oder eine KI-Katze: das richtige Futter, Wasser, Gassi gehen und sauber machen. So lernt es, was ein Tier fressen darf, bevor es ihm etwas unter dem Tisch zusteckt. Die ersten 7 Tage sind kostenlos." },
     button: "Zum Start benachrichtigen",
     barText: "Wünscht sich Ihr Kind ein Haustier?",
     barButton: "Hier klicken",
