@@ -82,7 +82,7 @@ const fi: Dictionary = {
       features: [
         "Mikä tahansa koira- tai kissarotu ja väri, myös sekarotuinen",
         "Päivittäistä hoitoa todellisin seurauksin",
-        "Oikeita kävelylenkkejä, laskettu oikeina askelina puhelimesta",
+        "Oikeita lenkkejä, jotka lasketaan puhelimen oikeina askelina",
         "Vanhemman näkymä, liikennevalo ja Care Score",
         "Kaikki lemmikkisi kuvat ja tekoälyvideot",
         "Viikon raportti ja todistuksen esikatselu",
@@ -239,7 +239,7 @@ const fi: Dictionary = {
         },
       ],
       how: "Näin aloitat: luo tili vanhempana, lisää itsesi hoitajaprofiiliksi ja kirjaudu 6-numeroisella koodilla – samalla tai toisella puhelimella.",
-      note: "Saatavilla nyt: 12 viikon haaste millä tahansa [eläinrekisterin](page:animals) koira- tai kissarodulla, myös sekarotuisella koiralla ja kotikissalla. Ensimmäiset 7 päivää ovat maksuttomia.",
+      note: "Saatavilla nyt: 12 viikon haaste millä tahansa [eläinhakemiston](page:animals) koira- tai kissarodulla, myös sekarotuisella koiralla ja kotikissalla. Ensimmäiset 7 päivää ovat maksuttomia.",
       link: "Näin käytät PetPrepiä yksin",
     },
     after: {
@@ -413,7 +413,7 @@ const fi: Dictionary = {
             { title: "Nimi lemmikille", text: "Anna lemmikille nimi ja vaihda sitä milloin haluat – esimerkiksi vastaamaan oikeaa eläintä, jonka tuotte myöhemmin kotiin." },
             { title: "Yksi puhelin perheelle", text: "Pelaa nimellä -toiminto vaihtaa puhelimen lapsesi peliin. Takaisin vanhemman näkymään pääset aina vain omalla kirjautumisellasi." },
             { title: "Kirjaudu haluamallasi tavalla", text: "Google, Apple tai sähköposti ja salasana. Lapset kirjautuvat aina koodilla." },
-            { title: "Maksuttoman lemmikin päivitys", text: "Onko teillä jo maksuton sekarotuinen koira tai kotikissa? Aloita sillä 12 viikon haaste ja valitse, säilyykö tähänastinen Care Score." },
+            { title: "Maksuttoman lemmikin päivitys", text: "Onko sinulla jo maksuton sekarotuinen koira tai kotikissa? Aloita sillä 12 viikon haaste ja valitse, säilyykö tähänastinen Care Score." },
           ],
         },
         {
@@ -485,7 +485,7 @@ const fi: Dictionary = {
       meta: {
         title: "Hinnat – 7 päivää maksutta, sitten 49,99 € 12 viikon haasteesta",
         description:
-          "Perheesi ensimmäinen lemmikki on maksuton 7 päivän ajan, ilman korttia. PetPrepin 12 viikon haaste maksaa 49,99 € lemmikiltä kertaostona, ja maksuton viikko lasketaan siihen. Yksi hinta sisaruksille, joilla on yhteinen lemmikki.",
+          "Perheesi ensimmäinen lemmikki on maksuton 7 päivän ajan, ilman korttia. PetPrepin 12 viikon haaste maksaa 49,99 € lemmikkiä kohden kertaostona, ja maksuton viikko lasketaan siihen. Yksi hinta sisaruksille, joilla on yhteinen lemmikki.",
       },
       eyebrow: "Hinnat",
       title: "Yksinkertainen ja reilu hinnoittelu.",
@@ -497,7 +497,7 @@ const fi: Dictionary = {
           id: "wishes",
           heading: "Toiveet – tavaroita lemmikillesi",
           intro:
-            "Sovelluksessa lapsi toivoo tavaroita lemmikilleen; sinä päätät ja ostat. Lapsi ei koskaan näe hintaa. Tavarat muuttavat vain ulkonäköä: eivät koskaan tarpeita, Care Scorea tai todistusta. Saatavilla myös maksuttoman viikon aikana ja maksuttomille lemmikeille, jotka perheillä jo on.",
+            "Sovelluksessa lapsi toivoo tavaroita lemmikilleen; sinä päätät ja ostat. Lapsi ei koskaan näe hintaa. Tavarat muuttavat vain ulkonäköä, eivät koskaan tarpeita, Care Scorea tai todistusta. Saatavilla myös maksuttoman viikon aikana sekä perheiden jo olemassa oleville maksuttomille lemmikeille.",
           head: ["Tavara", "Hinta"],
           rows: [
             ["Peti (kissalla: kori)", "5,99 €"],
@@ -528,14 +528,14 @@ const fi: Dictionary = {
             { q: "Onko maksuton viikko todella maksuton?", a: "Kyllä. Perheesi ensimmäinen lemmikki saa koko 12 viikon haasteen maksutta ensimmäisiksi 7 päiväksi: mikä tahansa rotu, kaikki kuvat ja videot, oikeat lenkit ja vanhemman näkymä. Korttia ei tarvita, eikä mitään veloiteta automaattisesti. Yksi maksuton viikko perhettä kohden." },
             { q: "Mitä 7 päivän jälkeen tapahtuu?", a: "Jos et osta, lemmikki nukahtaa: sen tarpeet pysähtyvät eikä mitään menetetä. Lasta ei koskaan pyydetä maksamaan. Kun ostat haasteen (49,99 €, kertaosto, ei tilausta), sama lemmikki herää ja jatkaa, ja maksuton viikko lasketaan 12 viikon ensimmäiseksi viikoksi. Viikon lopussa saat raportin ja todistuksen esikatselun." },
             { q: "Mitä haaste sisältää?", a: "Vaativat rodut, kuten [bordercollien](breed:border_collie), lemmikkisi tunnetilat tekoälyvideoina, Vastuutodistuksen lopuksi ja käyttöoikeuden molemmille vanhemmille. Voit valita sen myös sekarotuiselle koiralle tai kotikissalle." },
-            { q: "Voimmeko päivittää lapseni nykyisen maksuttoman lemmikin haasteeseen?", a: "Kyllä. Perheet, jotka saivat maksuttoman sekarotuisen koiran tai kotikissan ennen kuin maksuton viikko korvasi sen, pitävät sen maksuttomana ja voivat päivittää sen, kun se on vielä pelissä. Aloita haaste vanhemman sovelluksessa lapsesi kortilta. Lemmikki pysyy samana: nimi, ulkonäkö, ikä ja opitut käskyt. 12 viikkoa, Care Score ja todistus lasketaan ostosta; aiemmat päivät jäävät historiaan merkinnällä ”ennen haastetta” eivätkä ne lasketa. Hinta on sama: 49,99 € kertaostona, ei tilausta. Sovelluksen varhaisessa versiossa luotuja sekarotuisia koiria ei voi päivittää; sovellus kertoo, koskeeko tämä teidän koiraanne." },
+            { q: "Voimmeko päivittää lapseni nykyisen maksuttoman lemmikin haasteeseen?", a: "Kyllä. Perheet, jotka saivat maksuttoman sekarotuisen koiran tai kotikissan ennen kuin maksuton viikko korvasi sen, pitävät sen maksuttomana ja voivat päivittää sen, kun se on vielä pelissä. Aloita haaste vanhemman sovelluksessa lapsesi kortilta. Lemmikki pysyy samana: nimi, ulkonäkö, ikä ja opitut käskyt. 12 viikkoa, Care Score ja todistus lasketaan ostosta; aiemmat päivät jäävät historiaan merkinnällä ”ennen haastetta” eikä niitä lasketa. Hinta on sama: 49,99 € kertaostona, ei tilausta. Sovelluksen varhaisessa versiossa luotuja sekarotuisia koiria ei voi päivittää; sovellus kertoo, koskeeko tämä sinun koiraasi." },
             { q: "Voiko haasteen lemmikki palata ilmaisversioon?", a: "Ei pyynnöstä. Sekarotuinen koira tai kotikissa palaa ilmaisversioon vain, jos kauppa hyvittää oston; haaste päättyy silloin ilman todistusta. Jos ostat haasteen myöhemmin uudelleen, alkaa uusi 12 viikon jakso." },
             { q: "Painostaako sovellus ostamaan?", a: "Ei. Maksuttoman viikon aikana näet sovelluksessasi, montako päivää on jäljellä. Muistutukset menevät vain vanhemmille: päivää ennen viikon loppua, viikon lopussa, 7 päivää myöhemmin ja 30 päivää myöhemmin, sen jälkeen ei enää koskaan, eikä koskaan hiljaisina tunteina. Lapsesi ei koskaan näe hintoja, laskuria tai muistutuksia." },
             { q: "Maksavatko sisarukset kahdesti?", a: "Eivät. Yhden lemmikin jakavat lapset maksavat yhden hinnan. Perheen toinen lemmikki on erillinen haaste." },
             { q: "Miten maksan?", a: "Sovelluksessa App Storen tai Google Playn kautta. Hyvitykset hoidetaan kauppatilisi kautta." },
             { q: "Mitä Toiveet ovat ja voiko lapseni ostaa jotain yksin?", a: "Lapsesi voi toivoa lemmikilleen petiä, kuppeja, lelua tai herkkuja – enintään kolme avointa toivetta kerrallaan. Saat ilmoituksen ja joko ostat tavaran tai valitset ”Ei nyt”. Lapsesi ei koskaan näe hintoja eikä voi ostaa mitään lapsen sovelluksessa." },
             { q: "Helpottavatko ostetut tavarat peliä?", a: "Eivät. Tavarat vaikuttavat vain ulkonäköön. Ne eivät koskaan muuta tarpeita, Care Scorea tai todistusta, eikä Toiveissa ole eläinlääkäriä tai lääkkeitä – ei koskaan ”maksa ja pelasta lemmikkisi”." },
-            { q: "Koskeeko sama aikuisia?", a: "Kyllä. Jos käytät PetPrepiä yksin kokeillaksesi rotua, sama pätee: ensimmäiset 7 päivää ovat maksuttomia ja 12 viikon haaste maksaa 49,99 € lemmikiltä." },
+            { q: "Koskeeko sama aikuisia?", a: "Kyllä. Jos käytät PetPrepiä yksin kokeillaksesi rotua, sama pätee: ensimmäiset 7 päivää ovat maksuttomia ja 12 viikon haaste maksaa 49,99 € lemmikkiä kohden." },
           ],
         },
       ],
@@ -562,7 +562,7 @@ const fi: Dictionary = {
             { q: "Voivatko sisarukset jakaa lemmikin?", a: "Voivat. Jokainen lapsi allekirjoittaa oman sopimuksensa, jokainen teko kirjataan sen tekijälle ja jokainen lapsi saa oman, reilun Care Scorensa." },
             { q: "Entä koulu ja nukkumaanmeno?", a: "Aseta hiljaiset tunnit. Lemmikin tahti hidastuu, mitään ei lähetetä, ja kokonaan hiljaisiin tunteihin osuvat ateriat hoidat sinä." },
             { q: "Onko se lapsille pelottavaa?", a: "Ei. Seuraukset ovat todellisia mutta lempeitä: lemmikki joutuu eläinlääkäriin tai löytöeläinkotiin, mitään järkyttävää ei näytetä, ja aina voi aloittaa alusta." },
-            { q: "Mitä eläimiä on saatavilla?", a: "Nyt [koirat](species:dog) ja [kissat](species:cat): 12 viikon haaste millä tahansa rodulla [eläinrekisteristä](page:animals), jossa on myös niiden tarpeet lähteineen, tai sekarotuisella koiralla tai kotikissalla. Perheesi ensimmäinen lemmikki on maksuton 7 päivän ajan. Lisää eläinlajeja on suunnitteilla." },
+            { q: "Mitä eläimiä on saatavilla?", a: "Nyt [koirat](species:dog) ja [kissat](species:cat): 12 viikon haaste millä tahansa rodulla [eläinhakemistosta](page:animals), jossa on myös niiden tarpeet lähteineen, tai sekarotuisella koiralla tai kotikissalla. Perheesi ensimmäinen lemmikki on maksuton 7 päivän ajan. Lisää eläinlajeja on suunnitteilla." },
             { q: "Millä kielillä?", a: "Sovellus on englanniksi ja sloveniaksi, tämä verkkosivusto 15 kielellä. Sovellukseen tulee lisää kieliä, kun PetPrep laajenee uusiin maihin." },
             { q: "Mitä tapahtuu, kun saamme oikean lemmikin?", a: "”Oma oikea lemmikki” on sovellukseen suunniteltu erillinen osio oikealle eläimellenne. Sitä voi käyttää ilman 12 viikon haastetta, ja virtuaalinen lemmikki jää. Se on suunnitteilla." },
             { q: "Voiko lapseni leikkiä lemmikin kanssa?", a: "Kyllä. 12 viikon haasteessa lapsesi voi leikkiä pallolla tai rapsutella milloin haluaa, ja kissa jahtaa höyhenonkea. Leikki parantaa lemmikin mielialaa, mutta se ei koskaan muuta Care Scorea." },
@@ -607,7 +607,7 @@ const fi: Dictionary = {
         "Sovelluksessa",
       ],
             ["PetPrepin 12 viikon haaste", "49,99 € lemmikkiä kohden, kertaosto", "Päätetty"],
-            ["Toiveet – tavaroita lemmikille (vain ulkonäkö)", "Sovelluksen sisäiset ostot: 5,99 € / tavara, herkut 2,99 € / 10 kpl, paketti 15,99 €; myös maksuttoman viikon aikana", "Rakennettu, ostot kaupoissa tulossa pian"],
+            ["Toiveet – tavaroita lemmikille (vain ulkonäkö)", "Sovelluksen sisäiset ostot: 5,99 € / tavara, herkut 2,99 € / 10 kpl, paketti 15,99 €; myös maksuttoman viikon aikana", "Rakennettu, ostot kaupoissa tulossa pian"],
             ["Kumppanitarjoukset", "Palkkiot kaupoilta, vakuutusyhtiöiltä, eläinlääkäreiltä ja kouluttajilta", "Suunnitteilla"],
             ["Tekoälyavustaja oikealle lemmikille", "Tilaus", "Suunnitteilla"],
             ["DNA-testit koirille ja kissoille", "Testien myynti ja kumppanipalkkio", "Suunnitteilla"],
@@ -682,7 +682,7 @@ const fi: Dictionary = {
                 "Ostot tällä sivustolla (lahjakortti, Lemmikkilupaus): maksat Stripen maksusivulla. Kortin tai muun maksutavan tiedot syötät suoraan Stripelle; me emme koskaan näe tai tallenna niitä. Stripeltä saamme ja säilytämme sähköpostiosoitteesi, nimesi ja maasi, tuotteen, summan arvonlisäveroineen, valuutan, oston kielen, Stripen maksutunnisteet ja maksun, palautuksen tai riidan ajankohdan sekä oman tilausnumeromme. Sähköpostiosoitettasi käytämme lahjakortin koodin tai paketin latauslinkkien lähettämiseen ja tilaukseen liittyvään tukeen, ei uutisiin: osto ei lisää sinua millekään postituslistalle. Lahjakortin koodi tallennetaan vain tiivisteenä ja salattuna, yhdessä tiedon kanssa siitä, milloin ja missä perheessä se lunastettiin.",
                 "”Mistä kuulit PetPrepistä?” (sovellus): vapaaehtoinen kysymys rekisteröitymisen yhteydessä tai kerran myöhemmin vanhemman näkymässä. Tallennamme valitsemasi vastauksen (esimerkiksi ystävät tai perhe, Instagram, koulu tai päiväkoti, hakukone), vain vaihtoehdoissa ”Muu” tai ”Mainos” enintään 60 merkin lyhyen lisätiedon sekä vastauksen ajankohdan. Kysymme vain vanhemmilta.",
                 "Näkymän avaukset (sovellus): kun vanhempi avaa vanhemman näkymän, kirjaamme ajankohdan ja sen, mikä näkymän avasi (sovelluksen käynnistys, sovellukseen palaaminen tai ilmoituksen napautus), enintään kerran 30 minuutissa. Näin näemme, käyttävätkö vanhemmat PetPrepiä todella haasteen aikana. Kirjaukset eivät sisällä lapsen tietoja, ja ne poistetaan automaattisesti 400 päivän jälkeen.",
-                "”Meillä on oikea lemmikki” (sovellus, valmisteilla): jos avaat tämän osion, kirjaamme, milloin avasit sen ensimmäisen ja viimeisen kerran. Jos vastaat, tallennamme valitsemasi hinnan (vain ilmainen, 2,99 € tai 5,99 € kuukaudessa) ja vain, jos valitset ”Ilmoittakaa, kun se on saatavilla”, sähköpostiosoitteen ilmoitusta varten. Siellä ei myydä mitään. Voit perua ilmoituksen milloin tahansa samassa kohdassa sovelluksessa.",
+                "”Meillä on oikea lemmikki” (sovellus, valmisteilla): jos avaat tämän osion, kirjaamme, milloin avasit sen ensimmäisen ja viimeisen kerran. Jos vastaat, tallennamme valitsemasi hinnan (vain maksuton, 2,99 € tai 5,99 € kuukaudessa) ja vain, jos valitset ”Ilmoita, kun se on saatavilla”, sähköpostiosoitteen ilmoitusta varten. Siellä ei myydä mitään. Voit perua ilmoituksen milloin tahansa samassa kohdassa sovelluksessa.",
               ],
             },
             {
@@ -733,7 +733,7 @@ const fi: Dictionary = {
                 "Sen ymmärtäminen, miten kävijät käyttävät tätä verkkosivustoa, Google Analyticsin avulla, vain jos sallit analytiikkaevästeet (suostumus – voit muuttaa sitä milloin tahansa kohdassa Evästeasetukset).",
                 "Tällä sivustolla tehtyjen ostojen myymiseen ja toimittamiseen (lahjakortin koodin tai paketin lähettäminen, tuki, palautukset ja riidat) (sopimuksen täytäntöönpano) sekä lain edellyttämien tilaustietojen säilyttämiseen (lakisääteinen velvoite).",
                 "Ymmärtääksemme, onko PetPrep hyödyllinen ja miten perheet löytävät sen: vastaus kysymykseen ”Mistä kuulit PetPrepistä?”, näkymän avaukset ja vastaukset osiossa ”Meillä on oikea lemmikki” (oikeutettu etu; kysymys on vapaaehtoinen, ja tarkastelemme tietoja vain kokonaismäärinä).",
-                "Ilmoittaaksemme sinulle, kun ”Meillä on oikea lemmikki” on saatavilla, jos valitsit ”Ilmoittakaa, kun se on saatavilla” (suostumus – voit perua sen milloin tahansa sovelluksessa).",
+                "Ilmoittaaksemme sinulle, kun ”Meillä on oikea lemmikki” on saatavilla, jos valitsit ”Ilmoita, kun se on saatavilla” (suostumus – voit perua sen milloin tahansa sovelluksessa).",
               ],
             },
             {
@@ -848,7 +848,7 @@ const fi: Dictionary = {
             {
               heading: "3. 12 viikon haaste, Care Score ja todistus",
               items: [
-                "Haaste kestää 12 viikkoa (84 ohjelmapäivää) ja alkaa ostosta tai, jos lemmikillä on maksuton viikko, sen syntymästä (kun sopimus allekirjoitetaan); maksuton viikko lasketaan 12 viikkoon. Jokaisella hoitajalla on oma päätöksensä. Aikaa, jona peli odottaa maksua, ei lasketa 12 viikkoon. Jos päivität maksuttoman lemmikin haasteeseen, 12 viikkoa alkaa ostosta; lemmikin ikää ei nollata, ja ostoa edeltävät päivät näkyvät historiassa merkinnällä ”ennen haastetta”, mutta niitä ei lasketa 12 viikkoon, Care Scoreen eikä todistukseen.",
+                "Haaste kestää 12 viikkoa (84 ohjelmapäivää) ja alkaa ostosta tai, jos lemmikillä on maksuton viikko, sen syntymästä (kun sopimus allekirjoitetaan); maksuton viikko lasketaan 12 viikkoon. Jokaisella hoitajalla on oma päättymispäivänsä. Aikaa, jona peli odottaa maksua, ei lasketa 12 viikkoon. Jos päivität maksuttoman lemmikin haasteeseen, 12 viikkoa alkaa ostosta; lemmikin ikää ei nollata, ja ostoa edeltävät päivät näkyvät historiassa merkinnällä ”ennen haastetta”, mutta niitä ei lasketa 12 viikkoon, Care Scoreen eikä todistukseen.",
                 "Care Score (0–100) näyttää, kuinka suuren osan odotetuista rutiineista (ruokinta, vesi, siivous, lenkki, koulutushetki) hoitaja teki itse; jokainen lemmikin sairastuminen laskee sitä. Aikaa, jonka peli on pysäytettynä tai lemmikki eläinlääkärissä, ja hiljaisia tunteja ei lueta koskaan hoitajan tappioksi.",
                 "12 viikon jälkeen lopullinen tulos kirjataan, eikä se muutu myöhemmin; haasteen jälkeinen hoito ei vaikuta siihen. Jos tulos on vähintään 70, voit luoda sovelluksessa Vastuutodistuksen (PDF); alle 70 pisteellä saat haasteraportin.",
                 "Jos ruoka, vesi tai siisteys pysyy 0 %:ssa 24 tuntia, lemmikki ”viedään löytöeläinkotiin” (peli päättyy). Peli kyseisen lemmikin kanssa loppuu, todistusta ei tule, ja saat haasteraportin.",
@@ -871,7 +871,7 @@ const fi: Dictionary = {
                 "Sivustolta petprep.si voit ostaa lahjakortin 12 viikon haasteeseen ja tulostettavan Lemmikkilupaus-paketin (PDF). Maksu tapahtuu Stripe Managed Paymentsin kautta: myyjä on Link, Stripen palvelu, joka veloittaa arvonlisäveron, lähettää kuitin ja laskun sekä hoitaa maksuihin liittyvät kysymykset ja riidat; tiliotteellasi näkyy LINK.COM*. Myös maksun yhteydessä näytettävät maksuehdot ovat voimassa. {distributor} myy näitä tuotteita {company}:n puolesta; lahjakortista, koodista, paketista ja tuesta vastaa {company}.",
                 "Lahjakortti: yksi lahjakortti on yksi 12 viikon haaste yhdelle lemmikille, millä tahansa sovelluksen lajilla ja rodulla. Saat koodin sivulla maksun jälkeen ja sähköpostitse. Lahjakortti on voimassa 12 kuukautta ostosta. Vanhempi lunastaa sen sivustolla petprep.si kirjautumalla PetPrep-tililleen ja antaa sitten haasteen lemmikille sovelluksessa; silloin 12 viikkoa alkaa. Lunastettu haaste ei vanhene.",
                 "Lahjakortin palautus: lunastamaton lahjakortti voidaan palauttaa 14 päivän kuluessa ostosta; kirjoita osoitteeseen {helloEmail} ja kerro sähköpostissa oleva tilausnumero. Lunastettua lahjakorttia ei palauteta. Joissakin tapauksissa Link voi palauttaa oston rahat itse (60 päivän kuluessa). Jokaisen palautuksen jälkeen koodi ei enää toimi; jos se oli jo lunastettu, ostettu haaste peruutetaan, kuten yllä palautuksista kerrotaan. Lakisääteiset kuluttajan oikeutesi säilyvät.",
-                "Lemmikkilupaus: lataat PDF-tiedostot sivun linkeistä maksun jälkeen ja sähköpostista. Palautuksen jälkeen linkit eivät enää toimi.",
+                "Lemmikkilupaus: lataat PDF-tiedostot maksun jälkeen sivun ja sähköpostin linkeistä. Palautuksen jälkeen linkit eivät enää toimi.",
                 "Ostajan sähköpostiosoitetta käytämme vain koodin tai paketin linkkien lähettämiseen ja tilaukseen liittyvään tukeen (tietosuojakäytäntö, kohta 2).",
               ],
             },
@@ -897,7 +897,7 @@ const fi: Dictionary = {
             {
               heading: "7. Ilmoitukset",
               paragraphs: [
-                "Jos sallit ne laitteella, sovellus lähettää push-ilmoituksia: muistutuksia hoitajalle, hälytyksiä vanhemmille, kun lemmikiltä puuttuu ruokaa, vettä tai puhtautta, sekä uutisia sairaudesta, pelin päättymisestä ja haasteen päättymisestä. Ilmoituksen otsikko voi olla lemmikin nimi, jos olet antanut sille nimen; ilmoitukset eivät koskaan sisällä lapsen nimeä eikä niitä lähetetä hiljaisina tunteina. Voit perua luvan milloin tahansa laitteen asetuksista; ilman ilmoituksia hoitaja voi unohtaa rutiineja, mikä vaikuttaa peliin ja pisteisiin. Vanhemmat saavat myös muistutuksia maksuttomasta viikosta (päivää ennen sen loppua, sen lopussa sekä 7 ja 30 päivää myöhemmin) ja enintään kerran maksutonta lemmikkiä kohden muistutuksen haasteesta, kun joku on hoitanut sitä vähintään 5:nä sen ensimmäisistä 7 päivästä.",
+                "Jos sallit ne laitteella, sovellus lähettää push-ilmoituksia: muistutuksia hoitajalle, hälytyksiä vanhemmille, kun lemmikiltä puuttuu ruokaa, vettä tai puhtautta, sekä tietoja sairastumisesta, pelin päättymisestä ja haasteen päättymisestä. Ilmoituksen otsikko voi olla lemmikin nimi, jos olet antanut sille nimen; ilmoitukset eivät koskaan sisällä lapsen nimeä eikä niitä lähetetä hiljaisina tunteina. Voit perua luvan milloin tahansa laitteen asetuksista; ilman ilmoituksia hoitaja voi unohtaa rutiineja, mikä vaikuttaa peliin ja pisteisiin. Vanhemmat saavat myös muistutuksia maksuttomasta viikosta (päivää ennen sen loppua, sen lopussa sekä 7 ja 30 päivää myöhemmin) ja enintään kerran maksutonta lemmikkiä kohden muistutuksen haasteesta, kun joku on hoitanut sitä vähintään 5:nä sen ensimmäisistä 7 päivästä.",
               ],
             },
             {
@@ -1098,7 +1098,7 @@ const fi: Dictionary = {
           heading: "Miksi tein PetPrepin",
           paragraphs: [
             "Heinäkuussa 2026 mopsimme Toja kuoli. Hän oli 16-vuotias. Useimmiten minä huolehdin hänestä. Nyt lapsemme haluavat uuden lemmikin.",
-            "Autolla teemme koeajon ennen ostoa. Koiralla emme koskaan.",
+            "Auto koeajetaan ennen ostamista. Koiraa ei koskaan.",
             "Teen ohjelmistoja. Siksi en vastannut kyllä tai ei, vaan tein heille testin: 12 viikkoa lemmikistä huolehtimista ennen kuin oikea tulee.",
             "Kotona se otti nopeasti tuulta alleen. Lasteni kaveri sanoi kylässä: ”Voitaisiin viedä sun lemmikki lenkille.” Nyt se on meidän aihetunnisteemme: [#walkyourpet](page:walkyourpet). Eräänä aamuna kello 8 yksi lapsista laittoi kenkiä jalkaan. Kysyin: ”Minne olet menossa?” ”Lenkille. Koiran kanssa.” Meillä ei ole koiraa. Koira asuu puhelimessa. Askeleet ovat oikeita.",
             "Kun lapsi seuraavan kerran sanoo ”Lupaan”, vastaa: ”Näytä. Kaksitoista viikkoa.”",

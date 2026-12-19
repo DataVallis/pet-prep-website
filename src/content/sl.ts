@@ -79,7 +79,7 @@ const sl: Dictionary = {
       name: "Brezplačni prvi teden",
       text: "Prvi ljubljenček v družini začne s celotnim izzivom, 7 dni brezplačno. Kartica ni potrebna.",
       features: [
-        "Katerakoli pasma in barva psa ali mačke, tudi mešanček",
+        "Katera koli pasma in barva psa ali mačke, tudi mešanček",
         "Vsakodnevna skrb z resničnimi posledicami",
         "Pravi sprehodi, pravi koraki iz telefona",
         "Nadzorna plošča za starše, semafor in Care Score",
@@ -125,7 +125,7 @@ const sl: Dictionary = {
   appPrompt: {
     default: { title: "Vaš otrok si želi hišnega ljubljenčka?", text: "Naj najprej skrbi za realističnega AI psa ali mačko v aplikaciji PetPrep: hranjenje, sprehodi in čiščenje, vsak dan. Prvih 7 dni je brezplačnih." },
     breed: { title: "Razmišljate o tej pasmi?", text: "Preden se odločite, živite z njo 12 tednov v aplikaciji PetPrep: z njeno resnično potrebo po gibanju, nego in dnevno rutino." },
-    care: { title: "Imate otroke? Naj vadijo skrb za ljubljenčka.", text: "V aplikaciji PetPrep otrok vsak dan skrbi za realističnega AI psa ali mačko: prava hrana, voda, sprehodi in čiščenje. Tako se nauči, kaj žival sme jesti, še preden ji kaj podtakne pod mizo. Prvih 7 dni je brezplačnih." },
+    care: { title: "Imate otroke? Naj vadijo skrb za ljubljenčka.", text: "V aplikaciji PetPrep otrok vsak dan skrbi za realističnega AI psa ali mačko: prava hrana, voda, sprehodi in čiščenje. Tako se nauči, kaj ljubljenček sme jesti, še preden mu kaj podtakne pod mizo. Prvih 7 dni je brezplačnih." },
     button: "Obvestite me ob izidu",
     barText: "Vaš otrok si želi hišnega ljubljenčka?",
     barButton: "Kliknite tukaj",
@@ -238,7 +238,7 @@ const sl: Dictionary = {
         },
       ],
       how: "Kako začnete: ustvarite račun kot starš, sebe dodajte kot skrbnika in se prijavite s 6-mestno kodo – na istem ali drugem telefonu.",
-      note: "Na voljo danes: 12-tedenski izziv s katerokoli pasmo psa ali mačke iz [registra živali](page:animals), tudi z mešančkom in domačo mačko. Prvih 7 dni je brezplačnih.",
+      note: "Na voljo danes: 12-tedenski izziv s katero koli pasmo psa ali mačke iz [registra živali](page:animals), tudi z mešančkom in domačo mačko. Prvih 7 dni je brezplačnih.",
       link: "Kako PetPrep uporabljate sami",
     },
     after: {
@@ -561,7 +561,7 @@ const sl: Dictionary = {
             { q: "Ali si lahko sorojenci delijo ljubljenčka?", a: "Da. Vsak otrok podpiše svojo pogodbo, vsako dejanje se šteje tistemu, ki ga je naredil, in vsak dobi svoj pošten Care Score." },
             { q: "Kaj pa šola in spanje?", a: "Nastavite tihe ure. Ljubljenček se upočasni, obvestil ni, obroke, ki v celoti padejo v tihe ure, pa opravite vi." },
             { q: "Je za otroke strašljivo?", a: "Ne. Posledice so resnične, a nežne: ljubljenček gre k veterinarju ali v zavetišče, nikoli nič grafičnega, in vedno obstaja nov začetek." },
-            { q: "Katere živali so na voljo?", a: "Danes [psi](species:dog) in [mačke](species:cat): 12-tedenski izziv s katerokoli pasmo iz [registra živali](page:animals), ki navaja tudi njihove potrebe z viri, ali z mešančkom in domačo mačko. Prvi ljubljenček v družini je 7 dni brezplačen. Druge vrste so v načrtu." },
+            { q: "Katere živali so na voljo?", a: "Danes [psi](species:dog) in [mačke](species:cat): 12-tedenski izziv s katero koli pasmo iz [registra živali](page:animals), ki navaja tudi njihove potrebe z viri, ali z mešančkom in domačo mačko. Prvi ljubljenček v družini je 7 dni brezplačen. Druge vrste so v načrtu." },
             { q: "V katerih jezikih?", a: "Aplikacija je v angleščini in slovenščini, ta spletna stran pa v 15 jezikih. Novi jeziki aplikacije pridejo, ko bo PetPrep prišel v nove države." },
             { q: "Kaj se zgodi, ko dobimo pravega ljubljenčka?", a: "„Moj pravi ljubljenček“ bo ločen del aplikacije za vašo pravo žival. Uporabljali ga boste lahko brez 12-tedenskega izziva, virtualni ljubljenček pa ostane. Je v načrtu." },
             { q: "Ali se otrok lahko igra z ljubljenčkom?", a: "Da. V 12-tedenskem izzivu se otrok lahko z ljubljenčkom kadar koli igra z žogo ali ga crklja, muca pa lovi palico s peresom. Igra izboljša razpoloženje ljubljenčka, Care Score pa se zaradi nje ne spremeni." },
@@ -918,11 +918,11 @@ const sl: Dictionary = {
                 "Starš lahko brezplačnega mešančka ali domačo mačko, za katerega nekdo že skrbi, nadgradi v izziv po isti ceni in z istim ljubljenčkom. Nadgradnja ni mogoča po koncu igre in pri mešančkih, ustvarjenih v zgodnji različici aplikacije; aplikacija pokaže, kdaj to velja. Ljubljenčka na izzivu (tudi nadgrajenega ter mešančka ali domače mačke, izbranih za izziv) ni mogoče preklopiti nazaj na brezplačni načrt; mešančka ali domačo mačko nanj vrne samo vračilo kupnine (spodaj).",
                 "Nakup opravi starš v svoji aplikaciji prek App Store ali Google Play; v otroški aplikaciji nakupov ni. Plačilo obdela trgovina po svojih pogojih.",
                 "Ljubljenčka za izziv lahko ustvarite pred nakupom. Dokler izziv ni plačan, igra stoji: ljubljenček varno čaka, njegove potrebe ne padajo in nič se ne poslabša. Ko kupite, se igra nadaljuje, kjer je obstala.",
-                "Vračila urejata App Store in Google Play po svojih pravilih; zahtevajte ga v trgovini, kjer ste kupili. Če trgovina nakup vrne, preden je izziv končan, se igra tega ljubljenčka znova ustavi. Slike in videi, ustvarjeni po nakupu, ostanejo. Mešanček ali domača mačka, ki je bil pred nakupom brezplačen, se ne ustavi, ampak se vrne na brezplačni načrt: izziv se konča brez certifikata, spet veljajo pravila brezplačnega načrta in ljubljenček spet kaže osnovni nabor slik in videov. Če za tega ljubljenčka pozneje izziv znova kupite, se z novim nakupom začne novih 12 tednov.",
+                "Vračila urejata App Store in Google Play po svojih pravilih; zahtevo oddajte v trgovini, kjer ste kupili. Če trgovina nakup vrne, preden je izziv končan, se igra tega ljubljenčka znova ustavi. Slike in videi, ustvarjeni po nakupu, ostanejo. Mešanček ali domača mačka, ki je bil pred nakupom brezplačen, se ne ustavi, ampak se vrne na brezplačni načrt: izziv se konča brez certifikata, spet veljajo pravila brezplačnega načrta in ljubljenček spet kaže osnovni nabor slik in videov. Če za tega ljubljenčka pozneje izziv znova kupite, se z novim nakupom začne novih 12 tednov.",
                 "Po koncu igre (zavetišče) nakup ljubljenčka ne odklene; nov izziv je nov ljubljenček in nov nakup.",
                 "„Želje“ (stvari za ljubljenčka, ko so na voljo): otrok lahko prosi, kupi pa samo starš v svoji aplikaciji. Kupljena stvar pripada ljubljenčku, za katerega je kupljena, in je samo videz – ne vpliva na igro, oceno ali certifikat. Ob koncu igre ali izbrisu ljubljenčka nakup ostane porabljen in se ne vrne. Če trgovina kupnino vrne, se stvar (pri priboljških neporabljeni priboljški) odstrani.",
                 "Če izbrišete ljubljenčka, otroka ali račun, pri katerem je kupljen izziv še v teku, ostane nakup porabljen: ne prenese se na drugega ljubljenčka in izbris ne pomeni vračila kupnine. Aplikacija vas na to prej opozori in zahteva potrditev.",
-                "Na petprep.si lahko kupite darilni bon za 12-tedenski izziv in natisljivi komplet Obljuba o ljubljenčku (PDF). Plačilo poteka prek Stripe Managed Payments: prodajalec je Link, storitev Stripa, ki obračuna DDV, pošlje potrdilo in račun ter rešuje vprašanja o plačilu in spore; na izpisku vidite LINK.COM*. Veljajo tudi plačilni pogoji, prikazani v blagajni. Te izdelke v imenu {company} prodaja {distributor}; za bon, kodo, komplet in podporo odgovarja {company}.",
+                "Na petprep.si lahko kupite darilni bon za 12-tedenski izziv in natisljiv komplet Obljuba o ljubljenčku (PDF). Plačilo poteka prek Stripe Managed Payments: prodajalec je Link, storitev Stripa, ki obračuna DDV, pošlje potrdilo in račun ter rešuje vprašanja o plačilu in spore; na izpisku vidite LINK.COM*. Veljajo tudi plačilni pogoji, prikazani v blagajni. Te izdelke v imenu {company} prodaja {distributor}; za bon, kodo, komplet in podporo odgovarja {company}.",
                 "Darilni bon: en bon je en 12-tedenski izziv za enega ljubljenčka, s katero koli vrsto in pasmo v aplikaciji. Kodo dobite na strani po plačilu in po e-pošti. Bon velja 12 mesecev od nakupa. Starš ga unovči na petprep.si s prijavo v svoj račun PetPrep in nato izziv v aplikaciji dodeli ljubljenčku; takrat začne teči 12 tednov. Unovčen izziv ne poteče.",
                 "Vračilo bona: neunovčen bon lahko vrnemo v 14 dneh od nakupa; pišite na {helloEmail} s številko naročila iz e-pošte. Unovčenega bona ne vračamo. Link lahko v nekaterih primerih nakup vrne sam (v 60 dneh). Po vsakem vračilu koda ne deluje več; če je bila že unovčena, se kupljen izziv odvzame, kot je zgoraj opisano za vračila. Vaše zakonske pravice potrošnika ostanejo nespremenjene.",
                 "Obljuba o ljubljenčku: datoteke PDF prenesete prek povezav na strani po plačilu in v e-pošti. Po vračilu kupnine povezave ne delujejo več.",
@@ -951,7 +951,7 @@ const sl: Dictionary = {
             {
               heading: "7. Obvestila",
               paragraphs: [
-                "Če jih na napravi dovolite, aplikacija pošilja potisna obvestila: opomnike skrbniku, opozorila staršem, ko ljubljenček nima hrane, vode ali čistoče, ter novice o bolezni, koncu igre in koncu izziva. Naslov obvestila je lahko ime ljubljenčka, če ste ga poimenovali; obvestila nikoli ne vsebujejo imena otroka in se ne pošiljajo v tihih urah. Dovoljenje lahko kadarkoli prekličete v nastavitvah naprave; brez obvestil lahko skrbnik zamudi rutine, kar vpliva na igro in oceno. Starši dobijo tudi opomnike o brezplačnem tednu (dan pred koncem, ob koncu, 7 in 30 dni pozneje) in največ enkrat na brezplačnega ljubljenčka opomnik o izzivu, ko je zanj nekdo skrbel vsaj 5 od prvih 7 dni.",
+                "Če jih na napravi dovolite, aplikacija pošilja potisna obvestila: opomnike skrbniku, opozorila staršem, ko ljubljenček nima hrane, vode ali čistoče, ter novice o bolezni, koncu igre in koncu izziva. Naslov obvestila je lahko ime ljubljenčka, če ste ga poimenovali; obvestila nikoli ne vsebujejo imena otroka in se ne pošiljajo v tihih urah. Dovoljenje lahko kadar koli prekličete v nastavitvah naprave; brez obvestil lahko skrbnik zamudi rutine, kar vpliva na igro in oceno. Starši dobijo tudi opomnike o brezplačnem tednu (dan pred koncem, ob koncu, 7 in 30 dni pozneje) in največ enkrat na brezplačnega ljubljenčka opomnik o izzivu, ko je zanj nekdo skrbel vsaj 5 od prvih 7 dni.",
               ],
             },
             {
@@ -1154,7 +1154,7 @@ const sl: Dictionary = {
             "Julija 2026 nam je umrla naša psička Toja, mops. Stara je bila 16 let. Večino časa sem jaz skrbel zanjo. Zdaj si otroka želita novega ljubljenčka.",
             "Avto pred nakupom preizkusimo. Psa nikoli.",
             "Ukvarjam se z razvojem programske opreme. Zato jima namesto „ja“ ali „ne“ nisem odgovoril, ampak sem jima naredil test: 12 tednov skrbi za ljubljenčka, preden pride pravi.",
-            "Doma se je hitro prijelo. Prijatelj mojih otrok je na obisku rekel: „Lahko gremo sprehodit tvojega ljubljenčka.“ Zdaj je to naš ključnik [#walkyourpet](page:walkyourpet). Neko jutro ob osmih se je eden od otrok obuval. Vprašal sem, kam gre. „Na sprehod. S psom.“ Psa nimamo. Pes živi na telefonu. Koraki so pravi.",
+            "Doma se je hitro prijelo. Prijatelj mojih otrok je na obisku rekel: „Lahko gremo sprehodit tvojega ljubljenčka.“ Zdaj je to naš hashtag [#walkyourpet](page:walkyourpet). Neko jutro ob osmih se je eden od otrok obuval. Vprašal sem, kam gre. „Na sprehod. S psom.“ Psa nimamo. Pes živi na telefonu. Koraki so pravi.",
             "Ko vam bo otrok naslednjič rekel „Obljubim“, mu odgovorite: „Pokaži mi. Dvanajst tednov.“",
           ],
           signature: "David Tacer",

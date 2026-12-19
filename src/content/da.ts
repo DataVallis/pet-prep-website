@@ -23,7 +23,7 @@ const da: Dictionary = {
   nav: { home: "Forside", menu: "Menu", close: "Luk menu", skip: "Gå til indhold" },
   lang: { label: "Sprog", switchTo: "Skift sprog" },
   cta: {
-    primary: "Prøv gratis i 7 dage",
+    primary: "Prøv gratis i 7 dage",
     secondary: "Se hvordan det virker",
     earlyAccess: "Få tidlig adgang",
     earlyAccessSubject: "PetPrep – tidlig adgang",
@@ -44,7 +44,7 @@ const da: Dictionary = {
     screensNote: "Skærmbillederne på denne side er forhåndsvisninger – den færdige app kan se lidt anderledes ud.",
     perPet: "pr. kæledyr",
     free: "Gratis",
-    trialPeriod: "i 7 dage",
+    trialPeriod: "i 7 dage",
     notFoundTitle: "Siden her er stukket af fra snoren.",
     notFoundText: "Siden du leder efter, findes ikke eller er flyttet.",
     notFoundCta: "Tilbage til forsiden",
@@ -78,9 +78,9 @@ const da: Dictionary = {
   pricingPlans: {
     free: {
       name: "Gratis første uge",
-      text: "Familiens første kæledyr starter med hele udfordringen, gratis i 7 dage. Intet kort nødvendigt.",
+      text: "Familiens første kæledyr starter med hele udfordringen, gratis i 7 dage. Intet kort nødvendigt.",
       features: [
-        "Enhver hunde- eller katterace og farve, også en blanding",
+        "Alle hunde- og katteracer i alle farver, også en blanding",
         "Daglig pasning med rigtige konsekvenser",
         "Rigtige gåture talt i rigtige skridt fra telefonen",
         "Forældreoversigt, trafiklys og Care Score",
@@ -96,7 +96,7 @@ const da: Dictionary = {
       unit: "pr. kæledyr · 12 uger",
       text: "Til familier der vil have hele oplevelsen og et diplom til sidst.",
       features: [
-        "Alt fra den gratis uge, i hele 12 uger",
+        "Alt fra den gratis uge, i hele 12 uger",
         "Alle racer, som [border collie](breed:border_collie), eller blandingshunden og huskatten",
         "Dit kæledyrs humør som AI-videoer",
         "Ansvarsdiplom",
@@ -124,9 +124,9 @@ const da: Dictionary = {
     forBreed: "Tidlig adgang for racen: {mid}",
   },
   appPrompt: {
-    default: { title: "Ønsker dit barn sig et kæledyr?", text: "Lad barnet først passe en realistisk AI-hund eller -kat i PetPrep-appen: mad, gåture og oprydning, hver dag. De første 7 dage er gratis." },
+    default: { title: "Ønsker dit barn sig et kæledyr?", text: "Lad barnet først passe en realistisk AI-hund eller -kat i PetPrep-appen: mad, gåture og oprydning, hver dag. De første 7 dage er gratis." },
     breed: { title: "Overvejer du denne race?", text: "Lev med den i PetPrep-appen i 12 uger, før du beslutter dig: med racens reelle motionsbehov, pleje og daglige rutine." },
-    care: { title: "Har du børn? Lad dem øve sig i at passe et kæledyr.", text: "I PetPrep-appen passer dit barn hver dag en realistisk AI-hund eller AI-kat: den rigtige mad, vand, gåture og oprydning. Så lærer barnet, hvad et dyr må spise, før det stikker det noget under bordet. De første 7 dage er gratis." },
+    care: { title: "Har du børn? Lad dem øve sig i at passe et kæledyr.", text: "I PetPrep-appen passer dit barn hver dag en realistisk AI-hund eller AI-kat: den rigtige mad, vand, gåture og oprydning. Så lærer barnet, hvad et dyr må spise, før barnet stikker dyret noget under bordet. De første 7 dage er gratis." },
     button: "Giv mig besked ved lanceringen",
     barText: "Ønsker dit barn sig et kæledyr?",
     barButton: "Klik her",
@@ -151,7 +151,7 @@ const da: Dictionary = {
       title: "Klar til et kæledyr. Til stede hele dets liv.",
       lead:
         "Før et rigtigt kæledyr flytter ind, passer dit barn et naturtro AI-kæledyr i 12 uger – giver mad, rydder op og går rigtige ture. Du ser hver dag om barnet virkelig er klar.",
-      trust: ["De første 7 dage gratis, intet kort", "Ingen reklamer, ingen chat med fremmede", "Børn skal ikke bruge e-mail"],
+      trust: ["De første 7 dage gratis, intet kort", "Ingen reklamer, ingen chat med fremmede", "Børn skal ikke bruge e-mail"],
     },
     phone: {
       petName: "Luna",
@@ -239,7 +239,7 @@ const da: Dictionary = {
         },
       ],
       how: "Sådan kommer du i gang: Opret en konto som forælder, tilføj dig selv som den profil der passer dyret, og log ind med den sekscifrede kode – på samme telefon eller en anden.",
-      note: "Tilgængeligt i dag: 12-ugers-udfordringen med enhver hunde- eller katterace i [dyreregistret](page:animals), også med blandingshunden og huskatten. De første 7 dage er gratis.",
+      note: "Tilgængeligt i dag: 12-ugers-udfordringen med alle hunde- og katteracer i [dyreregistret](page:animals), også med blandingshunden og huskatten. De første 7 dage er gratis.",
       link: "Sådan bruger du PetPrep på egen hånd",
     },
     after: {
@@ -269,7 +269,7 @@ const da: Dictionary = {
     },
     pricing: { eyebrow: "Priser", title: "Enkle, fair priser." },
     faq: { title: "Det spørger forældre om", link: "Alle spørgsmål" },
-    final: { title: "Klar til et kæledyr?", text: "Find ud af det på 12 uger. De første 7 dage er gratis, på iPhone eller Android." },
+    final: { title: "Klar til et kæledyr?", text: "Find ud af det på 12 uger. De første 7 dage er gratis, på iPhone eller Android." },
   },
   pages: {
     howItWorks: {
@@ -288,7 +288,7 @@ const da: Dictionary = {
           heading: "Fra første tryk til diplom",
           items: [
             { title: "Forælderen opretter familien", text: "I opretter jer med Google, Apple eller e-mail. Tilføj hvert barn med et kaldenavn og eventuelt et fødselsår. Mere spørger vi ikke om jeres barn." },
-            { title: "Du vælger kæledyret", text: "Vælg race og farve (også en blanding med sit eget udseende), og hvor kæledyret kommer fra – adopteret fra et internat eller købt hos en opdrætter. Hvert nyt kæledyr kommer som hvalp eller killing. Familiens første kæledyr er gratis i 7 dage." },
+            { title: "Du vælger kæledyret", text: "Vælg race og farve (også en blanding med sit eget udseende), og hvor kæledyret kommer fra – adopteret fra et internat eller købt hos en opdrætter. Hvert nyt kæledyr kommer som hvalp eller killing. Familiens første kæledyr er gratis i 7 dage." },
             { title: "Dit barn logger ind med en kode", text: "Du får en sekscifret kode der gælder i 15 minutter. Dit barn skriver den på sin telefon – ingen e-mail og ingen adgangskode. Er telefonen blevet væk? Log barnet ud af alle enheder med ét tryk." },
             { title: "Ansvarskontrakten", text: "Dit barn underskriver et løfte med fingeren. Underskriften er dyrets fødsel: Behovene begynder først at tælle fra det øjeblik, så intet går tabt hvis barnet skriver under senere." },
             { title: "Tolv ugers pasning", text: "Fodring i de rigtige tidsrum, frisk vand, oprydning og en daglig gåtur med rigtige skridt – plus træning, leg og den pleje, racen har brug for. Når kæledyret vokser, ændrer behovene sig." },
@@ -483,9 +483,9 @@ const da: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Priser – 7 dage gratis, derefter 49,99 € for 12-ugers-udfordringen",
+        title: "Priser – 7 dage gratis, derefter 49,99 € for 12-ugers-udfordringen",
         description:
-          "Familiens første kæledyr er gratis i 7 dage, uden kort. 12-ugers-udfordringen fra PetPrep koster 49,99 € pr. kæledyr som et engangskøb, og den gratis uge tæller med. Én pris for søskende, der deler et kæledyr.",
+          "Familiens første kæledyr er gratis i 7 dage, uden kort. 12-ugers-udfordringen fra PetPrep koster 49,99 € pr. kæledyr som et engangskøb, og den gratis uge tæller med. Én pris for søskende, der deler et kæledyr.",
       },
       eyebrow: "Priser",
       title: "Enkle, fair priser.",
@@ -525,17 +525,17 @@ const da: Dictionary = {
           type: "faq",
           heading: "Spørgsmål om priser",
           items: [
-            { q: "Er den gratis uge virkelig gratis?", a: "Ja. Familiens første kæledyr får hele 12-ugers-udfordringen gratis i de første 7 dage: enhver race, alle billeder og videoer, rigtige gåture og forældreoversigten. Der kræves intet kort, og intet trækkes automatisk. Én gratis uge pr. familie." },
-            { q: "Hvad sker der efter de 7 dage?", a: "Hvis du ikke køber, falder kæledyret i søvn: dets behov står stille, og intet går tabt. Dit barn bliver aldrig bedt om at betale. Når du køber udfordringen (49,99 €, engangskøb, intet abonnement), vågner det samme kæledyr og fortsætter, og den gratis uge tæller som uge 1 af 12. Sidst på ugen får du en rapport og et smugkig på diplomet." },
+            { q: "Er den gratis uge virkelig gratis?", a: "Ja. Familiens første kæledyr får hele 12-ugers-udfordringen gratis i de første 7 dage: alle racer, alle billeder og videoer, rigtige gåture og forældreoversigten. Der kræves intet kort, og intet trækkes automatisk. Én gratis uge pr. familie." },
+            { q: "Hvad sker der efter de 7 dage?", a: "Hvis du ikke køber, falder kæledyret i søvn: dets behov står stille, og intet går tabt. Dit barn bliver aldrig bedt om at betale. Når du køber udfordringen (49,99 €, engangskøb, intet abonnement), vågner det samme kæledyr og fortsætter, og den gratis uge tæller som uge 1 af 12. Sidst på ugen får du en rapport og et smugkig på diplomet." },
             { q: "Hvad indeholder udfordringen?", a: "Krævende racer som [border collie](breed:border_collie), dit kæledyrs humør som AI-videoer, Ansvarsdiplomet til sidst og adgang for begge forældre. Du kan også vælge den med blandingshunden eller huskatten." },
-            { q: "Kan vi opgradere det gratis kæledyr, mit barn allerede har?", a: "Ja. Familier, der fik en gratis blandingshund eller huskat, før den gratis uge erstattede den, beholder den gratis og kan opgradere den, så længe den stadig er med i spillet. Start udfordringen i forældreappen fra dit barns kort. Kæledyret forbliver det samme: navn, udseende, alder og lærte kommandoer. De 12 uger, Care Score og diplomet tæller fra købet; tidligere dage bliver i historikken, markeret som »før udfordringen«, og tæller ikke med. Prisen er den samme: 49,99 €, engangskøb, intet abonnement. Blandingshunde, der blev oprettet i en tidlig version af appen, kan ikke opgraderes; appen fortæller dig, hvis det gælder jeres." },
+            { q: "Kan vi opgradere det gratis kæledyr, mit barn allerede har?", a: "Ja. Familier, der fik en gratis blandingshund eller huskat, før den gratis uge erstattede den, beholder den gratis og kan opgradere den, så længe den stadig er med i spillet. Start udfordringen i forældreappen fra dit barns kort. Kæledyret forbliver det samme: navn, udseende, alder og lærte kommandoer. De 12 uger, Care Score og diplomet tæller fra købet; tidligere dage forbliver i historikken, markeret som »før udfordringen«, og tæller ikke med. Prisen er den samme: 49,99 €, engangskøb, intet abonnement. Blandingshunde, der blev oprettet i en tidlig version af appen, kan ikke opgraderes; appen fortæller dig, hvis det gælder jeres." },
             { q: "Kan et kæledyr i udfordringen komme tilbage til gratisplanen?", a: "Ikke efter ønske. En blandingshund eller huskat kommer kun tilbage til gratisplanen, hvis butikken refunderer købet; udfordringen slutter så uden diplom. Køber du udfordringen igen senere, starter 12 nye uger." },
-            { q: "Presser appen mig til at købe?", a: "Nej. I den gratis uge ser du i din app, hvor mange dage der er tilbage. Påmindelser går kun til forældre: dagen før ugen slutter, når den slutter, 7 dage senere og 30 dage senere, derefter aldrig igen, og aldrig i de stille timer. Dit barn ser aldrig priser, nedtælling eller påmindelser." },
+            { q: "Presser appen mig til at købe?", a: "Nej. I den gratis uge ser du i din app, hvor mange dage der er tilbage. Påmindelser går kun til forældre: dagen før ugen slutter, når den slutter, 7 dage senere og 30 dage senere, derefter aldrig igen, og aldrig i de stille timer. Dit barn ser aldrig priser, nedtælling eller påmindelser." },
             { q: "Betaler søskende to gange?", a: "Nej. Børn der deler ét kæledyr, betaler én pris. Et kæledyr nummer to i familien er en særskilt udfordring." },
             { q: "Hvordan betaler jeg?", a: "I appen via App Store eller Google Play. Refusion sker via din konto i butikken." },
             { q: "Hvad er Ønsker, og kan mit barn selv købe ting?", a: "Dit barn kan ønske sig en seng, skåle, legetøj eller godbidder til sit kæledyr – op til tre åbne ønsker ad gangen. Du får en notifikation og køber enten tingen eller vælger »Ikke nu«. Dit barn ser aldrig priser og kan ikke købe noget i børneappen." },
             { q: "Gør købte ting spillet lettere?", a: "Nej. Tingene er kun til pynt. De ændrer aldrig behovene, Care Score eller diplomet, og der findes ingen dyrlæge eller medicin blandt Ønsker – aldrig »betal for at redde dit kæledyr«." },
-            { q: "Gælder det samme for voksne?", a: "Ja. Hvis du bruger PetPrep alene for at prøve en race, gælder det samme: de første 7 dage er gratis, og 12-ugers-udfordringen koster 49,99 € pr. kæledyr." },
+            { q: "Gælder det samme for voksne?", a: "Ja. Hvis du bruger PetPrep alene for at prøve en race, gælder det samme: de første 7 dage er gratis, og 12-ugers-udfordringen koster 49,99 € pr. kæledyr." },
           ],
         },
       ],
@@ -562,7 +562,7 @@ const da: Dictionary = {
             { q: "Kan søskende dele et kæledyr?", a: "Ja. Hvert barn underskriver sin egen kontrakt, hver handling tilskrives den der udførte den, og hvert barn får sin egen retfærdige Care Score." },
             { q: "Hvad med skole og sengetid?", a: "Indstil stille timer. Dyret sætter tempoet ned, der sendes intet, og måltider der falder helt inden for de stille timer, klarer du." },
             { q: "Er det uhyggeligt for børn?", a: "Nej. Konsekvenserne er rigtige, men blide: Dyret kommer til dyrlægen eller på internat, aldrig noget voldsomt, og der er altid en ny start." },
-            { q: "Hvilke dyr kan man vælge?", a: "I dag [hunde](species:dog) og [katte](species:cat): 12-ugers-udfordringen med enhver race i [dyreregistret](page:animals), som også viser deres behov med kilder, eller med en blandingshund eller huskat. Familiens første kæledyr er gratis i 7 dage. Flere dyrearter er planlagt." },
+            { q: "Hvilke dyr kan man vælge?", a: "I dag [hunde](species:dog) og [katte](species:cat): 12-ugers-udfordringen med alle racer i [dyreregistret](page:animals), som også viser deres behov med kilder, eller med en blandingshund eller huskat. Familiens første kæledyr er gratis i 7 dage. Flere dyrearter er planlagt." },
             { q: "Hvilke sprog?", a: "Appen findes på engelsk og slovensk, og denne hjemmeside på 15 sprog. Flere sprog kommer til appen, når PetPrep lanceres i nye lande." },
             { q: "Hvad sker der når vi har fået et rigtigt kæledyr?", a: "»Mit rigtige kæledyr« bliver en separat del af appen til jeres rigtige dyr. I kan bruge den uden 12-ugers-udfordringen, og det virtuelle kæledyr bliver. Den er planlagt." },
             { q: "Kan mit barn lege med kæledyret?", a: "Ja. I 12-ugers-udfordringen kan jeres barn lege med bold eller kæle, når det vil, og en kat jager en fjerstang. Leg løfter kæledyrets humør, men ændrer aldrig Care Score." },
@@ -602,12 +602,12 @@ const da: Dictionary = {
           head: ["Indtægtskilde", "Model", "Status"],
           rows: [
             [
-        "7 dages gratis prøveperiode",
-        "Familiens første kæledyr, hele udfordringen, intet kort; derefter 49,99 € (kundeerhvervelse)",
+        "7 dages gratis prøveperiode",
+        "Familiens første kæledyr, hele udfordringen, intet kort; derefter 49,99 € (kundeerhvervelse)",
         "I appen",
       ],
             ["12-ugers-udfordringen", "49,99 € pr. kæledyr, engangskøb", "Besluttet"],
-            ["Ønsker – ting til kæledyret (kun til pynt)", "Køb i appen: 5,99 € pr. ting, godbidder 2,99 € for 10, pakke 15,99 €; også i den gratis uge", "Bygget, køb i butikkerne kommer snart"],
+            ["Ønsker – ting til kæledyret (kun til pynt)", "Køb i appen: 5,99 € pr. ting, godbidder 2,99 € for 10, pakke 15,99 €; også i den gratis uge", "Bygget, køb i butikkerne kommer snart"],
             ["Tilbud fra partnere", "Provision fra butikker, forsikringsselskaber, dyrlæger og trænere", "Planlagt"],
             ["AI-assistent til det rigtige kæledyr", "Abonnement", "Planlagt"],
             ["DNA-test til hunde og katte", "Salg af test og provision fra partnere", "Planlagt"],
@@ -680,9 +680,9 @@ const da: Dictionary = {
                 "Siderne »Hvor meget arbejde er en hund?« og racequizzen »Hvilken race passer til dig?« (dette websted): hvis du skriver din e-mailadresse og sætter kryds i samtykkefeltet, gemmer vi din e-mailadresse, tidspunktet for og ordlyden af samtykket, hvor du efterlod den (beregneren eller quizresultatet), siden, den race du valgte, om du så på en hund eller en hvalp, quizresultatet (op til tre racer) og dine svar på spørgsmålene, sidens sprog, UTM-mærkerne i det link, du kom via (hvis det havde nogen), webstedet du kom fra (kun værtsnavnet) samt hvor mange gange og hvornår du sidst skrev adressen. Vi gemmer hverken din IP-adresse eller dit navn. Vi opbevarer oplysningerne på vores server i EU, indtil du beder om at få dem slettet. Resuméet til print oprettes i din browser og sendes ingen steder hen.",
                 "Indløsning af gavekort (denne hjemmeside): forælderen logger ind med Google, Apple eller med e-mailadresse og adgangskode. Ved e-mailadresse og adgangskode tjekker vores server dem mod den eksisterende forældrekonto og gemmer aldrig adgangskoden i klartekst; fra Google eller Apple modtager vi kun kontoens identifikator og gemmer ingen andre oplysninger fra dem. Et kortvarigt login-token opbevares i browserens hukommelse i højst 15 minutter. Under omstillingen til Google eller Apple og tilbagevenden findes to poster (petprep.signin og petprep.webSession.handoff) kun i sessionslageret i denne browserfane. De slettes, så snart returneringssiden læser dem, ellers når fanen lukkes; overdragelsen accepteres kun inden for 60 sekunder. Efter log ud eller når fanen lukkes, er der intet gemt i browseren. På vores server er der kun kortvarige tekniske poster tilbage: en post om login-tokenet (konto-id og tidspunkter, intet navn eller e-mailadresse), som slettes automatisk cirka to døgn efter udløb, og tællere til begrænsning (mislykkede forsøg pr. konto i hashet form i 15 minutter; forespørgsler pr. netværksadresse i højst en time).",
                 "Køb på denne hjemmeside (gavekort, Kæledyrsløftet): du betaler på en betalingsside fra Stripe. Kortoplysninger eller andre betalingsoplysninger indtaster du direkte hos Stripe; vi ser eller gemmer dem aldrig. Fra Stripe modtager og gemmer vi din e-mailadresse, dit navn og land, produktet, beløbet inkl. moms, valutaen, købets sprog, Stripes betalings-id’er og tidspunktet for betaling, refusion eller tvist samt vores eget ordrenummer. Din e-mailadresse bruger vi til at sende gavekortkoden eller downloadlinkene til sættet og til hjælp med din ordre, ikke til nyheder: et køb sætter dig ikke på nogen mailliste. En gavekortkode gemmes kun hashet og krypteret sammen med, hvornår og i hvilken familie den blev indløst.",
-                "»Hvor har du hørt om PetPrep?« (appen): et frivilligt spørgsmål ved oprettelsen eller én gang senere på forældreoversigten. Vi gemmer det svar, du vælger (for eksempel venner eller familie, Instagram, skole eller børnehave, søgemaskine), kun ved »Andet« eller »Annonce« en kort note på op til 60 tegn, og tidspunktet for svaret. Kun forældre bliver spurgt.",
-                "Åbninger af oversigten (appen): når en forælder åbner forældreoversigten, registrerer vi tidspunktet, og hvad der åbnede den (start af appen, tilbagevenden til appen eller tryk på en notifikation), højst én gang hvert 30. minut. Så kan vi se, om forældre virkelig bruger PetPrep under udfordringen. Registreringerne indeholder ingen oplysninger om barnet og slettes automatisk efter 400 dage.",
-                "»Vi har fået et rigtigt dyr« (appen, under forberedelse): hvis du åbner denne del, registrerer vi, hvornår du åbnede den første og sidste gang. Hvis du svarer, gemmer vi den pris, du valgte (kun gratis, 2,99 € eller 5,99 € om måneden), og kun hvis du sætter flueben ved »Giv mig besked, når det er klar«, den e-mailadresse, vi skal give besked til. Der sælges ikke noget dér. Du kan til enhver tid trække beskeden tilbage samme sted i appen.",
+                "»Hvor har du hørt om PetPrep?« (appen): et frivilligt spørgsmål ved oprettelsen eller én gang senere på forældreoversigten. Vi gemmer det svar, du vælger (for eksempel venner eller familie, Instagram, skole eller børnehave, søgemaskine), kun ved »Andet« eller »Annonce« en kort note på op til 60 tegn, og tidspunktet for svaret. Kun forældre bliver spurgt.",
+                "Åbninger af oversigten (appen): når en forælder åbner forældreoversigten, registrerer vi tidspunktet, og hvad der åbnede den (start af appen, tilbagevenden til appen eller tryk på en notifikation), højst én gang hvert 30. minut. Så kan vi se, om forældre virkelig bruger PetPrep under udfordringen. Registreringerne indeholder ingen oplysninger om barnet og slettes automatisk efter 400 dage.",
+                "»Vi har fået et rigtigt dyr« (appen, under forberedelse): hvis du åbner denne del, registrerer vi, hvornår du åbnede den første og sidste gang. Hvis du svarer, gemmer vi den pris, du valgte (kun gratis, 2,99 € eller 5,99 € om måneden), og kun hvis du sætter flueben ved »Giv mig besked, når det er klar«, den e-mailadresse, vi skal give besked til. Der sælges ikke noget dér. Du kan til enhver tid trække beskeden tilbage samme sted i appen.",
               ],
             },
             {
@@ -769,7 +769,7 @@ const da: Dictionary = {
               heading: "10. Hvor længe vi opbevarer data",
               paragraphs: [
                 "Vi opbevarer dine data så længe din konto findes. Når du sletter et barns profil eller din konto i appen, slettes dataene straks og kan ikke gendannes; de forsvinder automatisk fra vores krypterede sikkerhedskopier senest efter 35 dage. Oplysninger som vi efter loven skal opbevare (f.eks. om køb), opbevares i den periode loven kræver. Fejlrapporter fra appen slettes automatisk efter 30 dage.",
-                "Ordrer på hjemmesiden (ordren samt købers e-mailadresse, navn og land) opbevares, så længe vi har brug for dem til levering, hjælp, refusioner og tvister, og så længe regnskabs- og skatteregler kræver det. Åbninger af oversigten slettes efter 400 dage. Svar på »Hvor har du hørt om PetPrep?« og i »Vi har fået et rigtigt dyr« opbevares, så længe din konto findes; e-mailadressen til beskeden slettes, så snart du trækker den tilbage eller sletter din konto.",
+                "Ordrer på hjemmesiden (ordren samt købers e-mailadresse, navn og land) opbevares, så længe vi har brug for dem til levering, hjælp, refusioner og tvister, og så længe regnskabs- og skatteregler kræver det. Åbninger af oversigten slettes efter 400 dage. Svar på »Hvor har du hørt om PetPrep?« og i »Vi har fået et rigtigt dyr« opbevares, så længe din konto findes; e-mailadressen til beskeden slettes, så snart du trækker den tilbage eller sletter din konto.",
               ],
             },
             {
@@ -848,7 +848,7 @@ const da: Dictionary = {
             {
               heading: "3. 12-ugers-udfordringen, Care Score og diplomet",
               items: [
-                "Udfordringen varer 12 uger (84 programdage) og begynder ved købet eller, for et kæledyr med den gratis uge, ved dets fødsel (når kontrakten underskrives); den gratis uge tæller med i de 12 uger. Hver passer har sin egen afslutning. Tid, hvor spillet venter på betaling, tæller ikke med i de 12 uger. Hvis du opgraderer et gratis kæledyr til udfordringen, begynder de 12 uger ved købet; kæledyrets alder nulstilles ikke, og dagene før købet forbliver synlige i historikken, markeret »før udfordringen«, men tæller hverken med i de 12 uger, i Care Score eller til diplomet.",
+                "Udfordringen varer 12 uger (84 programdage) og begynder ved købet eller, for et kæledyr med den gratis uge, ved dets fødsel (når kontrakten underskrives); den gratis uge tæller med i de 12 uger. Hver passer har sin egen afslutning. Tid, hvor spillet venter på betaling, tæller ikke med i de 12 uger. Hvis du opgraderer et gratis kæledyr til udfordringen, begynder de 12 uger ved købet; kæledyrets alder nulstilles ikke, og dagene før købet forbliver synlige i historikken, markeret »før udfordringen«, men tæller hverken med i de 12 uger, i Care Score eller til diplomet.",
                 "Care Score (0–100) viser hvor stor en del af de forventede rutiner (fodring, vand, oprydning, gåturen, et træningspas) passeren selv har udført; hver sygdom hos kæledyret trækker den ned. Tid hvor spillet er stoppet, tid hvor kæledyret er hos dyrlægen, og stille timer tæller aldrig imod passeren.",
                 "Efter 12 uger registreres en endelig score som ikke ændres senere; pasning efter udfordringen påvirker den ikke. Med en score på 70 eller mere kan du oprette et Ansvarsdiplom (PDF) i appen; under 70 får du en rapport om udfordringen.",
                 "Hvis mad, vand eller renlighed står på 0 % i 24 timer, bliver kæledyret »bragt på internat« (game over). Spillet med det kæledyr slutter, der er intet diplom, og du får en rapport om udfordringen.",
@@ -859,18 +859,18 @@ const da: Dictionary = {
             {
               heading: "4. Gratis og betalte funktioner, køb og refusion",
               items: [
-                "En families første nye kæledyr får en gratis uge: hele udfordringen i 7 dage fra fødslen, med alle billeder og videoer, uden betalingsoplysninger og uden automatisk betaling. Der er én gratis uge pr. familie. Hvis ingen køber udfordringen, sover kæledyret efter de 7 dage: dets behov står stille, og intet går tabt, indtil en forælder køber udfordringen, og det samme kæledyr fortsætter. Blandingshunde og huskatte, der blev oprettet gratis, før den gratis uge blev indført, forbliver gratis: et gratis kæledyr har intet 12-ugers-program og intet diplom, forælderen ser historikken for de seneste 7 dage, og kæledyret har et grundlæggende sæt billeder og videoer.",
+                "En families første nye kæledyr får en gratis uge: hele udfordringen i 7 dage fra fødslen, med alle billeder og videoer, uden betalingsoplysninger og uden automatisk betaling. Der er én gratis uge pr. familie. Hvis ingen køber udfordringen, sover kæledyret efter de 7 dage: dets behov står stille, og intet går tabt, indtil en forælder køber udfordringen, og det samme kæledyr fortsætter. Blandingshunde og huskatte, der blev oprettet gratis, før den gratis uge blev indført, forbliver gratis: et gratis kæledyr har intet 12-ugers-program og intet diplom, forælderen ser historikken for de seneste 7 dage, og kæledyret har et grundlæggende sæt billeder og videoer.",
                 "12-ugers-udfordringen er et engangskøb, ikke et abonnement (49,99 € i Slovenien; butikken viser prisen for dit land). I den nuværende version af appen kan du vælge den med alle racer, også blandingshunden og huskatten. Ét køb er én udfordring for ét kæledyr; hver ny udfordring med et nyt kæledyr er et nyt køb. Søskende der passer det samme kæledyr, betaler én gang.",
                 "En forælder kan opgradere en gratis blandingshund eller huskat, som nogen allerede passer, til udfordringen til samme pris og med det samme kæledyr. Det er ikke muligt efter game over eller for blandingshunde, der blev oprettet i en tidlig version af appen; appen viser, når det gælder. Et kæledyr i udfordringen (også et opgraderet kæledyr og en blandingshund eller huskat valgt til udfordringen) kan ikke skiftes tilbage til gratisplanen; kun en refusion bringer en blandingshund eller huskat tilbage dertil (se nedenfor).",
                 "En forælder køber i sin egen app via App Store eller Google Play; der er ingen køb i barnets app. Butikken behandler betalingen efter sine egne vilkår.",
                 "Du kan oprette et udfordringskæledyr før du køber. Indtil udfordringen er betalt, er spillet sat på pause: kæledyret venter trygt, dets behov falder ikke, og intet bliver værre. Når du køber, fortsætter spillet hvor det slap.",
-                "Refusioner håndteres af App Store og Google Play efter deres egne regler; anmod om den i den butik, hvor du købte. Hvis butikken refunderer et køb, før udfordringen er slut, sættes det kæledyrs spil på pause igen. Billeder og videoer, der er skabt efter købet, bliver. En blandingshund eller huskat, der var gratis før købet, sættes ikke på pause, men vender tilbage til gratisplanen: udfordringen slutter uden diplom, gratisplanens regler gælder igen, og kæledyret viser igen sit grundlæggende sæt billeder og videoer. Køber du senere udfordringen igen til det kæledyr, begynder nye 12 uger med det nye køb.",
+                "Refusioner håndteres af App Store og Google Play efter deres egne regler; anmod om den i den butik, hvor du købte. Hvis butikken refunderer et køb, før udfordringen er slut, sættes spillet med det kæledyr på pause igen. Billeder og videoer, der er oprettet efter købet, beholdes. En blandingshund eller huskat, der var gratis før købet, sættes ikke på pause, men vender tilbage til gratisplanen: udfordringen slutter uden diplom, gratisplanens regler gælder igen, og kæledyret viser igen sit grundlæggende sæt billeder og videoer. Køber du senere udfordringen igen til det kæledyr, begynder nye 12 uger med det nye køb.",
                 "Efter game over (internat) låser et køb ikke kæledyret op; en ny udfordring er et nyt kæledyr og et nyt køb.",
                 "Ønsker (ting til kæledyret når funktionen bliver tilgængelig): et barn kan ønske sig noget, men kun en forælder kan købe – i sin egen app. En købt ting hører til det kæledyr den blev købt til, og er kun til pynt – den påvirker ikke spillet, scoren eller diplomet. Efter game over, eller når kæledyret slettes, forbliver købet brugt og refunderes ikke. Hvis butikken refunderer købet, fjernes tingen (for godbidder: de ubrugte godbidder).",
                 "Hvis du sletter et kæledyr, et barn eller kontoen mens en købt udfordring stadig er i gang, forbliver købet brugt: det overføres ikke til et andet kæledyr, og sletning er ikke en refusion. Appen advarer dig først og beder dig bekræfte.",
                 "På petprep.si kan du købe et gavekort til 12-ugers-udfordringen og det printbare sæt Kæledyrsløftet (pdf). Betalingen går gennem Stripe Managed Payments: sælger er Link, en tjeneste fra Stripe, som opkræver moms, sender kvittering og faktura og håndterer spørgsmål om betaling og tvister; på din kontoudskrift står LINK.COM*. De betalingsbetingelser, der vises ved betalingen, gælder også. {distributor} sælger disse produkter på vegne af {company}; {company} er ansvarlig for gavekortet, koden, sættet og supporten.",
-                "Gavekort: ét gavekort er én 12-ugers-udfordring til ét kæledyr, med enhver art og race i appen. Du får koden på siden efter betalingen og på e-mail. Gavekortet gælder i 12 måneder fra købet. En forælder indløser det på petprep.si ved at logge ind på sin PetPrep-konto og tildeler derefter udfordringen til et kæledyr i appen; så begynder de 12 uger. En indløst udfordring udløber ikke.",
-                "Refusion af gavekort: et gavekort, der ikke er indløst, kan refunderes inden for 14 dage efter købet; skriv til {helloEmail} med ordrenummeret fra e-mailen. Et indløst gavekort refunderes ikke. I nogle tilfælde kan Link selv refundere et køb (inden for 60 dage). Efter enhver refusion virker koden ikke længere; var den allerede indløst, trækkes den købte udfordring tilbage som beskrevet ovenfor om refusioner. Dine lovbestemte forbrugerrettigheder berøres ikke.",
+                "Gavekort: ét gavekort er én 12-ugers-udfordring til ét kæledyr, med valgfri art og race i appen. Du får koden på siden efter betalingen og på e-mail. Gavekortet gælder i 12 måneder fra købet. En forælder indløser det på petprep.si ved at logge ind på sin PetPrep-konto og tildeler derefter udfordringen til et kæledyr i appen; så begynder de 12 uger. En indløst udfordring udløber ikke.",
+                "Refusion af gavekort: et gavekort, der ikke er indløst, kan refunderes inden for 14 dage efter købet; skriv til {helloEmail} med ordrenummeret fra e-mailen. Et indløst gavekort refunderes ikke. I nogle tilfælde kan Link selv refundere et køb (inden for 60 dage). Efter enhver refusion virker koden ikke længere; var den allerede indløst, trækkes den købte udfordring tilbage som beskrevet ovenfor om refusioner. Dine lovbestemte forbrugerrettigheder berøres ikke.",
                 "Kæledyrsløftet: du downloader pdf-filerne via linkene på siden efter betalingen og i e-mailen. Efter en refusion virker linkene ikke længere.",
                 "Købers e-mailadresse bruger vi kun til at sende koden eller linkene til sættet og til hjælp med ordren (privatlivspolitikken, punkt 2).",
               ],
@@ -897,7 +897,7 @@ const da: Dictionary = {
             {
               heading: "7. Notifikationer",
               paragraphs: [
-                "Hvis du tillader dem på enheden, sender appen pushnotifikationer: påmindelser til passeren, advarsler til forældre, når et kæledyr mangler mad, vand eller renlighed, og nyheder om sygdom, game over og udfordringens afslutning. En notifikations titel kan være kæledyrets navn, hvis du har givet det et; notifikationer indeholder aldrig barnets navn og sendes ikke i de stille timer. Du kan til enhver tid trække tilladelsen tilbage i enhedens indstillinger; uden notifikationer kan en passer gå glip af rutiner, hvilket påvirker spillet og scoren. Forældre får også påmindelser om den gratis uge (dagen før den slutter, når den slutter, 7 og 30 dage senere) og højst én gang pr. gratis kæledyr en påmindelse om udfordringen, når nogen har passet det på mindst 5 af dets første 7 dage.",
+                "Hvis du tillader dem på enheden, sender appen pushnotifikationer: påmindelser til passeren, advarsler til forældre, når et kæledyr mangler mad, vand eller renlighed, og nyheder om sygdom, game over og udfordringens afslutning. En notifikations titel kan være kæledyrets navn, hvis du har givet det et; notifikationer indeholder aldrig barnets navn og sendes ikke i de stille timer. Du kan til enhver tid trække tilladelsen tilbage i enhedens indstillinger; uden notifikationer kan en passer gå glip af rutiner, hvilket påvirker spillet og scoren. Forældre får også påmindelser om den gratis uge (dagen før den slutter, når den slutter, 7 og 30 dage senere) og højst én gang pr. gratis kæledyr en påmindelse om udfordringen, når nogen har passet det på mindst 5 af dets første 7 dage.",
               ],
             },
             {
@@ -1097,8 +1097,8 @@ const da: Dictionary = {
           id: "founder",
           heading: "Hvorfor jeg byggede PetPrep",
           paragraphs: [
-            "I juli 2026 døde vores mops Toja. Hun blev 16 år. Det var mest mig, der passede hende. Nu ønsker vores børn sig et nyt kæledyr.",
-            "En bil prøvekører vi, før vi køber den. En hund aldrig.",
+            "I juli 2026 døde vores mops Toja. Hun blev 16 år. Det var mest mig, der passede hende. Nu ønsker vores børn sig et nyt kæledyr.",
+            "En bil prøvekører vi, før vi køber den. Det gør vi aldrig med en hund.",
             "Jeg laver software. Så i stedet for at sige ja eller nej byggede jeg en test til dem: 12 ugers omsorg for et kæledyr, før det rigtige kommer.",
             "Derhjemme slog det hurtigt an. En ven af mine børn sagde på besøg: »Vi kunne gå tur med dit kæledyr.« Nu er det vores hashtag: [#walkyourpet](page:walkyourpet). En morgen klokken 8 var et af børnene ved at tage sko på. Jeg spurgte: »Hvor skal du hen?« »En tur. Med hunden.« Vi har ingen hund. Hunden bor i telefonen. Skridtene er ægte.",
             "Næste gang et barn siger »Jeg lover det«, så svar: »Vis mig det. Tolv uger.«",

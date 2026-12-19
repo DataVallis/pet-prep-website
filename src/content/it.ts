@@ -23,7 +23,7 @@ const it: Dictionary = {
   nav: { home: "Home", menu: "Menu", close: "Chiudi menu", skip: "Vai al contenuto" },
   lang: { label: "Lingua", switchTo: "Cambia lingua" },
   cta: {
-    primary: "Provalo gratis per 7 giorni",
+    primary: "Provalo gratis per 7 giorni",
     secondary: "Scopri come funziona",
     earlyAccess: "Richiedi l’accesso anticipato",
     earlyAccessSubject: "Accesso anticipato a PetPrep",
@@ -44,7 +44,7 @@ const it: Dictionary = {
     screensNote: "Le schermate dell’app mostrate su questo sito sono anteprime del prodotto; l’app definitiva potrebbe essere leggermente diversa.",
     perPet: "per animale",
     free: "Gratis",
-    trialPeriod: "per 7 giorni",
+    trialPeriod: "per 7 giorni",
     notFoundTitle: "Questa pagina è scappata dal guinzaglio.",
     notFoundText: "La pagina che cerchi non esiste o è stata spostata.",
     notFoundCta: "Torna alla home page",
@@ -78,7 +78,7 @@ const it: Dictionary = {
   pricingPlans: {
     free: {
       name: "Prima settimana gratis",
-      text: "Il primo animale della tua famiglia parte con la sfida completa, gratis per 7 giorni. Nessuna carta richiesta.",
+      text: "Il primo animale della tua famiglia parte con la sfida completa, gratis per 7 giorni. Nessuna carta richiesta.",
       features: [
         "Qualsiasi razza e colore di cane o gatto, anche un meticcio",
         "Cura quotidiana con conseguenze reali",
@@ -124,9 +124,9 @@ const it: Dictionary = {
     forBreed: "Accesso anticipato per la razza: {mid}",
   },
   appPrompt: {
-    default: { title: "I tuoi figli ti chiedono un animale?", text: "Fagli prima accudire un cane o un gatto IA realistico nell’app PetPrep: pappa, passeggiate e pulizia, ogni giorno. I primi 7 giorni sono gratis." },
+    default: { title: "Tuo figlio ti chiede un animale?", text: "Fagli prima accudire un cane o un gatto IA realistico nell’app PetPrep: nutrirlo, portarlo a spasso e pulire, ogni giorno. I primi 7 giorni sono gratis." },
     breed: { title: "Stai pensando a questa razza?", text: "Vivi con lei per 12 settimane nell’app PetPrep prima di decidere: con il suo reale bisogno di movimento, le sue cure e la sua routine quotidiana." },
-    care: { title: "Hai figli? Falli allenare a prendersi cura di un animale.", text: "Nell’app PetPrep tuo figlio accudisce ogni giorno un cane o un gatto IA realistico: il cibo giusto, acqua, passeggiate e pulizia. Così impara cosa può mangiare un animale prima di passargli qualcosa sotto il tavolo. I primi 7 giorni sono gratis." },
+    care: { title: "Hai figli? Falli allenare a prendersi cura di un animale.", text: "Nell’app PetPrep tuo figlio accudisce ogni giorno un cane o un gatto IA realistico: il cibo giusto, l’acqua, le passeggiate e la pulizia. Così impara cosa può mangiare un animale prima di passargli qualcosa sotto il tavolo. I primi 7 giorni sono gratis." },
     button: "Avvisami all’uscita",
     barText: "I tuoi figli ti chiedono un animale?",
     barButton: "Clicca qui",
@@ -151,7 +151,7 @@ const it: Dictionary = {
       title: "Pronti per un animale. Al suo fianco per tutta la vita.",
       lead:
         "Prima che a casa arrivi un animale vero, tuo figlio si prende cura per 12 settimane di un animale IA realistico: gli dà da mangiare, pulisce e fa passeggiate vere. Ogni giorno vedi se è davvero pronto.",
-      trust: ["Primi 7 giorni gratis, senza carta", "Niente pubblicità, niente chat con sconosciuti", "Nessuna email per i bambini"],
+      trust: ["Primi 7 giorni gratis, senza carta", "Niente pubblicità, niente chat con sconosciuti", "Per i bambini non serve l’email"],
     },
     phone: {
       petName: "Luna",
@@ -239,7 +239,7 @@ const it: Dictionary = {
         },
       ],
       how: "Come iniziare: crea un account come genitore, aggiungi te stesso come profilo di chi si prende cura dell’animale e accedi con il codice di 6 cifre, sullo stesso telefono o su un altro.",
-      note: "Disponibile oggi: la sfida di 12 settimane con qualsiasi razza di cane o gatto del [registro degli animali](page:animals), anche con il cane meticcio e il gatto domestico. I primi 7 giorni sono gratis.",
+      note: "Disponibile oggi: la sfida di 12 settimane con qualsiasi razza di cane o gatto del [registro degli animali](page:animals), anche con il cane meticcio e il gatto domestico. I primi 7 giorni sono gratis.",
       link: "Come usare PetPrep da solo",
     },
     after: {
@@ -269,7 +269,7 @@ const it: Dictionary = {
     },
     pricing: { eyebrow: "Prezzi", title: "Prezzi semplici ed equi." },
     faq: { title: "Le domande dei genitori", link: "Tutte le domande" },
-    final: { title: "Pronti per un animale?", text: "Scoprilo in 12 settimane. I primi 7 giorni sono gratis, su iPhone o Android." },
+    final: { title: "Pronti per un animale?", text: "Scoprilo in 12 settimane. I primi 7 giorni sono gratis, su iPhone o Android." },
   },
   pages: {
     howItWorks: {
@@ -288,7 +288,7 @@ const it: Dictionary = {
           heading: "Dal primo tocco al certificato",
           items: [
             { title: "Il genitore crea la famiglia", text: "Ti registri con Google, Apple o la tua email. Aggiungi ogni figlio con un soprannome e, se vuoi, l’anno di nascita. È tutto ciò che chiediamo su tuo figlio." },
-            { title: "Tu scegli l’animale", text: "Scegli razza e colore (anche un meticcio con il suo aspetto) e da dove arriva l’animale: adottato in un rifugio o comprato da un allevatore. Ogni nuovo animale arriva come cucciolo o gattino. Il primo animale della tua famiglia è gratis per 7 giorni." },
+            { title: "Tu scegli l’animale", text: "Scegli razza e colore (anche un meticcio con il suo aspetto) e da dove arriva l’animale: adottato in un rifugio o comprato da un allevatore. Ogni nuovo animale arriva come cucciolo o gattino. Il primo animale della tua famiglia è gratis per 7 giorni." },
             { title: "Tuo figlio accede con un codice", text: "Ricevi un codice di 6 cifre valido per 15 minuti. Tuo figlio lo digita sul suo telefono: niente email e niente password. Telefono perso? Lo disconnetti da tutti i dispositivi con un tocco." },
             { title: "Il Contratto di responsabilità", text: "Tuo figlio firma una promessa con un dito. La firma è la nascita dell’animale: i bisogni iniziano a contare da quel momento, quindi non si perde nulla se firma più tardi." },
             { title: "Dodici settimane di cure", text: "Pasti nelle fasce giuste, acqua fresca, pulizia e una passeggiata quotidiana con passi veri, più addestramento, gioco e le cure di cui la razza ha bisogno. Crescendo, i suoi bisogni cambiano." },
@@ -483,13 +483,13 @@ const it: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Prezzi – 7 giorni gratis, poi 49,99 € per la sfida di 12 settimane",
+        title: "Prezzi – 7 giorni gratis, poi 49,99 € per la sfida di 12 settimane",
         description:
-          "Il primo animale della tua famiglia è gratis per 7 giorni, senza carta. La sfida PetPrep di 12 settimane costa 49,99 € per animale con un acquisto unico, e la settimana gratis vale come parte di essa. Un solo prezzo per fratelli e sorelle che condividono un animale.",
+          "Il primo animale della tua famiglia è gratis per 7 giorni, senza carta. La sfida PetPrep di 12 settimane costa 49,99 € per animale con un acquisto unico, e la settimana gratis è già compresa. Un solo prezzo per fratelli e sorelle che condividono un animale.",
       },
       eyebrow: "Prezzi",
       title: "Prezzi semplici ed equi.",
-      lead: "Inizia con 7 giorni gratis, senza carta. Acquista la sfida di 12 settimane quando sei pronto: lo stesso animale continua e la settimana gratis conta come la prima delle 12.",
+      lead: "Inizia con 7 giorni gratis, senza carta. Acquista la sfida di 12 settimane quando sei pronto: lo stesso animale continua e la settimana gratis conta come la prima delle 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -497,7 +497,7 @@ const it: Dictionary = {
           id: "wishes",
           heading: "Desideri — oggetti per il tuo animale",
           intro:
-            "Nell’app tuo figlio chiede cose per il suo animale; tu decidi e acquisti. Tuo figlio non vede mai un prezzo. Le cose cambiano solo l’aspetto: mai i bisogni, il Care Score o il certificato. Disponibili anche durante la settimana gratis e per gli animali gratuiti che le famiglie hanno già.",
+            "Nell’app tuo figlio chiede degli oggetti per il suo animale; tu decidi e acquisti. Tuo figlio non vede mai un prezzo. Gli oggetti cambiano solo l’aspetto: mai i bisogni, il Care Score o il certificato. Disponibili anche durante la settimana gratis e per gli animali gratuiti che le famiglie hanno già.",
           head: ["Oggetto", "Prezzo"],
           rows: [
             ["Cuccia (gatto: cestino)", "5,99 €"],
@@ -525,17 +525,17 @@ const it: Dictionary = {
           type: "faq",
           heading: "Domande sui prezzi",
           items: [
-            { q: "La settimana gratis è davvero gratis?", a: "Sì. Il primo animale della tua famiglia riceve la sfida completa di 12 settimane gratis per i primi 7 giorni: qualsiasi razza, tutte le immagini e i video, passeggiate vere e il pannello per i genitori. Non serve nessuna carta e nulla viene addebitato automaticamente. Una settimana gratis per famiglia." },
-            { q: "Cosa succede dopo i 7 giorni?", a: "Se non acquisti, l’animale si addormenta: i suoi bisogni si fermano e non si perde nulla. A tuo figlio non viene mai chiesto di pagare. Quando acquisti la sfida (49,99 €, una volta sola, nessun abbonamento), lo stesso animale si sveglia e continua, e la settimana gratis conta come settimana 1 delle 12. Alla fine della settimana ricevi un resoconto e un’anteprima del certificato." },
+            { q: "La settimana gratis è davvero gratis?", a: "Sì. Il primo animale della tua famiglia riceve la sfida completa di 12 settimane gratis per i primi 7 giorni: qualsiasi razza, tutte le immagini e i video, passeggiate vere e il pannello per i genitori. Non serve nessuna carta e nulla viene addebitato automaticamente. Una settimana gratis per famiglia." },
+            { q: "Cosa succede dopo i 7 giorni?", a: "Se non acquisti, l’animale si addormenta: i suoi bisogni si fermano e non si perde nulla. A tuo figlio non viene mai chiesto di pagare. Quando acquisti la sfida (49,99 €, una volta sola, nessun abbonamento), lo stesso animale si sveglia e continua, e la settimana gratis conta come settimana 1 delle 12. Alla fine della settimana ricevi un resoconto e un’anteprima del certificato." },
             { q: "Cosa include la sfida?", a: "Razze impegnative come il [border collie](breed:border_collie), gli stati d’animo del tuo animale in video creati con l’IA, il Certificato di responsabilità alla fine e l’accesso per entrambi i genitori. Puoi sceglierla anche con il cane meticcio o il gatto domestico." },
-            { q: "Possiamo passare alla sfida con l’animale gratuito che mio figlio ha già?", a: "Sì. Le famiglie che hanno ricevuto un cane meticcio o un gatto domestico gratuito prima che la settimana gratis lo sostituisse lo tengono gratis e possono passarlo alla sfida finché è ancora in gioco. Nell’app per i genitori, avvia la sfida dalla scheda di tuo figlio. L’animale resta lo stesso: nome, aspetto, età e comandi imparati. Le 12 settimane, il Care Score e il certificato contano dall’acquisto; i giorni precedenti restano nella cronologia, segnati come «prima della sfida», e non contano. Il prezzo è lo stesso: 49,99 €, una volta sola, nessun abbonamento. I cani meticci creati in una delle prime versioni dell’app non si possono passare alla sfida; l’app ti avvisa se è il caso del tuo." },
+            { q: "Possiamo passare alla sfida con l’animale gratuito che mio figlio ha già?", a: "Sì. Le famiglie che hanno ricevuto un cane meticcio o un gatto domestico gratuito prima che la settimana gratis lo sostituisse lo tengono gratis e possono passarlo alla sfida finché è ancora in gioco. Nell’app per i genitori, avvia la sfida dalla scheda di tuo figlio. L’animale resta lo stesso: nome, aspetto, età e comandi imparati. Le 12 settimane, il Care Score e il certificato contano dall’acquisto; i giorni precedenti restano nella cronologia, segnati come «prima della sfida», e non contano. Il prezzo è lo stesso: 49,99 €, una volta sola, nessun abbonamento. I cani meticci creati in una delle prime versioni dell’app non si possono passare alla sfida; l’app ti avvisa se è il caso del tuo." },
             { q: "Un animale della sfida può tornare al piano gratuito?", a: "Non a scelta. Un cane meticcio o un gatto domestico torna al piano gratuito solo se lo store rimborsa l’acquisto; la sfida allora termina, senza certificato. Se in seguito acquisti di nuovo la sfida, iniziano 12 nuove settimane." },
-            { q: "L’app mi spingerà a comprare?", a: "No. Durante la settimana gratis vedi nella tua app quanti giorni restano. I promemoria arrivano solo ai genitori: il giorno prima della fine della settimana, alla fine, 7 giorni dopo e 30 giorni dopo, poi mai più, e mai nelle ore di quiete. Tuo figlio non vede mai prezzi, conti alla rovescia o promemoria." },
+            { q: "L’app mi spingerà a comprare?", a: "No. Durante la settimana gratis vedi nella tua app quanti giorni restano. I promemoria arrivano solo ai genitori: il giorno prima della fine della settimana, alla fine, 7 giorni dopo e 30 giorni dopo, poi mai più, e mai nelle ore di quiete. Tuo figlio non vede mai prezzi, conti alla rovescia o promemoria." },
             { q: "I fratelli pagano due volte?", a: "No. I bambini che condividono un animale pagano un solo prezzo. Un secondo animale in famiglia è una sfida a parte." },
             { q: "Come si paga?", a: "Nell’app, tramite App Store o Google Play. I rimborsi sono gestiti dal tuo account dello store." },
             { q: "Cosa sono i Desideri? Mio figlio può comprare qualcosa da solo?", a: "Tuo figlio può chiedere una cuccia, le ciotole, un gioco o dei premi per il suo animale, con al massimo tre richieste aperte alla volta. Ricevi una notifica e decidi se comprarlo o scegliere «Non ora». Tuo figlio non vede mai i prezzi e non può comprare nulla nell’app per bambini." },
             { q: "Gli oggetti acquistati rendono il gioco più facile?", a: "No. Gli oggetti sono solo estetici. Non cambiano mai i bisogni, il Care Score o il certificato, e nei Desideri non ci sono veterinari né medicine: mai «paga per salvare il tuo animale»." },
-            { q: "Vale lo stesso per gli adulti?", a: "Sì. Se usi PetPrep da solo per provare una razza, vale lo stesso: i primi 7 giorni sono gratis e la sfida di 12 settimane costa 49,99 € per animale." },
+            { q: "Vale lo stesso per gli adulti?", a: "Sì. Se usi PetPrep da solo per provare una razza, vale lo stesso: i primi 7 giorni sono gratis e la sfida di 12 settimane costa 49,99 € per animale." },
           ],
         },
       ],
@@ -562,7 +562,7 @@ const it: Dictionary = {
             { q: "I fratelli possono condividere un animale?", a: "Sì. Ogni bambino firma il proprio contratto, ogni azione viene attribuita a chi l’ha fatta e ciascuno ottiene il proprio Care Score equo." },
             { q: "E la scuola e l’ora di andare a letto?", a: "Imposta le ore di silenzio. L’animale rallenta, non viene inviato nulla e i pasti che cadono interamente nelle ore di silenzio spettano a te." },
             { q: "Fa paura ai bambini?", a: "No. Le conseguenze sono vere ma delicate: l’animale va dal veterinario o al rifugio, mai niente di cruento, e c’è sempre un nuovo inizio." },
-            { q: "Quali animali sono disponibili?", a: "Oggi [cani](species:dog) e [gatti](species:cat): la sfida di 12 settimane con qualsiasi razza del [registro degli animali](page:animals), che riporta anche i loro bisogni con le fonti, oppure con un cane meticcio o un gatto domestico. Il primo animale della tua famiglia è gratis per 7 giorni. Altre specie sono in programma." },
+            { q: "Quali animali sono disponibili?", a: "Oggi [cani](species:dog) e [gatti](species:cat): la sfida di 12 settimane con qualsiasi razza del [registro degli animali](page:animals), che riporta anche i loro bisogni con le fonti, oppure con un cane meticcio o un gatto domestico. Il primo animale della tua famiglia è gratis per 7 giorni. Altre specie sono in programma." },
             { q: "In quali lingue è disponibile?", a: "L’app è in inglese e sloveno; questo sito è in 15 lingue. Altre lingue arriveranno nell’app man mano che PetPrep sarà lanciato in nuovi Paesi." },
             { q: "Cosa succede quando prendiamo un animale vero?", a: "«Il mio animale vero» sarà una parte separata dell'app per il vostro animale vero. Potrete usarla senza fare la sfida di 12 settimane, e l'animale virtuale resta. È in programma." },
             { q: "Mio figlio può giocare con l’animale?", a: "Sì. Nella sfida di 12 settimane tuo figlio può giocare a palla o fare le coccole quando vuole, e un gatto insegue una canna con le piume. Il gioco migliora l’umore dell’animale ma non cambia mai il Care Score." },
@@ -602,12 +602,12 @@ const it: Dictionary = {
           head: ["Fonte di ricavo", "Modello", "Stato"],
           rows: [
             [
-        "Prova gratuita di 7 giorni",
-        "Primo animale della famiglia, sfida completa, senza carta; poi 49,99 € (acquisizione)",
+        "Prova gratuita di 7 giorni",
+        "Primo animale della famiglia, sfida completa, senza carta; poi 49,99 € (acquisizione)",
         "Nell’app",
       ],
             ["Sfida PetPrep di 12 settimane", "49,99 € per animale, acquisto una tantum", "Deciso"],
-            ["Desideri — oggetti per l’animale (solo estetici)", "Acquisti in-app: 5,99 € per oggetto, premietti 2,99 € per 10, pacchetto 15,99 €; anche durante la settimana gratis", "Sviluppato, acquisto nello store a breve"],
+            ["Desideri — oggetti per l’animale (solo estetici)", "Acquisti in-app: 5,99 € per oggetto, premietti 2,99 € per 10, pacchetto 15,99 €; anche durante la settimana gratis", "Sviluppato, acquisto nello store a breve"],
             ["Offerte dei partner", "Commissioni da negozi, assicurazioni, veterinari ed educatori cinofili", "In programma"],
             ["Assistente IA per l’animale vero", "Abbonamento", "In programma"],
             ["Test del DNA per cani e gatti", "Vendita dei test e commissioni dei partner", "In programma"],
@@ -680,9 +680,9 @@ const it: Dictionary = {
                 "Le pagine «Quanto lavoro è un cane?» e il quiz delle razze «Quale razza fa per te?» (questo sito web): se inserisci la tua email e spunti la casella del consenso, conserviamo il tuo indirizzo email, il momento e il testo del consenso, dove l’hai lasciato (calcolatore o risultato del quiz), la pagina, la razza scelta, se hai guardato un cane o un cucciolo, il risultato del quiz (fino a tre razze) e le tue risposte alle domande, la lingua della pagina, i parametri UTM del link con cui sei arrivato (se ne aveva), il sito da cui provieni (solo il nome host) e quante volte e quando hai inserito l’indirizzo l’ultima volta. Non conserviamo il tuo indirizzo IP né il tuo nome. Teniamo i dati sul nostro server nell’UE finché non ne chiedi la cancellazione. Il riepilogo stampabile viene creato nel tuo browser e non viene inviato da nessuna parte.",
                 "Riscatto di un buono regalo (questo sito): il genitore accede con Google, Apple oppure con email e password. Con email e password, il nostro server le verifica rispetto all’account genitore esistente e non conserva mai la password in chiaro; da Google o Apple riceviamo solo l’identificativo dell’account e non conserviamo altri loro dati. Un token di accesso di breve durata resta nella memoria del browser per al massimo 15 minuti. Durante il passaggio a Google o Apple e il ritorno, due voci (petprep.signin e petprep.webSession.handoff) esistono solo nello storage di sessione di questa scheda del browser. Vengono eliminate non appena la pagina di ritorno le legge e, altrimenti, alla chiusura della scheda; il passaggio di consegne è accettato solo entro 60 secondi. Dopo la disconnessione o la chiusura della scheda non resta memorizzato nulla nel browser. Sul nostro server restano solo registrazioni tecniche di breve durata: una traccia del token di accesso (ID dell’account e orari, senza nome né email) che viene eliminata automaticamente circa due giorni dopo la scadenza, e contatori di limitazione (tentativi falliti per account in forma hash per 15 minuti; richieste per indirizzo di rete per al massimo un’ora).",
                 "Acquisti su questo sito (buono regalo, La promessa dell’animale): paghi su una pagina di pagamento Stripe. Inserisci i dati della carta o di un altro metodo di pagamento direttamente presso Stripe; noi non li vediamo né li conserviamo mai. Da Stripe riceviamo e conserviamo il tuo indirizzo email, il nome e il paese, il prodotto, l’importo IVA inclusa, la valuta, la lingua dell’acquisto, gli identificativi di pagamento di Stripe e il momento del pagamento, del rimborso o della contestazione, oltre al nostro numero d’ordine. Usiamo il tuo indirizzo email per inviarti il codice del buono o i link per scaricare il kit e per l’assistenza sull’ordine, non per le novità: l’acquisto non ti iscrive a nessuna mailing list. Il codice di un buono è conservato solo in forma hash e cifrata, insieme a quando e in quale famiglia è stato riscattato.",
-                "«Come hai conosciuto PetPrep?» (app): una domanda facoltativa alla registrazione, oppure una sola volta più tardi nella dashboard dei genitori. Conserviamo la risposta scelta (per esempio amici o famiglia, Instagram, scuola o asilo, motore di ricerca), una breve nota di massimo 60 caratteri solo per «Altro» o «Pubblicità», e l’ora della risposta. La domanda viene posta solo ai genitori.",
-                "Aperture della dashboard (app): quando un genitore apre la dashboard dei genitori, registriamo l’ora e cosa l’ha aperta (avvio dell’app, ritorno nell’app o tocco su una notifica), al massimo una volta ogni 30 minuti. Così capiamo se i genitori usano davvero PetPrep durante la sfida. Le registrazioni non contengono dati sul bambino e vengono cancellate automaticamente dopo 400 giorni.",
-                "«Abbiamo un animale vero» (app, in preparazione): se apri questa sezione, registriamo la prima e l’ultima volta che l’hai aperta. Se rispondi, conserviamo il prezzo scelto (solo gratis, 2,99 € o 5,99 € al mese) e, solo se spunti «Avvisami quando sarà disponibile», l’indirizzo email da avvisare. Lì non si vende nulla. Puoi ritirare l’avviso in qualsiasi momento nello stesso punto dell’app.",
+                "«Come hai conosciuto PetPrep?» (app): una domanda facoltativa alla registrazione, oppure una sola volta più tardi nel pannello per i genitori. Conserviamo la risposta scelta (per esempio amici o famiglia, Instagram, scuola o asilo, motore di ricerca), una breve nota di massimo 60 caratteri solo per «Altro» o «Pubblicità», e l’ora della risposta. La domanda viene posta solo ai genitori.",
+                "Aperture del pannello (app): quando un genitore apre il pannello per i genitori, registriamo l’ora e cosa l’ha aperta (avvio dell’app, ritorno nell’app o tocco su una notifica), al massimo una volta ogni 30 minuti. Così capiamo se i genitori usano davvero PetPrep durante la sfida. Le registrazioni non contengono dati sul bambino e vengono cancellate automaticamente dopo 400 giorni.",
+                "«Abbiamo un animale vero» (app, in preparazione): se apri questa sezione, registriamo la prima e l’ultima volta che l’hai aperta. Se rispondi, conserviamo il prezzo scelto (solo gratis, 2,99 € o 5,99 € al mese) e, solo se spunti «Avvisami quando sarà disponibile», l’indirizzo email da avvisare. Lì non si vende nulla. Puoi ritirare l’avviso in qualsiasi momento nello stesso punto dell’app.",
               ],
             },
             {
@@ -732,7 +732,7 @@ const it: Dictionary = {
                 "Per inviarti via email novità e consigli di PetPrep se hai inserito la tua email e spuntato la casella del consenso nelle pagine «Quanto lavoro è un cane?» o nel quiz delle razze (consenso: puoi annullare l’iscrizione in ogni messaggio e chiedere in qualsiasi momento la cancellazione dei dati).",
                 "Per capire come i visitatori usano questo sito web, con Google Analytics, solo se consenti i cookie analitici (consenso: puoi modificarlo in qualsiasi momento in Impostazioni dei cookie).",
                 "Per vendere e consegnare gli acquisti fatti su questo sito (invio del codice del buono o del kit, assistenza, rimborsi e contestazioni) (esecuzione di un contratto) e per conservare la documentazione degli ordini richiesta dalla legge (obbligo legale).",
-                "Per capire se PetPrep è utile e come le famiglie lo trovano: la risposta a «Come hai conosciuto PetPrep?», le aperture della dashboard e le risposte in «Abbiamo un animale vero» (interesse legittimo; la domanda è facoltativa e guardiamo i dati solo come totali).",
+                "Per capire se PetPrep è utile e come le famiglie lo trovano: la risposta a «Come hai conosciuto PetPrep?», le aperture del pannello e le risposte in «Abbiamo un animale vero» (interesse legittimo; la domanda è facoltativa e guardiamo i dati solo come totali).",
                 "Per avvisarti quando «Abbiamo un animale vero» sarà disponibile, se hai spuntato «Avvisami quando sarà disponibile» (consenso – puoi revocarlo in qualsiasi momento nell’app).",
               ],
             },
@@ -769,7 +769,7 @@ const it: Dictionary = {
               heading: "10. Per quanto tempo conserviamo i dati",
               paragraphs: [
                 "Conserviamo i tuoi dati finché il tuo account esiste. Quando elimini il profilo di un bambino o il tuo account nell’app, i dati vengono eliminati immediatamente e non possono essere recuperati; escono automaticamente dai nostri backup crittografati entro 35 giorni al massimo. I dati che dobbiamo conservare per legge (per esempio per gli acquisti) vengono conservati per il periodo previsto dalla legge. Le segnalazioni di errore dell’app vengono eliminate automaticamente dopo 30 giorni.",
-                "Gli ordini sul sito (l’ordine e l’indirizzo email, il nome e il paese dell’acquirente) sono conservati finché servono per la consegna, l’assistenza, i rimborsi e le contestazioni, e per il tempo richiesto dalle norme contabili e fiscali. Le aperture della dashboard vengono cancellate dopo 400 giorni. Le risposte a «Come hai conosciuto PetPrep?» e in «Abbiamo un animale vero» sono conservate finché esiste il tuo account; l’indirizzo email per l’avviso viene cancellato non appena ritiri l’avviso o elimini l’account.",
+                "Gli ordini sul sito (l’ordine e l’indirizzo email, il nome e il paese dell’acquirente) sono conservati finché servono per la consegna, l’assistenza, i rimborsi e le contestazioni, e per il tempo richiesto dalle norme contabili e fiscali. Le aperture del pannello vengono cancellate dopo 400 giorni. Le risposte a «Come hai conosciuto PetPrep?» e in «Abbiamo un animale vero» sono conservate finché esiste il tuo account; l’indirizzo email per l’avviso viene cancellato non appena ritiri l’avviso o elimini l’account.",
               ],
             },
             {
@@ -848,7 +848,7 @@ const it: Dictionary = {
             {
               heading: "3. La sfida di 12 settimane, il Care Score e il certificato",
               items: [
-                "La sfida dura 12 settimane (84 giorni di programma) e inizia con l’acquisto oppure, per un animale con la settimana gratis, alla sua nascita (quando viene firmato il contratto); la settimana gratis conta nelle 12 settimane. Ogni accuditore ha la propria conclusione. Il tempo in cui il gioco attende un pagamento non conta nelle 12 settimane. Se passi un animale gratuito alla sfida, le 12 settimane iniziano con l’acquisto; l’età dell’animale non si azzera e i giorni prima dell’acquisto restano visibili nella cronologia, segnati come «prima della sfida», ma non contano né nelle 12 settimane né per il Care Score o il certificato.",
+                "La sfida dura 12 settimane (84 giorni di programma) e inizia con l’acquisto oppure, per un animale con la settimana gratis, alla sua nascita (quando viene firmato il contratto); la settimana gratis conta nelle 12 settimane. Ogni persona che si prende cura dell’animale ha la propria conclusione. Il tempo in cui il gioco attende un pagamento non conta nelle 12 settimane. Se passi un animale gratuito alla sfida, le 12 settimane iniziano con l’acquisto; l’età dell’animale non si azzera e i giorni prima dell’acquisto restano visibili nella cronologia, segnati come «prima della sfida», ma non contano né nelle 12 settimane né per il Care Score o il certificato.",
                 "Il Care Score (0–100) indica quale quota delle routine previste (cibo, acqua, pulizia, passeggiata, una sessione di addestramento) è stata svolta personalmente da chi si prende cura dell’animale; ogni malattia dell’animale lo abbassa. Il tempo in cui il gioco è fermo, l’animale è dal veterinario e le ore di silenzio non contano mai contro chi se ne prende cura.",
                 "Dopo 12 settimane viene registrato un punteggio finale, che in seguito non cambia; le cure dopo la sfida non lo influenzano. Con un punteggio di 70 o più puoi creare nell’app un Certificato di responsabilità (PDF); sotto 70 ricevi un resoconto della sfida.",
                 "Se cibo, acqua o pulizia restano allo 0% per 24 ore, l’animale viene «portato al rifugio» (fine del gioco). Il gioco con quell’animale termina, non c’è nessun certificato e ricevi un resoconto della sfida.",
@@ -859,7 +859,7 @@ const it: Dictionary = {
             {
               heading: "4. Funzioni gratuite e a pagamento, acquisti e rimborsi",
               items: [
-                "Il primo nuovo animale di una famiglia riceve una settimana gratis: la sfida completa per 7 giorni dalla nascita, con tutte le immagini e i video, senza dati di pagamento e senza addebito automatico. C’è una settimana gratis per famiglia. Se nessuno acquista la sfida, dopo i 7 giorni l’animale dorme: i suoi bisogni si fermano e non si perde nulla, finché un genitore non acquista la sfida e lo stesso animale continua. I cani meticci e i gatti domestici creati gratis prima dell’introduzione della settimana gratis restano gratuiti: un animale gratuito non ha il programma di 12 settimane né il certificato; il genitore vede la cronologia degli ultimi 7 giorni e l’animale ha un set di base di immagini e video.",
+                "Il primo nuovo animale di una famiglia riceve una settimana gratis: la sfida completa per 7 giorni dalla nascita, con tutte le immagini e i video, senza dati di pagamento e senza addebito automatico. C’è una settimana gratis per famiglia. Se nessuno acquista la sfida, dopo i 7 giorni l’animale dorme: i suoi bisogni si fermano e non si perde nulla, finché un genitore non acquista la sfida e lo stesso animale continua. I cani meticci e i gatti domestici creati gratis prima dell’introduzione della settimana gratis restano gratuiti: un animale gratuito non ha il programma di 12 settimane né il certificato; il genitore vede la cronologia degli ultimi 7 giorni e l’animale ha un set di base di immagini e video.",
                 "La sfida PetPrep di 12 settimane è un acquisto una tantum, non un abbonamento (49,99 € in Slovenia; lo store mostra il prezzo per il tuo Paese). Nella versione attuale dell’app puoi sceglierla con qualsiasi razza, anche con il cane meticcio e il gatto domestico. Un acquisto corrisponde a una sfida per un animale; ogni nuova sfida con un nuovo animale è un nuovo acquisto. I fratelli che si prendono cura dello stesso animale pagano una sola volta.",
                 "Un genitore può passare alla sfida un cane meticcio o un gatto domestico gratuito di cui qualcuno si prende già cura, allo stesso prezzo e con lo stesso animale. Non è possibile dopo la fine del gioco né per i cani meticci creati in una prima versione dell’app; l’app lo indica quando è il caso. Un animale della sfida (anche uno passato alla sfida e un cane meticcio o gatto domestico scelto per la sfida) non può tornare al piano gratuito; solo un rimborso riporta lì un cane meticcio o un gatto domestico (vedi sotto).",
                 "Il genitore acquista nella propria app tramite App Store o Google Play; nell’app del bambino non ci sono acquisti. Lo store elabora il pagamento secondo le proprie condizioni.",
@@ -870,7 +870,7 @@ const it: Dictionary = {
                 "Se elimini un animale, un bambino o l’account mentre una sfida acquistata è ancora in corso, l’acquisto resta utilizzato: non passa a un altro animale e l’eliminazione non è un rimborso. L’app ti avvisa prima e ti chiede di confermare.",
                 "Su petprep.si puoi acquistare un buono regalo per la sfida di 12 settimane e il kit stampabile La promessa dell’animale (PDF). Il pagamento avviene tramite Stripe Managed Payments: il venditore è Link, un servizio di Stripe, che applica l’IVA, invia ricevuta e fattura e gestisce le domande sui pagamenti e le contestazioni; sull’estratto conto vedi LINK.COM*. Valgono anche le condizioni di pagamento mostrate alla cassa. {distributor} vende questi prodotti per conto di {company}; del buono, del codice, del kit e dell’assistenza risponde {company}.",
                 "Buono regalo: un buono è una sfida di 12 settimane per un animale, con qualsiasi specie e razza dell’app. Ricevi il codice sulla pagina dopo il pagamento e via email. Il buono è valido 12 mesi dall’acquisto. Un genitore lo riscatta su petprep.si accedendo al proprio account PetPrep e poi assegna la sfida a un animale nell’app; da quel momento partono le 12 settimane. Una sfida riscattata non scade.",
-                "Rimborso del buono: un buono non riscattato può essere rimborsato entro 14 giorni dall’acquisto; scrivi a {helloEmail} indicando il numero d’ordine dell’email. Un buono riscattato non viene rimborsato. In alcuni casi Link può rimborsare un acquisto di sua iniziativa (entro 60 giorni). Dopo qualsiasi rimborso il codice non funziona più; se era già stato riscattato, la sfida acquistata viene ritirata come descritto sopra per i rimborsi. I tuoi diritti di legge come consumatore restano invariati.",
+                "Rimborso del buono: un buono non riscattato può essere rimborsato entro 14 giorni dall’acquisto; scrivi a {helloEmail} indicando il numero d’ordine dell’email. Un buono riscattato non viene rimborsato. In alcuni casi Link può rimborsare un acquisto di sua iniziativa (entro 60 giorni). Dopo qualsiasi rimborso il codice non funziona più; se era già stato riscattato, la sfida acquistata viene ritirata come descritto sopra per i rimborsi. I tuoi diritti di consumatore previsti dalla legge restano invariati.",
                 "La promessa dell’animale: scarichi i file PDF dai link della pagina dopo il pagamento e dall’email. Dopo un rimborso i link non funzionano più.",
                 "Usiamo l’indirizzo email dell’acquirente solo per inviare il codice o i link del kit e per l’assistenza sull’ordine (informativa sulla privacy, sezione 2).",
               ],
@@ -897,7 +897,7 @@ const it: Dictionary = {
             {
               heading: "7. Notifiche",
               paragraphs: [
-                "Se le consenti sul dispositivo, l’app invia notifiche push: promemoria all’accuditore, avvisi ai genitori quando a un animale mancano cibo, acqua o pulizia, e notizie su malattia, fine del gioco e fine della sfida. Il titolo di una notifica può essere il nome dell’animale, se gliene hai dato uno; le notifiche non contengono mai il nome del bambino e non vengono inviate nelle ore di quiete. Puoi revocare il permesso in qualsiasi momento nelle impostazioni del dispositivo; senza notifiche un accuditore può perdere delle routine, il che influisce sul gioco e sul punteggio. I genitori ricevono anche promemoria sulla settimana gratis (il giorno prima della fine, alla fine, 7 e 30 giorni dopo) e, al massimo una volta per animale gratuito, un promemoria sulla sfida quando qualcuno se ne è preso cura per almeno 5 dei suoi primi 7 giorni.",
+                "Se le consenti sul dispositivo, l’app invia notifiche push: promemoria a chi si prende cura dell’animale, avvisi ai genitori quando a un animale mancano cibo, acqua o pulizia, e notizie su malattia, fine del gioco e fine della sfida. Il titolo di una notifica può essere il nome dell’animale, se gliene hai dato uno; le notifiche non contengono mai il nome del bambino e non vengono inviate nelle ore di quiete. Puoi revocare il permesso in qualsiasi momento nelle impostazioni del dispositivo; senza notifiche chi si prende cura dell’animale può saltare alcune routine, il che influisce sul gioco e sul punteggio. I genitori ricevono anche promemoria sulla settimana gratis (il giorno prima della fine, alla fine, 7 e 30 giorni dopo) e, al massimo una volta per animale gratuito, un promemoria sulla sfida quando qualcuno se ne è preso cura per almeno 5 dei suoi primi 7 giorni.",
               ],
             },
             {
