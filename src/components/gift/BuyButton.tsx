@@ -3,6 +3,7 @@
 import { useState, useSyncExternalStore } from "react";
 import type { Locale } from "@/i18n/config";
 import { shopCopy } from "@/content/shop";
+import { track } from "@/lib/analytics";
 import { checkoutBody, checkoutOutcome, checkoutUrlOf, type CheckoutError, type ShopProduct } from "@/lib/shop";
 
 
@@ -13,14 +14,17 @@ const subscribeNever = () => () => {};
  * (POST /api/shop/checkout with the product, the page language and this language's own thank-you and return
  * paths) and goes there in the same tab. Nothing is stored in the browser. Disabled until hydrated, so a click
  * before the script runs does nothing instead of a dead link.
+ * Each click sends the GA4 event `begin_checkout` with the product and `placement` (which page type the button is on:
+ * shop, gift, kit, home, pricing, care_food, care_species, breed, coloring — M6-S14), nothing about the buyer.
  */
-export function BuyButton({ product, locale, label, className = "" }: { product: ShopProduct; locale: Locale; label: string; className?: string }) {
+export function BuyButton({ product, locale, label, className = "", placement = "product_page" }: { product: ShopProduct; locale: Locale; label: string; className?: string; placement?: string }) {
   const c = shopCopy[locale].checkout;
   const mounted = useSyncExternalStore(subscribeNever, () => true, () => false);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<CheckoutError | null>(null);
 
   async function buy() {
+    track("begin_checkout", { item_id: product, placement, language: locale });
     setPending(true);
     setError(null);
     try {

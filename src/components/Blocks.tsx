@@ -205,7 +205,7 @@ export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Loca
             return (
               <div key={i} className="flex flex-col gap-14">
                 <Pricing locale={locale} dict={dict} headingLevel={i === 0 ? 2 : 3} />
-                <ShopStrip locale={locale} headingLevel={i === 0 ? 2 : 3} />
+                <ShopStrip locale={locale} headingLevel={i === 0 ? 2 : 3} placement="pricing" />
               </div>
             );
           case "contact":

@@ -104,7 +104,7 @@ function ProductCard({ product, locale, headingLevel }: { product: Product; loca
           ))}
         </ul>
         <div className="mt-auto flex flex-wrap items-start gap-x-5 gap-y-2 pt-2">
-          <BuyButton product={product.key === "gift" ? "gift_voucher" : "promise_kit"} locale={locale} label={`${product.buyLabel} · ${product.price}`} />
+          <BuyButton product={product.key === "gift" ? "gift_voucher" : "promise_kit"} locale={locale} label={`${product.buyLabel} · ${product.price}`} placement="shop" />
           <Link href={product.href} className="rich-link mt-3 text-[15px] font-semibold">{more}</Link>
         </div>
       </div>
@@ -174,12 +174,31 @@ export function ShopPage({ locale: localeParam }: { locale: string }) {
   );
 }
 
-/** Compact product row for the home and pricing pages: shows what we sell and links to the shop. Renders nothing while the shop is off. */
-export function ShopStrip({ locale, headingLevel = 2 }: { locale: Locale; headingLevel?: 2 | 3 }) {
+/**
+ * Compact product row: shows what we sell and links to the shop. Renders nothing while the shop is off.
+ * Home and pricing pages use the default »buy today« heading. Care / food, breed and colouring pages (M6-S14,
+ * 2026-12-19 — 96 % of search clicks land there and none saw a product) pass `family`: a heading that says who the
+ * products are for, and `kitFirst` puts the 6,90 € printable kit first where visitors are already printing.
+ * `placement` goes with the begin_checkout analytics event so sales can be traced to the page type.
+ */
+export function ShopStrip({
+  locale,
+  headingLevel = 2,
+  placement = "home",
+  family = false,
+  kitFirst = false,
+}: {
+  locale: Locale;
+  headingLevel?: 2 | 3;
+  placement?: string;
+  family?: boolean;
+  kitFirst?: boolean;
+}) {
   const flags = shopFlags();
   if (!isShopEnabled(flags)) return null;
   const s = storefront[locale];
-  const products = productsOf(locale, flags);
+  const all = productsOf(locale, flags);
+  const products = kitFirst ? [...all].sort((a, b) => (a.key === "kit" ? -1 : 0) - (b.key === "kit" ? -1 : 0)) : all;
   const H = headingLevel === 2 ? "h2" : "h3";
   const Hp = headingLevel === 2 ? "h3" : "h4";
   return (
@@ -187,7 +206,7 @@ export function ShopStrip({ locale, headingLevel = 2 }: { locale: Locale; headin
       <div className="flex flex-col gap-2">
         <p className="eyebrow">{s.strip.eyebrow}</p>
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-          <H id="shop-strip-title" className="h-card text-[28px] sm:text-[32px]">{s.strip.title}</H>
+          <H id="shop-strip-title" className="h-card text-[28px] sm:text-[32px]">{family ? s.strip.familyTitle : s.strip.title}</H>
           <Link href={shopPath(locale)} className="rich-link text-[16px] font-semibold">{s.strip.all} →</Link>
         </div>
       </div>
@@ -201,7 +220,7 @@ export function ShopStrip({ locale, headingLevel = 2 }: { locale: Locale; headin
               <Hp className="h-card text-[20px]"><Link href={p.href} className="hover:underline">{p.name}</Link></Hp>
               <p className="text-[15px] leading-relaxed text-muted">{p.line}</p>
               <div className="mt-auto flex flex-wrap items-start gap-x-4 gap-y-1 pt-2">
-                <BuyButton product={p.key === "gift" ? "gift_voucher" : "promise_kit"} locale={locale} label={`${p.buyLabel} · ${p.price}`} />
+                <BuyButton product={p.key === "gift" ? "gift_voucher" : "promise_kit"} locale={locale} label={`${p.buyLabel} · ${p.price}`} placement={placement} />
                 <Link href={p.href} className="rich-link mt-3 text-[15px] font-semibold">{s.more}</Link>
               </div>
             </div>

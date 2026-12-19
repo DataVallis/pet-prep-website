@@ -18,6 +18,7 @@ import { buildPathMetadata } from "@/lib/seo";
 import { breadcrumbsLd, breedPageLd, faqLd, graph } from "@/lib/jsonld";
 import { JsonLd } from "@/components/JsonLd";
 import { StoreButtons } from "@/components/Cta";
+import { ShopStrip } from "@/components/shop/Storefront";
 import { Cite, FactList, TagChips } from "@/components/registry/Facts";
 import { CompareView } from "@/components/registry/CompareView";
 import { ShareButton } from "@/components/registry/ShareButton";
@@ -614,7 +615,9 @@ export default async function BreedOrComparePage({ params }: PageProps<"/[locale
           </nav>
         </div>
 
-        <div className="mt-20 flex flex-wrap items-start justify-between gap-6 rounded-[30px] bg-mint px-6 py-10 sm:px-10">
+        <div className="mt-20"><ShopStrip locale={locale} placement="breed" family /></div>
+
+        <div className="mt-14 flex flex-wrap items-start justify-between gap-6 rounded-[30px] bg-mint px-6 py-10 sm:px-10">
           <div className="flex max-w-md flex-col gap-2">
             <p className="font-display text-[28px] font-extrabold leading-tight tracking-[-0.02em] sm:text-[34px]">{dict.home.final.title}</p>
             <p className="leading-relaxed">{dict.earlyAccess.text}</p>
