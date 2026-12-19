@@ -15,6 +15,7 @@ import { breadcrumbsLd, collectionLd, faqLd, graph } from "@/lib/jsonld";
 import { absoluteUrl } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
 import { StoreButtons } from "@/components/Cta";
+import { ShopStrip } from "@/components/shop/Storefront";
 import { quizCopy } from "@/content/quiz";
 import { quizHubPath, quizPath } from "@/content/quiz/slugs";
 import { VetDirectory } from "@/components/care/VetDirectory";
@@ -168,6 +169,7 @@ export function CareSpeciesPage({ locale, species }: { locale: Locale; species: 
         })}
         <p className="max-w-3xl text-sm leading-relaxed text-muted">{c.food.notVetReviewed}</p>
         {species.id === "dog" ? <PlanningLinks locale={locale} /> : null}
+        <ShopStrip locale={locale} placement="care_species" family />
         <AppCta locale={locale} speciesId={species.id} />
       </div>
     </>
@@ -315,6 +317,7 @@ export function CareFoodPage({ locale, species, food: f }: { locale: Locale; spe
         </section>
 
         {species.id === "dog" ? <PlanningLinks locale={locale} /> : null}
+        <ShopStrip locale={locale} placement="care_food" family />
         <AppCta locale={locale} speciesId={species.id} />
       </article>
     </>

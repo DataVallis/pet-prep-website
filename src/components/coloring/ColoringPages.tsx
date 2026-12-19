@@ -12,6 +12,7 @@ import { breadcrumbsLd, collectionLd, graph, splitSourcePublisher } from "@/lib/
 import { absoluteUrl, site } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
 import { DownloadLink, PrintButton } from "@/components/coloring/PrintButton";
+import { ShopStrip } from "@/components/shop/Storefront";
 
 /* ─── paths ──────────────────────────────────────────────────────────────── */
 
@@ -187,6 +188,7 @@ export function ColoringPageView({ locale, page: p }: { locale: Locale; page: Co
           </ul>
         </section>
         <Book locale={locale} />
+        <ShopStrip locale={locale} placement="coloring" family kitFirst />
       </div>
     </>
   );
