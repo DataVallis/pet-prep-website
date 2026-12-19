@@ -23,7 +23,7 @@ const fr: Dictionary = {
   nav: { home: "Accueil", menu: "Menu", close: "Fermer le menu", skip: "Aller au contenu" },
   lang: { label: "Langue", switchTo: "Changer de langue" },
   cta: {
-    primary: "Essayer gratuitement 7 jours",
+    primary: "Essayer gratuitement 7 jours",
     secondary: "Découvrir le fonctionnement",
     earlyAccess: "Obtenir l’accès anticipé",
     earlyAccessSubject: "PetPrep – accès anticipé",
@@ -44,7 +44,7 @@ const fr: Dictionary = {
     screensNote: "Les écrans de l’application montrés sur ce site sont des aperçus : la version finale pourra légèrement différer.",
     perPet: "par animal",
     free: "Gratuit",
-    trialPeriod: "pendant 7 jours",
+    trialPeriod: "pendant 7 jours",
     notFoundTitle: "Cette page a filé sans sa laisse.",
     notFoundText: "La page que vous cherchez n’existe pas ou a été déplacée.",
     notFoundCta: "Retour à l’accueil",
@@ -78,7 +78,7 @@ const fr: Dictionary = {
   pricingPlans: {
     free: {
       name: "Première semaine gratuite",
-      text: "Le premier animal de votre famille commence avec le Challenge complet, gratuit pendant 7 jours. Aucune carte requise.",
+      text: "Le premier animal de votre famille commence avec le Challenge complet, gratuit pendant 7 jours. Aucune carte requise.",
       features: [
         "N’importe quelle race et couleur de chien ou de chat, aussi un croisé",
         "Des soins quotidiens aux vraies conséquences",
@@ -86,7 +86,7 @@ const fr: Dictionary = {
         "Tableau de bord parent, feu tricolore et Care Score",
         "Toutes les images et vidéos IA de votre animal",
         "Un bilan de la semaine et un aperçu du certificat",
-        "Aucun prélèvement automatique : sans achat, l’animal s’endort simplement",
+        "Aucun prélèvement automatique : sans achat, l’animal s’endort simplement",
       ],
       cta: "Commencer la semaine gratuite",
     },
@@ -106,7 +106,7 @@ const fr: Dictionary = {
       cta: "Choisir le Challenge",
     },
     note:
-      "Les achats se font dans l’app via l’App Store ou Google Play. Une semaine gratuite par famille ; un deuxième animal dans la même famille est un Challenge distinct. Les familles qui ont déjà un chien croisé ou un chat domestique gratuit le gardent gratuitement. Prix TTC le cas échéant.",
+      "Les achats se font dans l’app via l’App Store ou Google Play. Une semaine gratuite par famille ; un deuxième animal dans la même famille est un Challenge distinct. Les familles qui ont déjà un chien croisé ou un chat domestique gratuit le gardent gratuitement. Prix TTC le cas échéant.",
   },
   earlyAccess: {
     title: "Obtenir l’accès anticipé",
@@ -124,9 +124,9 @@ const fr: Dictionary = {
     forBreed: "Accès anticipé pour la race : {mid}",
   },
   appPrompt: {
-    default: { title: "Votre enfant réclame un animal ?", text: "Laissez-le d’abord s’occuper d’un chien ou d’un chat IA réaliste dans l’app PetPrep : nourrir, promener et nettoyer, chaque jour. Les 7 premiers jours sont gratuits." },
+    default: { title: "Votre enfant réclame un animal ?", text: "Laissez-le d’abord s’occuper d’un chien ou d’un chat IA réaliste dans l’app PetPrep : nourrir, promener et nettoyer, chaque jour. Les 7 premiers jours sont gratuits." },
     breed: { title: "Vous pensez à cette race ?", text: "Vivez 12 semaines avec elle dans l’application PetPrep avant de vous décider : son vrai besoin d’exercice, ses soins et sa routine quotidienne." },
-    care: { title: "Vous avez des enfants ? Qu’ils s’entraînent à s’occuper d’un animal.", text: "Dans l’app PetPrep, votre enfant s’occupe chaque jour d’un chien ou d’un chat IA réaliste : la bonne nourriture, l’eau, les promenades et le nettoyage. Il apprend ce qu’un animal peut manger avant de lui glisser quelque chose sous la table. Les 7 premiers jours sont gratuits." },
+    care: { title: "Vous avez des enfants ? Qu’ils s’entraînent à s’occuper d’un animal.", text: "Dans l’app PetPrep, votre enfant s’occupe chaque jour d’un chien ou d’un chat IA réaliste : la bonne nourriture, l’eau, les promenades et le nettoyage. Il apprend ce qu’un animal peut manger avant de lui glisser quelque chose sous la table. Les 7 premiers jours sont gratuits." },
     button: "Prévenez-moi à la sortie",
     barText: "Votre enfant réclame un animal ?",
     barButton: "Cliquez ici",
@@ -239,7 +239,7 @@ const fr: Dictionary = {
         },
       ],
       how: "Pour commencer : créez un compte en tant que parent, ajoutez-vous comme personne qui s’occupe de l’animal et connectez-vous avec le code à 6 chiffres – sur le même téléphone ou sur un autre.",
-      note: "Disponible aujourd’hui : le Challenge de 12 semaines avec n’importe quelle race de chien ou de chat du [registre des animaux](page:animals), aussi avec le chien croisé et le chat domestique. Les 7 premiers jours sont gratuits.",
+      note: "Disponible aujourd’hui : le Challenge de 12 semaines avec n’importe quelle race de chien ou de chat du [registre des animaux](page:animals), aussi avec le chien croisé et le chat domestique. Les 7 premiers jours sont gratuits.",
       link: "Utiliser PetPrep seul",
     },
     after: {
@@ -288,7 +288,7 @@ const fr: Dictionary = {
           heading: "Du premier geste au certificat",
           items: [
             { title: "Le parent crée la famille", text: "Vous vous inscrivez avec Google, Apple ou votre adresse e-mail. Ajoutez chaque enfant avec un surnom et, si vous le souhaitez, une année de naissance. C’est tout ce que nous demandons sur votre enfant." },
-            { title: "Vous choisissez l’animal", text: "Choisissez la race et la couleur (aussi un croisé avec son propre look) et d’où vient l’animal – adopté dans un refuge ou acheté chez un éleveur. Chaque nouvel animal arrive en chiot ou en chaton. Le premier animal de votre famille est gratuit pendant 7 jours." },
+            { title: "Vous choisissez l’animal", text: "Choisissez la race et la couleur (aussi un croisé avec son propre look) et d’où vient l’animal – adopté dans un refuge ou acheté chez un éleveur. Chaque nouvel animal arrive en tant que chiot ou chaton. Le premier animal de votre famille est gratuit pendant 7 jours." },
             { title: "Votre enfant se connecte avec un code", text: "Vous recevez un code à 6 chiffres valable 15 minutes. Votre enfant le saisit sur son téléphone – sans e-mail ni mot de passe. Téléphone perdu ? Déconnectez-le de tous ses appareils d’un seul geste." },
             { title: "Le contrat de responsabilité", text: "Votre enfant signe une promesse du bout du doigt. La signature marque la naissance de l’animal : les besoins commencent à compter à partir de ce moment, donc rien n’est perdu s’il signe plus tard." },
             { title: "Douze semaines de soins", text: "Nourrir dans les bons créneaux, de l’eau fraîche, le nettoyage et une promenade quotidienne avec de vrais pas – plus le dressage, le jeu et les soins dont la race a besoin. En grandissant, ses besoins changent." },
@@ -413,7 +413,7 @@ const fr: Dictionary = {
             { title: "Un nom pour l’animal", text: "Donnez un nom à l’animal et changez-le quand vous voulez – par exemple pour qu’il corresponde au vrai animal que vous adopterez plus tard." },
             { title: "Un seul téléphone pour la famille", text: "Avec Jouer en tant que, le téléphone passe au jeu de votre enfant. Pour revenir à la vue parent, il faut toujours votre connexion." },
             { title: "Connexion à votre façon", text: "Google, Apple ou e-mail et mot de passe. Les enfants se connectent toujours avec un code." },
-            { title: "Passer un animal gratuit au Challenge", text: "Vous avez déjà un chien croisé ou un chat domestique gratuit ? Lancez le Challenge de 12 semaines avec lui et choisissez de garder ou non le Care Score acquis." },
+            { title: "Passer un animal gratuit au Challenge", text: "Vous avez déjà un chien croisé ou un chat domestique gratuit ? Lancez le Challenge de 12 semaines avec lui et choisissez de garder ou non le Care Score acquis." },
           ],
         },
         {
@@ -483,13 +483,13 @@ const fr: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Tarifs – 7 jours gratuits, puis 49,99 € pour le Challenge de 12 semaines",
+        title: "Tarifs – 7 jours gratuits, puis 49,99 € pour le Challenge de 12 semaines",
         description:
-          "Le premier animal de votre famille est gratuit pendant 7 jours, sans carte. Le PetPrep Challenge de 12 semaines coûte 49,99 € par animal en achat unique, et la semaine gratuite en fait partie. Un seul prix pour des frères et sœurs qui partagent un animal.",
+          "Le premier animal de votre famille est gratuit pendant 7 jours, sans carte. Le PetPrep Challenge de 12 semaines coûte 49,99 € par animal en achat unique, et la semaine gratuite en fait partie. Un seul prix pour des frères et sœurs qui partagent un animal.",
       },
       eyebrow: "Tarifs",
       title: "Des tarifs simples et justes.",
-      lead: "Commencez par 7 jours gratuits, sans carte. Achetez le Challenge de 12 semaines quand vous êtes prêts : le même animal continue, et la semaine gratuite compte comme la première des 12.",
+      lead: "Commencez par 7 jours gratuits, sans carte. Achetez le Challenge de 12 semaines quand vous êtes prêts : le même animal continue, et la semaine gratuite compte comme la première des 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -497,7 +497,7 @@ const fr: Dictionary = {
           id: "wishes",
           heading: "Souhaits – des objets pour votre animal",
           intro:
-            "Dans l’app, votre enfant demande des objets pour son animal ; vous décidez et achetez. Votre enfant ne voit jamais de prix. Les objets ne changent que l’apparence : jamais les besoins, le Care Score ni le certificat. Aussi disponibles pendant la semaine gratuite et pour les animaux gratuits que des familles ont déjà.",
+            "Dans l’app, votre enfant demande des objets pour son animal ; vous décidez et achetez. Votre enfant ne voit jamais de prix. Les objets ne changent que l’apparence : jamais les besoins, le Care Score ni le certificat. Aussi disponibles pendant la semaine gratuite et pour les animaux gratuits que des familles ont déjà.",
           head: ["Objet", "Prix"],
           rows: [
             ["Panier (chat : corbeille)", "5,99 €"],
@@ -525,17 +525,17 @@ const fr: Dictionary = {
           type: "faq",
           heading: "Questions sur les tarifs",
           items: [
-            { q: "La semaine gratuite est-elle vraiment gratuite ?", a: "Oui. Le premier animal de votre famille reçoit le Challenge complet de 12 semaines gratuitement pendant ses 7 premiers jours : n’importe quelle race, toutes les images et vidéos, de vraies promenades et le tableau de bord parent. Aucune carte n’est requise et rien n’est prélevé automatiquement. Une semaine gratuite par famille." },
-            { q: "Que se passe-t-il après les 7 jours ?", a: "Si vous n’achetez pas, l’animal s’endort : ses besoins s’arrêtent et rien n’est perdu. On ne demande jamais à votre enfant de payer. Quand vous achetez le Challenge (49,99 €, achat unique, sans abonnement), le même animal se réveille et continue, et la semaine gratuite compte comme la semaine 1 sur 12. À la fin de la semaine, vous recevez un bilan et un aperçu du certificat." },
+            { q: "La semaine gratuite est-elle vraiment gratuite ?", a: "Oui. Le premier animal de votre famille reçoit le Challenge complet de 12 semaines gratuitement pendant ses 7 premiers jours : n’importe quelle race, toutes les images et vidéos, de vraies promenades et le tableau de bord parent. Aucune carte n’est requise et rien n’est prélevé automatiquement. Une semaine gratuite par famille." },
+            { q: "Que se passe-t-il après les 7 jours ?", a: "Si vous n’achetez pas, l’animal s’endort : ses besoins s’arrêtent et rien n’est perdu. On ne demande jamais à votre enfant de payer. Quand vous achetez le Challenge (49,99 €, achat unique, sans abonnement), le même animal se réveille et continue, et la semaine gratuite compte comme la semaine 1 sur 12. À la fin de la semaine, vous recevez un bilan et un aperçu du certificat." },
             { q: "Que comprend le Challenge ?", a: "Des races exigeantes comme le [Border Collie](breed:border_collie), les humeurs de votre animal en vidéos générées par IA, le certificat de responsabilité à la fin et l’accès pour les deux parents. Vous pouvez aussi le choisir avec le chien croisé ou le chat domestique." },
-            { q: "Peut-on passer au Challenge avec l’animal gratuit que mon enfant a déjà ?", a: "Oui. Les familles qui ont reçu un chien croisé ou un chat domestique gratuit avant que la semaine gratuite ne le remplace le gardent gratuitement et peuvent le passer au Challenge tant qu’il est encore dans le jeu. Dans l’app parent, lancez le Challenge depuis la carte de votre enfant. L’animal reste le même : nom, apparence, âge et ordres appris. Les 12 semaines, le Care Score et le certificat comptent à partir de l’achat ; les jours précédents restent dans l’historique, marqués « avant le Challenge », et ne comptent pas. Le prix est le même : 49,99 €, achat unique, sans abonnement. Les chiens croisés créés dans une première version de l’app ne peuvent pas être passés au Challenge ; l’app vous indique si c’est le cas du vôtre." },
+            { q: "Peut-on passer au Challenge avec l’animal gratuit que mon enfant a déjà ?", a: "Oui. Les familles qui ont reçu un chien croisé ou un chat domestique gratuit avant que la semaine gratuite ne le remplace le gardent gratuitement et peuvent le passer au Challenge tant qu’il est encore dans le jeu. Dans l’app parent, lancez le Challenge depuis la carte de votre enfant. L’animal reste le même : nom, apparence, âge et ordres appris. Les 12 semaines, le Care Score et le certificat comptent à partir de l’achat ; les jours précédents restent dans l’historique, marqués « avant le Challenge », et ne comptent pas. Le prix est le même : 49,99 €, achat unique, sans abonnement. Les chiens croisés créés dans une première version de l’app ne peuvent pas être passés au Challenge ; l’app vous indique si c’est le cas du vôtre." },
             { q: "Un animal du Challenge peut-il revenir à la formule gratuite ?", a: "Pas à votre demande. Un chien croisé ou un chat domestique ne revient à la formule gratuite que si la boutique rembourse l’achat ; le Challenge s’arrête alors, sans certificat. Si vous rachetez le Challenge plus tard, 12 nouvelles semaines commencent." },
-            { q: "L’application va-t-elle me pousser à acheter ?", a: "Non. Pendant la semaine gratuite, vous voyez dans votre app combien de jours il reste. Les rappels vont uniquement aux parents : la veille de la fin de la semaine, à la fin, 7 jours après et 30 jours après, puis plus jamais, et jamais pendant les heures calmes. Votre enfant ne voit ni prix, ni compte à rebours, ni rappel." },
+            { q: "L’application va-t-elle me pousser à acheter ?", a: "Non. Pendant la semaine gratuite, vous voyez dans votre app combien de jours il reste. Les rappels vont uniquement aux parents : la veille de la fin de la semaine, à la fin, 7 jours après et 30 jours après, puis plus jamais, et jamais pendant les heures calmes. Votre enfant ne voit ni prix, ni compte à rebours, ni rappel." },
             { q: "Les frères et sœurs paient-ils deux fois ?", a: "Non. Les enfants qui partagent un même animal paient un seul prix. Un deuxième animal dans la famille constitue un Challenge distinct." },
             { q: "Comment payer ?", a: "Dans l’application, via l’App Store ou Google Play. Les remboursements passent par votre compte de la boutique." },
             { q: "Que sont les Souhaits, et mon enfant peut-il acheter seul ?", a: "Votre enfant peut demander un panier, des gamelles, un jouet ou des friandises pour son animal – jusqu’à trois demandes en cours à la fois. Vous recevez une notification et vous l’achetez ou choisissez « Not now » (« Pas maintenant »). Votre enfant ne voit jamais les prix et ne peut rien acheter dans l’application enfant." },
             { q: "Les objets achetés rendent-ils le jeu plus facile ?", a: "Non. Les objets sont purement esthétiques. Ils ne modifient jamais les besoins, le Care Score ni le certificat, et il n’y a ni vétérinaire ni médicament dans les Souhaits – jamais de « payez pour sauver votre animal »." },
-            { q: "Est-ce la même chose pour les adultes ?", a: "Oui. Si vous utilisez PetPrep seul pour essayer une race, c’est la même chose : les 7 premiers jours sont gratuits et le Challenge de 12 semaines coûte 49,99 € par animal." },
+            { q: "Est-ce la même chose pour les adultes ?", a: "Oui. Si vous utilisez PetPrep seul pour essayer une race, c’est la même chose : les 7 premiers jours sont gratuits et le Challenge de 12 semaines coûte 49,99 € par animal." },
           ],
         },
       ],
@@ -562,7 +562,7 @@ const fr: Dictionary = {
             { q: "Des frères et sœurs peuvent-ils partager un animal ?", a: "Oui. Chaque enfant signe son propre contrat, chaque action est attribuée à celui qui l’a faite et chaque enfant obtient son propre Care Score, calculé équitablement." },
             { q: "Et l’école, et l’heure du coucher ?", a: "Définissez des heures calmes. L’animal ralentit, rien n’est envoyé, et c’est vous qui vous chargez des repas qui tombent entièrement pendant les heures calmes." },
             { q: "Est-ce effrayant pour les enfants ?", a: "Non. Les conséquences sont réelles mais douces : l’animal va chez le vétérinaire ou au refuge, jamais rien de choquant, et il y a toujours un nouveau départ." },
-            { q: "Quels animaux sont disponibles ?", a: "Aujourd’hui les [chiens](species:dog) et les [chats](species:cat) : le Challenge de 12 semaines avec n’importe quelle race du [registre des animaux](page:animals), qui détaille aussi leurs besoins sources à l’appui, ou avec un chien croisé ou un chat domestique. Le premier animal de votre famille est gratuit pendant 7 jours. D’autres espèces sont prévues." },
+            { q: "Quels animaux sont disponibles ?", a: "Aujourd’hui les [chiens](species:dog) et les [chats](species:cat) : le Challenge de 12 semaines avec n’importe quelle race du [registre des animaux](page:animals), qui détaille aussi leurs besoins, sources à l’appui, ou avec un chien croisé ou un chat domestique. Le premier animal de votre famille est gratuit pendant 7 jours. D’autres espèces sont prévues." },
             { q: "Dans quelles langues ?", a: "L’application est en anglais et en slovène ; ce site est disponible en 15 langues. D’autres langues arriveront dans l’application à mesure que PetPrep sera lancé dans de nouveaux pays." },
             { q: "Que se passe-t-il quand nous avons un vrai animal ?", a: "« Mon vrai animal » sera un espace à part dans l'appli pour votre vrai animal. Vous pourrez l'utiliser sans faire le défi de 12 semaines, et l'animal virtuel reste. Il est prévu." },
             { q: "Mon enfant peut-il jouer avec l’animal ?", a: "Oui. Dans le défi de 12 semaines, votre enfant peut jouer à la balle ou faire des câlins quand il le veut, et un chat poursuit une canne à plumes. Le jeu améliore l’humeur de l’animal mais ne change jamais le Care Score." },
@@ -602,12 +602,12 @@ const fr: Dictionary = {
           head: ["Source de revenus", "Modèle", "Statut"],
           rows: [
             [
-        "Essai gratuit de 7 jours",
-        "Premier animal de la famille, Challenge complet, sans carte ; puis 49,99 € (acquisition)",
+        "Essai gratuit de 7 jours",
+        "Premier animal de la famille, Challenge complet, sans carte ; puis 49,99 € (acquisition)",
         "Dans l’app",
       ],
             ["PetPrep Challenge de 12 semaines", "49,99 € par animal, achat unique", "Décidé"],
-            ["Souhaits – objets pour l’animal (purement esthétiques)", "Achats intégrés : 5,99 € par objet, friandises 2,99 € les 10, lot 15,99 € ; aussi pendant la semaine gratuite", "Développé, achat en boutique bientôt disponible"],
+            ["Souhaits – objets pour l’animal (purement esthétiques)", "Achats intégrés : 5,99 € par objet, friandises 2,99 € les 10, lot 15,99 € ; aussi pendant la semaine gratuite", "Développé, achat en boutique bientôt disponible"],
             ["Offres partenaires", "Commissions des boutiques, assureurs, vétérinaires et éducateurs", "Prévu"],
             ["Assistant IA pour le vrai animal", "Abonnement", "Prévu"],
             ["Tests ADN pour chiens et chats", "Vente de tests et commission partenaire", "Prévu"],
@@ -679,10 +679,10 @@ const fr: Dictionary = {
                 "Formulaire partenaires (ce site web) : nom de l’entreprise, nom de la personne de contact, adresse e-mail et message. Nous les utilisons uniquement pour répondre à votre demande, les conservons 12 mois, puis les supprimons. La base légale est votre consentement, donné en cochant la case avant l’envoi.",
                 "Les pages « Quel travail demande un chien ? » et le quiz des races « Quelle race est faite pour vous ? » (ce site) : si vous saisissez votre adresse e-mail et cochez la case de consentement, nous enregistrons votre adresse e-mail, la date et le texte du consentement, l’endroit où vous l’avez laissée (calculateur ou résultat du quiz), la page, la race choisie, le fait que vous ayez regardé un chien ou un chiot, le résultat du quiz (jusqu’à trois races) et vos réponses aux questions, la langue de la page, les paramètres UTM du lien par lequel vous êtes arrivé (s’il en avait), le site d’où vous venez (son nom d’hôte uniquement), ainsi que le nombre de fois et la dernière date où vous avez saisi l’adresse. Nous n’enregistrons ni votre adresse IP ni votre nom. Les données restent sur notre serveur dans l’UE jusqu’à ce que vous demandiez leur suppression. Le récapitulatif imprimable est créé dans votre navigateur et n’est envoyé nulle part.",
                 "Utilisation d’un bon cadeau (ce site) : le parent se connecte avec Google, Apple ou avec une adresse e-mail et un mot de passe. Avec une adresse e-mail et un mot de passe, notre serveur les vérifie par rapport au compte parent existant et ne conserve jamais le mot de passe en clair ; de la part de Google ou d’Apple, nous recevons uniquement l’identifiant du compte et ne conservons aucune autre donnée provenant d’eux. Un jeton de connexion de courte durée est conservé dans la mémoire du navigateur pendant 15 minutes au plus. Pendant la redirection vers Google ou Apple et le retour, deux entrées (petprep.signin et petprep.webSession.handoff) existent uniquement dans le stockage de session de cet onglet du navigateur. Elles sont supprimées dès que la page de retour les lit, sinon à la fermeture de l’onglet ; la transmission n’est acceptée que dans les 60 secondes. Après la déconnexion ou la fermeture de l’onglet, plus rien n’est conservé dans le navigateur. Sur notre serveur ne subsistent que des enregistrements techniques de courte durée : une trace du jeton de connexion (identifiant du compte et horaires, sans nom ni adresse e-mail), supprimée automatiquement environ deux jours après son expiration, et des compteurs de limitation (tentatives échouées par compte sous forme hachée pendant 15 minutes ; requêtes par adresse réseau pendant une heure au plus).",
-                "Achats sur ce site (bon cadeau, La Promesse de l’animal) : vous payez sur une page de paiement Stripe. Vous saisissez votre carte ou un autre moyen de paiement directement chez Stripe ; nous ne les voyons ni ne les conservons jamais. De Stripe, nous recevons et conservons votre adresse e-mail, votre nom et votre pays, le produit, le montant TTC, la devise, la langue de l’achat, les identifiants de paiement Stripe et la date du paiement, du remboursement ou du litige, ainsi que notre propre numéro de commande. Nous utilisons votre adresse e-mail pour envoyer le code du bon ou les liens de téléchargement du kit et pour l’assistance liée à votre commande, pas pour des actualités : l’achat ne vous inscrit sur aucune liste de diffusion. Un code de bon n’est conservé que sous forme hachée et chiffrée, avec la date et la famille où il a été utilisé.",
-                "« Comment avez-vous connu PetPrep ? » (application) : une question facultative à l’inscription, ou une seule fois plus tard dans le tableau de bord parent. Nous conservons la réponse choisie (par exemple amis ou famille, Instagram, école ou crèche, moteur de recherche), une courte précision de 60 caractères au plus uniquement pour « Autre » ou « Publicité », et l’heure de la réponse. Seuls les parents sont interrogés.",
-                "Ouvertures du tableau de bord (application) : quand un parent ouvre le tableau de bord parent, nous enregistrons l’heure et ce qui l’a ouvert (lancement de l’application, retour dans l’application ou appui sur une notification), au plus une fois toutes les 30 minutes. Cela nous montre si les parents utilisent vraiment PetPrep pendant le challenge. Ces enregistrements ne contiennent aucune donnée sur l’enfant et sont supprimés automatiquement après 400 jours.",
-                "« Nous avons un vrai animal » (application, en préparation) : si vous ouvrez cette partie, nous enregistrons la première et la dernière fois que vous l’avez ouverte. Si vous répondez, nous conservons le prix choisi (gratuit uniquement, 2,99 € ou 5,99 € par mois) et, seulement si vous cochez « Prévenez-moi quand ce sera disponible », l’adresse e-mail à prévenir. Rien n’y est vendu. Vous pouvez retirer cette demande à tout moment au même endroit dans l’application.",
+                "Achats sur ce site (bon cadeau, La Promesse de l’animal) : vous payez sur une page de paiement Stripe. Vous saisissez votre carte ou un autre moyen de paiement directement chez Stripe ; nous ne les voyons ni ne les conservons jamais. De Stripe, nous recevons et conservons votre adresse e-mail, votre nom et votre pays, le produit, le montant TTC, la devise, la langue de l’achat, les identifiants de paiement Stripe et la date du paiement, du remboursement ou du litige, ainsi que notre propre numéro de commande. Nous utilisons votre adresse e-mail pour envoyer le code du bon ou les liens de téléchargement du kit et pour l’assistance liée à votre commande, pas pour des actualités : l’achat ne vous inscrit sur aucune liste de diffusion. Un code de bon n’est conservé que sous forme hachée et chiffrée, avec la date et la famille où il a été utilisé.",
+                "« Comment avez-vous connu PetPrep ? » (application) : une question facultative à l’inscription, ou une seule fois plus tard dans le tableau de bord parent. Nous conservons la réponse choisie (par exemple amis ou famille, Instagram, école ou crèche, moteur de recherche), une courte précision de 60 caractères maximum, uniquement pour « Autre » ou « Publicité », et l’heure de la réponse. Seuls les parents sont interrogés.",
+                "Ouvertures du tableau de bord (application) : quand un parent ouvre le tableau de bord parent, nous enregistrons l’heure et ce qui l’a ouvert (lancement de l’application, retour dans l’application ou appui sur une notification), au plus une fois toutes les 30 minutes. Cela nous montre si les parents utilisent vraiment PetPrep pendant le challenge. Ces enregistrements ne contiennent aucune donnée sur l’enfant et sont supprimés automatiquement après 400 jours.",
+                "« Nous avons un vrai animal » (application, en préparation) : si vous ouvrez cette partie, nous enregistrons la première et la dernière fois que vous l’avez ouverte. Si vous répondez, nous conservons le prix choisi (gratuit uniquement, 2,99 € ou 5,99 € par mois) et, seulement si vous cochez « Prévenez-moi quand ce sera disponible », l’adresse e-mail à prévenir. Rien n’y est vendu. Vous pouvez retirer cette demande à tout moment au même endroit dans l’application.",
               ],
             },
             {
@@ -732,8 +732,8 @@ const fr: Dictionary = {
                 "Pour vous envoyer par e-mail les nouvelles et conseils PetPrep si vous avez saisi votre adresse e-mail et coché la case de consentement sur les pages « Quel travail demande un chien ? » ou dans le quiz des races (consentement – vous pouvez vous désinscrire dans chaque message et demander la suppression des données à tout moment).",
                 "Pour comprendre comment les visiteurs utilisent ce site web, avec Google Analytics, uniquement si vous autorisez les cookies analytiques (consentement – vous pouvez modifier votre choix à tout moment dans les paramètres des cookies).",
                 "Pour vendre et livrer les achats faits sur ce site (envoi du code du bon ou du kit, assistance, remboursements et litiges) (exécution d’un contrat), et pour conserver les documents de commande exigés par la loi (obligation légale).",
-                "Pour comprendre si PetPrep est utile et comment les familles le découvrent : la réponse à « Comment avez-vous connu PetPrep ? », les ouvertures du tableau de bord et les réponses dans « Nous avons un vrai animal » (intérêt légitime ; la question est facultative et nous n’examinons les données que sous forme de totaux).",
-                "Pour vous prévenir quand « Nous avons un vrai animal » sera disponible, si vous avez coché « Prévenez-moi quand ce sera disponible » (consentement – vous pouvez le retirer à tout moment dans l’application).",
+                "Pour comprendre si PetPrep est utile et comment les familles le découvrent : la réponse à « Comment avez-vous connu PetPrep ? », les ouvertures du tableau de bord et les réponses dans « Nous avons un vrai animal » (intérêt légitime ; la question est facultative et nous n’examinons les données que sous forme de totaux).",
+                "Pour vous prévenir quand « Nous avons un vrai animal » sera disponible, si vous avez coché « Prévenez-moi quand ce sera disponible » (consentement – vous pouvez le retirer à tout moment dans l’application).",
               ],
             },
             {
@@ -761,15 +761,15 @@ const fr: Dictionary = {
                 "Mesure d’audience du site web : Google Analytics 4 de Google Ireland Ltd., uniquement avec votre consentement ; Google Analytics 4 n’enregistre pas les adresses IP.",
                 "Gestion des balises du site web : Google Tag Manager de Google Ireland Ltd. ; ne dépose lui-même aucun cookie, et les balises qu’il charge respectent votre consentement.",
                 "Vidéos intégrées : YouTube de Google Ireland Ltd. (youtube-nocookie.com), chargées seulement après que vous avez lancé la lecture et autorisé les cookies publicitaires.",
-                "Paiements sur ce site : Stripe (Managed Payments). Le vendeur est Link, un service de Stripe : il facture la TVA, envoie le reçu et la facture et traite les questions de paiement et les litiges ; votre relevé indique LINK.COM*. Les paiements sont traités par Stripe Technology Europe Ltd. (Irlande) ou une autre société Stripe. Pour les données saisies lors du paiement, la [politique de confidentialité de Stripe](https://stripe.com/privacy) s’applique également ; Stripe peut transférer des données hors de l’UE avec ses propres garanties. Le compte Stripe utilisé pour ces ventes est détenu par {distributor}, qui vend pour le compte de {company}.",
-                "E-mails de commande (code du bon, liens du kit) : envoyés depuis notre propre serveur de messagerie.",
+                "Paiements sur ce site : Stripe (Managed Payments). Le vendeur est Link, un service de Stripe : il facture la TVA, envoie le reçu et la facture et traite les questions de paiement et les litiges ; votre relevé indique LINK.COM*. Les paiements sont traités par Stripe Technology Europe Ltd. (Irlande) ou une autre société Stripe. Pour les données saisies lors du paiement, la [politique de confidentialité de Stripe](https://stripe.com/privacy) s’applique également ; Stripe peut transférer des données hors de l’UE avec ses propres garanties. Le compte Stripe utilisé pour ces ventes est détenu par {distributor}, qui vend pour le compte de {company}.",
+                "E-mails de commande (code du bon, liens du kit) : envoyés depuis notre propre serveur de messagerie.",
               ],
             },
             {
               heading: "10. Durée de conservation des données",
               paragraphs: [
                 "Nous conservons vos données tant que votre compte existe. Lorsque vous supprimez le profil d’un enfant ou votre compte dans l’application, les données sont supprimées immédiatement et ne peuvent pas être restaurées ; elles disparaissent automatiquement de nos sauvegardes chiffrées dans un délai de 35 jours au plus tard. Les enregistrements que la loi nous oblige à conserver (par exemple pour les achats) sont conservés pendant la durée légale requise. Les rapports d’erreur de l’application sont supprimés automatiquement au bout de 30 jours.",
-                "Les commandes passées sur le site (la commande ainsi que l’adresse e-mail, le nom et le pays de l’acheteur) sont conservées tant que nous en avons besoin pour la livraison, l’assistance, les remboursements et les litiges, et aussi longtemps que les règles comptables et fiscales l’exigent. Les ouvertures du tableau de bord sont supprimées après 400 jours. Les réponses à « Comment avez-vous connu PetPrep ? » et dans « Nous avons un vrai animal » sont conservées tant que votre compte existe ; l’adresse e-mail pour la notification est supprimée dès que vous la retirez ou supprimez votre compte.",
+                "Les commandes passées sur le site (la commande ainsi que l’adresse e-mail, le nom et le pays de l’acheteur) sont conservées tant que nous en avons besoin pour la livraison, l’assistance, les remboursements et les litiges, et aussi longtemps que les règles comptables et fiscales l’exigent. Les ouvertures du tableau de bord sont supprimées après 400 jours. Les réponses à « Comment avez-vous connu PetPrep ? » et dans « Nous avons un vrai animal » sont conservées tant que votre compte existe ; l’adresse e-mail pour la notification est supprimée dès que vous la retirez ou supprimez votre compte.",
               ],
             },
             {
@@ -848,7 +848,7 @@ const fr: Dictionary = {
             {
               heading: "3. Le Challenge de 12 semaines, le Care Score et le certificat",
               items: [
-                "Le Challenge dure 12 semaines (84 jours de programme) et commence avec l’achat ou, pour un animal avec la semaine gratuite, à sa naissance (lors de la signature du contrat) ; la semaine gratuite compte dans les 12 semaines. Chaque soigneur a sa propre fin. Le temps pendant lequel le jeu attend un paiement ne compte pas dans les 12 semaines. Si vous passez un animal gratuit au Challenge, les 12 semaines commencent avec l’achat ; l’âge de l’animal n’est pas remis à zéro, et les jours avant l’achat restent visibles dans l’historique, marqués « avant le Challenge », mais ne comptent ni dans les 12 semaines, ni dans le Care Score, ni pour le certificat.",
+                "Le Challenge dure 12 semaines (84 jours de programme) et commence avec l’achat ou, pour un animal avec la semaine gratuite, à sa naissance (lors de la signature du contrat) ; la semaine gratuite compte dans les 12 semaines. La fin est propre à chaque personne qui s’occupe de l’animal. Le temps pendant lequel le jeu attend un paiement ne compte pas dans les 12 semaines. Si vous passez un animal gratuit au Challenge, les 12 semaines commencent avec l’achat ; l’âge de l’animal n’est pas remis à zéro, et les jours avant l’achat restent visibles dans l’historique, marqués « avant le Challenge », mais ne comptent ni dans les 12 semaines, ni dans le Care Score, ni pour le certificat.",
                 "Le Care Score (0–100) indique la part des routines attendues (nourriture, eau, nettoyage, promenade, séance d’éducation) que la personne qui s’occupe de l’animal a effectuées elle-même ; chaque maladie de l’animal le fait baisser. Le temps pendant lequel le jeu est arrêté ou l’animal est chez le vétérinaire, ainsi que les heures calmes, ne comptent jamais contre elle.",
                 "Après 12 semaines, un score final est enregistré et ne change plus ; les soins prodigués après le Challenge ne l’affectent pas. Avec un score de 70 ou plus, vous pouvez créer un certificat de responsabilité (PDF) dans l’application ; en dessous de 70, vous recevez un bilan du Challenge.",
                 "Si la nourriture, l’eau ou la propreté reste à 0 % pendant 24 heures, l’animal est « confié au refuge » (fin de partie). La partie avec cet animal se termine, il n’y a pas de certificat et vous recevez un bilan du Challenge.",
@@ -859,19 +859,19 @@ const fr: Dictionary = {
             {
               heading: "4. Fonctionnalités gratuites et payantes, achats et remboursements",
               items: [
-                "Le premier nouvel animal d’une famille reçoit une semaine gratuite : le Challenge complet pendant 7 jours à partir de sa naissance, avec toutes les images et vidéos, sans données de paiement et sans prélèvement automatique. Il y a une semaine gratuite par famille. Si personne n’achète le Challenge, l’animal dort après les 7 jours : ses besoins s’arrêtent et rien n’est perdu, jusqu’à ce qu’un parent achète le Challenge et que le même animal continue. Les chiens croisés et les chats domestiques créés gratuitement avant l’introduction de la semaine gratuite restent gratuits : un animal gratuit n’a ni programme de 12 semaines ni certificat ; le parent voit l’historique des 7 derniers jours, et l’animal dispose d’un ensemble de base d’images et de vidéos.",
+                "Le premier nouvel animal d’une famille reçoit une semaine gratuite : le Challenge complet pendant 7 jours à partir de sa naissance, avec toutes les images et vidéos, sans données de paiement et sans prélèvement automatique. Il y a une semaine gratuite par famille. Si personne n’achète le Challenge, l’animal dort après les 7 jours : ses besoins s’arrêtent et rien n’est perdu, jusqu’à ce qu’un parent achète le Challenge et que le même animal continue. Les chiens croisés et les chats domestiques créés gratuitement avant l’introduction de la semaine gratuite restent gratuits : un animal gratuit n’a ni programme de 12 semaines ni certificat ; le parent voit l’historique des 7 derniers jours, et l’animal dispose d’un ensemble de base d’images et de vidéos.",
                 "Le PetPrep Challenge de 12 semaines est un achat unique, pas un abonnement (49,99 € en Slovénie ; la boutique affiche le prix de votre pays). Dans la version actuelle de l’application, vous pouvez le choisir avec n’importe quelle race, y compris le chien croisé et le chat domestique. Un achat correspond à un Challenge pour un animal ; chaque nouveau Challenge avec un nouvel animal est un nouvel achat. Les frères et sœurs qui s’occupent du même animal paient une seule fois.",
                 "Un parent peut faire passer au Challenge un chien croisé ou un chat domestique gratuit dont quelqu’un s’occupe déjà, au même prix et avec le même animal. Ce n’est pas possible après une fin de partie, ni pour les chiens croisés créés dans une première version de l’application ; l’application l’indique le cas échéant. Un animal du Challenge (y compris un animal passé au Challenge et un chien croisé ou un chat domestique choisi pour le Challenge) ne peut pas être remis dans la formule gratuite ; seul un remboursement y ramène un chien croisé ou un chat domestique (voir ci-dessous).",
                 "Un parent achète dans sa propre application via l’App Store ou Google Play ; il n’y a aucun achat dans l’application de l’enfant. La boutique traite le paiement selon ses propres conditions.",
                 "Vous pouvez créer un animal de Challenge avant de l’acheter. Tant que le Challenge n’est pas payé, le jeu est en pause : l’animal attend en sécurité, ses besoins ne baissent pas et rien ne se dégrade. Une fois l’achat effectué, le jeu reprend là où il s’était arrêté.",
-                "Les remboursements sont gérés par l’App Store et Google Play selon leurs propres règles ; demandez-les au store où vous avez acheté. Si le store rembourse un achat avant la fin du Challenge, le jeu de cet animal est de nouveau mis en pause. Les images et vidéos créées après l’achat restent. Un chien croisé ou un chat domestique qui était gratuit avant l’achat n’est pas mis en pause mais revient à la formule gratuite : le Challenge se termine sans certificat, les règles de la formule gratuite s’appliquent de nouveau et l’animal affiche de nouveau son ensemble de base d’images et de vidéos. Si vous rachetez plus tard le Challenge pour cet animal, de nouvelles 12 semaines commencent avec le nouvel achat.",
+                "Les remboursements sont gérés par l’App Store et Google Play selon leurs propres règles ; demandez-les au store où vous avez acheté. Si le store rembourse un achat avant la fin du Challenge, le jeu de cet animal est de nouveau mis en pause. Les images et vidéos créées après l’achat restent. Un chien croisé ou un chat domestique qui était gratuit avant l’achat n’est pas mis en pause mais revient à la formule gratuite : le Challenge se termine sans certificat, les règles de la formule gratuite s’appliquent de nouveau et l’animal affiche de nouveau son ensemble de base d’images et de vidéos. Si vous rachetez plus tard le Challenge pour cet animal, de nouvelles 12 semaines commencent avec le nouvel achat.",
                 "Après une fin de partie (refuge), un achat ne débloque pas l’animal ; un nouveau Challenge signifie un nouvel animal et un nouvel achat.",
                 "Souhaits (objets pour l’animal, lorsqu’ils seront disponibles) : un enfant peut en demander, mais seul un parent peut les acheter, dans sa propre application. Un objet acheté appartient à l’animal pour lequel il a été acheté et est purement esthétique – il n’a aucun effet sur le jeu, le score ou le certificat. Après une fin de partie ou la suppression de l’animal, l’achat reste consommé et n’est pas remboursé. Si la boutique rembourse l’achat, l’objet (pour les friandises, les friandises non utilisées) est retiré.",
                 "Si vous supprimez un animal, un enfant ou le compte alors qu’un Challenge acheté est encore en cours, l’achat reste consommé : il n’est pas transféré à un autre animal et la suppression ne vaut pas remboursement. L’application vous prévient d’abord et vous demande de confirmer.",
-                "Sur petprep.si, vous pouvez acheter un bon cadeau pour le challenge de 12 semaines et le kit imprimable La Promesse de l’animal (PDF). Le paiement passe par Stripe Managed Payments : le vendeur est Link, un service de Stripe, qui facture la TVA, envoie le reçu et la facture et traite les questions de paiement et les litiges ; votre relevé indique LINK.COM*. Les conditions de paiement affichées lors du paiement s’appliquent aussi. {distributor} vend ces produits pour le compte de {company} ; {company} est responsable du bon, du code, du kit et de l’assistance.",
-                "Bon cadeau : un bon correspond à un challenge de 12 semaines pour un animal, avec n’importe quelle espèce et race de l’application. Vous recevez le code sur la page après le paiement et par e-mail. Le bon est valable 12 mois à compter de l’achat. Un parent l’utilise sur petprep.si en se connectant à son compte PetPrep, puis attribue le challenge à un animal dans l’application ; les 12 semaines commencent alors. Un challenge activé n’expire pas.",
-                "Remboursement d’un bon : un bon non utilisé peut être remboursé dans les 14 jours suivant l’achat ; écrivez à {helloEmail} avec le numéro de commande figurant dans l’e-mail. Un bon déjà utilisé n’est pas remboursé. Dans certains cas, Link peut rembourser un achat de lui-même (dans les 60 jours). Après tout remboursement, le code ne fonctionne plus ; s’il avait déjà été utilisé, le challenge acheté est retiré comme décrit ci-dessus pour les remboursements. Vos droits légaux de consommateur ne sont pas affectés.",
-                "La Promesse de l’animal : vous téléchargez les fichiers PDF via les liens de la page après le paiement et dans l’e-mail. Après un remboursement, les liens ne fonctionnent plus.",
+                "Sur petprep.si, vous pouvez acheter un bon cadeau pour le challenge de 12 semaines et le kit imprimable La Promesse de l’animal (PDF). Le paiement passe par Stripe Managed Payments : le vendeur est Link, un service de Stripe, qui facture la TVA, envoie le reçu et la facture et traite les questions de paiement et les litiges ; votre relevé indique LINK.COM*. Les conditions de paiement affichées lors du paiement s’appliquent aussi. {distributor} vend ces produits pour le compte de {company} ; {company} est responsable du bon, du code, du kit et de l’assistance.",
+                "Bon cadeau : un bon correspond à un challenge de 12 semaines pour un animal, avec n’importe quelle espèce et race de l’application. Vous recevez le code sur la page après le paiement et par e-mail. Le bon est valable 12 mois à compter de l’achat. Un parent l’utilise sur petprep.si en se connectant à son compte PetPrep, puis attribue le challenge à un animal dans l’application ; les 12 semaines commencent alors. Un challenge activé n’expire pas.",
+                "Remboursement d’un bon : un bon non utilisé peut être remboursé dans les 14 jours suivant l’achat ; écrivez à {helloEmail} avec le numéro de commande figurant dans l’e-mail. Un bon déjà utilisé n’est pas remboursé. Dans certains cas, Link peut rembourser un achat de sa propre initiative (dans les 60 jours). Après tout remboursement, le code ne fonctionne plus ; s’il avait déjà été utilisé, le challenge acheté est retiré comme décrit ci-dessus pour les remboursements. Vos droits légaux de consommateur ne sont pas affectés.",
+                "La Promesse de l’animal : vous téléchargez les fichiers PDF via les liens de la page après le paiement et dans l’e-mail. Après un remboursement, les liens ne fonctionnent plus.",
                 "Nous utilisons l’adresse e-mail de l’acheteur uniquement pour envoyer le code ou les liens du kit et pour l’assistance liée à la commande (politique de confidentialité, section 2).",
               ],
             },
@@ -880,7 +880,7 @@ const fr: Dictionary = {
               items: [
                 "Les images et vidéos des animaux sont générées par intelligence artificielle (IA) uniquement à partir d’une description de l’animal (race, couleur, pelage, etc.), jamais à partir de données sur votre famille. Ce sont des illustrations d’un animal simulé, qui peuvent ne pas correspondre parfaitement à un animal réel ou à un standard de race.",
                 "Lorsque nous les montrons publiquement, comme les portraits de races sur ce site web, elles sont signalées comme générées par IA.",
-                "Une apparence n’est pas forcément unique : des animaux de la même race et de la même couleur peuvent partager les mêmes images et vidéos, et les animaux gratuits reçoivent l’une des apparences partagées de leur race. Un animal en semaine gratuite ou en Challenge payant dispose de plus de vidéos qu’un animal gratuit.",
+                "Une apparence n’est pas forcément unique : des animaux de la même race et de la même couleur peuvent partager les mêmes images et vidéos, et les animaux gratuits reçoivent l’une des apparences partagées de leur race. Un animal en semaine gratuite ou en Challenge payant dispose de plus de vidéos qu’un animal gratuit.",
                 "Après la signature du contrat ou un achat, la préparation des images et des vidéos peut prendre quelques minutes ; pendant ce temps, l’application indique que l’animal se prépare et signale ce qui est encore en cours de préparation.",
                 "Les informations sur les races présentées dans l’application et dans le registre des animaux de ce site web sont résumées à partir des sources publiques que nous citons et ne sont pas vérifiées par un vétérinaire.",
               ],
@@ -897,7 +897,7 @@ const fr: Dictionary = {
             {
               heading: "7. Notifications",
               paragraphs: [
-                "Si vous les autorisez sur l’appareil, l’app envoie des notifications push : des rappels au soigneur, des alertes aux parents lorsqu’un animal manque de nourriture, d’eau ou de propreté, et des nouvelles sur une maladie, la fin du jeu et la fin du Challenge. Le titre d’une notification peut être le nom de l’animal, si vous lui en avez donné un ; les notifications ne contiennent jamais le nom de l’enfant et ne sont pas envoyées pendant les heures calmes. Vous pouvez retirer l’autorisation à tout moment dans les réglages de l’appareil ; sans notifications, un soigneur peut manquer des routines, ce qui affecte le jeu et le score. Les parents reçoivent aussi des rappels sur la semaine gratuite (la veille de sa fin, à sa fin, 7 et 30 jours après) et, au plus une fois par animal gratuit, un rappel sur le Challenge lorsque quelqu’un s’en est occupé au moins 5 de ses 7 premiers jours.",
+                "Si vous les autorisez sur l’appareil, l’app envoie des notifications push : des rappels à la personne qui s’occupe de l’animal, des alertes aux parents lorsqu’un animal manque de nourriture, d’eau ou de propreté, et des nouvelles sur une maladie, la fin du jeu et la fin du Challenge. Le titre d’une notification peut être le nom de l’animal, si vous lui en avez donné un ; les notifications ne contiennent jamais le nom de l’enfant et ne sont pas envoyées pendant les heures calmes. Vous pouvez retirer l’autorisation à tout moment dans les réglages de l’appareil ; sans notifications, la personne qui s’occupe de l’animal peut manquer des routines, ce qui affecte le jeu et le score. Les parents reçoivent aussi des rappels sur la semaine gratuite (la veille de sa fin, à sa fin, 7 et 30 jours après) et, au plus une fois par animal gratuit, un rappel sur le Challenge lorsque quelqu’un s’en est occupé au moins 5 de ses 7 premiers jours.",
               ],
             },
             {
@@ -1099,9 +1099,9 @@ const fr: Dictionary = {
           paragraphs: [
             "Toja, notre chienne carlin, est morte en juillet 2026. Elle avait 16 ans. La plupart du temps, c’est moi qui m’occupais d’elle. Aujourd’hui, nos enfants veulent un nouvel animal.",
             "On essaie une voiture avant de l’acheter. Un chien, jamais.",
-            "Je crée des logiciels. Alors, au lieu de dire oui ou non, je leur ai créé un test : 12 semaines à s’occuper d’un animal avant l’arrivée du vrai.",
-            "À la maison, ça a vite pris. Un ami de mes enfants, en visite, a dit : « On pourrait aller promener ton animal. » C’est devenu notre hashtag : [#walkyourpet](page:walkyourpet). Un matin à 8 h, l’un des enfants mettait ses chaussures. J’ai demandé : « Tu vas où ? » « Me promener. Avec le chien. » Nous n’avons pas de chien. Le chien vit dans le téléphone. Les pas sont réels.",
-            "La prochaine fois qu’un enfant vous dit « Promis », répondez : « Montre-moi. Douze semaines. »",
+            "Je crée des logiciels. Alors, au lieu de dire oui ou non, je leur ai créé un test : 12 semaines à s’occuper d’un animal avant l’arrivée du vrai.",
+            "À la maison, ça a vite pris. Un ami de mes enfants, en visite, a dit : « On pourrait aller promener ton animal. » C’est devenu notre hashtag : [#walkyourpet](page:walkyourpet). Un matin à 8 h, l’un des enfants mettait ses chaussures. J’ai demandé : « Tu vas où ? » « Me promener. Avec le chien. » Nous n’avons pas de chien. Le chien vit dans le téléphone. Les pas sont réels.",
+            "La prochaine fois qu’un enfant vous dit « Promis », répondez : « Montre-moi. Douze semaines. »",
           ],
           signature: "David Tacer",
           role: "Fondateur de PetPrep",

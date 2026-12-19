@@ -124,9 +124,9 @@ const es: Dictionary = {
     forBreed: "Acceso anticipado para la raza: {mid}",
   },
   appPrompt: {
-    default: { title: "¿Tus hijos te piden una mascota?", text: "Deja que primero cuide de un perro o gato realista con IA en la app PetPrep: comida, paseos y limpieza, cada día. Los primeros 7 días son gratis." },
+    default: { title: "¿Tus hijos te piden una mascota?", text: "Deja que primero cuiden de un perro o gato realista con IA en la app PetPrep: comida, paseos y limpieza, cada día. Los primeros 7 días son gratis." },
     breed: { title: "¿Estás pensando en esta raza?", text: "Convive con ella 12 semanas en la app PetPrep antes de decidirte: con su necesidad real de ejercicio, sus cuidados y su rutina diaria." },
-    care: { title: "¿Tienes hijos? Que practiquen el cuidado de una mascota.", text: "En la app PetPrep, tu hijo cuida cada día de un perro o gato realista con IA: la comida adecuada, agua, paseos y limpieza. Así aprende qué puede comer un animal antes de darle algo por debajo de la mesa. Los primeros 7 días son gratis." },
+    care: { title: "¿Tienes hijos? Que practiquen el cuidado de una mascota.", text: "En la app PetPrep, tu hijo cuida cada día de un perro o gato realista con IA: la comida adecuada, agua, paseos y limpieza. Así aprende qué puede comer una mascota antes de darle algo por debajo de la mesa. Los primeros 7 días son gratis." },
     button: "Avísame cuando salga",
     barText: "¿Tus hijos te piden una mascota?",
     barButton: "Haz clic aquí",
@@ -288,7 +288,7 @@ const es: Dictionary = {
           heading: "Del primer toque al certificado",
           items: [
             { title: "El padre o la madre crea la familia", text: "Te registras con Google, Apple o tu correo electrónico. Añades a cada hijo con un apodo y, si quieres, el año de nacimiento. Es todo lo que preguntamos sobre tu hijo." },
-            { title: "Tú eliges la mascota", text: "Eliges la raza y el color (también un mestizo con su propio aspecto) y de dónde viene la mascota: adoptada en un refugio o comprada a un criador. Cada mascota nueva llega como cachorro o gatito. La primera mascota de tu familia es gratis durante 7 días." },
+            { title: "Tú eliges la mascota", text: "Eliges la raza y el color (también un mestizo con su propio aspecto) y de dónde viene la mascota: adoptada en una protectora o comprada a un criador. Cada mascota nueva llega como cachorro o gatito. La primera mascota de tu familia es gratis durante 7 días." },
             { title: "Tu hijo entra con un código", text: "Recibes un código de 6 dígitos válido durante 15 minutos. Tu hijo lo escribe en su móvil: sin correo electrónico ni contraseña. ¿Ha perdido el móvil? Cierra su sesión en todos los dispositivos con un solo toque." },
             { title: "El Contrato de responsabilidad", text: "Tu hijo firma una promesa con el dedo. La firma es el nacimiento de la mascota: las necesidades empiezan a contar desde ese momento, así que no se pierde nada si firma más tarde." },
             { title: "Doce semanas de cuidados", text: "Comida en las franjas correctas, agua fresca, limpieza y un paseo diario con pasos reales, además de adiestramiento, juego y los cuidados que necesita la raza. A medida que la mascota crece, sus necesidades cambian." },
@@ -483,9 +483,9 @@ const es: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Precios – 7 días gratis y después 49,99 € por el reto de 12 semanas",
+        title: "Precios – 7 días gratis y después 49,99 € por el reto de 12 semanas",
         description:
-          "La primera mascota de tu familia es gratis durante 7 días, sin tarjeta. El Reto PetPrep de 12 semanas cuesta 49,99 € por mascota en un único pago, y la semana gratis cuenta para él. Un solo precio para hermanos que comparten mascota.",
+          "La primera mascota de tu familia es gratis durante 7 días, sin tarjeta. El Reto PetPrep de 12 semanas cuesta 49,99 € por mascota en un único pago, y la semana gratis cuenta para él. Un solo precio para hermanos que comparten mascota.",
       },
       eyebrow: "Precios",
       title: "Precios sencillos y justos.",
@@ -497,7 +497,7 @@ const es: Dictionary = {
           id: "wishes",
           heading: "Deseos: cosas para tu mascota",
           intro:
-            "En la app, tu hijo pide cosas para su mascota; tú decides y compras. Tu hijo nunca ve un precio. Las cosas solo cambian el aspecto: nunca las necesidades, el Care Score ni el certificado. También disponible durante la semana gratis y para las mascotas gratuitas que las familias ya tienen.",
+            "En la app, tu hijo pide cosas para su mascota; tú decides y compras. Tu hijo nunca ve un precio. Los artículos solo cambian el aspecto: nunca las necesidades, el Care Score ni el certificado. También disponible durante la semana gratis y para las mascotas gratuitas que las familias ya tienen.",
           head: ["Artículo", "Precio"],
           rows: [
             ["Cama (gato: cesta)", "5,99 €"],
@@ -526,16 +526,16 @@ const es: Dictionary = {
           heading: "Preguntas sobre precios",
           items: [
             { q: "¿La semana gratis es gratis de verdad?", a: "Sí. La primera mascota de tu familia recibe el reto completo de 12 semanas gratis durante sus primeros 7 días: cualquier raza, todas las imágenes y vídeos, paseos reales y el panel para padres. No hace falta tarjeta y no se cobra nada automáticamente. Una semana gratis por familia." },
-            { q: "¿Qué pasa después de los 7 días?", a: "Si no compras, la mascota se duerme: sus necesidades se detienen y no se pierde nada. A tu hijo nunca se le pide que pague. Cuando compras el reto (49,99 €, pago único, sin suscripción), la misma mascota se despierta y sigue, y la semana gratis cuenta como la semana 1 de las 12. Al final de la semana recibes un informe y una vista previa del certificado." },
+            { q: "¿Qué pasa después de los 7 días?", a: "Si no compras, la mascota se duerme: sus necesidades se detienen y no se pierde nada. A tu hijo nunca se le pide que pague. Cuando compras el reto (49,99 €, pago único, sin suscripción), la misma mascota se despierta y sigue, y la semana gratis cuenta como la semana 1 de las 12. Al final de la semana recibes un informe y una vista previa del certificado." },
             { q: "¿Qué incluye el reto?", a: "Razas exigentes como el [border collie](breed:border_collie), los estados de ánimo de tu mascota en vídeos con IA, el Certificado de responsabilidad al final y acceso para ambos padres. También puedes elegirlo con el perro mestizo o el gato doméstico." },
-            { q: "¿Podemos pasar al reto con la mascota gratuita que ya tiene mi hijo?", a: "Sí. Las familias que recibieron un perro mestizo o un gato doméstico gratuito antes de que la semana gratis lo sustituyera lo conservan gratis y pueden mejorarlo mientras siga en el juego. En la app para padres, empieza el reto desde la tarjeta de tu hijo. La mascota sigue siendo la misma: nombre, aspecto, edad y órdenes aprendidas. Las 12 semanas, el Care Score y el certificado cuentan desde la compra; los días anteriores quedan en el historial, marcados como «antes del reto», y no cuentan. El precio es el mismo: 49,99 €, pago único, sin suscripción. Los perros mestizos creados en una versión temprana de la app no se pueden mejorar; la app te avisa si es el caso del tuyo." },
+            { q: "¿Podemos pasar al reto con la mascota gratuita que ya tiene mi hijo?", a: "Sí. Las familias que recibieron un perro mestizo o un gato doméstico gratuito antes de que la semana gratis lo sustituyera lo conservan gratis y pueden mejorarlo mientras siga en el juego. En la app para padres, empieza el reto desde la tarjeta de tu hijo. La mascota sigue siendo la misma: nombre, aspecto, edad y órdenes aprendidas. Las 12 semanas, el Care Score y el certificado cuentan desde la compra; los días anteriores quedan en el historial, marcados como «antes del reto», y no cuentan. El precio es el mismo: 49,99 €, pago único, sin suscripción. Los perros mestizos creados en una versión temprana de la app no se pueden mejorar; la app te avisa si es el caso del tuyo." },
             { q: "¿Puede una mascota del reto volver al plan gratuito?", a: "No por decisión propia. Un perro mestizo o un gato doméstico solo vuelve al plan gratuito si la tienda reembolsa la compra; entonces el reto termina, sin certificado. Si vuelves a comprar el reto más adelante, empiezan 12 semanas nuevas." },
-            { q: "¿La app me presionará para comprar?", a: "No. Durante la semana gratis ves en tu app cuántos días quedan. Los recordatorios van solo a los padres: el día antes de que termine la semana, al terminar, 7 días después y 30 días después, y luego nunca más, y nunca en las horas tranquilas. Tu hijo nunca ve precios, cuentas atrás ni recordatorios." },
+            { q: "¿La app me presionará para comprar?", a: "No. Durante la semana gratis ves en tu app cuántos días quedan. Los recordatorios van solo a los padres: el día antes de que termine la semana, al terminar, 7 días después y 30 días después, y luego nunca más, y nunca en las horas de silencio. Tu hijo nunca ve precios, cuentas atrás ni recordatorios." },
             { q: "¿Los hermanos pagan dos veces?", a: "No. Los niños que comparten una mascota pagan un solo precio. Una segunda mascota en la familia es un reto aparte." },
             { q: "¿Cómo se paga?", a: "En la app, a través de App Store o Google Play. Los reembolsos se gestionan desde la cuenta de tu tienda." },
             { q: "¿Qué son los Deseos? ¿Puede mi hijo comprar cosas por su cuenta?", a: "Tu hijo puede pedir una cama, comedero y bebedero, un juguete o premios para su mascota, con un máximo de tres peticiones abiertas a la vez. Recibes una notificación y lo compras o eliges «Not now» («Ahora no»). Tu hijo nunca ve los precios y no puede comprar nada en la app infantil." },
             { q: "¿Los artículos comprados hacen el juego más fácil?", a: "No. Los artículos son solo estéticos. Nunca cambian las necesidades, el Care Score ni el certificado, y en los Deseos no hay veterinario ni medicinas: nunca «paga para salvar a tu mascota»." },
-            { q: "¿Es igual para adultos?", a: "Sí. Si usas PetPrep por tu cuenta para probar una raza, se aplica lo mismo: los primeros 7 días son gratis y el reto de 12 semanas cuesta 49,99 € por mascota." },
+            { q: "¿Es igual para adultos?", a: "Sí. Si usas PetPrep por tu cuenta para probar una raza, se aplica lo mismo: los primeros 7 días son gratis y el reto de 12 semanas cuesta 49,99 € por mascota." },
           ],
         },
       ],
@@ -603,11 +603,11 @@ const es: Dictionary = {
           rows: [
             [
         "Prueba gratis de 7 días",
-        "Primera mascota de la familia, reto completo, sin tarjeta; después 49,99 € (captación)",
+        "Primera mascota de la familia, reto completo, sin tarjeta; después 49,99 € (captación)",
         "En la app",
       ],
             ["Reto PetPrep de 12 semanas", "49,99 € por mascota, pago único", "Decidido"],
-            ["Deseos: cosas para la mascota (solo estéticas)", "Compras en la app: 5,99 € por artículo, premios 2,99 € los 10, pack 15,99 €; también durante la semana gratis", "Desarrollado; compra en la tienda muy pronto"],
+            ["Deseos: cosas para la mascota (solo estéticas)", "Compras en la app: 5,99 € por artículo, premios 2,99 € los 10, pack 15,99 €; también durante la semana gratis", "Desarrollado; compra en la tienda muy pronto"],
             ["Ofertas de socios", "Comisiones de tiendas, aseguradoras, veterinarios y adiestradores", "Previsto"],
             ["Asistente de IA para la mascota real", "Suscripción", "Previsto"],
             ["Tests de ADN para perros y gatos", "Venta de tests y comisión de socios", "Previsto"],
@@ -682,7 +682,7 @@ const es: Dictionary = {
                 "Compras en este sitio (vale regalo, La promesa de la mascota): pagas en una página de pago de Stripe. Introduces los datos de tu tarjeta u otro medio de pago directamente en Stripe; nosotros nunca los vemos ni los guardamos. De Stripe recibimos y guardamos tu correo electrónico, tu nombre y tu país, el producto, el importe con IVA, la moneda, el idioma de la compra, los identificadores de pago de Stripe y la fecha del pago, reembolso o disputa, además de nuestro propio número de pedido. Usamos tu correo para enviarte el código del vale o los enlaces de descarga del kit y para ayudarte con el pedido, no para enviarte novedades: comprar no te añade a ninguna lista de correo. El código de un vale solo se guarda cifrado y en forma de hash, junto con cuándo y en qué familia se canjeó.",
                 "«¿Cómo conociste PetPrep?» (app): una pregunta opcional al registrarte, o una sola vez más adelante en el panel de padres. Guardamos la respuesta que eliges (por ejemplo amigos o familia, Instagram, colegio o guardería, buscador), una nota breve de hasta 60 caracteres solo para «Otro» o «Anuncio», y la hora de la respuesta. Solo se pregunta a los padres.",
                 "Aperturas del panel (app): cuando un padre o una madre abre el panel de padres, registramos la hora y qué lo abrió (inicio de la app, volver a ella o tocar una notificación), como máximo una vez cada 30 minutos. Así sabemos si los padres usan de verdad PetPrep durante el reto. Estos registros no contienen datos del niño y se borran automáticamente a los 400 días.",
-                "«Ya tenemos una mascota de verdad» (app, en preparación): si abres esta sección, registramos la primera y la última vez que la abriste. Si respondes, guardamos el precio que elegiste (solo gratis, 2,99 € o 5,99 € al mes) y, solo si marcas «Avísame cuando esté disponible», el correo al que avisarte. Allí no se vende nada. Puedes retirar el aviso en cualquier momento en el mismo lugar de la app.",
+                "«Ya tenemos una mascota de verdad» (app, en preparación): si abres esta sección, registramos la primera y la última vez que la abriste. Si respondes, guardamos el precio que elegiste (solo gratis, 2,99 € o 5,99 € al mes) y, solo si marcas «Avísame cuando esté disponible», el correo al que avisarte. Allí no se vende nada. Puedes retirar el aviso en cualquier momento en el mismo lugar de la app.",
               ],
             },
             {
@@ -897,7 +897,7 @@ const es: Dictionary = {
             {
               heading: "7. Notificaciones",
               paragraphs: [
-                "Si las permites en el dispositivo, la app envía notificaciones push: recordatorios al cuidador, avisos a los padres cuando a una mascota le falta comida, agua o limpieza, y noticias sobre enfermedad, fin del juego y fin del reto. El título de una notificación puede ser el nombre de la mascota, si le diste uno; las notificaciones nunca contienen el nombre del niño y no se envían en las horas tranquilas. Puedes retirar el permiso en cualquier momento en los ajustes del dispositivo; sin notificaciones, un cuidador puede perderse rutinas, lo que afecta al juego y a la puntuación. Los padres también reciben recordatorios sobre la semana gratis (el día antes de que termine, al terminar, 7 y 30 días después) y, como máximo una vez por mascota gratuita, un recordatorio sobre el reto cuando alguien la ha cuidado al menos 5 de sus primeros 7 días.",
+                "Si las permites en el dispositivo, la app envía notificaciones push: recordatorios al cuidador, avisos a los padres cuando a una mascota le falta comida, agua o limpieza, y noticias sobre enfermedad, fin del juego y fin del reto. El título de una notificación puede ser el nombre de la mascota, si le diste uno; las notificaciones nunca contienen el nombre del niño y no se envían en las horas de silencio. Puedes retirar el permiso en cualquier momento en los ajustes del dispositivo; sin notificaciones, un cuidador puede perderse rutinas, lo que afecta al juego y a la puntuación. Los padres también reciben recordatorios sobre la semana gratis (el día antes de que termine, al terminar, 7 y 30 días después) y, como máximo una vez por mascota gratuita, un recordatorio sobre el reto cuando alguien la ha cuidado al menos 5 de sus primeros 7 días.",
               ],
             },
             {

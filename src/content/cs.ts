@@ -106,7 +106,7 @@ const cs: Dictionary = {
       cta: "Vybrat výzvu",
     },
     note:
-      "Nákupy probíhají v aplikaci přes App Store nebo Google Play. Jeden týden zdarma na rodinu; druhé zvíře ve stejné rodině je samostatná výzva. Rodiny, které už mají psa křížence nebo domácí kočku zdarma, si je ponechají zdarma. Ceny včetně DPH, pokud se uplatňuje.",
+      "Nákupy probíhají v aplikaci přes App Store nebo Google Play. Jeden týden zdarma na rodinu; druhé zvíře ve stejné rodině je samostatná výzva. Rodiny, které už mají psa křížence nebo domácí kočku zdarma, si je ponechají zdarma. Ceny jsou včetně DPH, pokud se uplatňuje.",
   },
   earlyAccess: {
     title: "Získejte předběžný přístup",
@@ -288,7 +288,7 @@ const cs: Dictionary = {
           heading: "Od prvního klepnutí k certifikátu",
           items: [
             { title: "Rodič založí rodinu", text: "Zaregistrujete se přes Google, Apple nebo e-mail. Každé dítě přidáte s přezdívkou a případně rokem narození. Víc se na vaše dítě neptáme." },
-            { title: "Vyberete mazlíčka", text: "Vyberete plemeno a barvu (i křížence s vlastním vzhledem) a odkud zvíře pochází – adoptované z útulku, nebo koupené od chovatele. Každé nové zvíře přichází jako štěně nebo kotě. První zvíře ve vaší rodině je 7 dní zdarma." },
+            { title: "Vyberete mazlíčka", text: "Vyberete plemeno a barvu (i křížence s vlastním vzhledem) a odkud zvíře pochází – adoptované z útulku nebo koupené od chovatele. Každé nové zvíře přichází jako štěně nebo kotě. První zvíře ve vaší rodině je 7 dní zdarma." },
             { title: "Dítě se přihlásí kódem", text: "Dostanete šestimístný kód platný 15 minut. Dítě ho zadá do svého telefonu – bez e-mailu a bez hesla. Ztracený telefon? Jedním klepnutím ho odhlásíte ze všech zařízení." },
             { title: "Smlouva o odpovědnosti", text: "Dítě slib podepíše prstem. Podpisem se mazlíček narodí: jeho potřeby se začnou počítat až od té chvíle, takže pozdější podpis nic neubere." },
             { title: "Dvanáct týdnů péče", text: "Krmení ve správných časech, čerstvá voda, uklízení a denní procházka se skutečnými kroky – k tomu výcvik, hra a péče, kterou plemeno potřebuje. Jak mazlíček roste, mění se jeho potřeby." },
@@ -489,7 +489,7 @@ const cs: Dictionary = {
       },
       eyebrow: "Ceník",
       title: "Jednoduché, férové ceny.",
-      lead: "Začněte 7 dny zdarma, bez karty. 12týdenní výzvu si kupte, až budete připraveni: stejné zvíře pokračuje a týden zdarma se počítá jako první z 12.",
+      lead: "Začněte se 7 dny zdarma, bez karty. 12týdenní výzvu si kupte, až budete připraveni: stejné zvíře pokračuje a týden zdarma se počítá jako první z 12.",
       blocks: [
         { type: "pricing" },
         {
@@ -680,7 +680,7 @@ const cs: Dictionary = {
                 "Stránky „Kolik práce je pes?“ a kvíz plemen „Které plemeno je pro vás?“ (tento web): pokud zadáte svou e-mailovou adresu a zaškrtnete souhlas, uložíme vaši e-mailovou adresu, čas a znění souhlasu, kde jste ji zanechali (kalkulačka nebo výsledek kvízu), stránku, zvolené plemeno, zda jste si prohlíželi psa, nebo štěně, výsledek kvízu (až tři plemena) a vaše odpovědi na otázky, jazyk stránky, značky UTM odkazu, přes který jste přišli (pokud je měl), web, odkud jste přišli (jen název hostitele), a také kolikrát a kdy naposledy jste adresu zadali. Vaši IP adresu ani jméno neukládáme. Údaje uchováváme na našem serveru v EU, dokud nepožádáte o jejich výmaz. Souhrn k vytištění vzniká ve vašem prohlížeči a nikam se neodesílá.",
                 "Uplatnění dárkového poukazu (tento web): rodič se přihlásí přes Google, Apple nebo e-mailem a heslem. U e-mailu a hesla je náš server ověří proti existujícímu rodičovskému účtu a heslo nikdy neukládá v čitelné podobě; od Googlu nebo Applu dostaneme jen identifikátor účtu a žádné jiné jejich údaje neukládáme. Krátkodobý přihlašovací token je v paměti prohlížeče uchován nejdéle 15 minut. Při přesměrování na Google nebo Apple a při návratu jsou dva záznamy (petprep.signin a petprep.webSession.handoff) uloženy jen v úložišti relace (session storage) této karty prohlížeče. Smažou se ihned, jakmile je přečte návratová stránka, jinak při zavření karty; předání se přijme jen do 60 sekund. Po odhlášení nebo zavření karty nezůstane v prohlížeči uloženo nic. Na našem serveru zůstanou jen krátkodobé technické záznamy: záznam o přihlašovacím tokenu (ID účtu a časy, bez jména a e-mailu), který se samočinně smaže zhruba dva dny po vypršení, a čítače omezení (neúspěšné pokusy na účet v hashované podobě 15 minut; požadavky na síťovou adresu nejvýše hodinu).",
                 "Nákupy na tomto webu (dárkový poukaz, Slib pro mazlíčka): platíte na platební stránce Stripe. Údaje o kartě nebo jiném platebním prostředku zadáváte přímo u Stripe; my je nikdy nevidíme ani neukládáme. Od Stripe dostáváme a uchováváme váš e-mail, jméno a zemi, produkt, částku s DPH, měnu, jazyk nákupu, platební identifikátory Stripe a čas platby, vrácení peněz nebo sporu a také naše vlastní číslo objednávky. E-mail používáme k zaslání kódu poukazu nebo odkazů ke stažení sady a k podpoře k objednávce, ne k zasílání novinek: nákupem se nedostanete na žádný seznam adresátů. Kód poukazu uchováváme jen jako hash a zašifrovaný, spolu s tím, kdy a ve které rodině byl uplatněn.",
-                "„Jak jste se o PetPrep dozvěděli?“ (aplikace): nepovinná otázka při registraci, nebo jednou později na rodičovském přehledu. Uložíme zvolenou odpověď (například přátelé nebo rodina, Instagram, škola nebo školka, vyhledávač), jen u „Jiné“ nebo „Reklama“ krátkou poznámku do 60 znaků, a čas odpovědi. Ptáme se jen rodičů.",
+                "„Jak jste se o PetPrep dozvěděli?“ (aplikace): nepovinná otázka při registraci nebo jednou později na rodičovském přehledu. Uložíme zvolenou odpověď (například přátelé nebo rodina, Instagram, škola nebo školka, vyhledávač), jen u „Jiné“ nebo „Reklama“ krátkou poznámku do 60 znaků a čas odpovědi. Ptáme se jen rodičů.",
                 "Otevření přehledu (aplikace): když rodič otevře rodičovský přehled, zaznamenáme čas a to, co ho otevřelo (spuštění aplikace, návrat do ní nebo klepnutí na oznámení), nejvýše jednou za 30 minut. Díky tomu víme, zda rodiče PetPrep během výzvy opravdu používají. Záznamy neobsahují údaje o dítěti a po 400 dnech se automaticky mažou.",
                 "„Máme skutečné zvíře“ (aplikace, připravujeme): pokud tuto část otevřete, zaznamenáme, kdy jste ji otevřeli poprvé a naposledy. Pokud odpovíte, uložíme zvolenou cenu (jen zdarma, 2,99 € nebo 5,99 € měsíčně) a jen pokud zaškrtnete „Dejte mi vědět, až to bude dostupné“, e-mail pro upozornění. Nic se tam neprodává. Upozornění můžete kdykoli zrušit na stejném místě v aplikaci.",
               ],
@@ -848,7 +848,7 @@ const cs: Dictionary = {
             {
               heading: "3. 12týdenní výzva, Care Score a certifikát",
               items: [
-                "Výzva trvá 12 týdnů (84 dní programu) a začíná nákupem, nebo u zvířete s týdnem zdarma jeho narozením (podpisem smlouvy); týden zdarma se do 12 týdnů počítá. Každý pečovatel má vlastní konec. Doba, kdy hra čeká na platbu, se do 12 týdnů nepočítá. Pokud zvíře zdarma upgradujete na výzvu, 12 týdnů začíná nákupem; věk zvířete se nenuluje a dny před nákupem zůstávají viditelné v historii s označením „před výzvou“, ale nepočítají se do 12 týdnů ani do Care Score či certifikátu.",
+                "Výzva trvá 12 týdnů (84 dní programu) a začíná nákupem nebo, u zvířete s týdnem zdarma, jeho narozením (podpisem smlouvy); týden zdarma se do 12 týdnů počítá. Každému pečovateli končí výzva zvlášť. Doba, kdy hra čeká na platbu, se do 12 týdnů nepočítá. Pokud zvíře zdarma upgradujete na výzvu, 12 týdnů začíná nákupem; věk zvířete se nenuluje a dny před nákupem zůstávají viditelné v historii s označením „před výzvou“, ale nepočítají se do 12 týdnů ani do Care Score či certifikátu.",
                 "Care Score (0–100) ukazuje, jaký podíl očekávaných povinností (krmení, voda, úklid, procházka, výcvik) pečovatel splnil sám; každé onemocnění zvířete ho snižuje. Doba, kdy je hra zastavená nebo je zvíře u veterináře, i klidové hodiny se pečovateli nikdy nepočítají.",
                 "Po 12 týdnech se zapíše konečné skóre, které se už nemění; péče po skončení výzvy ho neovlivní. Při skóre 70 a více můžete v aplikaci vytvořit Certifikát odpovědnosti (PDF); při nižším skóre dostanete přehled výzvy.",
                 "Pokud jídlo, voda nebo čistota zůstanou 24 hodin na 0 %, zvíře je „odvezeno do útulku“ (konec hry). Hra s tímto zvířetem končí, certifikát se nevydává a dostanete přehled výzvy.",
@@ -859,7 +859,7 @@ const cs: Dictionary = {
             {
               heading: "4. Funkce zdarma a placené, nákupy a vrácení peněz",
               items: [
-                "První nové zvíře v rodině dostane týden zdarma: celou výzvu na 7 dní od narození, se všemi obrázky a videi, bez platebních údajů a bez automatické platby. Na rodinu připadá jeden týden zdarma. Pokud výzvu nikdo nekoupí, zvíře po 7 dnech spí: jeho potřeby se zastaví a nic se neztratí, dokud rodič výzvu nekoupí a stejné zvíře nepokračuje. Psi kříženci a domácí kočky vytvoření zdarma před zavedením týdne zdarma zůstávají zdarma: bezplatné zvíře nemá 12týdenní program ani certifikát, rodič vidí historii posledních 7 dnů a zvíře má základní sadu obrázků a videí.",
+                "První nové zvíře v rodině dostane týden zdarma: celou výzvu na 7 dní od narození, se všemi obrázky a videi, bez platebních údajů a bez automatické platby. Na rodinu připadá jeden týden zdarma. Pokud výzvu nikdo nekoupí, zvíře po 7 dnech spí: jeho potřeby se zastaví a nic se neztratí, dokud rodič výzvu nekoupí; pak stejné zvíře pokračuje. Psi kříženci a domácí kočky vytvoření zdarma před zavedením týdne zdarma zůstávají zdarma: bezplatné zvíře nemá 12týdenní program ani certifikát, rodič vidí historii posledních 7 dnů a zvíře má základní sadu obrázků a videí.",
                 "12týdenní výzva PetPrep je jednorázový nákup, ne předplatné (49,99 € ve Slovinsku; obchod ukazuje cenu pro vaši zemi). V aktuální verzi aplikace si ji můžete vybrat s jakýmkoli plemenem, také s křížencem a domácí kočkou. Jeden nákup je jedna výzva pro jedno zvíře; každá nová výzva s novým zvířetem je nový nákup. Sourozenci, kteří se starají o stejné zvíře, platí jednou.",
                 "Rodič může bezplatného křížence nebo domácí kočku, o které se už někdo stará, převést na výzvu za stejnou cenu a se stejným zvířetem. Po konci hry a u kříženců vytvořených v rané verzi aplikace to možné není; aplikace ukáže, kdy to platí. Zvíře ve výzvě (také převedené zvíře a kříženec nebo domácí kočka vybraní pro výzvu) nelze přepnout zpět do bezplatného plánu; křížence nebo domácí kočku tam vrátí jen vrácení peněz (viz níže).",
                 "Rodič nakupuje ve své aplikaci přes App Store nebo Google Play; v aplikaci dítěte se nakupovat nedá. Platbu zpracuje obchod podle svých vlastních podmínek.",
@@ -1097,7 +1097,7 @@ const cs: Dictionary = {
           id: "founder",
           heading: "Proč jsem vytvořil PetPrep",
           paragraphs: [
-            "V červenci 2026 nám umřela naše fenka Toja, mopsík. Bylo jí 16 let. Většinu času jsem se o ni staral já. Teď si naše děti přejí nového mazlíčka.",
+            "V červenci 2026 nám umřela naše fenka Toja, mops. Bylo jí 16 let. Většinu času jsem se o ni staral já. Teď si naše děti přejí nového mazlíčka.",
             "Auto si před koupí vyzkoušíme. Psa nikdy.",
             "Vyvíjím software. Místo „ano“ nebo „ne“ jsem jim proto vytvořil test: 12 týdnů péče o mazlíčka, než přijde ten skutečný.",
             "Doma se to rychle uchytilo. Kamarád mých dětí na návštěvě řekl: „Můžeme jít venčit tvého mazlíčka.“ Teď je to náš hashtag: [#walkyourpet](page:walkyourpet). Jednou ráno v 8 se jedno z dětí obouvalo. Zeptal jsem se: „Kam jdeš?“ „Na procházku. Se psem.“ Psa nemáme. Pes žije v telefonu. Kroky jsou skutečné.",

@@ -23,7 +23,7 @@ const sv: Dictionary = {
   nav: { home: "Start", menu: "Meny", close: "Stäng meny", skip: "Hoppa till innehållet" },
   lang: { label: "Språk", switchTo: "Byt språk" },
   cta: {
-    primary: "Prova gratis i 7 dagar",
+    primary: "Prova gratis i 7 dagar",
     secondary: "Se hur det fungerar",
     earlyAccess: "Få tidig tillgång",
     earlyAccessSubject: "PetPrep – tidig tillgång",
@@ -44,7 +44,7 @@ const sv: Dictionary = {
     screensNote: "Appskärmarna på webbplatsen är förhandsvisningar. Den färdiga appen kan se lite annorlunda ut.",
     perPet: "per djur",
     free: "Gratis",
-    trialPeriod: "i 7 dagar",
+    trialPeriod: "i 7 dagar",
     notFoundTitle: "Den här sidan har slitit sig från kopplet.",
     notFoundText: "Sidan du letar efter finns inte eller har flyttats.",
     notFoundCta: "Tillbaka till startsidan",
@@ -78,10 +78,10 @@ const sv: Dictionary = {
   pricingPlans: {
     free: {
       name: "Gratis första vecka",
-      text: "Familjens första djur börjar med hela utmaningen, gratis i 7 dagar. Inget kort behövs.",
+      text: "Familjens första djur börjar med hela utmaningen, gratis i 7 dagar. Inget kort behövs.",
       features: [
         "Vilken hund- eller kattras och färg som helst, även en blandras",
-        "Daglig omsorg med verkliga konsekvenser",
+        "Daglig skötsel med verkliga konsekvenser",
         "Riktiga promenader räknade i riktiga steg från telefonen",
         "Föräldravy, trafikljus och Care Score",
         "Alla bilder och AI-videor av ditt djur",
@@ -96,7 +96,7 @@ const sv: Dictionary = {
       unit: "per djur · 12 veckor",
       text: "För familjer som vill ha hela upplevelsen och ett diplom på slutet.",
       features: [
-        "Allt från den gratis veckan, i hela 12 veckor",
+        "Allt från den gratis veckan, i hela 12 veckor",
         "Alla raser, till exempel [border collie](breed:border_collie), eller blandrashunden och huskatten",
         "Ditt djurs humör som AI-videor",
         "Ansvarsdiplom",
@@ -126,7 +126,7 @@ const sv: Dictionary = {
   appPrompt: {
     default: { title: "Önskar sig ditt barn ett husdjur?", text: "Låt barnet först ta hand om en realistisk AI-hund eller AI-katt i PetPrep-appen: mat, promenader och städning, varje dag. De första 7 dagarna är gratis." },
     breed: { title: "Funderar du på den här rasen?", text: "Lev med den i PetPrep-appen i 12 veckor innan du bestämmer dig: med rasens verkliga motionsbehov, skötsel och dagliga rutiner." },
-    care: { title: "Har du barn? Låt dem öva på att ta hand om ett husdjur.", text: "I PetPrep-appen tar ditt barn hand om en realistisk AI-hund eller AI-katt varje dag: rätt mat, vatten, promenader och städning. Så lär sig barnet vad ett djur får äta innan det smyger åt det något under bordet. De första 7 dagarna är gratis." },
+    care: { title: "Har du barn? Låt dem öva på att ta hand om ett husdjur.", text: "I PetPrep-appen tar ditt barn hand om en realistisk AI-hund eller AI-katt varje dag: rätt mat, vatten, promenader och städning. Så lär sig barnet vad ett djur får äta, innan det börjar smyga något till djuret under bordet. De första 7 dagarna är gratis." },
     button: "Meddela mig när appen släpps",
     barText: "Önskar sig ditt barn ett husdjur?",
     barButton: "Klicka här",
@@ -269,7 +269,7 @@ const sv: Dictionary = {
     },
     pricing: { eyebrow: "Priser", title: "Enkla, rättvisa priser." },
     faq: { title: "Frågor som föräldrar ställer", link: "Alla frågor" },
-    final: { title: "Redo för ett husdjur?", text: "Ta reda på det på 12 veckor. De första 7 dagarna är gratis, på iPhone eller Android." },
+    final: { title: "Redo för ett husdjur?", text: "Ta reda på det på 12 veckor. De första 7 dagarna är gratis, på iPhone eller Android." },
   },
   pages: {
     howItWorks: {
@@ -288,7 +288,7 @@ const sv: Dictionary = {
           heading: "Från första trycket till diplomet",
           items: [
             { title: "Föräldern skapar familjen", text: "Du registrerar dig med Google, Apple eller din e-post. Lägg till varje barn med ett smeknamn och, om du vill, ett födelseår. Mer frågar vi inte om ditt barn." },
-            { title: "Du väljer djuret", text: "Välj ras och färg (även en blandras med eget utseende) och var djuret kommer ifrån – adopterat från ett djurhem eller köpt från en uppfödare. Varje nytt djur kommer som valp eller kattunge. Familjens första djur är gratis i 7 dagar." },
+            { title: "Du väljer djuret", text: "Välj ras och färg (även en blandras med eget utseende) och var djuret kommer ifrån – adopterat från ett djurhem eller köpt från en uppfödare. Varje nytt djur kommer som valp eller kattunge. Familjens första djur är gratis i 7 dagar." },
             { title: "Barnet loggar in med en kod", text: "Du får en sexsiffrig kod som gäller i 15 minuter. Barnet skriver in den på sin mobil – ingen e-post och inget lösenord. Borttappad mobil? Logga ut barnet från alla enheter med ett tryck." },
             { title: "Ansvarskontraktet", text: "Barnet signerar ett löfte med fingret. Signaturen är djurets födelse: behoven börjar räknas från det ögonblicket, så inget går förlorat om barnet signerar senare." },
             { title: "Tolv veckors skötsel", text: "Mat vid rätt tider, färskt vatten, städning och en daglig promenad med riktiga steg – plus träning, lek och den skötsel rasen behöver. När djuret växer ändras dess behov." },
@@ -483,9 +483,9 @@ const sv: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Priser – 7 dagar gratis, sedan 49,99 € för 12-veckorsutmaningen",
+        title: "Priser – 7 dagar gratis, sedan 49,99 € för 12-veckorsutmaningen",
         description:
-          "Familjens första djur är gratis i 7 dagar, utan kort. 12-veckorsutmaningen PetPrep kostar 49,99 € per djur som ett engångsköp, och den gratis veckan räknas in. Ett pris för syskon som delar djur.",
+          "Familjens första djur är gratis i 7 dagar, utan kort. 12-veckorsutmaningen PetPrep kostar 49,99 € per djur som ett engångsköp, och den gratis veckan räknas in. Ett pris för syskon som delar djur.",
       },
       eyebrow: "Priser",
       title: "Enkla, rättvisa priser.",
@@ -526,16 +526,16 @@ const sv: Dictionary = {
           heading: "Frågor om priser",
           items: [
             { q: "Är den gratis veckan verkligen gratis?", a: "Ja. Familjens första djur får hela 12-veckorsutmaningen gratis de första 7 dagarna: vilken ras som helst, alla bilder och videor, riktiga promenader och föräldravyn. Inget kort behövs och inget dras automatiskt. En gratis vecka per familj." },
-            { q: "Vad händer efter de 7 dagarna?", a: "Om du inte köper somnar djuret: dess behov stannar och inget går förlorat. Barnet blir aldrig ombett att betala. När du köper utmaningen (49,99 €, engångsköp, ingen prenumeration) vaknar samma djur och fortsätter, och den gratis veckan räknas som vecka 1 av 12. I slutet av veckan får du en rapport och en förhandsvisning av diplomet." },
+            { q: "Vad händer efter de 7 dagarna?", a: "Om du inte köper somnar djuret: dess behov stannar och inget går förlorat. Barnet blir aldrig ombett att betala. När du köper utmaningen (49,99 €, engångsköp, ingen prenumeration) vaknar samma djur och fortsätter, och den gratis veckan räknas som vecka 1 av 12. I slutet av veckan får du en rapport och en förhandsvisning av diplomet." },
             { q: "Vad ingår i utmaningen?", a: "Krävande raser som [border collie](breed:border_collie), ditt djurs humör som AI-videor, Ansvarsdiplomet på slutet och tillgång för båda föräldrarna. Du kan också välja den med blandrashunden eller huskatten." },
-            { q: "Kan vi uppgradera det kostnadsfria djur som mitt barn redan har?", a: "Ja. Familjer som fick en kostnadsfri blandrashund eller huskatt innan den gratis veckan ersatte den behåller den gratis och kan uppgradera den så länge den är kvar i spelet. Starta utmaningen i föräldraappen från barnets kort. Djuret förblir detsamma: namn, utseende, ålder och inlärda kommandon. De 12 veckorna, Care Score och diplomet räknas från köpet; tidigare dagar finns kvar i historiken, markerade ”före utmaningen”, och räknas inte. Priset är detsamma: 49,99 €, engångsköp, ingen prenumeration. Blandrashundar som skapades i en tidig version av appen kan inte uppgraderas; appen säger till om det gäller er." },
+            { q: "Kan vi uppgradera det kostnadsfria djur som mitt barn redan har?", a: "Ja. Familjer som fick en kostnadsfri blandrashund eller huskatt innan den gratis veckan ersatte den behåller den gratis och kan uppgradera den så länge den är kvar i spelet. Starta utmaningen i föräldraappen från barnets kort. Djuret förblir detsamma: namn, utseende, ålder och inlärda kommandon. De 12 veckorna, Care Score och diplomet räknas från köpet; tidigare dagar finns kvar i historiken, markerade ”före utmaningen”, och räknas inte. Priset är detsamma: 49,99 €, engångsköp, ingen prenumeration. Blandrashundar som skapades i en tidig version av appen kan inte uppgraderas; appen säger till om det gäller er." },
             { q: "Kan ett djur i utmaningen gå tillbaka till gratisversionen?", a: "Inte på begäran. En blandrashund eller huskatt går bara tillbaka till gratisversionen om butiken återbetalar köpet; utmaningen avslutas då utan diplom. Köper du utmaningen igen senare börjar 12 nya veckor." },
-            { q: "Pressar appen mig att köpa?", a: "Nej. Under den gratis veckan ser du i din app hur många dagar som är kvar. Påminnelser går bara till föräldrar: dagen innan veckan tar slut, när den tar slut, 7 dagar senare och 30 dagar senare, sedan aldrig mer, och aldrig under tysta timmar. Ditt barn ser aldrig priser, nedräkning eller påminnelser." },
+            { q: "Pressar appen mig att köpa?", a: "Nej. Under den gratis veckan ser du i din app hur många dagar som är kvar. Påminnelser går bara till föräldrar: dagen innan veckan tar slut, när den tar slut, 7 dagar senare och 30 dagar senare, sedan aldrig mer, och aldrig under tysta timmar. Ditt barn ser aldrig priser, nedräkning eller påminnelser." },
             { q: "Betalar syskon två gånger?", a: "Nej. Barn som delar på ett djur betalar ett pris. Ett andra djur i familjen är en separat utmaning." },
             { q: "Hur betalar jag?", a: "I appen, via App Store eller Google Play. Återbetalning sker via App Store eller Google Play." },
             { q: "Vad är Önskningar, och kan mitt barn köpa saker själv?", a: "Ditt barn kan önska sig en bädd, skålar, en leksak eller godbitar till sitt djur – upp till tre öppna önskningar åt gången. Du får en avisering och köper antingen saken eller väljer ”Inte nu”. Barnet ser aldrig priser och kan inte köpa något i barnappen." },
             { q: "Gör köpta saker spelet lättare?", a: "Nej. Sakerna påverkar bara utseendet. De ändrar aldrig behoven, Care Score eller diplomet, och det finns ingen veterinär eller medicin bland Önskningar – aldrig ”betala för att rädda ditt djur”." },
-            { q: "Gäller samma sak för vuxna?", a: "Ja. Om du använder PetPrep på egen hand för att prova en ras gäller samma sak: de första 7 dagarna är gratis och 12-veckorsutmaningen kostar 49,99 € per djur." },
+            { q: "Gäller samma sak för vuxna?", a: "Ja. Om du använder PetPrep på egen hand för att prova en ras gäller samma sak: de första 7 dagarna är gratis och 12-veckorsutmaningen kostar 49,99 € per djur." },
           ],
         },
       ],
@@ -562,7 +562,7 @@ const sv: Dictionary = {
             { q: "Kan syskon dela på ett djur?", a: "Ja. Varje barn signerar sitt eget kontrakt, varje handling räknas till den som gjorde den och varje barn får sin egen rättvisa Care Score." },
             { q: "Hur blir det med skola och läggdags?", a: "Ställ in tysta timmar. Djuret saktar ner, inga påminnelser skickas och måltider som helt infaller under tysta timmar sköter du." },
             { q: "Är det läskigt för barn?", a: "Nej. Konsekvenserna är verkliga men varsamma: djuret hamnar hos veterinären eller på djurhemmet, aldrig något otäckt, och det finns alltid en ny start." },
-            { q: "Vilka djur finns?", a: "I dag [hundar](species:dog) och [katter](species:cat): 12-veckorsutmaningen med vilken ras som helst i [djurregistret](page:animals), som också listar deras behov med källor, eller med en blandrashund eller huskatt. Familjens första djur är gratis i 7 dagar. Fler djurarter är planerade." },
+            { q: "Vilka djur finns?", a: "I dag [hundar](species:dog) och [katter](species:cat): 12-veckorsutmaningen med vilken ras som helst i [djurregistret](page:animals), som också listar deras behov med källor, eller med en blandrashund eller huskatt. Familjens första djur är gratis i 7 dagar. Fler djurarter är planerade." },
             { q: "Vilka språk finns?", a: "Appen finns på engelska och slovenska, och den här webbplatsen på 15 språk. Fler språk kommer till appen när PetPrep lanseras i nya länder." },
             { q: "Vad händer när vi har skaffat ett riktigt husdjur?", a: "”Mitt riktiga husdjur” blir en separat del av appen för ert riktiga djur. Ni kommer att kunna använda den utan 12-veckorsutmaningen, och det virtuella husdjuret finns kvar. Den är planerad." },
             { q: "Kan mitt barn leka med djuret?", a: "Ja. I 12-veckorsutmaningen kan ditt barn leka med bollen eller gosa när det vill, och en katt jagar ett fjäderspö. Lek höjer djurets humör men ändrar aldrig Care Score." },
@@ -602,12 +602,12 @@ const sv: Dictionary = {
           head: ["Intäktsström", "Modell", "Status"],
           rows: [
             [
-        "7 dagars gratis provperiod",
-        "Familjens första djur, hela utmaningen, inget kort; sedan 49,99 € (kundanskaffning)",
+        "7 dagars gratis provperiod",
+        "Familjens första djur, hela utmaningen, inget kort; sedan 49,99 € (kundanskaffning)",
         "I appen",
       ],
             ["12-veckorsutmaningen PetPrep", "49,99 € per djur, engångsköp", "Beslutat"],
-            ["Önskningar – saker till djuret (bara utseende)", "Köp i appen: 5,99 € per sak, godis 2,99 € för 10, paket 15,99 €; även under den gratis veckan", "Byggt, köp via butikerna kommer snart"],
+            ["Önskningar – saker till djuret (bara utseende)", "Köp i appen: 5,99 € per sak, godbitar 2,99 € för 10, paket 15,99 €; även under den gratis veckan", "Byggt, köp via butikerna kommer snart"],
             ["Partnererbjudanden", "Provision från butiker, försäkringsbolag, veterinärer och hundtränare", "Planerat"],
             ["AI-assistent för det riktiga djuret", "Prenumeration", "Planerat"],
             ["DNA-test för hundar och katter", "Försäljning av test och partnerprovision", "Planerat"],
@@ -680,9 +680,9 @@ const sv: Dictionary = {
                 "Sidorna ”Hur mycket jobb är en hund?” och rasquizet ”Vilken ras passar dig?” (den här webbplatsen): om du skriver in din e-postadress och kryssar i samtyckesrutan sparar vi din e-postadress, tidpunkten för och formuleringen av samtycket, var du lämnade den (kalkylatorn eller quizresultatet), sidan, den ras du valde, om du tittade på en hund eller en valp, quizresultatet (upp till tre raser) och dina svar på frågorna, sidans språk, UTM-taggarna i länken du kom via (om den hade några), webbplatsen du kom från (bara värdnamnet) samt hur många gånger och när du senast skrev in adressen. Vi sparar varken din IP-adress eller ditt namn. Vi behåller uppgifterna på vår server i EU tills du ber oss radera dem. Den utskrivbara sammanfattningen skapas i din webbläsare och skickas ingenstans.",
                 "Inlösen av presentkort (den här webbplatsen): föräldern loggar in med Google, Apple eller med e-postadress och lösenord. Med e-postadress och lösenord kontrollerar vår server dem mot det befintliga föräldrakontot och sparar aldrig lösenordet i klartext; från Google eller Apple får vi bara kontots identifierare och sparar inga andra uppgifter från dem. En kortlivad inloggningstoken hålls i webbläsarens minne i högst 15 minuter. Under omdirigeringen till Google eller Apple och tillbaka finns två poster (petprep.signin och petprep.webSession.handoff) bara i sessionslagringen för den här webbläsarfliken. De raderas så fort returnsidan läser dem, annars när fliken stängs; överlämningen godtas bara inom 60 sekunder. Efter utloggning eller när fliken stängs finns ingenting kvar i webbläsaren. På vår server finns bara kortlivade tekniska poster kvar: en post om inloggningstoken (konto-id och tider, inget namn eller e-postadress) som raderas automatiskt cirka två dygn efter att den löpt ut, samt räknare för begränsning (misslyckade försök per konto i hashad form i 15 minuter; förfrågningar per nätverksadress i högst en timme).",
                 "Köp på den här webbplatsen (presentkort, Husdjurslöftet): du betalar på en betalsida från Stripe. Kortuppgifter eller andra betaluppgifter anger du direkt hos Stripe; vi ser eller sparar dem aldrig. Från Stripe får och sparar vi din e-postadress, ditt namn och land, produkten, beloppet inklusive moms, valutan, köpets språk, Stripes betalnings-id:n och tidpunkten för betalning, återbetalning eller tvist, samt vårt eget ordernummer. Din e-postadress använder vi för att skicka presentkortskoden eller nedladdningslänkarna till paketet och för hjälp med din order, inte för nyheter: ett köp sätter dig inte på någon utskickslista. En presentkortskod sparas bara hashad och krypterad, tillsammans med när och i vilken familj den löstes in.",
-                "”Hur fick du höra talas om PetPrep?” (appen): en frivillig fråga när du registrerar dig, eller en gång senare på föräldrapanelen. Vi sparar svaret du väljer (till exempel vänner eller familj, Instagram, skola eller förskola, sökmotor), en kort anteckning på högst 60 tecken bara vid ”Annat” eller ”Annons”, och tidpunkten för svaret. Bara föräldrar får frågan.",
-                "Öppningar av panelen (appen): när en förälder öppnar föräldrapanelen sparar vi tidpunkten och vad som öppnade den (appstart, återgång till appen eller tryck på en avisering), högst en gång per 30 minuter. Så ser vi om föräldrar verkligen använder PetPrep under utmaningen. Uppgifterna innehåller inget om barnet och raderas automatiskt efter 400 dagar.",
-                "”Vi har skaffat ett riktigt djur” (appen, under förberedelse): om du öppnar den här delen sparar vi när du öppnade den första och sista gången. Om du svarar sparar vi priset du valde (bara gratis, 2,99 € eller 5,99 € i månaden) och, bara om du kryssar i ”Meddela mig när det finns”, e-postadressen att meddela. Där säljs ingenting. Du kan när som helst återkalla meddelandet på samma ställe i appen.",
+                "”Hur fick du höra talas om PetPrep?” (appen): en frivillig fråga när du registrerar dig, eller en gång senare i föräldravyn. Vi sparar svaret du väljer (till exempel vänner eller familj, Instagram, skola eller förskola, sökmotor), en kort anteckning på högst 60 tecken bara vid ”Annat” eller ”Annons”, och tidpunkten för svaret. Bara föräldrar får frågan.",
+                "Öppningar av föräldravyn (appen): när en förälder öppnar föräldravyn sparar vi tidpunkten och vad som öppnade den (appstart, återgång till appen eller tryck på en avisering), högst en gång per 30 minuter. Så ser vi om föräldrar verkligen använder PetPrep under utmaningen. Uppgifterna innehåller inget om barnet och raderas automatiskt efter 400 dagar.",
+                "”Vi har skaffat ett riktigt djur” (appen, under förberedelse): om du öppnar den här delen sparar vi när du öppnade den första och sista gången. Om du svarar sparar vi priset du valde (bara gratis, 2,99 € eller 5,99 € i månaden) och, bara om du kryssar i ”Meddela mig när det finns”, e-postadressen att meddela. Där säljs ingenting. Du kan när som helst återkalla meddelandet på samma ställe i appen.",
               ],
             },
             {
@@ -732,7 +732,7 @@ const sv: Dictionary = {
                 "För att skicka PetPrep-nyheter och tips till dig via e-post om du har skrivit in din e-postadress och kryssat i samtyckesrutan på sidorna ”Hur mycket jobb är en hund?” eller i rasquizet (samtycke – du kan avsluta i varje meddelande och när som helst be oss radera uppgifterna).",
                 "För att förstå hur besökare använder den här webbplatsen, med Google Analytics, bara om du tillåter analyscookies (samtycke – du kan när som helst ändra det under Cookieinställningar).",
                 "För att sälja och leverera köp på den här webbplatsen (skicka presentkortskoden eller paketet, hjälp, återbetalningar och tvister) (fullgörande av avtal) och för att spara de orderuppgifter som lagen kräver (rättslig förpliktelse).",
-                "För att förstå om PetPrep är till nytta och hur familjer hittar det: svaret på ”Hur fick du höra talas om PetPrep?”, öppningar av panelen och svar i ”Vi har skaffat ett riktigt djur” (berättigat intresse; frågan är frivillig och vi tittar bara på uppgifterna som summor).",
+                "För att förstå om PetPrep är till nytta och hur familjer hittar det: svaret på ”Hur fick du höra talas om PetPrep?”, öppningar av föräldravyn och svar i ”Vi har skaffat ett riktigt djur” (berättigat intresse; frågan är frivillig och vi tittar bara på uppgifterna som summor).",
                 "För att meddela dig när ”Vi har skaffat ett riktigt djur” finns, om du kryssade i ”Meddela mig när det finns” (samtycke – du kan när som helst återkalla det i appen).",
               ],
             },
@@ -769,7 +769,7 @@ const sv: Dictionary = {
               heading: "10. Hur länge vi sparar data",
               paragraphs: [
                 "Vi sparar dina data så länge ditt konto finns. När du raderar ett barns profil eller ditt konto i appen raderas data direkt och kan inte återställas; de försvinner automatiskt ur våra krypterade säkerhetskopior inom högst 35 dagar. Uppgifter som vi enligt lag måste spara (till exempel för köp) sparas så länge lagen kräver. Felrapporter från appen raderas automatiskt efter 30 dagar.",
-                "Beställningar på webbplatsen (ordern samt köparens e-postadress, namn och land) sparas så länge vi behöver dem för leverans, hjälp, återbetalningar och tvister, och så länge bokförings- och skatteregler kräver. Öppningar av panelen raderas efter 400 dagar. Svar på ”Hur fick du höra talas om PetPrep?” och i ”Vi har skaffat ett riktigt djur” sparas så länge ditt konto finns; e-postadressen för meddelandet raderas så snart du återkallar det eller raderar ditt konto.",
+                "Beställningar på webbplatsen (ordern samt köparens e-postadress, namn och land) sparas så länge vi behöver dem för leverans, hjälp, återbetalningar och tvister, och så länge bokförings- och skatteregler kräver. Öppningar av föräldravyn raderas efter 400 dagar. Svar på ”Hur fick du höra talas om PetPrep?” och i ”Vi har skaffat ett riktigt djur” sparas så länge ditt konto finns; e-postadressen för meddelandet raderas så snart du återkallar det eller raderar ditt konto.",
               ],
             },
             {
@@ -848,7 +848,7 @@ const sv: Dictionary = {
             {
               heading: "3. 12-veckorsutmaningen, Care Score och diplomet",
               items: [
-                "Utmaningen varar i 12 veckor (84 programdagar) och börjar med köpet eller, för ett djur med den gratis veckan, vid dess födelse (när kontraktet skrivs under); den gratis veckan räknas in i de 12 veckorna. Varje skötare har sitt eget slut. Tid då spelet väntar på betalning räknas inte in i de 12 veckorna. Om du uppgraderar ett kostnadsfritt djur till utmaningen börjar de 12 veckorna med köpet; djurets ålder nollställs inte, och dagarna före köpet syns kvar i historiken, markerade ”före utmaningen”, men räknas varken in i de 12 veckorna, i Care Score eller för diplomet.",
+                "Utmaningen varar i 12 veckor (84 programdagar) och börjar med köpet eller, för ett djur med den gratis veckan, vid dess födelse (när kontraktet skrivs under); den gratis veckan räknas in i de 12 veckorna. Varje skötare har sitt eget slut. Tid då spelet väntar på betalning räknas inte in i de 12 veckorna. Om du uppgraderar ett kostnadsfritt djur till utmaningen börjar de 12 veckorna med köpet; djurets ålder nollställs inte, och dagarna före köpet syns kvar i historiken, markerade ”före utmaningen”, men räknas varken in i de 12 veckorna, i Care Score eller för diplomet.",
                 "Care Score (0–100) visar hur stor andel av de förväntade rutinerna (mat, vatten, städning, promenaden, ett träningspass) som skötaren har gjort själv; varje sjukdom hos djuret sänker den. Tid då spelet är stoppat, då djuret är hos veterinären och tysta timmar räknas aldrig mot skötaren.",
                 "Efter 12 veckor registreras en slutpoäng som inte ändras senare; skötsel efter utmaningen påverkar den inte. Med 70 poäng eller mer kan du skapa ett Ansvarsdiplom (PDF) i appen; under 70 får du en rapport om utmaningen.",
                 "Om mat, vatten eller renlighet står på 0 % i 24 timmar ”tas djuret till djurhemmet” (spelet är slut). Spelet med det djuret avslutas, det blir inget diplom och du får en rapport om utmaningen.",
@@ -859,18 +859,18 @@ const sv: Dictionary = {
             {
               heading: "4. Kostnadsfria och betalda funktioner, köp och återbetalningar",
               items: [
-                "En familjs första nya djur får en gratis vecka: hela utmaningen i 7 dagar från födelsen, med alla bilder och videor, utan betalningsuppgifter och utan automatisk debitering. Det finns en gratis vecka per familj. Om ingen köper utmaningen sover djuret efter de 7 dagarna: dess behov stannar och inget går förlorat, tills en förälder köper utmaningen och samma djur fortsätter. Blandrashundar och huskatter som skapades kostnadsfritt innan den gratis veckan infördes förblir kostnadsfria: ett kostnadsfritt djur har inget 12-veckorsprogram och inget diplom, föräldern ser historiken för de senaste 7 dagarna och djuret har en grunduppsättning bilder och videor.",
+                "En familjs första nya djur får en gratis vecka: hela utmaningen i 7 dagar från födelsen, med alla bilder och videor, utan betalningsuppgifter och utan automatisk debitering. Det finns en gratis vecka per familj. Om ingen köper utmaningen sover djuret efter de 7 dagarna: dess behov stannar och inget går förlorat, tills en förälder köper utmaningen och samma djur fortsätter. Blandrashundar och huskatter som skapades kostnadsfritt innan den gratis veckan infördes förblir kostnadsfria: ett kostnadsfritt djur har inget 12-veckorsprogram och inget diplom, föräldern ser historiken för de senaste 7 dagarna och djuret har en grunduppsättning bilder och videor.",
                 "12-veckorsutmaningen PetPrep är ett engångsköp, inte en prenumeration (49,99 € i Slovenien; butiken visar priset för ditt land). I den aktuella versionen av appen kan du välja den med alla raser, även blandrashunden och huskatten. Ett köp är en utmaning för ett djur; varje ny utmaning med ett nytt djur är ett nytt köp. Syskon som tar hand om samma djur betalar en gång.",
                 "En förälder kan uppgradera en kostnadsfri blandrashund eller huskatt som någon redan tar hand om till utmaningen, till samma pris och med samma djur. Det går inte efter att spelet är slut eller för blandrashundar som skapades i en tidig version av appen; appen visar när det gäller. Ett djur i utmaningen (även ett uppgraderat djur och en blandrashund eller huskatt som valts för utmaningen) kan inte bytas tillbaka till gratisversionen; bara en återbetalning flyttar tillbaka en blandrashund eller huskatt dit (se nedan).",
                 "En förälder köper i sin egen app via App Store eller Google Play; det finns inga köp i barnets app. Butiken hanterar betalningen enligt sina egna villkor.",
                 "Du kan skapa ett utmaningsdjur innan du köper. Tills utmaningen är betald är spelet pausat: djuret väntar tryggt, dess behov sjunker inte och inget blir sämre. När du köper fortsätter spelet där det stannade.",
-                "Återbetalningar hanteras av App Store och Google Play enligt deras egna regler; begär den i butiken där du köpte. Om butiken återbetalar ett köp innan utmaningen är klar pausas det djurets spel igen. Bilder och videor som skapats efter köpet finns kvar. En blandrashund eller huskatt som var kostnadsfri före köpet pausas inte utan går tillbaka till gratisversionen: utmaningen slutar utan diplom, gratisversionens regler gäller igen och djuret visar åter sin grunduppsättning bilder och videor. Köper du utmaningen igen för det djuret senare börjar nya 12 veckor med det nya köpet.",
+                "Återbetalningar hanteras av App Store och Google Play enligt deras egna regler; begär den i butiken där du köpte. Om butiken återbetalar ett köp innan utmaningen är klar pausas spelet med det djuret igen. Bilder och videor som skapats efter köpet finns kvar. En blandrashund eller huskatt som var kostnadsfri före köpet pausas inte utan går tillbaka till gratisversionen: utmaningen slutar utan diplom, gratisversionens regler gäller igen och djuret visar åter sin grunduppsättning bilder och videor. Köper du utmaningen igen för det djuret senare, börjar nya 12 veckor med det nya köpet.",
                 "När spelet är slut (djurhemmet) låser ett köp inte upp djuret; en ny utmaning är ett nytt djur och ett nytt köp.",
                 "Önskningar (saker till djuret, när de finns tillgängliga): ett barn kan önska, men bara en förälder kan köpa, i sin egen app. En köpt sak hör till djuret den köptes till och påverkar bara utseendet – den påverkar inte spelet, poängen eller diplomet. När spelet är slut eller djuret raderas förblir köpet förbrukat och återbetalas inte. Om butiken återbetalar köpet tas saken bort (för godbitar: de oanvända godbitarna).",
                 "Om du raderar ett djur, ett barn eller kontot medan en köpt utmaning fortfarande pågår förblir köpet förbrukat: det flyttas inte till ett annat djur och radering är ingen återbetalning. Appen varnar dig först och ber dig bekräfta.",
                 "På petprep.si kan du köpa ett presentkort för 12-veckorsutmaningen och det utskrivbara paketet Husdjurslöftet (pdf). Betalningen går via Stripe Managed Payments: säljare är Link, en tjänst från Stripe, som tar ut moms, skickar kvitto och faktura och hanterar betalfrågor och tvister; på ditt kontoutdrag står LINK.COM*. De betalningsvillkor som visas i kassan gäller också. {distributor} säljer dessa produkter för räkning av {company}; {company} ansvarar för presentkortet, koden, paketet och supporten.",
-                "Presentkort: ett presentkort är en 12-veckorsutmaning för ett djur, med valfri art och ras i appen. Du får koden på sidan efter betalningen och via e-post. Presentkortet gäller i 12 månader från köpet. En förälder löser in det på petprep.si genom att logga in på sitt PetPrep-konto och tilldelar sedan utmaningen till ett djur i appen; då börjar de 12 veckorna. En inlöst utmaning går inte ut.",
-                "Återbetalning av presentkort: ett presentkort som inte har lösts in kan återbetalas inom 14 dagar från köpet; skriv till {helloEmail} med ordernumret från e-posten. Ett inlöst presentkort återbetalas inte. I vissa fall kan Link själv återbetala ett köp (inom 60 dagar). Efter varje återbetalning fungerar koden inte längre; om den redan hade lösts in dras den köpta utmaningen tillbaka enligt vad som står ovan om återbetalningar. Dina lagstadgade konsumenträttigheter påverkas inte.",
+                "Presentkort: ett presentkort är en 12-veckorsutmaning för ett djur, med valfri art och ras i appen. Du får koden på sidan efter betalningen och via e-post. Presentkortet gäller i 12 månader från köpet. En förälder löser in det på petprep.si genom att logga in på sitt PetPrep-konto. Därefter tilldelar föräldern utmaningen till ett djur i appen; då börjar de 12 veckorna. En inlöst utmaning går inte ut.",
+                "Återbetalning av presentkort: ett presentkort som inte har lösts in kan återbetalas inom 14 dagar från köpet; skriv till {helloEmail} med ordernumret från e-posten. Ett inlöst presentkort återbetalas inte. I vissa fall kan Link själv återbetala ett köp (inom 60 dagar). Efter varje återbetalning fungerar koden inte längre; om den redan hade lösts in dras den köpta utmaningen tillbaka enligt vad som står ovan om återbetalningar. Dina lagstadgade konsumenträttigheter påverkas inte.",
                 "Husdjurslöftet: du laddar ner pdf-filerna via länkarna på sidan efter betalningen och i e-posten. Efter en återbetalning fungerar länkarna inte längre.",
                 "Köparens e-postadress använder vi bara för att skicka koden eller länkarna till paketet och för hjälp med ordern (integritetspolicyn, punkt 2).",
               ],
@@ -880,7 +880,7 @@ const sv: Dictionary = {
               items: [
                 "Bilder och videor av djuren genereras av artificiell intelligens (AI) enbart utifrån en beskrivning av djuret (ras, färg, päls och så vidare), aldrig utifrån uppgifter om din familj. De är illustrationer av ett simulerat djur och stämmer inte nödvändigtvis helt med något verkligt djur eller någon rasstandard.",
                 "Där vi visar dem offentligt, till exempel rasporträtten på den här webbplatsen, är de märkta som AI-genererade.",
-                "Ett utseende är inte nödvändigtvis unikt: djur av samma ras och färg kan dela samma bilder och videor, och kostnadsfria djur får ett av sin ras delade utseenden. Ett djur under den gratis veckan eller i en betald utmaning har fler videor än ett kostnadsfritt djur.",
+                "Ett utseende är inte nödvändigtvis unikt: djur av samma ras och färg kan dela samma bilder och videor, och kostnadsfria djur får ett av rasens gemensamma utseenden. Ett djur under den gratis veckan eller i en betald utmaning har fler videor än ett kostnadsfritt djur.",
                 "Efter att kontraktet har signerats eller ett köp har gjorts kan det ta några minuter att förbereda bilderna och videorna; under tiden visar appen att djuret håller på att göra sig redo och markerar det som fortfarande förbereds.",
                 "Rasfakta i appen och i djurregistret på den här webbplatsen är sammanfattade från de offentliga källor vi anger och är inte granskade av en veterinär.",
               ],
@@ -897,7 +897,7 @@ const sv: Dictionary = {
             {
               heading: "7. Aviseringar",
               paragraphs: [
-                "Om du tillåter dem på enheten skickar appen pushnotiser: påminnelser till skötaren, varningar till föräldrar när ett djur saknar mat, vatten eller renlighet, och nyheter om sjukdom, game over och utmaningens slut. En notis kan ha djurets namn som rubrik, om du har gett det ett; notiser innehåller aldrig barnets namn och skickas inte under tysta timmar. Du kan när som helst dra tillbaka tillståndet i enhetens inställningar; utan notiser kan en skötare missa rutiner, vilket påverkar spelet och poängen. Föräldrar får också påminnelser om den gratis veckan (dagen innan den tar slut, när den tar slut, 7 och 30 dagar senare) och högst en gång per kostnadsfritt djur en påminnelse om utmaningen när någon har tagit hand om det minst 5 av dess första 7 dagar.",
+                "Om du tillåter dem på enheten skickar appen aviseringar: påminnelser till skötaren, larm till föräldrar när ett djur saknar mat, vatten eller renlighet, samt besked om sjukdom, att spelet är slut och att utmaningen är avslutad. En aviserings rubrik kan vara djurets namn, om du har gett det ett; aviseringar innehåller aldrig barnets namn och skickas inte under tysta timmar. Du kan när som helst återkalla behörigheten i enhetens inställningar; utan aviseringar kan en skötare missa rutiner, vilket påverkar spelet och poängen. Föräldrar får också påminnelser om den gratis veckan (dagen innan den tar slut, när den tar slut, 7 och 30 dagar senare) och högst en gång per kostnadsfritt djur en påminnelse om utmaningen när någon har tagit hand om det minst 5 av dess första 7 dagar.",
               ],
             },
             {
@@ -1097,9 +1097,9 @@ const sv: Dictionary = {
           id: "founder",
           heading: "Varför jag byggde PetPrep",
           paragraphs: [
-            "I juli 2026 dog vår mops Toja. Hon blev 16 år. Det var mest jag som tog hand om henne. Nu vill våra barn ha ett nytt husdjur.",
-            "En bil provkör vi innan vi köper den. En hund aldrig.",
-            "Jag bygger mjukvara. Så i stället för att säga ja eller nej byggde jag ett test åt dem: 12 veckor av omsorg om ett husdjur innan det riktiga kommer.",
+            "I juli 2026 dog vår mops Toja. Hon blev 16 år. Det var mest jag som tog hand om henne. Nu vill våra barn ha ett nytt husdjur.",
+            "En bil provkör vi innan vi köper den. Det gör vi aldrig med en hund.",
+            "Jag bygger mjukvara. Så i stället för att säga ja eller nej byggde jag ett test åt dem: 12 veckors omsorg om ett husdjur innan det riktiga kommer.",
             "Hemma slog det an snabbt. En kompis till mina barn sa när han var på besök: ”Vi kan gå ut med ditt husdjur.” Nu är det vår hashtag: [#walkyourpet](page:walkyourpet). En morgon klockan 8 satte ett av barnen på sig skorna. Jag frågade: ”Vart ska du?” ”Ut på promenad. Med hunden.” Vi har ingen hund. Hunden bor i telefonen. Stegen är riktiga.",
             "Nästa gång ett barn säger ”Jag lovar”, svara: ”Visa mig. Tolv veckor.”",
           ],

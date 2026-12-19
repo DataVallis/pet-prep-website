@@ -124,7 +124,7 @@ const pt: Dictionary = {
     forBreed: "Acesso antecipado para a raça: {mid}",
   },
   appPrompt: {
-    default: { title: "Os teus filhos pedem-te um animal de estimação?", text: "Deixa-o primeiro cuidar de um cão ou gato de IA realista na app PetPrep: comida, passeios e limpeza, todos os dias. Os primeiros 7 dias são grátis." },
+    default: { title: "Os teus filhos pedem-te um animal de estimação?", text: "Deixa-os cuidar primeiro de um cão ou gato de IA realista na app PetPrep: comida, passeios e limpeza, todos os dias. Os primeiros 7 dias são grátis." },
     breed: { title: "Estás a pensar nesta raça?", text: "Vive com ela 12 semanas na app PetPrep antes de decidires: com a sua necessidade real de exercício, os seus cuidados e a sua rotina diária." },
     care: { title: "Tens filhos? Deixa-os praticar o cuidado de um animal.", text: "Na app PetPrep, o teu filho cuida todos os dias de um cão ou gato de IA realista: a comida certa, água, passeios e limpeza. Assim aprende o que um animal pode comer antes de lhe dar alguma coisa por baixo da mesa. Os primeiros 7 dias são grátis." },
     button: "Avisa-me quando sair",
@@ -483,9 +483,9 @@ const pt: Dictionary = {
     },
     pricing: {
       meta: {
-        title: "Preços – 7 dias grátis, depois 49,99 € pelo desafio de 12 semanas",
+        title: "Preços – 7 dias grátis, depois 49,99\u00a0€ pelo desafio de 12 semanas",
         description:
-          "O primeiro animal da tua família é grátis durante 7 dias, sem cartão. O Desafio PetPrep de 12 semanas custa 49,99 € por animal numa compra única, e a semana grátis conta para ele. Um só preço para irmãos que partilham um animal.",
+          "O primeiro animal da tua família é grátis durante 7 dias, sem cartão. O Desafio PetPrep de 12 semanas custa 49,99\u00a0€ por animal numa compra única, e a semana grátis conta para ele. Um só preço para irmãos que partilham um animal.",
       },
       eyebrow: "Preços",
       title: "Preços simples e justos.",
@@ -497,7 +497,7 @@ const pt: Dictionary = {
           id: "wishes",
           heading: "Desejos – coisas para o teu animal",
           intro:
-            "Na app, o teu filho pede coisas para o seu animal; tu decides e compras. O teu filho nunca vê um preço. As coisas são só aspeto: nunca mudam as necessidades, o Care Score nem o certificado. Também disponível durante a semana grátis e para os animais gratuitos que as famílias já têm.",
+            "Na app, o teu filho pede coisas para o seu animal; tu decides e compras. O teu filho nunca vê um preço. Os artigos só mudam o aspeto: nunca alteram as necessidades, o Care Score nem o certificado. Também disponível durante a semana grátis e para os animais gratuitos que as famílias já têm.",
           head: ["Artigo", "Preço"],
           rows: [
             ["Cama (gato: cesto)", "5,99\u00a0€"],
@@ -526,16 +526,16 @@ const pt: Dictionary = {
           heading: "Perguntas sobre preços",
           items: [
             { q: "A semana grátis é mesmo grátis?", a: "Sim. O primeiro animal da tua família recebe o desafio completo de 12 semanas grátis nos primeiros 7 dias: qualquer raça, todas as imagens e vídeos, passeios reais e o painel dos pais. Não é preciso cartão e nada é cobrado automaticamente. Uma semana grátis por família." },
-            { q: "O que acontece depois dos 7 dias?", a: "Se não comprares, o animal adormece: as suas necessidades param e nada se perde. Nunca se pede ao teu filho que pague. Quando compras o desafio (49,99 €, compra única, sem subscrição), o mesmo animal acorda e continua, e a semana grátis conta como a semana 1 das 12. No fim da semana recebes um resumo e uma pré-visualização do certificado." },
+            { q: "O que acontece depois dos 7 dias?", a: "Se não comprares, o animal adormece: as suas necessidades param e nada se perde. Nunca se pede ao teu filho que pague. Quando compras o desafio (49,99\u00a0€, compra única, sem subscrição), o mesmo animal acorda e continua, e a semana grátis conta como a semana 1 das 12. No fim da semana recebes um resumo e uma pré-visualização do certificado." },
             { q: "O que inclui o desafio?", a: "Raças exigentes como o [border collie](breed:border_collie), os estados de espírito do teu animal em vídeos de IA, o Certificado de responsabilidade no fim e acesso para o pai e para a mãe. Também o podes escolher com o cão sem raça definida ou o gato doméstico." },
-            { q: "Podemos passar ao desafio com o animal gratuito que o meu filho já tem?", a: "Sim. As famílias que receberam um cão sem raça definida ou um gato doméstico gratuito antes de a semana grátis o substituir mantêm-no gratuito e podem passá-lo para o desafio enquanto ainda estiver no jogo. Na app dos pais, começa o desafio a partir do cartão do teu filho. O animal continua o mesmo: nome, aspeto, idade e comandos aprendidos. As 12 semanas, o Care Score e o certificado contam a partir da compra; os dias anteriores ficam no histórico, marcados como «antes do desafio», e não contam. O preço é o mesmo: 49,99 €, compra única, sem subscrição. Os cães sem raça definida criados numa versão inicial da app não podem passar para o desafio; a app diz-te se é o caso do teu." },
+            { q: "Podemos passar ao desafio com o animal gratuito que o meu filho já tem?", a: "Sim. As famílias que receberam um cão sem raça definida ou um gato doméstico gratuito antes de a semana grátis o substituir mantêm-no gratuito e podem passá-lo para o desafio enquanto ainda estiver no jogo. Na app dos pais, começa o desafio a partir do cartão do teu filho. O animal continua o mesmo: nome, aspeto, idade e comandos aprendidos. As 12 semanas, o Care Score e o certificado contam a partir da compra; os dias anteriores ficam no histórico, marcados como «antes do desafio», e não contam. O preço é o mesmo: 49,99\u00a0€, compra única, sem subscrição. Os cães sem raça definida criados numa versão inicial da app não podem passar para o desafio; a app diz-te se é o caso do teu." },
             { q: "Um animal do desafio pode voltar ao plano gratuito?", a: "Não por escolha. Um cão sem raça definida ou um gato doméstico só volta ao plano gratuito se a loja reembolsar a compra; o desafio termina então, sem certificado. Se voltares a comprar o desafio mais tarde, começam 12 semanas novas." },
             { q: "A aplicação vai pressionar-me a comprar?", a: "Não. Durante a semana grátis vês na tua app quantos dias faltam. Os lembretes vão só para os pais: no dia antes do fim da semana, no fim, 7 dias depois e 30 dias depois, e depois nunca mais, e nunca durante as horas de silêncio. O teu filho nunca vê preços, contagens decrescentes nem lembretes." },
             { q: "Os irmãos pagam duas vezes?", a: "Não. As crianças que partilham um animal pagam um só preço. Um segundo animal na família é um desafio à parte." },
             { q: "Como pago?", a: "Na aplicação, através da App Store ou do Google Play. Os reembolsos são tratados pela tua conta da loja." },
             { q: "O que são os Desejos, e o meu filho pode comprar coisas sozinho?", a: "O teu filho pode pedir uma cama, tigelas, um brinquedo ou guloseimas para o animal – até três pedidos abertos de cada vez. Recebes uma notificação e compras ou escolhes «Agora não». O teu filho nunca vê preços e não pode comprar nada na aplicação da criança." },
             { q: "Os artigos comprados tornam o jogo mais fácil?", a: "Não. Os artigos são só estéticos. Nunca alteram as necessidades, o Care Score nem o certificado, e nos Desejos não há veterinário nem medicamentos – nunca «paga para salvar o teu animal»." },
-            { q: "É igual para adultos?", a: "Sim. Se usares o PetPrep sozinho para experimentar uma raça, aplica-se o mesmo: os primeiros 7 dias são grátis e o desafio de 12 semanas custa 49,99 € por animal." },
+            { q: "É igual para adultos?", a: "Sim. Se usares o PetPrep sozinho para experimentar uma raça, aplica-se o mesmo: os primeiros 7 dias são grátis e o desafio de 12 semanas custa 49,99\u00a0€ por animal." },
           ],
         },
       ],
@@ -602,12 +602,12 @@ const pt: Dictionary = {
           head: ["Fonte de receita", "Modelo", "Estado"],
           rows: [
             [
-        "Experiência grátis de 7 dias",
-        "Primeiro animal da família, desafio completo, sem cartão; depois 49,99 € (aquisição)",
+        "Teste grátis de 7 dias",
+        "Primeiro animal da família, desafio completo, sem cartão; depois 49,99\u00a0€ (aquisição)",
         "Na app",
       ],
             ["Desafio PetPrep de 12 semanas", "49,99\u00a0€ por animal, compra única", "Decidido"],
-            ["Desejos – coisas para o animal (só estéticas)", "Compras na app: 5,99 € por artigo, guloseimas 2,99 € por 10, pacote 15,99 €; também durante a semana grátis", "Desenvolvido; compra na loja em breve"],
+            ["Desejos – coisas para o animal (só estéticas)", "Compras na app: 5,99\u00a0€ por artigo, guloseimas 2,99\u00a0€ por 10, pacote 15,99\u00a0€; também durante a semana grátis", "Desenvolvido; compra na loja em breve"],
             ["Ofertas de parceiros", "Comissões de lojas, seguradoras, veterinários e treinadores", "Planeado"],
             ["Assistente de IA para o animal a sério", "Subscrição", "Planeado"],
             ["Testes de ADN para cães e gatos", "Venda de testes e comissão de parceiros", "Planeado"],
@@ -679,10 +679,10 @@ const pt: Dictionary = {
                 "Formulário de parceiros (este site): nome da empresa, nome da pessoa de contacto, endereço de e-mail e mensagem. Usamo-los apenas para responder ao teu pedido, guardamo-los durante 12 meses e depois eliminamo-los. O fundamento jurídico é o teu consentimento, dado ao assinalares a caixa antes de enviares.",
                 "As páginas «Quanto trabalho dá um cão?» e o questionário de raças «Que raça é a ideal para ti?» (este site): se introduzires o teu e-mail e assinalares a caixa de consentimento, guardamos o teu endereço de e-mail, o momento e o texto do consentimento, onde o deixaste (calculadora ou resultado do questionário), a página, a raça escolhida, se viste um cão ou um cachorro, o resultado do questionário (até três raças) e as tuas respostas às perguntas, o idioma da página, as etiquetas UTM da ligação por onde chegaste (se tinha), o site de onde vens (apenas o nome do anfitrião) e quantas vezes e quando introduziste o endereço pela última vez. Não guardamos o teu endereço IP nem o teu nome. Mantemos os dados no nosso servidor na UE até pedires a sua eliminação. O resumo para imprimir é criado no teu navegador e não é enviado para lado nenhum.",
                 "Resgate de um vale-oferta (este site): um dos pais inicia sessão com a Google, a Apple ou com e-mail e palavra-passe. Com e-mail e palavra-passe, o nosso servidor verifica-os com a conta de pais existente e nunca guarda a palavra-passe em texto simples; da Google ou da Apple recebemos apenas o identificador da conta e não guardamos quaisquer outros dados vindos delas. Um token de início de sessão de curta duração é mantido na memória do navegador durante no máximo 15 minutos. Durante o redirecionamento para a Google ou a Apple e o regresso, existem duas entradas (petprep.signin e petprep.webSession.handoff) apenas no armazenamento de sessão deste separador do navegador. São eliminadas assim que a página de regresso as lê e, caso contrário, ao fechar o separador; a passagem da sessão só é aceite nos 60 segundos seguintes. Depois de terminar a sessão ou fechar o separador, não fica nada guardado no navegador. No nosso servidor ficam apenas registos técnicos de curta duração: um registo do token de início de sessão (identificador da conta e horas, sem nome nem e-mail) que é eliminado automaticamente cerca de dois dias após expirar, e contadores de limitação (tentativas falhadas por conta em forma de hash durante 15 minutos; pedidos por endereço de rede durante no máximo uma hora).",
-                "Compras neste site (vale-oferta, A promessa do animal): pagas numa página de pagamento da Stripe. Introduzes os dados do cartão ou de outro meio de pagamento diretamente na Stripe; nós nunca os vemos nem guardamos. Da Stripe recebemos e guardamos o teu e-mail, o teu nome e o teu país, o produto, o valor com IVA, a moeda, a língua da compra, os identificadores de pagamento da Stripe e a data do pagamento, reembolso ou disputa, além do nosso próprio número de encomenda. Usamos o teu e-mail para enviar o código do vale ou as ligações de transferência do kit e para apoio à encomenda, não para novidades: comprar não te inscreve em nenhuma lista de correio. O código de um vale é guardado apenas em forma de hash e cifrada, juntamente com quando e em que família foi resgatado.",
+                "Compras neste site (vale-oferta, A promessa do animal): pagas numa página de pagamento da Stripe. Introduzes os dados do cartão ou de outro meio de pagamento diretamente na Stripe; nós nunca os vemos nem guardamos. Da Stripe recebemos e guardamos o teu e-mail, o teu nome e o teu país, o produto, o valor com IVA, a moeda, a língua da compra, os identificadores de pagamento da Stripe e a data do pagamento, reembolso ou disputa, além do nosso próprio número de encomenda. Usamos o teu e-mail para enviar o código do vale ou as ligações de transferência do kit e para apoio à encomenda, não para novidades: comprar não te inscreve em nenhuma lista de correio. O código de um vale é guardado apenas cifrado e sob a forma de hash, juntamente com a data e a família em que foi resgatado.",
                 "«Como conheceste o PetPrep?» (app): uma pergunta opcional no registo, ou uma única vez mais tarde no painel dos pais. Guardamos a resposta que escolhes (por exemplo amigos ou família, Instagram, escola ou jardim de infância, motor de pesquisa), uma nota curta de até 60 caracteres apenas para «Outro» ou «Anúncio», e a hora da resposta. Só os pais são questionados.",
                 "Aberturas do painel (app): quando um dos pais abre o painel dos pais, registamos a hora e o que o abriu (início da app, regresso à app ou toque numa notificação), no máximo uma vez a cada 30 minutos. Assim sabemos se os pais usam mesmo o PetPrep durante o desafio. Estes registos não contêm dados da criança e são apagados automaticamente após 400 dias.",
-                "«Já temos um animal a sério» (app, em preparação): se abrires esta secção, registamos a primeira e a última vez que a abriste. Se responderes, guardamos o preço escolhido (só grátis, 2,99 € ou 5,99 € por mês) e, só se marcares «Avisem-me quando estiver disponível», o e-mail a avisar. Ali não se vende nada. Podes retirar o aviso a qualquer momento no mesmo sítio da app.",
+                "«Já temos um animal a sério» (app, em preparação): se abrires esta secção, registamos a primeira e a última vez que a abriste. Se responderes, guardamos o preço escolhido (só grátis, 2,99\u00a0€ ou 5,99\u00a0€ por mês) e, só se marcares «Avisa-me quando estiver disponível», o e-mail para te avisar. Ali não se vende nada. Podes retirar o aviso a qualquer momento no mesmo sítio da app.",
               ],
             },
             {
@@ -733,7 +733,7 @@ const pt: Dictionary = {
                 "Para perceber como os visitantes usam este site, com o Google Analytics, apenas se permitires os cookies analíticos (consentimento – podes alterá-lo a qualquer momento em Definições de cookies).",
                 "Para vender e entregar as compras feitas neste site (envio do código do vale ou do kit, apoio, reembolsos e disputas) (execução de um contrato) e para conservar os registos de encomendas exigidos por lei (obrigação legal).",
                 "Para perceber se o PetPrep é útil e como as famílias o encontram: a resposta a «Como conheceste o PetPrep?», as aberturas do painel e as respostas em «Já temos um animal a sério» (interesse legítimo; a pergunta é opcional e só olhamos para os dados como totais).",
-                "Para te avisar quando «Já temos um animal a sério» estiver disponível, se marcaste «Avisem-me quando estiver disponível» (consentimento – podes retirá-lo a qualquer momento na app).",
+                "Para te avisar quando «Já temos um animal a sério» estiver disponível, se marcaste «Avisa-me quando estiver disponível» (consentimento – podes retirá-lo a qualquer momento na app).",
               ],
             },
             {
@@ -1095,7 +1095,7 @@ const pt: Dictionary = {
         {
           type: "letter",
           id: "founder",
-          heading: "Porque criei o PetPrep",
+          heading: "Porque é que criei o PetPrep",
           paragraphs: [
             "Em julho de 2026 morreu a Toja, a nossa cadela pug. Tinha 16 anos. Era quase sempre eu quem cuidava dela. Agora os nossos filhos querem um novo animal.",
             "Experimentamos um carro antes de o comprar. Um cão, nunca.",
