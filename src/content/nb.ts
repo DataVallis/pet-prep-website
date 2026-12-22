@@ -38,7 +38,7 @@ const nb: Dictionary = {
     plannedNote:
       "Denne siden beskriver det vi skal bygge som neste steg. Det finnes ikke i appen ennå, og detaljene kan endre seg.",
     legalDraft:
-      "Teksten ferdigstilles sammen med våre juridiske rådgivere før den offentlige lanseringen. Kontakt oss hvis noe er uklart.",
+      "Teksten er fortsatt under ferdigstilling sammen med våre juridiske rådgivere. Kontakt oss hvis noe er uklart.",
     lastUpdated: "Sist oppdatert",
     breadcrumbHome: "Forside",
     screensNote: "Skjermbildene fra appen på dette nettstedet er forhåndsvisninger; den ferdige appen kan se litt annerledes ut.",
@@ -167,7 +167,7 @@ const nb: Dictionary = {
       title: "Se hvordan det fungerer.",
       text: "Fra valg av kjæledyr og signering av kontrakten til skole, turer, pelsstell og diplom – alt barnet ditt gjør i løpet av 12 uker, og alt du ser i foreldreoversikten. Curio, maskoten vår, sier bare hei; kjæledyret i appen er en naturtro AI-hund.",
       alt: "Reklamevideo for PetPrep: skjermbilder fra appen, et barn som steller en hund, og en forelder som følger med på Care Score.",
-      note: "Appen er ennå ikke tilgjengelig i App Store og Google Play – meld deg på for tidlig tilgang.",
+      note: "PetPrep er tilgjengelig for iPhone i App Store og for Android på Google Play.",
     },
     promise: {
       quote: "Alle familier får høre «Jeg lover å ta vare på den.» PetPrep gjør løftet om til",
@@ -408,7 +408,7 @@ const nb: Dictionary = {
           heading: "Også i appen din",
           columns: 3,
           items: [
-            { title: "Barnets ønsker", text: "Du ser hva barnet har ønsket seg, og velger Kjøp eller Ikke nå. Det blir mulig å kjøpe når tingene er i App Store og Google Play." },
+            { title: "Barnets ønsker", text: "Du ser hva barnet har ønsket seg, og velger Kjøp eller Ikke nå." },
             { title: "Påminnelser om stell", text: "For raser som trenger hundefrisør eller bad, får du en påminnelse med dato. Merk den som gjort; den påvirker aldri barnets poeng." },
             { title: "Et navn til kjæledyret", text: "Gi kjæledyret et navn og bytt det når du vil – for eksempel slik at det passer til det ekte dyret dere tar med hjem senere." },
             { title: "Én telefon for familien", text: "Med Spill som bytter telefonen til barnets spill. Tilbake til foreldrevisningen kommer du alltid bare med din innlogging." },
@@ -476,7 +476,7 @@ const nb: Dictionary = {
           items: [
             { q: "Må vi ta 12-ukersutfordringen først?", a: "Nei. «Mitt ekte kjæledyr» blir et eget produkt med abonnement. Dere kan begynne så snart det er tilgjengelig, også om kjæledyret allerede bor hos dere og dere aldri har tatt utfordringen. Hvordan det skal betales, er ikke bestemt ennå." },
             { q: "Hva skjer med det virtuelle kjæledyret?", a: "Det blir værende. Det virtuelle kjæledyret og «Mitt ekte kjæledyr» er to separate deler av appen, så en familie kan ha begge — for eksempel en ekte hund mens et yngre barn fortsatt øver med en virtuell." },
-            { q: "Når kommer det, og hva vil det koste?", a: "Det er planlagt; det finnes ennå ingen dato og ingen pris. Meld dere på tidlig tilgang, så gir vi beskjed når det åpner." },
+            { q: "Når kommer det, og hva vil det koste?", a: "Det er planlagt; det finnes ennå ingen dato og ingen pris." },
           ],
         },
       ],
@@ -506,7 +506,7 @@ const nb: Dictionary = {
             ["Godbiter, pakke med 10", "2,99 €"],
             ["Velkomstpakke: seng + skåler + leke", "15,99 € (i stedet for 17,97 €)"],
           ],
-          note: "Barnet ditt kan allerede ønske seg ting i appen; de kan kjøpes så snart tingene er tilgjengelige i App Store og Google Play. Prisene gjelder for Slovenia; butikken viser prisen for ditt land.",
+          note: "Barnet ditt ønsker seg ting i appen, og du kjøper dem via App Store eller Google Play. Prisene gjelder for Slovenia; butikken viser prisen for ditt land.",
         },
         {
           type: "table",
@@ -579,7 +579,7 @@ const nb: Dictionary = {
       meta: {
         title: "Invester i PetPrep – fra forberedelse til livslangt stell av kjæledyr",
         description:
-          "PetPrep gjør barnets løfte om til bevis før familien skaffer et kjæledyr, og blir deretter en AI-assistent gjennom hele dyrets liv. Før lansering; investornotat på forespørsel.",
+          "PetPrep gjør barnets løfte om til bevis før familien skaffer et kjæledyr, og blir deretter en AI-assistent gjennom hele dyrets liv. Tilgjengelig for iPhone og Android; investornotat på forespørsel.",
       },
       eyebrow: "Investorer",
       title: "Fra en 12-ukersutfordring til et forhold på 10–15 år.",
@@ -607,7 +607,7 @@ const nb: Dictionary = {
         "I appen",
       ],
             ["12-ukersutfordringen fra PetPrep", "49,99 € per kjæledyr, engangskjøp", "Besluttet"],
-            ["Ønsker – ting til kjæledyret (bare kosmetisk)", "Kjøp i appen: 5,99 € per ting, godbiter 2,99 € for 10, pakke 15,99 €; også i den gratis uken", "Bygget, kjøp i butikken kommer snart"],
+            ["Ønsker – ting til kjæledyret (bare kosmetisk)", "Kjøp i appen: 5,99 € per ting, godbiter 2,99 € for 10, pakke 15,99 €; også i den gratis uken", "Tilgjengelig i appen"],
             ["Partnertilbud", "Provisjon fra butikker, forsikringsselskaper, dyrleger og trenere", "Planlagt"],
             ["AI-assistent for det ekte kjæledyret", "Abonnement", "Planlagt"],
             ["DNA-tester for hunder og katter", "Salg av tester og partnerprovisjon", "Planlagt"],
@@ -628,7 +628,7 @@ const nb: Dictionary = {
           type: "prose",
           heading: "Fase",
           paragraphs: [
-            "PetPrep er i fasen før lansering, og en lukket beta er planlagt. Det første markedet er Slovenia og regionen, deretter DACH og Storbritannia; produktet er bygget for global lokalisering fra første dag.",
+            "PetPrep har vært tilgjengelig i App Store og på Google Play siden desember 2026. Det første markedet er Slovenia og regionen, deretter DACH og Storbritannia; produktet er bygget for global lokalisering fra første dag.",
             "Grunnlegger: David Tacer, programvareutvikler og gründer. Mer [om oss](page:about).",
           ],
         },
@@ -755,7 +755,7 @@ const nb: Dictionary = {
                 "Hosting: Hetzner Online (servere i EU).",
                 "Generering av AI-bilder og -videoer: fal.ai (mottar bare beskrivelsen av kjæledyret).",
                 "Push-varsler: Apple Push Notification service og Firebase Cloud Messaging via Expo; tittelen på et varsel kan være kjæledyrets navn, hvis du har gitt det et, men varslene inneholder aldri navnet på barnet.",
-                "Kjøp: Apple App Store og Google Play; administrasjon av kjøp via RevenueCat når kjøp blir tilgjengelige.",
+                "Kjøp: Apple App Store og Google Play; administrasjon av kjøp via RevenueCat.",
                 "E-post om tidlig tilgang og PetPrep-nyheter: Klaviyo. Det mottar e-postadressen, språket, siden og, hvis du valgte en, rasen fra hver påmelding til tidlig tilgang på dette nettstedet. Påmeldinger til nyhetene fra quizen og kalkulatoren blir på serveren vår og overføres til Klaviyo når vi begynner å sende nyhetene.",
                 "Samtykke til informasjonskapsler på nettstedet: Kockica (lagrer samtykkevalget ditt).",
                 "Analyse av nettstedet: Google Analytics 4 fra Google Ireland Ltd., bare med ditt samtykke; IP-adresser lagres ikke av Google Analytics 4.",

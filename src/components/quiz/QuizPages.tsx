@@ -8,7 +8,7 @@ import { registry } from "@/content/registry/registry";
 import { buildMetadataFor } from "@/lib/seo";
 import { breadcrumbsLd, collectionLd, graph } from "@/lib/jsonld";
 import { quizBreedViews } from "@/lib/breedQuizData";
-import { absoluteUrl, site } from "@/lib/site";
+import { absoluteUrl, liveStores } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
 import { PrimaryCta, earlyAccessHref } from "@/components/Cta";
 import { BreedFinder } from "./BreedFinder";
@@ -31,7 +31,6 @@ export function quizMetadata(locale: Locale): Metadata {
 }
 
 /** The site's early-access / store link (the same call to action as the rest of the site). */
-const appHref = (locale: Locale) => (site.launchState === "live" && site.stores.ios ? site.stores.ios : earlyAccessHref(locale));
 
 function Crumbs({ locale, items }: { locale: Locale; items: { name: string; href?: string }[] }) {
   const dict = getDictionary(locale);
@@ -147,7 +146,8 @@ export function QuizPage({ locale }: { locale: Locale }) {
           copy={c}
           breeds={quizBreedViews(locale)}
           labels={{ suitsTitle: labels.suits_title, considerTitle: labels.consider_title, tags: labels.tags }}
-          appHref={appHref(locale)}
+          appHref={earlyAccessHref(locale)}
+          stores={liveStores}
           partnersHref={pathFor(locale, "partners")}
           path={quizPath(locale)}
           email={quizEmailStrings(locale)}

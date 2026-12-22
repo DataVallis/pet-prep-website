@@ -39,9 +39,9 @@ practise caring for a pet.« and the text adds that the child learns what a pet 
 A new page that must stay quiet renders `<AppPromptHint variant="none" />`; nothing else to maintain (no URL lists).
 The breed name is shown above the headline in its dictionary form, so no language has to decline it.
 
-**Once the app is live** (`site.launchState === "live"` with both store links) the pop-up shows the two store buttons
-instead of the e-mail form and the bar's button carries `cta.primary`. Not built yet: showing only the visitor's own
-store (iPhone → App Store) — do it with the launch switch.
+**The app is live** (`liveStores` in `src/lib/site.ts`, public launch 2026-12-25): the pop-up shows store buttons instead
+of the e-mail form — on a phone only the visitor's own store, on a computer both (`StoreLinks`) — and the bar's button
+carries `cta.primary`. The e-mail form comes back when `launchState` is `"prelaunch"`.
 
 ## Remembering the answer
 
@@ -69,7 +69,7 @@ visits; if it stays under 1 %, change the wording first (one variable at a time)
 
 - Trigger numbers: 8 s + half the page; quiet periods 30 / 7 days (`src/lib/appPrompt.ts`).
 - Which pages are "none" / "quiet" (table above).
-- Pop-up button: »Tell me when it's out«; the header keeps »Get early access«.
+- Before launch: pop-up button »Tell me when it's out«, header »Get early access«. Since the launch both lead to the stores.
 - **Bar wording is David's (2026-11-27, after seeing it live):** the bar asks the trigger question »Is your child asking for a pet?« (same sentence as the default pop-up headline, on every page) and its button says »Click here«.
 - Picture: a real app screen (`/screens/<en|sl>/hud.webp`; other languages show the English screen like the rest of
   the site). A short screen recording of the app would say more — replace the image when David supplies one.
@@ -77,7 +77,6 @@ visits; if it stays under 1 %, change the wording first (one variable at a time)
 ## Follow-ups
 
 - pet-prep (API): readable label for source `app_prompt` in `EmailSignup::sourceLabel()` (the raw value shows until then).
-- After the App Store transfer: flip `launchState`, show the visitor's own store first.
 - Welcome e-mail in Klaviyo right after the sign-up (app clip + what is free), so sign-ups do not go cold before launch.
 
 ## Design review

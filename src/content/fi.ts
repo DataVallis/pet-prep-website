@@ -38,7 +38,7 @@ const fi: Dictionary = {
     plannedNote:
       "Tällä sivulla kerrotaan, mitä rakennamme seuraavaksi. Ominaisuus ei ole vielä sovelluksessa, ja yksityiskohdat voivat muuttua.",
     legalDraft:
-      "Viimeistelemme tätä tekstiä juristiemme kanssa ennen virallista julkaisua. Ota yhteyttä, jos jokin on epäselvää.",
+      "Viimeistelemme tätä tekstiä vielä juristiemme kanssa. Ota yhteyttä, jos jokin on epäselvää.",
     lastUpdated: "Päivitetty viimeksi",
     breadcrumbHome: "Etusivu",
     screensNote: "Tällä sivustolla näkyvät sovellusnäkymät ovat esikatseluja; valmis sovellus voi näyttää hieman erilaiselta.",
@@ -167,7 +167,7 @@ const fi: Dictionary = {
       title: "Katso, miten se toimii.",
       text: "Lemmikin valinnasta ja sopimuksen allekirjoittamisesta kouluun, lenkkeihin, turkinhoitoon ja todistukseen – kaikki, mitä lapsesi tekee 12 viikossa, ja kaikki, mitä näet näkymässäsi. Maskottimme Curio vain tervehtii; sovelluksen lemmikki on aidonnäköinen tekoälykoira.",
       alt: "PetPrepin esittelyvideo: sovellusnäkymiä, lapsi hoitamassa koiraa ja vanhempi seuraamassa Care Scorea.",
-      note: "Sovellus ei ole vielä julkisesti saatavilla App Storessa ja Google Playssa – ilmoittaudu varhaisen käyttöoikeuden listalle.",
+      note: "PetPrep on saatavilla iPhonelle App Storessa ja Androidille Google Playssa.",
     },
     promise: {
       quote: "Jokainen perhe kuulee: ”Lupaan, että pidän siitä huolta.” PetPrep muuttaa lupauksen",
@@ -408,7 +408,7 @@ const fi: Dictionary = {
           heading: "Sovelluksessasi myös",
           columns: 3,
           items: [
-            { title: "Lapsesi toiveet", text: "Näet, mitä lapsesi on toivonut, ja valitset Osta tai Ei nyt. Ostaminen onnistuu, kun tavarat ovat App Storessa ja Google Playssa." },
+            { title: "Lapsesi toiveet", text: "Näet, mitä lapsesi on toivonut, ja valitset Osta tai Ei nyt." },
             { title: "Hoitomuistutukset", text: "Roduille, jotka tarvitsevat trimmausta tai kylvyn, saat päivätyn muistutuksen. Merkitse se tehdyksi; se ei koskaan vaikuta lapsesi pisteisiin." },
             { title: "Nimi lemmikille", text: "Anna lemmikille nimi ja vaihda sitä milloin haluat – esimerkiksi vastaamaan oikeaa eläintä, jonka tuotte myöhemmin kotiin." },
             { title: "Yksi puhelin perheelle", text: "Pelaa nimellä -toiminto vaihtaa puhelimen lapsesi peliin. Takaisin vanhemman näkymään pääset aina vain omalla kirjautumisellasi." },
@@ -476,7 +476,7 @@ const fi: Dictionary = {
           items: [
             { q: "Pitääkö meidän tehdä ensin 12 viikon haaste?", a: "Ei. ”Oma oikea lemmikki” on oma tuotteensa tilauksella. Voitte aloittaa heti, kun se on saatavilla – vaikka lemmikki asuisi jo kanssanne ettekä olisi koskaan tehneet haastetta. Laskutustapaa ei ole vielä päätetty." },
             { q: "Mitä virtuaaliselle lemmikille tapahtuu?", a: "Se jää. Virtuaalinen lemmikki ja ”Oma oikea lemmikki” ovat sovelluksen kaksi erillistä osaa, joten perheellä voi olla molemmat – esimerkiksi oikea koira, kun nuorempi lapsi harjoittelee vielä virtuaalisen kanssa." },
-            { q: "Milloin se tulee ja mitä se maksaa?", a: "Se on suunnitteilla; päivämäärää tai hintaa ei vielä ole. Ilmoittaudu ennakkokäyttöön, niin kerromme, kun se avautuu." },
+            { q: "Milloin se tulee ja mitä se maksaa?", a: "Se on suunnitteilla; päivämäärää tai hintaa ei vielä ole." },
           ],
         },
       ],
@@ -506,7 +506,7 @@ const fi: Dictionary = {
             ["Herkut, 10 kpl:n pakkaus", "2,99 €"],
             ["Tervetulopaketti: peti + kupit + lelu", "15,99 € (17,97 €:n sijaan)"],
           ],
-          note: "Lapsesi voi jo toivoa tavaroita sovelluksessa; niitä voi ostaa, kun ne ovat saatavilla App Storessa ja Google Playssa. Hinnat koskevat Sloveniaa; kauppa näyttää maasi hinnan.",
+          note: "Lapsesi toivoo tavaroita sovelluksessa, ja sinä ostat ne App Storen tai Google Playn kautta. Hinnat koskevat Sloveniaa; kauppa näyttää maasi hinnan.",
         },
         {
           type: "table",
@@ -579,7 +579,7 @@ const fi: Dictionary = {
       meta: {
         title: "Sijoita PetPrepiin – lemmikkivalmiudesta elinikäiseen lemmikinhoitoon",
         description:
-          "PetPrep muuttaa lapsen lupauksen todisteeksi ennen kuin perhe hankkii lemmikin ja toimii sitten tekoälyavustajana koko sen elämän ajan. Ennen julkaisua; katsaus pyynnöstä.",
+          "PetPrep muuttaa lapsen lupauksen todisteeksi ennen kuin perhe hankkii lemmikin ja toimii sitten tekoälyavustajana koko sen elämän ajan. Saatavilla iPhonelle ja Androidille; katsaus pyynnöstä.",
       },
       eyebrow: "Sijoittajat",
       title: "12 viikon haasteesta 10–15 vuoden asiakassuhteeseen.",
@@ -607,7 +607,7 @@ const fi: Dictionary = {
         "Sovelluksessa",
       ],
             ["PetPrepin 12 viikon haaste", "49,99 € lemmikkiä kohden, kertaosto", "Päätetty"],
-            ["Toiveet – tavaroita lemmikille (vain ulkonäkö)", "Sovelluksen sisäiset ostot: 5,99 € / tavara, herkut 2,99 € / 10 kpl, paketti 15,99 €; myös maksuttoman viikon aikana", "Rakennettu, ostot kaupoissa tulossa pian"],
+            ["Toiveet – tavaroita lemmikille (vain ulkonäkö)", "Sovelluksen sisäiset ostot: 5,99 € / tavara, herkut 2,99 € / 10 kpl, paketti 15,99 €; myös maksuttoman viikon aikana", "Saatavilla sovelluksessa"],
             ["Kumppanitarjoukset", "Palkkiot kaupoilta, vakuutusyhtiöiltä, eläinlääkäreiltä ja kouluttajilta", "Suunnitteilla"],
             ["Tekoälyavustaja oikealle lemmikille", "Tilaus", "Suunnitteilla"],
             ["DNA-testit koirille ja kissoille", "Testien myynti ja kumppanipalkkio", "Suunnitteilla"],
@@ -628,7 +628,7 @@ const fi: Dictionary = {
           type: "prose",
           heading: "Vaihe",
           paragraphs: [
-            "PetPrep on julkaisua edeltävässä vaiheessa, ja suljettu beta on suunnitteilla. Ensimmäinen markkina on Slovenia ja sen lähialue, sen jälkeen DACH-maat ja Iso-Britannia; tuote on alusta asti rakennettu maailmanlaajuista lokalisointia varten.",
+            "PetPrep on ollut saatavilla App Storessa ja Google Playssa joulukuusta 2026 alkaen. Ensimmäinen markkina on Slovenia ja sen lähialue, sen jälkeen DACH-maat ja Iso-Britannia; tuote on alusta asti rakennettu maailmanlaajuista lokalisointia varten.",
             "Perustaja: David Tacer, ohjelmistokehittäjä ja yrittäjä. Lisää [meistä](page:about).",
           ],
         },
@@ -755,7 +755,7 @@ const fi: Dictionary = {
                 "Palvelinpalvelu: Hetzner Online (palvelimet EU:ssa).",
                 "Tekoälykuvien ja -videoiden luonti: fal.ai (saa vain lemmikin kuvauksen).",
                 "Push-ilmoitukset: Apple Push Notification service ja Firebase Cloud Messaging Expon kautta; ilmoituksen otsikkona voi olla lemmikin nimi, jos olet antanut sille nimen, mutta lapsen nimeä ilmoituksissa ei koskaan ole.",
-                "Ostot: Apple App Store ja Google Play; ostojen hallinta RevenueCatin kautta, kun ostot otetaan käyttöön.",
+                "Ostot: Apple App Store ja Google Play; ostojen hallinta RevenueCatin kautta.",
                 "Varhaisen käyttöoikeuden sähköpostit ja PetPrepin uutiset: Klaviyo. Se saa sähköpostiosoitteen, kielen, sivun ja valitun rodun, jos valitsit sellaisen, jokaisesta tämän verkkosivuston varhaisen käyttöoikeuden ilmoittautumisesta. Testistä ja laskurista tehdyt uutistilaukset pysyvät palvelimellamme ja siirretään Klaviyoon, kun aloitamme uutisten lähettämisen.",
                 "Verkkosivuston evästesuostumus: Kockica (tallentaa suostumusvalintasi).",
                 "Verkkosivuston analytiikka: Google Analytics 4, tarjoajana Google Ireland Ltd., vain suostumuksellasi; Google Analytics 4 ei tallenna IP-osoitteita.",

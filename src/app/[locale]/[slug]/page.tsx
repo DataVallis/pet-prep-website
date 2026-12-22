@@ -6,7 +6,7 @@ import { getDictionary } from "@/content";
 import type { Block } from "@/content/types";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbLd, faqLd, graph, webPageLd } from "@/lib/jsonld";
-import { site } from "@/lib/site";
+import { liveStores, site } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
 import { AppPromptHint } from "@/components/AppPromptHint";
 import { Blocks } from "@/components/Blocks";
@@ -129,7 +129,7 @@ export default async function SubPage({ params }: PageProps<"/[locale]/[slug]">)
           <div className="mt-20 flex flex-wrap items-start justify-between gap-6 rounded-[30px] bg-mint px-6 py-10 sm:px-10">
             <div className="flex max-w-md flex-col gap-2">
               <p className="font-display text-[28px] font-extrabold leading-tight tracking-[-0.02em] sm:text-[34px]">{dict.home.final.title}</p>
-              <p className="leading-relaxed">{dict.earlyAccess.text}</p>
+              <p className="leading-relaxed">{liveStores ? dict.home.final.text : dict.earlyAccess.text}</p>
             </div>
             <div className="w-full max-w-[560px]"><StoreButtons locale={locale} dict={dict} section="page_cta" /></div>
           </div>

@@ -38,7 +38,7 @@ const it: Dictionary = {
     plannedNote:
       "Questa pagina descrive ciò che stiamo sviluppando. Non è ancora disponibile nell’app e i dettagli potrebbero cambiare.",
     legalDraft:
-      "Stiamo definendo questo testo con i nostri consulenti legali prima del lancio pubblico. Contattaci se qualcosa non è chiaro.",
+      "Stiamo ancora definendo questo testo con i nostri consulenti legali. Contattaci se qualcosa non è chiaro.",
     lastUpdated: "Ultimo aggiornamento",
     breadcrumbHome: "Home",
     screensNote: "Le schermate dell’app mostrate su questo sito sono anteprime del prodotto; l’app definitiva potrebbe essere leggermente diversa.",
@@ -167,7 +167,7 @@ const it: Dictionary = {
       title: "Guarda come funziona.",
       text: "Dalla scelta dell’animale e dalla firma del contratto fino alla scuola, alle passeggiate, alla toelettatura e al certificato: tutto ciò che tuo figlio fa in 12 settimane e tutto ciò che vedi nel pannello. Curio, la nostra mascotte, passa solo a salutare; l’animale nell’app è un cane IA realistico.",
       alt: "Video promozionale di PetPrep: schermate dell’app, un bambino che si prende cura di un cane, un genitore che segue il Care Score.",
-      note: "Il video è in inglese. L’app non è ancora disponibile al pubblico su App Store e Google Play: iscriviti per l’accesso anticipato.",
+      note: "Il video è in inglese. PetPrep è disponibile per iPhone sull’App Store e per Android su Google Play.",
     },
     promise: {
       quote: "Ogni famiglia si sente dire: «Prometto che me ne occuperò io». PetPrep trasforma la promessa in una",
@@ -408,7 +408,7 @@ const it: Dictionary = {
           heading: "Anche nella tua app",
           columns: 3,
           items: [
-            { title: "I desideri di tuo figlio", text: "Vedi cosa ha chiesto tuo figlio e scegli Compra o Non ora. L’acquisto sarà possibile quando gli oggetti saranno su App Store e Google Play." },
+            { title: "I desideri di tuo figlio", text: "Vedi cosa ha chiesto tuo figlio e scegli Compra o Non ora." },
             { title: "Promemoria per le cure", text: "Per le razze che hanno bisogno di toelettatura o di un bagno ricevi un promemoria con la data. Segnalo come fatto: non influisce mai sul punteggio di tuo figlio." },
             { title: "Un nome per l’animale", text: "Dai un nome all’animale e cambialo quando vuoi, per esempio per farlo coincidere con l’animale vero che porterai a casa più avanti." },
             { title: "Un telefono per tutta la famiglia", text: "Con Gioca come il telefono passa al gioco di tuo figlio. Per tornare alla vista genitore serve sempre il tuo accesso." },
@@ -476,7 +476,7 @@ const it: Dictionary = {
           items: [
             { q: "Dobbiamo prima fare la sfida di 12 settimane?", a: "No. «Il mio animale vero» sarà un prodotto a sé, con abbonamento. Potrete iniziare appena sarà disponibile, anche se il vostro animale vive già con voi e non avete mai fatto la sfida. Le modalità di pagamento non sono ancora decise." },
             { q: "Che fine fa l'animale virtuale?", a: "Resta. L'animale virtuale e «Il mio animale vero» sono due parti separate dell'app, quindi una famiglia può avere entrambi: per esempio un cane vero e un figlio più piccolo che si esercita ancora con uno virtuale." },
-            { q: "Quando sarà disponibile e quanto costerà?", a: "È in programma; non ci sono ancora una data né un prezzo. Iscrivetevi all'accesso anticipato e vi avviseremo quando apre." },
+            { q: "Quando sarà disponibile e quanto costerà?", a: "È in programma; non ci sono ancora una data né un prezzo." },
           ],
         },
       ],
@@ -506,7 +506,7 @@ const it: Dictionary = {
             ["Premi, confezione da 10", "2,99 €"],
             ["Kit di benvenuto: cuccia + ciotole + gioco", "15,99 € (invece di 17,97 €)"],
           ],
-          note: "Tuo figlio può già chiedere oggetti nell’app; si potranno acquistare non appena saranno disponibili su App Store e Google Play. I prezzi si riferiscono alla Slovenia; lo store mostra il prezzo per il tuo Paese.",
+          note: "Tuo figlio chiede gli oggetti nell’app e tu li acquisti tramite App Store o Google Play. I prezzi si riferiscono alla Slovenia; lo store mostra il prezzo per il tuo Paese.",
         },
         {
           type: "table",
@@ -579,7 +579,7 @@ const it: Dictionary = {
       meta: {
         title: "Investi in PetPrep — dalla preparazione all’animale alle cure per tutta la vita",
         description:
-          "PetPrep trasforma la promessa di un bambino in una prova prima che la famiglia prenda un animale, poi diventa un assistente IA per tutta la sua vita. Pre-lancio; presentazione su richiesta.",
+          "PetPrep trasforma la promessa di un bambino in una prova prima che la famiglia prenda un animale, poi diventa un assistente IA per tutta la sua vita. Disponibile per iPhone e Android; presentazione su richiesta.",
       },
       eyebrow: "Investitori",
       title: "Da una sfida di 12 settimane a un rapporto di 10–15 anni.",
@@ -607,7 +607,7 @@ const it: Dictionary = {
         "Nell’app",
       ],
             ["Sfida PetPrep di 12 settimane", "49,99 € per animale, acquisto una tantum", "Deciso"],
-            ["Desideri — oggetti per l’animale (solo estetici)", "Acquisti in-app: 5,99 € per oggetto, premietti 2,99 € per 10, pacchetto 15,99 €; anche durante la settimana gratis", "Sviluppato, acquisto nello store a breve"],
+            ["Desideri — oggetti per l’animale (solo estetici)", "Acquisti in-app: 5,99 € per oggetto, premietti 2,99 € per 10, pacchetto 15,99 €; anche durante la settimana gratis", "Disponibile nell’app"],
             ["Offerte dei partner", "Commissioni da negozi, assicurazioni, veterinari ed educatori cinofili", "In programma"],
             ["Assistente IA per l’animale vero", "Abbonamento", "In programma"],
             ["Test del DNA per cani e gatti", "Vendita dei test e commissioni dei partner", "In programma"],
@@ -628,7 +628,7 @@ const it: Dictionary = {
           type: "prose",
           heading: "Fase",
           paragraphs: [
-            "PetPrep è in fase di pre-lancio, con una beta chiusa in programma. Si parte dalla Slovenia e dai Paesi vicini, poi toccherà ai mercati DACH e al Regno Unito; il prodotto è pensato fin dal primo giorno per la localizzazione globale.",
+            "PetPrep è disponibile su App Store e Google Play da dicembre 2026. Si parte dalla Slovenia e dai Paesi vicini, poi toccherà ai mercati DACH e al Regno Unito; il prodotto è pensato fin dal primo giorno per la localizzazione globale.",
             "Fondatore: David Tacer, sviluppatore software e imprenditore. Scopri di più [su di noi](page:about).",
           ],
         },
@@ -755,7 +755,7 @@ const it: Dictionary = {
                 "Hosting: Hetzner Online (server nell’UE).",
                 "Generazione di immagini e video con l’IA: fal.ai (riceve solo la descrizione dell’animale).",
                 "Notifiche push: Apple Push Notification service e Firebase Cloud Messaging tramite Expo; il titolo di una notifica può essere il nome dell’animale, se gliene hai dato uno, ma le notifiche non contengono mai il nome del bambino.",
-                "Acquisti: Apple App Store e Google Play; gestione degli acquisti tramite RevenueCat quando gli acquisti saranno attivi.",
+                "Acquisti: Apple App Store e Google Play; gestione degli acquisti tramite RevenueCat.",
                 "Email per l’accesso anticipato e novità PetPrep: Klaviyo. Riceve l’indirizzo email, la lingua, la pagina e, se ne hai scelta una, la razza di ogni iscrizione all’accesso anticipato su questo sito web. Le iscrizioni alle novità fatte dal quiz e dal calcolatore restano sul nostro server e passano a Klaviyo quando inizieremo a inviare le novità.",
                 "Consenso ai cookie del sito web: Kockica (conserva la tua scelta di consenso).",
                 "Analisi del sito web: Google Analytics 4 di Google Ireland Ltd., solo con il tuo consenso; Google Analytics 4 non conserva gli indirizzi IP.",

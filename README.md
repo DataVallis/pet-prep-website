@@ -29,7 +29,8 @@ npm run build && npm run lint && npx tsc --noEmit
 All copy lives in `src/content/<locale>.ts` — `en.ts`, `sl.ts`, `de.ts` (same structure, type-checked).
 Site-wide settings — domain, e-mail addresses, company details, launch state, store links, legal review flag — are in `src/lib/site.ts`. Values marked `TODO(David)` must be confirmed before launch. **Branding:** PetPrep is the only brand (meta author/creator/publisher, JSON-LD names, marketing copy, llms.txt). `site.company` is the *legal operator* (PetPrep d.o.o. since 2026-12-03; not registered for VAT, so the tax number is shown instead of a VAT ID — `companyTaxId()`) and is shown only where the law requires naming it: footer identity line, privacy policy, terms, about-page imprint, cookie-banner controller, llms.txt operator line. Never write "a product of / made by" the operator. `site.storeDistributor` (Data Vallis David Tacer s.p.) sells the app in App Store / Google Play on behalf of the d.o.o. until the store accounts move to it; it is named only in the terms (section 1, placeholders `{distributor}`, `{distributorAddress}`, `{distributorIds}`) — when the stores move to the d.o.o., remove that paragraph in all 15 languages and the `storeDistributor` entry.
 
-- `launchState: "prelaunch"` → calls to action ask for early access by e-mail. Set `"live"` and fill `stores.ios` / `stores.android` at launch.
+- `launchState: "live"` (public launch 2026-12-25) + `stores.ios` / `stores.android` → `liveStores`; every call to action leads to the stores. With `"prelaunch"` or a missing store link `liveStores` is null and the calls to action ask for early access by e-mail again (the page texts, e.g. the promo-video note, still say the app is available).
+- Store buttons: `StoreLinks` (a phone sees only its own store, a computer both; the server renders both) and `StoreCta` (header, pricing, quiz: a phone opens its own store, a computer goes to the buttons at `#early-access` on the home page), both in `src/components/StoreLinks.tsx`; the device rule is `storeForDevice()` in `src/lib/stores.ts` (+ test). GA event `store_click` with `store` and `section`.
 - `legalReviewed: false` → privacy policy and terms show a “being finalised with legal advisors” notice.
 - Privacy policy section **14. YouTube API Services** (all 15 languages, David 2026-12-05): required by the YouTube API audit for the reels uploader in `pet-prep` (`docs/engineering/YOUTUBE_REELS.md`) — own channel only, links to YouTube ToS, Google Privacy Policy and the revocation page; cookies became section 15. Legal-section paragraphs and items render `[label](url)` links (`RichText`).
 - Privacy policy + terms, website shop and validation signals (all 15 languages, 2026-12-06): privacy §2 items for Stripe purchases (what Stripe passes us, buyer e-mail used only for delivery / support), »Where did you hear about PetPrep?«, dashboard opens (400 days) and »We got a real pet«; §6 purposes, §9 Stripe / Link + own mail server (Stripe account held by `{distributor}` until the d.o.o. is VAT-registered), §10 retention; terms §4 items on buying on petprep.si, the gift voucher (12 months, unredeemed refundable 14 days, redeemed not, Link may refund ≤ 60 days) and the Pet Promise Kit. Still waiting for the human legal review (`legalReviewed: false`). `fillPlaceholders` drops the doubled dot after a legal name that ends in a dot (»PetPrep d.o.o..«).
@@ -142,7 +143,7 @@ They are **product previews rendered in the CGP**, not captures from a device. R
 
 ## Early access (Klaviyo + our database)
 
-Before launch the calls to action show an email form (`src/components/EarlyAccessForm.tsx`, instances: `hero`, `home_cta`,
+**Not shown since the launch (`liveStores` is set);** the code stays for a return to pre-launch. Before launch the calls to action show an email form (`src/components/EarlyAccessForm.tsx`, instances: `hero`, `home_cta`,
 `breed_cta`, `care_cta`, `page_cta`; the pop-up reuses it with `source="app_prompt"`, see **App sign-up prompt**). On submit the browser sends **two requests in parallel**: to our own database
 (`/api/email-signups`, see **E-mails**) and to `/api/subscribe` (`src/app/api/subscribe/route.ts`), which validates the
 address, checks the origin, drops bots (honeypot field), limits 5 requests per IP per 10 minutes and calls Klaviyo
@@ -160,8 +161,7 @@ Local test: `KLAVIYO_PRIVATE_API_KEY=pk_… KLAVIYO_LIST_ID=… npm run dev`.
 
 ## App sign-up prompt — bar + pop-up (David 2026-11-27)
 
-Every page asks for the same thing as its own call to action: an e-mail for early access to the app (store buttons once
-`site.launchState` is "live"). `src/components/AppPrompt.tsx` (mounted in the locale layout) shows a **bar** at the bottom
+Every page asks for the same thing as its own call to action: since the launch the store buttons (`liveStores`), before it an e-mail for early access to the app. `src/components/AppPrompt.tsx` (mounted in the locale layout) shows a **bar** at the bottom
 after 240 px of scrolling and **one pop-up per visit** (8 s on the page + half of it seen, or exit intent on desktop; bottom
 sheet on phones). Never over the cookie banner, another dialog, the page's own e-mail form, or while typing. Pages choose the
 wording or opt out with `<AppPromptHint variant="default|breed|care|quiet|none" />` (`quiet` = bar only: quiz, calculator;
