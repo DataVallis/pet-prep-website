@@ -550,9 +550,9 @@ const de: RegistryCopy = {
     // Search terms people use ("Ragdoll Katze", "Wesen"); "Wesen" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "Wesen, " : ""}Bewegung, Größe & Pflege | PetPrep`
+        ? `${name}: ${hasIntro ? "Wesen, " : ""}Gewicht, Lebenserwartung & zu wem sie passt`
         : species === "cat"
-          ? `${/katze/i.test(name) ? name : `${name} (Katze)`}: ${hasIntro ? "Wesen, " : ""}Fellpflege, Größe & Lebenserwartung | PetPrep`
+          ? `${/katze/i.test(name) ? name : `${name} (Katze)`}: ${hasIntro ? "Wesen, " : ""}Gewicht, Lebenserwartung & zu wem sie passt`
           : `${name} (${one}): Bedürfnisse, Lebenserwartung & Pflege | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Quellen, Gesundheit und Tipps zum Kauf.`,
     metaLabels: { weight: "Gewicht", exercise: "Bewegung", lifespan: "Lebenserwartung" },

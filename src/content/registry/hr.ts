@@ -675,9 +675,9 @@ const hr: RegistryCopy = {
     // Search terms people use ("ragdoll mačka", "narav"); "narav" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "narav, " : ""}kretanje, veličina i njega | PetPrep`
+        ? `${name}: ${hasIntro ? "narav, " : ""}težina, životni vijek i kome odgovara`
         : species === "cat"
-          ? `${/mačka/i.test(name) ? name : `${name} mačka`}: ${hasIntro ? "narav, " : ""}njega dlake, veličina i životni vijek | PetPrep`
+          ? `${/mačka/i.test(name) ? name : `${name} mačka`}: ${hasIntro ? "narav, " : ""}težina, životni vijek i kome odgovara`
           : `${name} (${lc(one)}): potrebe, životni vijek i njega | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Izvori, zdravlje i savjeti prije kupnje.`,
     metaLabels: { weight: "težina", exercise: "kretanje", lifespan: "životni vijek" },

@@ -567,9 +567,9 @@ const es: RegistryCopy = {
     // Search terms people use (« gato ragdoll », « carácter »); « carácter » only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "carácter, " : ""}ejercicio, tamaño y cuidados | PetPrep`
+        ? `${name}: ${hasIntro ? "carácter, " : ""}peso, esperanza de vida y para quién es`
         : species === "cat"
-          ? `${/\bgato\b/i.test(name) ? name : `Gato ${rn(name)}`}: ${hasIntro ? "carácter, " : ""}cuidado del pelaje, tamaño y esperanza de vida | PetPrep`
+          ? `${/\bgato\b/i.test(name) ? name : `Gato ${rn(name)}`}: ${hasIntro ? "carácter, " : ""}peso, esperanza de vida y para quién es`
           : `${name} (${lc(one)}): necesidades, esperanza de vida y cuidados | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Fuentes, salud y consejos de compra.`,
     metaLabels: { weight: "peso", exercise: "ejercicio", lifespan: "esperanza de vida" },

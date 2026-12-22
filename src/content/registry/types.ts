@@ -133,7 +133,10 @@ export type RegistryCopy = {
       website: string;
     };
     eyebrow: string;
-    /** Search-intent title per species ("Labrador Retriever: exercise, size, lifespan & care | PetPrep"). */
+    /**
+     * Search-intent title per species ("Labrador Retriever: temperament, weight, lifespan & who it suits"). Dogs and cats
+     * name what people search for with a breed (Search Console 2026-12-22, M6-S16); no "| PetPrep", Google shows the site name.
+     */
     metaTitle: (name: string, speciesOne: string, speciesId: string, hasIntro: boolean) => string;
     metaDescription: (name: string, speciesOne: string) => string;
     /** Search snippet built from the breed's own sourced facts ("teža odrasle živali: …; življenjska doba: …"). */

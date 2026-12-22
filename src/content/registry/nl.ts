@@ -576,9 +576,9 @@ const nl: RegistryCopy = {
     // Search terms people use ("ragdoll kat", "karakter"); "karakter" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "karakter, " : ""}beweging, grootte en verzorging | PetPrep`
+        ? `${name}: ${hasIntro ? "karakter, " : ""}gewicht, levensduur en voor wie geschikt`
         : species === "cat"
-          ? `${/kat\b/i.test(name) ? name : `${name} (kat)`}: ${hasIntro ? "karakter, " : ""}vachtverzorging, grootte en levensduur | PetPrep`
+          ? `${/kat\b/i.test(name) ? name : `${name} (kat)`}: ${hasIntro ? "karakter, " : ""}gewicht, levensduur en voor wie geschikt`
           : `${name} (${lc(one)}): behoeften, levensduur en verzorging | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Bronnen, gezondheid en tips voor de aankoop.`,
     metaLabels: { weight: "gewicht", exercise: "beweging", lifespan: "levensduur" },

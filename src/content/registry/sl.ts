@@ -569,9 +569,9 @@ const sl: RegistryCopy = {
     // Search terms people use ("ragdoll mačka", "značaj"); "značaj" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "značaj, " : ""}gibanje, velikost in nega | PetPrep`
+        ? `${name}: ${hasIntro ? "značaj, " : ""}teža, življenjska doba in za koga je`
         : species === "cat"
-          ? `${/mačka/i.test(name) ? name : `${name} mačka`}: ${hasIntro ? "značaj, " : ""}nega, velikost in življenjska doba | PetPrep`
+          ? `${/mačka/i.test(name) ? name : `${name} mačka`}: ${hasIntro ? "značaj, " : ""}teža, življenjska doba in za koga je`
           : `${name} (${one.toLowerCase()}): potrebe, življenjska doba in nega | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Viri, zdravje in nasveti za nakup.`,
     metaLabels: { weight: "teža", exercise: "gibanje", lifespan: "življenjska doba" },
