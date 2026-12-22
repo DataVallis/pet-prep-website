@@ -145,11 +145,11 @@ They are **product previews rendered in the CGP**, not captures from a device. R
 Before launch the calls to action show an email form (`src/components/EarlyAccessForm.tsx`, instances: `hero`, `home_cta`,
 `breed_cta`, `care_cta`, `page_cta`; the pop-up reuses it with `source="app_prompt"`, see **App sign-up prompt**). On submit the browser sends **two requests in parallel**: to our own database
 (`/api/email-signups`, see **E-mails**) and to `/api/subscribe` (`src/app/api/subscribe/route.ts`), which validates the
-address, checks the origin, drops bots (honeypot field), limits 5 requests per IP per 10 minutes and calls Klaviyo
+address (see **Fake addresses**), checks the origin, drops bots (honeypot field), limits 5 requests per IP per 10 minutes and calls Klaviyo
 server-side (`src/lib/klaviyo.ts`, API revision `2026-07-15`): profile import with `petprep_language`,
 `petprep_signup_source`, `petprep_signup_page` and, when a breed was chosen, `petprep_breed` (id) + `petprep_breed_name`
 (English name; only ids of the register are accepted), then a subscription to the list with email marketing consent. If the
-list has double opt-in, Klaviyo sends the confirmation email. Our database is only called when the consent sentence is shown (`showConsent`). **Success = either request accepted**; a failure of one is only
+list has double opt-in, Klaviyo sends the confirmation email. Our database is only called when the consent sentence is shown (`showConsent`). **Success = either request accepted**, unless our API refuses the address itself (422 on `email` → »enter a valid e-mail«); a failure of one is only
 logged (`console.error`) and never shown. The Klaviyo call stays until the planned sync job from our database exists.
 **Breed:** when the page URL has `?breed=<id>` (quiz result button, the calculator's »try PetPrep« button, any link built with
 `withBreed()` / `earlyAccessHref(locale, breed)` in `src/lib/earlyAccess.ts`) the form shows »Zgodnji dostop za pasmo: francoski
@@ -185,6 +185,14 @@ newsletter forms (quiz, calculator) post the old payload to `/api/summary-leads`
 early-access form has Klaviyo as its safety net. Only on petprep.si. Tests: `src/lib/emailSignup.test.ts`. Privacy policy
 (15 languages, `legalUpdated` 2026-11-17): what is stored (source, page, breed, quiz result and answers, UTM, referrer host, no
 IP) and that Klaviyo still receives early-access sign-ups.
+
+**Fake addresses (David 2026-12-22, M6-S15):** reserved and made-up domains (`example.com`, `.test`, `test.com` …) are refused in the
+browser on every form (`isFakeEmail`, `src/lib/emailDomain.ts`, called by `postEmailSignup`, the early-access, kit sample and partner
+forms) with the form's usual »enter a valid e-mail«. The API also refuses throw-away mailboxes and domains that receive no mail;
+`/api/subscribe` does the same before Klaviyo (`src/data/disposable-email-domains.json`, ~12,700 domains, CC0 list
+`disposable-email-domains/disposable-email-domains`; DNS in `src/lib/mailDns.ts`, a DNS outage never refuses anyone). pet-prep has the
+same lists (`backend/app/Support/EmailDomain.php`, `backend/resources/data/`): change both. After a change to `emailDomain.ts` run
+`npm run real-cost:build`. Tests: `src/lib/emailDomain.test.ts`.
 
 ## Cookies and analytics
 

@@ -99,6 +99,12 @@ test("quiz lead: sends the top-3 and the answers; the old endpoint takes over on
   assert.equal(r.calls[1].url.endsWith("/api/summary-leads"), true);
 });
 
+test("a made-up domain is refused before anything is sent", async () => {
+  const r = recorder(204);
+  assert.equal(await postEmailSignup(input({ email: "login-monitor@example.com" }), ctx(), { fetchFn: r.fetchFn, allowLegacy: true }), "email");
+  assert.equal(r.calls.length, 0);
+});
+
 test("early access: distinct consent version, purpose early_access, breed and section", async () => {
   assert.notEqual(EARLY_ACCESS_CONSENT_VERSION, NEWSLETTER_CONSENT_VERSION);
   assert.match(EARLY_ACCESS_CONSENT_VERSION, /^[a-z0-9-]{1,16}$/);

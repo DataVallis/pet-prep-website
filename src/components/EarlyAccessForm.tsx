@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/content/types";
 import { breedFromSearch } from "@/lib/earlyAccess";
 import { midName } from "@/lib/breedName";
+import { isFakeEmail } from "@/lib/emailDomain";
 import { browserContext, EARLY_ACCESS_CONSENT_VERSION, postEmailSignup } from "@/lib/emailSignup";
 import { SIGNED_UP_EVENT, writeMemory } from "@/lib/appPrompt";
 
@@ -20,7 +21,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
  * Email sign-up for early access. The browser posts to PetPrep's own database (/api/email-signups, segmented:
  * source early_access_form, section, page, breed, UTM, referrer host) and, in parallel for now, to /api/subscribe,
  * which stores the address in Klaviyo (until the planned sync job exists). It is a success when either one accepts it
- * (a failure of one is only logged). When the page URL carries `?breed=<id>` (the quiz result button, breed CTAs) the
+ * (a failure of one is only logged), unless our server refuses the address itself (made-up or throw-away domain). When the page URL carries `?breed=<id>` (the quiz result button, breed CTAs) the
  * form names the breed and sends it to both. Once an address is accepted the browser remembers it (localStorage
  * `petprep.prompt`, no address stored) and tells the app sign-up prompt (components/AppPrompt.tsx) to stay away.
  */
@@ -86,7 +87,7 @@ export function EarlyAccessForm({
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    if (!EMAIL_RE.test(email.trim())) {
+    if (!EMAIL_RE.test(email.trim()) || isFakeEmail(email)) {
       setState("invalid");
       return;
     }
@@ -105,7 +106,8 @@ export function EarlyAccessForm({
       body: JSON.stringify({ email: addr, locale, page: window.location.pathname, company, breed: chosen?.id }),
     }).then((res) => ({ ok: res.ok, status: res.status })).catch(() => ({ ok: false, status: 0 }));
     const [a, k] = await Promise.all([ours, klaviyo]);
-    if (a === "ok" || k.ok) {
+    // Our server refused the address itself (throw-away mailbox, domain without mail): not a sign-up, whatever Klaviyo said.
+    if (a !== "email" && (a === "ok" || k.ok)) {
       if (a !== "ok" && a !== "proto") console.error("[early-access] our database did not accept the sign-up:", a);
       if (!k.ok) console.error("[early-access] Klaviyo did not accept the sign-up:", k.status);
       setState("done");
