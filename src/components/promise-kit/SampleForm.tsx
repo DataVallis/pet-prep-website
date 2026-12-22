@@ -3,6 +3,7 @@
 import { useId, useState, useSyncExternalStore } from "react";
 import type { Locale } from "@/i18n/config";
 import { shopCopy } from "@/content/shop";
+import { isFakeEmail } from "@/lib/emailDomain";
 import { isPlausibleEmail } from "@/lib/gift";
 import { sampleBody, sampleOutcome, sampleUrlOf, type SampleResult } from "@/lib/shop";
 
@@ -28,7 +29,7 @@ export function SampleForm({ locale, buttonLabel }: { locale: Locale; buttonLabe
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!isPlausibleEmail(email)) return setProblem(c.invalidEmail);
+    if (!isPlausibleEmail(email) || isFakeEmail(email)) return setProblem(c.invalidEmail);
     if (!consent) return setProblem(c.consentRequired);
     setProblem(null);
     setPending(true);

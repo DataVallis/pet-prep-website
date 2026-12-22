@@ -2,11 +2,13 @@
  * Every e-mail left on petprep.si goes to PetPrep's own database, segmented (David 2026-11-17: where it was left,
  * for what purpose, which breed, UTM …). Contract: POST https://api.petprep.si/api/email-signups (204; 422 invalid;
  * 429 throttled), pet-prep docs/engineering (email contract). Used by the breed quiz, the early-access form and the
- * embedded "How much work is a dog?" app (bundled by scripts/build-real-cost.mjs), so keep it dependency-free.
+ * embedded "How much work is a dog?" app (bundled by scripts/build-real-cost.mjs), so keep it free of packages.
  *
  * Fallback: while the endpoint is not deployed it answers 404 / 405; the newsletter forms then post the old
  * payload to POST /api/summary-leads (201) exactly as before, so no e-mail is lost. The IP is never sent or stored.
  */
+import { isFakeEmail } from "./emailDomain.ts";
+
 export const SIGNUP_API = "https://api.petprep.si";
 /** Wording of the newsletter consent (quiz result, calculator step 5: strings.js `news_consent`). */
 export const NEWSLETTER_CONSENT_VERSION = "2026-11";
@@ -146,11 +148,12 @@ async function emailErrorOf(res: Response): Promise<SignupResult> {
 
 /**
  * Sends one signup to our own database. Only from petprep.si ("proto" elsewhere), nothing for a filled honeypot
- * ("error"), never throws. `allowLegacy` (newsletter forms) turns a 404 / 405 into the old /api/summary-leads call.
+ * ("error"), a made-up domain such as example.com is refused here already ("email", lib/emailDomain.ts), never throws. `allowLegacy` (newsletter forms) turns a 404 / 405 into the old /api/summary-leads call.
  */
 export async function postEmailSignup(input: SignupInput, ctx: SignupContext, opts: { fetchFn?: FetchFn; allowLegacy?: boolean; api?: string } = {}): Promise<SignupResult> {
   if (!onPetprep(ctx.hostname) && !opts.api) return "proto";
   if (input.honeypot) return "error";
+  if (isFakeEmail(input.email)) return "email";
   const api = opts.api ?? SIGNUP_API;
   const f: FetchFn = opts.fetchFn ?? ((u, i) => fetch(u, i));
   const send = (path: string, body: unknown) => f(`${api}${path}`, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body), credentials: "omit" });
