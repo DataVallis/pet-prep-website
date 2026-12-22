@@ -414,7 +414,7 @@ function visibleSourceIds(locale: Locale, b: Breed): string[] {
 }
 
 /** Fields for the search snippet, in this order (the first sourced value of each; statements skipped). */
-const META_FIELDS = ["weight", "exercise", "lifespan"];
+const META_FIELDS = ["weight", "lifespan", "exercise"];
 
 /** Page title with search terms; "temperament" only for breeds with a written intro. */
 export function breedMetaTitle(locale: Locale, b: Breed): string {
