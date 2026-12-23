@@ -37,8 +37,6 @@ const fr: Dictionary = {
     planned: "Prévu",
     plannedNote:
       "Cette page présente ce que nous préparons pour la suite. Ce n’est pas encore disponible dans l’application, et certains détails peuvent changer.",
-    legalDraft:
-      "Ce texte est encore en cours de finalisation avec nos conseillers juridiques. Contactez-nous si un point n’est pas clair.",
     lastUpdated: "Dernière mise à jour",
     breadcrumbHome: "Accueil",
     screensNote: "Les écrans de l’application montrés sur ce site sont des aperçus : la version finale pourra légèrement différer.",
@@ -669,6 +667,7 @@ const fr: Dictionary = {
               heading: "2. Ce que nous collectons",
               items: [
                 "Compte parent : nom (la façon dont votre famille vous appelle), adresse e-mail, mot de passe (stocké uniquement sous forme de hachage sécurisé), fuseau horaire de votre appareil, et date et heure auxquelles vous avez accepté les conditions et la présente politique.",
+                "Connexion avec Google ou Apple (dans l’application) : au lieu d’un mot de passe, nous conservons l’identifiant de compte fourni par Google ou Apple, votre adresse e-mail vérifiée (avec Apple, il peut s’agir d’une adresse relais qui masque la vôtre) et le nom qui nous est transmis.",
                 "Profil de la personne qui s’occupe de l’animal (un enfant ou un adulte) : un surnom de 30 caractères au maximum et, facultativement, une année de naissance – laissée vide pour un adulte. Ni e-mail, ni mot de passe, ni nom de famille, ni date de naissance.",
                 "Appareils : le modèle du téléphone (par exemple « iPhone », jamais le nom que l’utilisateur a donné à son téléphone) et, pour les notifications, un jeton push, la plateforme et la version de l’application.",
                 "Activité de soins : actions dans la simulation (nourriture, eau, nettoyage, promenades), totaux quotidiens de pas (ou de poussées de fauteuil roulant en mode adapté – voir les sections 3 et 4), scores et bilans.",
@@ -683,6 +682,8 @@ const fr: Dictionary = {
                 "« Comment avez-vous connu PetPrep ? » (application) : une question facultative à l’inscription, ou une seule fois plus tard dans le tableau de bord parent. Nous conservons la réponse choisie (par exemple amis ou famille, Instagram, école ou crèche, moteur de recherche), une courte précision de 60 caractères maximum, uniquement pour « Autre » ou « Publicité », et l’heure de la réponse. Seuls les parents sont interrogés.",
                 "Ouvertures du tableau de bord (application) : quand un parent ouvre le tableau de bord parent, nous enregistrons l’heure et ce qui l’a ouvert (lancement de l’application, retour dans l’application ou appui sur une notification), au plus une fois toutes les 30 minutes. Cela nous montre si les parents utilisent vraiment PetPrep pendant le challenge. Ces enregistrements ne contiennent aucune donnée sur l’enfant et sont supprimés automatiquement après 400 jours.",
                 "« Nous avons un vrai animal » (application, en préparation) : si vous ouvrez cette partie, nous enregistrons la première et la dernière fois que vous l’avez ouverte. Si vous répondez, nous conservons le prix choisi (gratuit uniquement, 2,99 € ou 5,99 € par mois) et, seulement si vous cochez « Prévenez-moi quand ce sera disponible », l’adresse e-mail à prévenir. Rien n’y est vendu. Vous pouvez retirer cette demande à tout moment au même endroit dans l’application.",
+                "Achats dans l’application : la boutique nous transmet, via RevenueCat, le produit acheté, la boutique concernée, le numéro de transaction, la date et l’heure de l’achat ou du remboursement et l’identifiant interne du compte parent. Nous ne recevons jamais les données de carte.",
+                "Journaux du serveur : lorsque l’application ou ce site contacte notre serveur, celui-ci enregistre l’adresse IP, l’heure, l’adresse demandée et le type d’application ou de navigateur. Nous les utilisons uniquement pour la sécurité et le dépannage ; seules les entrées les plus récentes sont conservées, les plus anciennes sont écrasées automatiquement.",
               ],
             },
             {
@@ -699,7 +700,7 @@ const fr: Dictionary = {
             {
               heading: "4. Mode adapté (poussées de fauteuil roulant)",
               paragraphs: [
-                "Le mode adapté s’adresse aux enfants qui utilisent un fauteuil roulant : la promenade compte alors les poussées de fauteuil roulant au lieu des pas. Il arrive dans l’application avec la prochaine mise à jour ; nous décrivons ci-dessous les données que nous traitons si un parent l’active.",
+                "Le mode adapté s’adresse aux enfants qui utilisent un fauteuil roulant : la promenade compte alors les poussées de fauteuil roulant au lieu des pas. Un parent l’active dans l’application ; nous décrivons ci-dessous les données que nous traitons dans ce cas.",
                 "Si un parent active le mode adapté pour un enfant, nous enregistrons uniquement le fait qu’il est activé. Nous ne demandons ni n’enregistrons aucune raison, aucun diagnostic ni aucun état de santé.",
                 "Tant qu’il est activé, l’application sur le téléphone de l’enfant lit uniquement les poussées de fauteuil roulant au lieu des pas – dans Apple Santé (enregistrées par une Apple Watch), avec une autorisation distincte en lecture seule. Sur Android, l’application ne lit pas les poussées ; c’est un parent qui saisit les minutes de promenade. Elle n’utilise alors pas le capteur de mouvement. Seul le nombre de poussées du jour est envoyé à notre serveur ; nous notons pour ce jour-là qu’il compte des poussées.",
                 "Un parent peut saisir des minutes de promenade pour un enfant en mode adapté (pour le jour même uniquement). Nous enregistrons la date, le nombre de minutes et le parent qui a saisi la promenade.",
@@ -755,14 +756,15 @@ const fr: Dictionary = {
                 "Hébergement : Hetzner Online (serveurs dans l’UE).",
                 "Génération d’images et de vidéos par IA : fal.ai (ne reçoit que la description de l’animal).",
                 "Notifications push : Apple Push Notification service et Firebase Cloud Messaging via Expo ; le titre d’une notification peut être le nom de l’animal, si vous lui en avez donné un, mais les notifications ne contiennent jamais le nom de l’enfant.",
-                "Achats : Apple App Store et Google Play ; gestion des achats via RevenueCat.",
+                "Achats : Apple App Store et Google Play ; gestion des achats via RevenueCat (reçoit l’identifiant interne du compte parent et les données de l’achat, jamais les données de l’enfant).",
                 "E-mails d’accès anticipé et actualités PetPrep : Klaviyo. Il reçoit l’adresse e-mail, la langue, la page et, si vous en avez choisi une, la race de chaque inscription à l’accès anticipé sur ce site web. Les inscriptions aux actualités faites via le quiz et le calculateur restent sur notre serveur et sont transmises à Klaviyo lorsque nous commencerons à envoyer les actualités.",
                 "Consentement aux cookies du site web : Kockica (enregistre votre choix de consentement).",
                 "Mesure d’audience du site web : Google Analytics 4 de Google Ireland Ltd., uniquement avec votre consentement ; Google Analytics 4 n’enregistre pas les adresses IP.",
                 "Gestion des balises du site web : Google Tag Manager de Google Ireland Ltd. ; ne dépose lui-même aucun cookie, et les balises qu’il charge respectent votre consentement.",
                 "Vidéos intégrées : YouTube de Google Ireland Ltd. (youtube-nocookie.com), chargées seulement après que vous avez lancé la lecture et autorisé les cookies publicitaires.",
                 "Paiements sur ce site : Stripe (Managed Payments). Le vendeur est Link, un service de Stripe : il facture la TVA, envoie le reçu et la facture et traite les questions de paiement et les litiges ; votre relevé indique LINK.COM*. Les paiements sont traités par Stripe Technology Europe Ltd. (Irlande) ou une autre société Stripe. Pour les données saisies lors du paiement, la [politique de confidentialité de Stripe](https://stripe.com/privacy) s’applique également ; Stripe peut transférer des données hors de l’UE avec ses propres garanties. Le compte Stripe utilisé pour ces ventes est détenu par {distributor}, qui vend pour le compte de {company}.",
-                "E-mails de commande (code du bon, liens du kit) : envoyés depuis notre propre serveur de messagerie.",
+                "E-mails de commande (code du bon, liens du kit) et de compte (codes de confirmation de l’adresse e-mail et de mot de passe) : envoyés depuis notre propre serveur de messagerie.",
+                "Transferts hors de l’UE : certains de ces prestataires (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) peuvent aussi traiter des données aux États-Unis. Ces transferts reposent sur le cadre de protection des données UE-États-Unis (Data Privacy Framework) lorsque le prestataire est certifié et, à défaut, sur les clauses contractuelles types approuvées par la Commission européenne. Pour en savoir plus, écrivez à {privacyEmail}.",
               ],
             },
             {
@@ -775,7 +777,7 @@ const fr: Dictionary = {
             {
               heading: "11. Vos droits",
               paragraphs: [
-                "Vous avez le droit d’accéder à vos données, de les rectifier, de les exporter et de les supprimer, de vous opposer à leur traitement et d’en demander la limitation, ainsi que d’introduire une réclamation auprès d’une autorité de contrôle – en Slovénie, le Commissaire à l’information (Informacijski pooblaščenec). Dans l’application, vous pouvez exporter toutes les données de votre famille dans un fichier (Control → Account → Export my data – « Exporter mes données ») et supprimer le profil d’un enfant ou tout votre compte. Pour toute autre demande, écrivez à {privacyEmail}.",
+                "Vous avez le droit d’accéder à vos données, de les rectifier, de les exporter et de les supprimer, de vous opposer à leur traitement et d’en demander la limitation, ainsi que d’introduire une réclamation auprès d’une autorité de contrôle – en Slovénie, le Commissaire à l’information (Informacijski pooblaščenec). Dans l’application, vous pouvez exporter toutes les données de votre famille dans un fichier (Control → Account → Export my data – « Exporter mes données ») et supprimer le profil d’un enfant ou tout votre compte. Pour toute autre demande, écrivez à {privacyEmail}. Vous avez également le droit de recevoir vos données dans un format lisible par machine et vous pouvez retirer tout consentement à tout moment, sans que cela affecte le traitement antérieur au retrait. Nous répondons aux demandes dans un délai d’un mois. Un compte nécessite un nom et une adresse e-mail ; tout le reste est facultatif. Nous ne prenons aucune décision automatisée produisant des effets juridiques ou d’importance comparable pour vous ou votre enfant.",
               ],
             },
             {
@@ -805,7 +807,7 @@ const fr: Dictionary = {
             "Les cookies nécessaires assurent le fonctionnement du site web et mémorisent votre choix de consentement. Tous les autres cookies ne sont déposés que si vous les autorisez dans le bandeau, par catégorie : fonctionnels (fonctions supplémentaires), analytiques (Google Analytics : pages consultées) et publicitaires (vidéos YouTube intégrées sur certaines pages ; nous ne diffusons pas de publicité sur ce site web). Google Tag Manager ne dépose lui-même aucun cookie, et chaque balise qu’il charge respecte votre choix. Vous pouvez modifier ou retirer votre choix à tout moment.",
             "Le tableau ci-dessous est généré automatiquement par le bandeau de consentement à partir de ce qu’il détecte sur ce site web : il indique donc les cookies que nous utilisons réellement.",
             "Stockage de session de cet onglet : à votre arrivée, le site mémorise dans le stockage de session de l’onglet (clé petprep.utm) les paramètres utm_* du lien par lequel vous êtes arrivé et le nom d’hôte du premier autre site d’où vous venez. Ce n’est pas un cookie, il reste dans votre navigateur, il est supprimé à la fermeture de l’onglet et ne nous est envoyé que si vous envoyez un formulaire d’e-mail et donnez votre consentement, afin que nous voyions de quelle campagne vient l’inscription.",
-            "Stockage local de ce navigateur : lorsque vous fermez le bandeau ou la fenêtre d’inscription à l’application, ou que vous laissez votre e-mail dans un formulaire d’accès anticipé, le site le note dans le stockage local de votre navigateur (clé petprep.prompt : l’heure de fermeture et le fait qu’une inscription a été faite ; aucune adresse e-mail ni identifiant) afin de ne plus vous le demander. Ce n’est pas un cookie, il reste dans votre navigateur et ne nous est jamais envoyé.",
+            "Stockage local de ce navigateur : lorsque vous fermez le bandeau ou la fenêtre d’inscription à l’application, ou que vous laissez votre e-mail dans un formulaire d’accès anticipé, le site le note dans le stockage local de votre navigateur (clé petprep.prompt : l’heure de fermeture et le fait qu’une inscription a été faite ; aucune adresse e-mail ni identifiant) afin de ne plus vous le demander. Ce n’est pas un cookie, il reste dans votre navigateur et ne nous est jamais envoyé. Si vous choisissez une ville dans la liste des salons de toilettage, le site la mémorise de la même façon (clé petprep.groomerTown).",
           ],
           settings: "Modifier les paramètres des cookies",
           fallback: "La liste des cookies se charge avec le bandeau de consentement. Si vous ne la voyez pas, autorisez les scripts sur cette page ou écrivez à {privacyEmail}.",
@@ -870,8 +872,9 @@ const fr: Dictionary = {
                 "Si vous supprimez un animal, un enfant ou le compte alors qu’un Challenge acheté est encore en cours, l’achat reste consommé : il n’est pas transféré à un autre animal et la suppression ne vaut pas remboursement. L’application vous prévient d’abord et vous demande de confirmer.",
                 "Sur petprep.si, vous pouvez acheter un bon cadeau pour le challenge de 12 semaines et le kit imprimable La Promesse de l’animal (PDF). Le paiement passe par Stripe Managed Payments : le vendeur est Link, un service de Stripe, qui facture la TVA, envoie le reçu et la facture et traite les questions de paiement et les litiges ; votre relevé indique LINK.COM*. Les conditions de paiement affichées lors du paiement s’appliquent aussi. {distributor} vend ces produits pour le compte de {company} ; {company} est responsable du bon, du code, du kit et de l’assistance.",
                 "Bon cadeau : un bon correspond à un challenge de 12 semaines pour un animal, avec n’importe quelle espèce et race de l’application. Vous recevez le code sur la page après le paiement et par e-mail. Le bon est valable 12 mois à compter de l’achat. Un parent l’utilise sur petprep.si en se connectant à son compte PetPrep, puis attribue le challenge à un animal dans l’application ; les 12 semaines commencent alors. Un challenge activé n’expire pas.",
-                "Remboursement d’un bon : un bon non utilisé peut être remboursé dans les 14 jours suivant l’achat ; écrivez à {helloEmail} avec le numéro de commande figurant dans l’e-mail. Un bon déjà utilisé n’est pas remboursé. Dans certains cas, Link peut rembourser un achat de sa propre initiative (dans les 60 jours). Après tout remboursement, le code ne fonctionne plus ; s’il avait déjà été utilisé, le challenge acheté est retiré comme décrit ci-dessus pour les remboursements. Vos droits légaux de consommateur ne sont pas affectés.",
+                "Remboursement d’un bon : un bon non utilisé peut être remboursé dans les 14 jours suivant l’achat ; écrivez à {helloEmail} avec le numéro de commande figurant dans l’e-mail. Un bon déjà utilisé n’est pas remboursé, sauf si la loi ou les conditions de Link vous donnent ce droit. Dans certains cas, Link peut rembourser un achat de sa propre initiative (dans les 60 jours). Après tout remboursement, le code ne fonctionne plus ; s’il avait déjà été utilisé, le challenge acheté est retiré comme décrit ci-dessus pour les remboursements. Vos droits légaux de consommateur ne sont pas affectés.",
                 "La Promesse de l’animal : vous téléchargez les fichiers PDF via les liens de la page après le paiement et dans l’e-mail. Après un remboursement, les liens ne fonctionnent plus.",
+                "Droit de rétractation : si vous êtes un consommateur dans l’Union européenne, vous pouvez vous rétracter d’un achat effectué sur ce site (le bon ou le kit « La Promesse de l’animal ») dans un délai de 14 jours, sans donner de motif. Écrivez à {helloEmail} avec le numéro de commande ou contactez l’assistance de Link. Pour les achats effectués dans l’App Store ou sur Google Play, demandez le remboursement à Apple ou à Google, qui y gèrent les paiements et les remboursements.",
                 "Nous utilisons l’adresse e-mail de l’acheteur uniquement pour envoyer le code ou les liens du kit et pour l’assistance liée à la commande (politique de confidentialité, section 2).",
               ],
             },
@@ -911,13 +914,13 @@ const fr: Dictionary = {
             {
               heading: "9. Propriété intellectuelle",
               paragraphs: [
-                "PetPrep, son logo, son design, son logiciel et ses contenus appartiennent à {company}. Vous pouvez utiliser l’application, ainsi que les images, les vidéos et le certificat de votre animal, pour un usage personnel et non commercial au sein de votre famille – par exemple pour les partager avec vos proches.",
+                "PetPrep, son logo, son design, son logiciel et ses contenus appartiennent à {company} ou à ses concédants de licence. Vous pouvez utiliser l’application, ainsi que les images, les vidéos et le certificat de votre animal, pour un usage personnel et non commercial au sein de votre famille – par exemple pour les partager avec vos proches.",
               ],
             },
             {
               heading: "10. Responsabilité",
               paragraphs: [
-                "Nous nous efforçons de maintenir PetPrep disponible et exact, mais le service est fourni en l’état ; il dépend aussi de services de tiers (les boutiques d’applications, Apple Santé, Health Connect, les notifications push, le service d’IA) que nous ne contrôlons pas. Dans la mesure permise par la loi, nous ne sommes pas responsables des dommages indirects ni des décisions d’acheter ou d’adopter un vrai animal. Rien dans les présentes conditions ne limite les droits dont vous bénéficiez en tant que consommateur en vertu de dispositions légales impératives.",
+                "Nous nous efforçons de maintenir PetPrep disponible et exact, mais il dépend aussi de services de tiers (les boutiques d’applications, Apple Santé, Health Connect, les notifications push, le service d’IA) que nous ne contrôlons pas. Dans la mesure permise par la loi, nous ne sommes pas responsables des dommages indirects ni des décisions d’acheter ou d’adopter un vrai animal. Rien dans les présentes conditions ne limite les droits dont vous bénéficiez en tant que consommateur en vertu de dispositions légales impératives. Nous répondons de la conformité de l’application et des contenus numériques payants au contrat, comme l’exige le droit de la consommation ; si quelque chose ne fonctionne pas comme prévu, écrivez à {helloEmail}.",
               ],
             },
             {
@@ -935,7 +938,7 @@ const fr: Dictionary = {
             {
               heading: "13. Droit applicable et litiges",
               paragraphs: [
-                "Les présentes conditions sont régies par le droit de la République de Slovénie. Les consommateurs peuvent également se prévaloir des protections impératives du pays où ils résident et recourir à la plateforme européenne de règlement en ligne des litiges.",
+                "Les présentes conditions sont régies par le droit de la République de Slovénie. Les consommateurs peuvent également se prévaloir des protections impératives du pays où ils résident. En cas de problème, écrivez d’abord à {helloEmail} et nous essaierons de le résoudre ensemble. Nous ne reconnaissons aucun organisme de règlement extrajudiciaire des litiges de consommation comme compétent pour les litiges avec nous. Cela n’affecte pas votre droit de saisir un tribunal.",
               ],
             },
             {

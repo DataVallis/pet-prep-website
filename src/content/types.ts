@@ -116,7 +116,6 @@ export type Dictionary = {
   common: {
     planned: string;
     plannedNote: string;
-    legalDraft: string;
     lastUpdated: string;
     breadcrumbHome: string;
     screensNote: string;

@@ -715,9 +715,9 @@ const fi: RegistryCopy = {
     // Search terms people use ("ragdoll-kissa", "luonne"); "luonne" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "luonne, " : ""}liikunta, koko ja hoito | PetPrep`
+        ? `${name}: ${hasIntro ? "luonne, " : ""}paino, elinikä ja kenelle se sopii`
         : species === "cat"
-          ? `${/kissa$/i.test(name) ? name : /l[aä]inen$/.test(name) ? `${name} kissa` : /\s/.test(name) ? `${name} -kissa` : /i$/.test(name) ? `${name}kissa` : `${name}-kissa`}: ${hasIntro ? "luonne, " : ""}turkinhoito, koko ja elinikä | PetPrep`
+          ? `${/kissa$/i.test(name) ? name : /l[aä]inen$/.test(name) ? `${name} kissa` : /\s/.test(name) ? `${name} -kissa` : /i$/.test(name) ? `${name}kissa` : `${name}-kissa`}: ${hasIntro ? "luonne, " : ""}paino, elinikä ja kenelle se sopii`
           : `${name} (${lc(one)}): tarpeet, elinikä ja hoito | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Lähteet, terveys ja vinkit ennen ostoa.`,
     metaLabels: { weight: "paino", exercise: "liikunta", lifespan: "elinikä" },

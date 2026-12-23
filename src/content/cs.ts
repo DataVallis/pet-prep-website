@@ -37,8 +37,6 @@ const cs: Dictionary = {
     planned: "Plánováno",
     plannedNote:
       "Tato stránka popisuje, na čem právě pracujeme. V aplikaci zatím není a podrobnosti se ještě mohou změnit.",
-    legalDraft:
-      "Tento text ještě dolaďujeme s právními poradci. Kdyby vám cokoli nebylo jasné, napište nám.",
     lastUpdated: "Naposledy aktualizováno",
     breadcrumbHome: "Domů",
     screensNote: "Obrazovky aplikace na tomto webu jsou jen náhledy; hotová aplikace může vypadat trochu jinak.",
@@ -669,6 +667,7 @@ const cs: Dictionary = {
               heading: "2. Co shromažďujeme",
               items: [
                 "Účet rodiče: jméno (jak vás rodina oslovuje), e-mailová adresa, heslo (uložené jen jako bezpečný hash), časové pásmo vašeho zařízení a čas, kdy jste přijali podmínky a tyto zásady.",
+                "Přihlášení přes Google nebo Apple (v aplikaci): místo hesla ukládáme identifikátor účtu u Googlu nebo Applu, vaši ověřenou e-mailovou adresu (u Applu to může být předávací adresa, která skrývá tu vaši) a jméno, které nám předají.",
                 "Profil pečovatele (dítě nebo dospělý, který se o zvíře stará): přezdívka do 30 znaků a volitelně rok narození – u dospělého zůstává prázdný. Žádný e-mail, heslo, příjmení ani datum narození.",
                 "Zařízení: model telefonu (například „iPhone“, nikdy název, který telefonu dal uživatel) a pro push oznámení token, platforma a verze aplikace.",
                 "Aktivita péče: úkony v simulaci (krmení, voda, úklid, procházky), denní součty kroků (nebo součty záběrů vozíku v upraveném režimu – viz oddíly 3 a 4), skóre a přehledy.",
@@ -683,6 +682,8 @@ const cs: Dictionary = {
                 "„Jak jste se o PetPrep dozvěděli?“ (aplikace): nepovinná otázka při registraci nebo jednou později na rodičovském přehledu. Uložíme zvolenou odpověď (například přátelé nebo rodina, Instagram, škola nebo školka, vyhledávač), jen u „Jiné“ nebo „Reklama“ krátkou poznámku do 60 znaků a čas odpovědi. Ptáme se jen rodičů.",
                 "Otevření přehledu (aplikace): když rodič otevře rodičovský přehled, zaznamenáme čas a to, co ho otevřelo (spuštění aplikace, návrat do ní nebo klepnutí na oznámení), nejvýše jednou za 30 minut. Díky tomu víme, zda rodiče PetPrep během výzvy opravdu používají. Záznamy neobsahují údaje o dítěti a po 400 dnech se automaticky mažou.",
                 "„Máme skutečné zvíře“ (aplikace, připravujeme): pokud tuto část otevřete, zaznamenáme, kdy jste ji otevřeli poprvé a naposledy. Pokud odpovíte, uložíme zvolenou cenu (jen zdarma, 2,99 € nebo 5,99 € měsíčně) a jen pokud zaškrtnete „Dejte mi vědět, až to bude dostupné“, e-mail pro upozornění. Nic se tam neprodává. Upozornění můžete kdykoli zrušit na stejném místě v aplikaci.",
+                "Nákupy v aplikaci: z obchodu přes RevenueCat dostáváme informaci, který produkt byl koupen a ve kterém obchodě, číslo transakce, čas nákupu nebo vrácení peněz a interní označení účtu rodiče. Údaje o kartě nikdy nedostáváme.",
+                "Protokoly serveru: když se aplikace nebo tento web spojí s naším serverem, server zaznamená IP adresu, čas, požadovanou adresu a typ aplikace nebo prohlížeče. Používáme to jen pro zabezpečení a odstraňování chyb; uchovávají se jen nejnovější záznamy, starší se automaticky přepisují.",
               ],
             },
             {
@@ -699,7 +700,7 @@ const cs: Dictionary = {
             {
               heading: "4. Upravený režim (záběry vozíku)",
               paragraphs: [
-                "Upravený režim je pro děti, které používají invalidní vozík: procházka pak místo kroků počítá záběry vozíku. Do aplikace přijde s další aktualizací; níže popisujeme, jaké údaje zpracováváme, pokud ho rodič zapne.",
+                "Upravený režim je pro děti, které používají invalidní vozík: procházka pak místo kroků počítá záběry vozíku. Zapíná ho rodič v aplikaci; níže popisujeme, jaké údaje v tom případě zpracováváme.",
                 "Pokud rodič zapne dítěti upravený režim, ukládáme jen skutečnost, že je zapnutý. Neptáme se na důvod, diagnózu ani zdravotní stav a neukládáme je.",
                 "Dokud je zapnutý, aplikace v telefonu dítěte čte místo kroků jen záběry vozíku – z Apple Health (zaznamenané hodinkami Apple Watch), se samostatným oprávněním jen pro čtení. Na Androidu aplikace záběry nečte; místo toho minuty procházky zapisuje rodič. Pohybový senzor pak nepoužívá. Na náš server jde jen dnešní počet záběrů; u daného dne si poznamenáme, že se počítaly záběry.",
                 "Rodič může dítěti v upraveném režimu zapsat minuty procházky (jen pro dnešek). Ukládáme datum, počet minut a to, který rodič procházku zapsal.",
@@ -755,14 +756,15 @@ const cs: Dictionary = {
                 "Hosting: Hetzner Online (servery v EU).",
                 "Generování obrázků a videí AI: fal.ai (dostává jen popis zvířete).",
                 "Push oznámení: Apple Push Notification service a Firebase Cloud Messaging přes Expo; názvem oznámení může být jméno mazlíčka, pokud jste mu ho dali, jméno dítěte však oznámení nikdy neobsahují.",
-                "Nákupy: Apple App Store a Google Play; správa nákupů přes RevenueCat.",
+                "Nákupy: Apple App Store a Google Play; správa nákupů přes RevenueCat (dostává interní označení účtu rodiče a údaje o nákupu, nikdy údaje dítěte).",
                 "E-maily k předběžnému přístupu a novinky PetPrep: Klaviyo. Dostává e-mailovou adresu, jazyk, stránku a případně zvolené plemeno z každého přihlášení k předběžnému přístupu na tomto webu. Přihlášení k novinkám z kvízu a kalkulačky zůstávají na našem serveru a do Klaviyo je předáme, až začneme novinky rozesílat.",
                 "Souhlas s cookies na webu: Kockica (ukládá vaši volbu souhlasu).",
                 "Analytika webu: Google Analytics 4 od Google Ireland Ltd., jen s vaším souhlasem; Google Analytics 4 IP adresy neukládá.",
                 "Správa značek webu: Google Tag Manager od Google Ireland Ltd.; sám cookies nenastavuje a značky, které načítá, se řídí vaším souhlasem.",
                 "Vložená videa: YouTube od Google Ireland Ltd. (youtube-nocookie.com), načtou se až po spuštění přehrávání a povolení reklamních cookies.",
                 "Platby na tomto webu: Stripe (Managed Payments). Prodejcem je Link, služba společnosti Stripe: účtuje DPH, posílá potvrzení a fakturu a řeší dotazy k platbám a spory; na výpisu uvidíte LINK.COM*. Platby zpracovává Stripe Technology Europe Ltd. (Irsko) nebo jiná společnost Stripe. Pro údaje zadané při platbě platí také [zásady ochrany osobních údajů Stripe](https://stripe.com/privacy); Stripe může údaje předávat mimo EU s vlastními zárukami. Účet Stripe pro tento prodej vede {distributor}, který prodává jménem {company}.",
-                "E-maily k objednávce (kód poukazu, odkazy na sadu): posíláme z vlastního poštovního serveru.",
+                "E-maily k objednávce (kód poukazu, odkazy na sadu) a k účtu (kódy pro potvrzení e-mailu a pro heslo): posíláme z vlastního poštovního serveru.",
+                "Předávání mimo EU: někteří z těchto poskytovatelů (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) mohou údaje zpracovávat i v USA. Předávání se opírá o rámec EU-USA pro ochranu údajů (Data Privacy Framework), pokud je poskytovatel certifikován, a jinak o standardní smluvní doložky schválené Evropskou komisí. Podrobnosti vám sdělíme na {privacyEmail}.",
               ],
             },
             {
@@ -775,7 +777,7 @@ const cs: Dictionary = {
             {
               heading: "11. Vaše práva",
               paragraphs: [
-                "Máte právo na přístup ke svým údajům, jejich opravu, export a výmaz, právo vznést námitku proti zpracování a požadovat jeho omezení a právo podat stížnost u dozorového úřadu – ve Slovinsku je to Informační komisař (Informacijski pooblaščenec). V aplikaci můžete exportovat všechna data rodiny jako soubor (Správa → Účet → Exportovat moje data) a smazat profil dítěte nebo celý účet. S čímkoli dalším se na nás obraťte na {privacyEmail}.",
+                "Máte právo na přístup ke svým údajům, jejich opravu, export a výmaz, právo vznést námitku proti zpracování a požadovat jeho omezení a právo podat stížnost u dozorového úřadu – ve Slovinsku je to Informační komisař (Informacijski pooblaščenec). V aplikaci můžete exportovat všechna data rodiny jako soubor (Správa → Účet → Exportovat moje data) a smazat profil dítěte nebo celý účet. S čímkoli dalším se na nás obraťte na {privacyEmail}. Máte také právo získat své údaje ve strojově čitelném formátu a každý souhlas můžete kdykoli odvolat; zpracování před odvoláním tím není dotčeno. Na žádosti odpovídáme do jednoho měsíce. K účtu potřebujeme jméno a e-mailovou adresu, vše ostatní je dobrovolné. Neprovádíme automatizovaná rozhodnutí, která by pro vás nebo vaše dítě měla právní nebo podobně významné účinky.",
               ],
             },
             {
@@ -805,7 +807,7 @@ const cs: Dictionary = {
             "Nezbytné cookies zajišťují fungování webu a pamatují si vaši volbu souhlasu. Všechny ostatní cookies se nastavují jen tehdy, když je povolíte v liště, podle kategorií: funkční (další funkce), analytické (Google Analytics: které stránky lidé navštěvují) a reklamní (videa z YouTube vložená na některých stránkách; na tomto webu reklamy nezobrazujeme). Google Tag Manager sám cookies nenastavuje a každý tag, který načte, se řídí vaší volbou. Svou volbu můžete kdykoli změnit nebo odvolat.",
             "Tabulku níže automaticky vytváří lišta souhlasu podle toho, co na tomto webu zjistí, takže uvádí cookies, které skutečně používáme.",
             "Úložiště relace této karty prohlížeče: když přijdete, web si v úložišti relace karty (klíč petprep.utm) zapamatuje značky utm_* odkazu, přes který jste přišli, a název hostitele prvního jiného webu, odkud jste přišli. Není to cookie, zůstává ve vašem prohlížeči, po zavření karty se smaže a odešle se nám, jen pokud odešlete e-mailový formulář a udělíte souhlas, abychom viděli, z jaké kampaně přihlášení pochází.",
-            "Místní úložiště tohoto prohlížeče: když zavřete lištu nebo okno pro přihlášení k aplikaci nebo zanecháte e-mail ve formuláři pro předběžný přístup, web si to poznamená do místního úložiště vašeho prohlížeče (klíč petprep.prompt: čas zavření a údaj, že došlo k přihlášení; bez e-mailové adresy a bez identifikátoru), aby se neptal znovu. Není to cookie, zůstává ve vašem prohlížeči a nikdy se nám neodesílá.",
+            "Místní úložiště tohoto prohlížeče: když zavřete lištu nebo okno pro přihlášení k aplikaci nebo zanecháte e-mail ve formuláři pro předběžný přístup, web si to poznamená do místního úložiště vašeho prohlížeče (klíč petprep.prompt: čas zavření a údaj, že došlo k přihlášení; bez e-mailové adresy a bez identifikátoru), aby se neptal znovu. Není to cookie, zůstává ve vašem prohlížeči a nikdy se nám neodesílá. Pokud v seznamu psích salonů vyberete město, web si ho zapamatuje stejným způsobem (klíč petprep.groomerTown).",
           ],
           settings: "Změnit nastavení cookies",
           fallback: "Seznam cookies se načte s lištou souhlasu. Pokud ho nevidíte, povolte na této stránce skripty nebo napište na {privacyEmail}.",
@@ -870,8 +872,9 @@ const cs: Dictionary = {
                 "Pokud smažete zvíře, dítě nebo účet, zatímco koupená výzva ještě běží, nákup zůstává využitý: nepřesouvá se na jiné zvíře a smazání neznamená vrácení peněz. Aplikace vás nejprve upozorní a požádá o potvrzení.",
                 "Na petprep.si si můžete koupit dárkový poukaz na 12týdenní výzvu a tisknutelnou sadu Slib pro mazlíčka (PDF). Platba probíhá přes Stripe Managed Payments: prodejcem je Link, služba společnosti Stripe, která účtuje DPH, posílá potvrzení a fakturu a řeší dotazy k platbám a spory; na výpisu uvidíte LINK.COM*. Platí také platební podmínky zobrazené při platbě. {distributor} prodává tyto produkty jménem {company}; za poukaz, kód, sadu a podporu odpovídá {company}.",
                 "Dárkový poukaz: jeden poukaz je jedna 12týdenní výzva pro jedno zvíře, s jakýmkoli druhem a plemenem v aplikaci. Kód dostanete na stránce po zaplacení a e-mailem. Poukaz platí 12 měsíců od nákupu. Rodič ho uplatní na petprep.si po přihlášení ke svému účtu PetPrep a výzvu pak v aplikaci přiřadí zvířeti; tehdy začne běžet 12 týdnů. Uplatněná výzva nepropadá.",
-                "Vrácení peněz za poukaz: neuplatněný poukaz lze vrátit do 14 dnů od nákupu; napište na {helloEmail} s číslem objednávky z e-mailu. Za uplatněný poukaz peníze nevracíme. V některých případech může Link vrátit peníze za nákup sám (do 60 dnů). Po každém vrácení peněz kód přestane fungovat; pokud už byl uplatněn, zakoupená výzva se odebere, jak je popsáno výše u vrácení peněz. Vaše zákonná práva spotřebitele zůstávají nedotčena.",
+                "Vrácení peněz za poukaz: neuplatněný poukaz lze vrátit do 14 dnů od nákupu; napište na {helloEmail} s číslem objednávky z e-mailu. Za uplatněný poukaz peníze nevracíme, ledaže vám toto právo dává zákon nebo podmínky služby Link. V některých případech může Link vrátit peníze za nákup sám (do 60 dnů). Po každém vrácení peněz kód přestane fungovat; pokud už byl uplatněn, zakoupená výzva se odebere, jak je popsáno výše u vrácení peněz. Vaše zákonná práva spotřebitele zůstávají nedotčena.",
                 "Slib pro mazlíčka: soubory PDF stáhnete přes odkazy na stránce po zaplacení a v e-mailu. Po vrácení peněz odkazy přestanou fungovat.",
+                "Právo na odstoupení: pokud jste spotřebitel v Evropské unii, můžete od nákupu na tomto webu (poukaz nebo sada „Slib pro mazlíčka“) odstoupit do 14 dnů bez udání důvodu. Napište na {helloEmail} s číslem objednávky nebo se obraťte na zákaznickou podporu služby Link. U nákupů v App Store nebo Google Play požádejte o vrácení peněz Apple nebo Google, které tam platby a vracení peněz vyřizují.",
                 "E-mail kupujícího používáme jen k zaslání kódu nebo odkazů na sadu a k podpoře k objednávce (zásady ochrany osobních údajů, bod 2).",
               ],
             },
@@ -911,13 +914,13 @@ const cs: Dictionary = {
             {
               heading: "9. Duševní vlastnictví",
               paragraphs: [
-                "PetPrep, jeho logo, design, software a obsah patří společnosti {company}. Aplikaci a obrázky, videa a certifikát svého zvířete můžete používat pro osobní, nekomerční potřebu své rodiny – například je sdílet s příbuznými.",
+                "PetPrep, jeho logo, design, software a obsah patří společnosti {company} nebo jejím poskytovatelům licencí. Aplikaci a obrázky, videa a certifikát svého zvířete můžete používat pro osobní, nekomerční potřebu své rodiny – například je sdílet s příbuznými.",
               ],
             },
             {
               heading: "10. Odpovědnost",
               paragraphs: [
-                "Snažíme se, aby byl PetPrep dostupný a přesný, ale služba se poskytuje ve stavu, v jakém je; spoléhá také na služby jiných (obchody s aplikacemi, Apple Health, Health Connect, push oznámení, AI služba), které nemáme pod kontrolou. V rozsahu, který zákon dovoluje, neodpovídáme za nepřímé škody ani za rozhodnutí o koupi nebo adopci skutečného zvířete. Nic v těchto podmínkách neomezuje práva, která máte jako spotřebitel podle kogentních předpisů.",
+                "Snažíme se, aby byl PetPrep dostupný a přesný, ale spoléhá také na služby jiných (obchody s aplikacemi, Apple Health, Health Connect, push oznámení, AI služba), které nemáme pod kontrolou. V rozsahu, který zákon dovoluje, neodpovídáme za nepřímé škody ani za rozhodnutí o koupi nebo adopci skutečného zvířete. Nic v těchto podmínkách neomezuje práva, která máte jako spotřebitel podle kogentních předpisů. Odpovídáme za to, že aplikace a placený digitální obsah odpovídají smlouvě, jak vyžadují předpisy na ochranu spotřebitele; pokud něco nefunguje, jak má, napište na {helloEmail}.",
               ],
             },
             {
@@ -935,7 +938,7 @@ const cs: Dictionary = {
             {
               heading: "13. Právo a spory",
               paragraphs: [
-                "Tyto podmínky se řídí právem Republiky Slovinsko. Spotřebitelé se mohou dovolávat i kogentní ochrany země, ve které žijí, a využít platformu EU pro řešení sporů online.",
+                "Tyto podmínky se řídí právem Republiky Slovinsko. Spotřebitelé se mohou dovolávat i kogentní ochrany země, ve které žijí. Pokud je něco v nepořádku, napište nejdřív na {helloEmail} a pokusíme se to vyřešit společně. Žádný subjekt mimosoudního řešení spotřebitelských sporů neuznáváme jako příslušný pro řešení sporů s námi. Vaše právo obrátit se na soud tím není dotčeno.",
               ],
             },
             {

@@ -110,9 +110,6 @@ export default async function SubPage({ params }: PageProps<"/[locale]/[slug]">)
               {dict.common.lastUpdated}: <time dateTime={site.legalUpdated}>{formatDate(locale, site.legalUpdated)}</time>
             </p>
           ) : null}
-          {isLegal && !site.legalReviewed ? (
-            <p className="max-w-3xl rounded-[14px] bg-warn-tint px-4 py-3 text-sm leading-relaxed">{dict.common.legalDraft}</p>
-          ) : null}
           {page.planned ? <p className="max-w-3xl rounded-[14px] bg-mint-tint px-4 py-3 text-sm leading-relaxed">{dict.common.plannedNote}</p> : null}
         </header>
         {page.hero ? (

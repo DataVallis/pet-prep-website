@@ -5,11 +5,12 @@ import { localeMeta, locales, pageSlugs, pathFor, type Locale } from "@/i18n/con
 import { getDictionary } from "@/content";
 import { registry, type Species } from "@/content/registry/registry";
 import {
-  careHref, careSpecies, careSpeciesBySlug, careSpeciesHref, careUpdated, foodBySlug, foodBySpeciesSlug, foodHref, foodsOf,
+  careHref, careSpecies, careSpeciesBySlug, careSpeciesHref, careUpdated, foodBySlug, foodHref, foodsOf,
   levels, sourcesOf, allFoods, allVets, type Food, type Level,
 } from "@/content/care/care";
 import { getCareCopy, speciesWords } from "@/content/care/copy";
 import { formatDay } from "@/lib/registry/views";
+import { relatedFoods } from "@/lib/relatedFoods";
 import { buildPathMetadata } from "@/lib/seo";
 import { breadcrumbsLd, collectionLd, faqLd, graph } from "@/lib/jsonld";
 import { absoluteUrl } from "@/lib/site";
@@ -192,7 +193,9 @@ export function resolveCareFood(locale: Locale, speciesSlug: string, foodSlug: s
 export function careFoodDescription(locale: Locale, f: Food): string {
   const c = getCareCopy(locale);
   // Only short publisher names (ASPCA, VCA Animal Hospitals …): a long credit line would push the rest out of the snippet.
-  const publishers = [...new Set(sourcesOf(f).map((s) => s.publisher))].filter((p) => p.length <= 32).slice(0, 2);
+  // The export adds dates and authors to the name ("PDSA (no date shown)", "American Kennel Club, Anna Burke (…)"): only the
+  // organisation belongs in a snippet. Journal citations ("Animals (MDPI) 16(9):1355 …") are left out.
+  const publishers = [...new Set(sourcesOf(f).map((s) => s.publisher).filter((p) => !/\d\(\d+\)/.test(p)).map((p) => p.replace(/\s*[(,/].*$/, "")))].filter((p) => p.length <= 32).slice(0, 2);
   const cited = publishers.length ? ` ${c.food.sources}: ${publishers.join(", ")}.` : "";
   return `${summary(f.answer[locale]!)} ${c.food.metaMore[f.level]}${cited}`;
 }
@@ -215,7 +218,7 @@ export function CareFoodPage({ locale, species, food: f }: { locale: Locale; spe
   const path = foodHref(locale, f);
   // Two pages of one publisher can share a title (e.g. a VCA article and its hospital copy): show it once.
   const sources = sourcesOf(f).filter((s, i, all) => all.findIndex((o) => o.title === s.title && o.publisher === s.publisher) === i);
-  const related = f.related.map((s) => foodBySpeciesSlug(f.species, s)).filter((x): x is Food => !!x && x.locales.includes(locale));
+  const related = relatedFoods(f, foodsOf(f.species, locale));
   const others = allFoods().filter((o) => o.slug === f.slug && o.species !== f.species && o.locales.includes(locale));
   const faq = f.faq.map((q) => ({ q: q.q[locale]!, a: q.a[locale]! }));
   const ld = graph(

@@ -625,9 +625,9 @@ const cs: RegistryCopy = {
     // Search terms people use ("kočka ragdoll", "povaha"); "povaha" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "povaha, " : ""}pohyb, velikost a péče | PetPrep`
+        ? `${name}: ${hasIntro ? "povaha, " : ""}váha, délka života a komu se hodí`
         : species === "cat"
-          ? `${/kočka/i.test(name) ? name : `Kočka ${mid(name)}`}: ${hasIntro ? "povaha, " : ""}péče o srst, velikost a délka života | PetPrep`
+          ? `${/kočka/i.test(name) ? name : `Kočka ${mid(name)}`}: ${hasIntro ? "povaha, " : ""}váha, délka života a komu se hodí`
           : `${name} (${lc(one)}): potřeby, délka života a péče | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Zdroje, zdraví a rady před koupí.`,
     metaLabels: { weight: "hmotnost", exercise: "pohyb", lifespan: "délka života" },

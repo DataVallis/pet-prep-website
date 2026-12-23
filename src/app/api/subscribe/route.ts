@@ -4,6 +4,9 @@ import { isLocale } from "@/i18n/config";
 import { site } from "@/lib/site";
 import { registry } from "@/content/registry/registry";
 import { BREED_ID_RE } from "@/lib/earlyAccess";
+import { domainIn, emailDomain, isFakeEmail } from "@/lib/emailDomain";
+import { acceptsMail } from "@/lib/mailDns";
+import disposableDomains from "@/data/disposable-email-domains.json";
 
 export const dynamic = "force-dynamic";
 
@@ -22,6 +25,9 @@ function rateLimited(ip: string): boolean {
   }
   return recent.length > MAX_PER_WINDOW;
 }
+
+/** Throw-away mailbox services (disposable-email-domains/disposable-email-domains, CC0). */
+const disposable: ReadonlySet<string> = new Set(disposableDomains);
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -65,7 +71,7 @@ export async function POST(req: NextRequest) {
   }
 
   const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
-  if (email.length > 254 || !EMAIL_RE.test(email)) {
+  if (email.length > 254 || !EMAIL_RE.test(email) || isFakeEmail(email) || domainIn(emailDomain(email), disposable)) {
     return NextResponse.json({ ok: false, error: "invalid" }, { status: 400 });
   }
   const language = typeof body.locale === "string" && isLocale(body.locale) ? body.locale : "en";
@@ -77,6 +83,11 @@ export async function POST(req: NextRequest) {
 
   if (rateLimited(clientIp(req))) {
     return NextResponse.json({ ok: false, error: "rate_limited" }, { status: 429 });
+  }
+
+  // After the rate limit, so nobody can make the server run DNS lookups without a limit.
+  if (!(await acceptsMail(emailDomain(email)))) {
+    return NextResponse.json({ ok: false, error: "invalid" }, { status: 400 });
   }
 
   const cfg = klaviyoConfig();

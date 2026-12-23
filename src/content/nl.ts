@@ -37,8 +37,6 @@ const nl: Dictionary = {
     planned: "Gepland",
     plannedNote:
       "Op deze pagina lees je wat we hierna gaan bouwen. Het zit nog niet in de app en details kunnen nog veranderen.",
-    legalDraft:
-      "Deze tekst wordt nog samen met onze juridische adviseurs afgerond. Neem contact met ons op als iets onduidelijk is.",
     lastUpdated: "Laatst bijgewerkt",
     breadcrumbHome: "Home",
     screensNote: "De schermen van de app op deze site zijn voorbeelden; de definitieve app kan er iets anders uitzien.",
@@ -669,6 +667,7 @@ const nl: Dictionary = {
               heading: "2. Wat we verzamelen",
               items: [
                 "Ouderaccount: naam (hoe je gezin je noemt), e-mailadres, wachtwoord (alleen als beveiligde hash opgeslagen), de tijdzone van je apparaat en het moment waarop je de voorwaarden en dit beleid hebt geaccepteerd.",
+                "Inloggen met Google of Apple (in de app): in plaats van een wachtwoord bewaren we de accountcode van Google of Apple, je geverifieerde e-mailadres (bij Apple kan dat een doorstuuradres zijn dat je eigen adres verbergt) en de naam die zij aan ons doorgeven.",
                 "Verzorgersprofiel (een kind of een volwassene die voor het huisdier zorgt): een bijnaam van maximaal 30 tekens en eventueel een geboortejaar – leeg voor een volwassene. Geen e-mailadres, wachtwoord, achternaam of geboortedatum.",
                 "Apparaten: het telefoonmodel (bijvoorbeeld “iPhone”, nooit een naam die de gebruiker de telefoon heeft gegeven), en voor meldingen een pushtoken, platform en appversie.",
                 "Verzorging: handelingen in de simulatie (eten geven, water geven, opruimen, wandelen), dagelijkse stappentotalen (of totalen van rolstoelduwen in de aangepaste modus – zie punt 3 en 4), scores en rapporten.",
@@ -683,6 +682,8 @@ const nl: Dictionary = {
                 "‘Hoe heb je over PetPrep gehoord?’ (app): een vrijwillige vraag bij het aanmelden, of één keer later op het ouderdashboard. We bewaren het gekozen antwoord (bijvoorbeeld vrienden of familie, Instagram, school of kinderopvang, zoekmachine), alleen bij ‘Anders’ of ‘Advertentie’ een korte toelichting van maximaal 60 tekens, en het tijdstip van het antwoord. Alleen ouders krijgen de vraag.",
                 "Dashboard geopend (app): als een ouder het ouderdashboard opent, leggen we het tijdstip vast en waardoor het is geopend (de app starten, terugkeren naar de app of op een melding tikken), hooguit één keer per 30 minuten. Zo zien we of ouders PetPrep tijdens de challenge echt gebruiken. Deze gegevens bevatten niets over het kind en worden na 400 dagen automatisch verwijderd.",
                 "‘We hebben een echt huisdier’ (app, in voorbereiding): als je dit onderdeel opent, leggen we vast wanneer je het voor het eerst en voor het laatst opende. Als je antwoordt, bewaren we de gekozen prijs (alleen gratis, € 2,99 of € 5,99 per maand) en, alleen als je ‘Laat het me weten als het beschikbaar is’ aanvinkt, het e-mailadres voor het bericht. Er wordt daar niets verkocht. Je kunt het bericht op elk moment op dezelfde plek in de app intrekken.",
+                "Aankopen in de app: van de store krijgen we via RevenueCat door welk product in welke store is gekocht, het transactienummer, het tijdstip van de aankoop of terugbetaling en de interne code van het ouderaccount. Kaartgegevens krijgen we nooit.",
+                "Serverlogboeken: wanneer de app of deze website contact maakt met onze server, legt de server het IP-adres, het tijdstip, het opgevraagde adres en het type app of browser vast. We gebruiken dit alleen voor beveiliging en het oplossen van problemen; alleen de nieuwste regels blijven bewaard, oudere worden automatisch overschreven.",
               ],
             },
             {
@@ -699,7 +700,7 @@ const nl: Dictionary = {
             {
               heading: "4. Aangepaste modus (rolstoelduwen)",
               paragraphs: [
-                "De aangepaste modus is voor kinderen die een rolstoel gebruiken: de wandeling telt dan rolstoelduwen in plaats van stappen. Hij komt met de volgende update van de app; hieronder beschrijven we welke gegevens we verwerken als een ouder hem aanzet.",
+                "De aangepaste modus is voor kinderen die een rolstoel gebruiken: de wandeling telt dan rolstoelduwen in plaats van stappen. Een ouder zet hem aan in de app; hieronder beschrijven we welke gegevens we dan verwerken.",
                 "Als een ouder de aangepaste modus voor een kind aanzet, bewaren we alleen het feit dat hij aanstaat. We vragen of bewaren geen reden, diagnose of gezondheidstoestand.",
                 "Zolang hij aanstaat, leest de app op de telefoon van het kind alleen rolstoelduwen in plaats van stappen – uit Apple Gezondheid (vastgelegd door een Apple Watch), met een aparte toestemming voor alleen lezen. Op Android leest de app geen duwen; in plaats daarvan voert een ouder de wandelminuten in. De bewegingssensor wordt dan niet gebruikt. Alleen het aantal duwen van vandaag gaat naar onze server; we noteren bij die dag dat er duwen worden geteld.",
                 "Een ouder kan voor een kind in de aangepaste modus wandelminuten invoeren (alleen voor vandaag). We bewaren de datum, het aantal minuten en welke ouder de wandeling heeft ingevoerd.",
@@ -755,14 +756,15 @@ const nl: Dictionary = {
                 "Hosting: Hetzner Online (servers in de EU).",
                 "Genereren van AI-afbeeldingen en -video’s: fal.ai (ontvangt alleen de beschrijving van het huisdier).",
                 "Pushmeldingen: Apple Push Notification service en Firebase Cloud Messaging via Expo; de titel van een melding kan de naam van het huisdier zijn, als je het een naam hebt gegeven, maar meldingen bevatten nooit de naam van het kind.",
-                "Aankopen: Apple App Store en Google Play; beheer van aankopen via RevenueCat.",
+                "Aankopen: Apple App Store en Google Play; beheer van aankopen via RevenueCat (ontvangt de interne code van het ouderaccount en gegevens over de aankoop, nooit gegevens van het kind).",
                 "E-mails over vroege toegang en PetPrep-nieuws: Klaviyo. Het ontvangt het e-mailadres, de taal, de pagina en, als je er een koos, het ras van elke aanmelding voor vroege toegang op deze website. Aanmeldingen voor het nieuws via de test en de rekenhulp blijven op onze server en gaan naar Klaviyo zodra we het nieuws gaan versturen.",
                 "Cookietoestemming op de website: Kockica (slaat je toestemmingskeuze op).",
                 "Websiteanalyse: Google Analytics 4 van Google Ireland Ltd., alleen met je toestemming; IP-adressen worden door Google Analytics 4 niet opgeslagen.",
                 "Tagbeheer van de website: Google Tag Manager van Google Ireland Ltd.; plaatst zelf geen cookies, en de tags die hij laadt volgen je toestemming.",
                 "Ingesloten video’s: YouTube van Google Ireland Ltd. (youtube-nocookie.com), pas geladen als je op afspelen drukt en advertentiecookies toestaat.",
                 "Betalingen op deze website: Stripe (Managed Payments). De verkoper is Link, een dienst van Stripe: Link rekent de btw, stuurt het betaalbewijs en de factuur en behandelt vragen over betalingen en geschillen; op je afschrift staat LINK.COM*. Betalingen worden verwerkt door Stripe Technology Europe Ltd. (Ierland) of een ander Stripe-bedrijf. Voor de gegevens die je bij het afrekenen invult, geldt ook het [privacybeleid van Stripe](https://stripe.com/privacy); Stripe kan gegevens met eigen waarborgen buiten de EU doorgeven. Het Stripe-account voor deze verkoop staat op naam van {distributor}, dat verkoopt namens {company}.",
-                "E-mails over de bestelling (boncode, links naar de set): verstuurd vanaf onze eigen mailserver.",
+                "E-mails over de bestelling (boncode, links naar de set) en over het account (codes om je e-mailadres te bevestigen en voor je wachtwoord): verstuurd vanaf onze eigen mailserver.",
+                "Doorgifte buiten de EU: sommige van deze aanbieders (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) kunnen gegevens ook in de Verenigde Staten verwerken. Die doorgifte is gebaseerd op het EU-VS-kader voor gegevensbescherming (Data Privacy Framework) als de aanbieder gecertificeerd is, en anders op de door de Europese Commissie goedgekeurde standaardcontractbepalingen. Voor meer informatie mail je naar {privacyEmail}.",
               ],
             },
             {
@@ -775,7 +777,7 @@ const nl: Dictionary = {
             {
               heading: "11. Je rechten",
               paragraphs: [
-                "Je hebt het recht op inzage, rectificatie, export en verwijdering van je gegevens, het recht om bezwaar te maken tegen de verwerking en om beperking ervan te vragen, en het recht om een klacht in te dienen bij een toezichthoudende autoriteit – in Slovenië de Informatiecommissaris (Informacijski pooblaščenec). In de app kun je alle gegevens van je gezin als bestand exporteren (Beheer → Account → Mijn gegevens exporteren) en het profiel van een kind of je hele account verwijderen. Voor alle andere vragen mail je naar {privacyEmail}.",
+                "Je hebt het recht op inzage, rectificatie, export en verwijdering van je gegevens, het recht om bezwaar te maken tegen de verwerking en om beperking ervan te vragen, en het recht om een klacht in te dienen bij een toezichthoudende autoriteit – in Slovenië de Informatiecommissaris (Informacijski pooblaščenec). In de app kun je alle gegevens van je gezin als bestand exporteren (Beheer → Account → Mijn gegevens exporteren) en het profiel van een kind of je hele account verwijderen. Voor alle andere vragen mail je naar {privacyEmail}. Je hebt ook het recht om je gegevens in een machineleesbaar formaat te ontvangen en je kunt elke toestemming op elk moment intrekken; dat heeft geen gevolgen voor de verwerking daarvoor. We beantwoorden verzoeken binnen een maand. Voor een account zijn een naam en een e-mailadres nodig; al het andere is vrijwillig. We nemen geen geautomatiseerde besluiten met rechtsgevolgen of vergelijkbare ingrijpende gevolgen voor jou of je kind.",
               ],
             },
             {
@@ -805,7 +807,7 @@ const nl: Dictionary = {
             "Noodzakelijke cookies zorgen ervoor dat de website werkt en onthouden je toestemmingskeuze. Alle andere cookies worden alleen geplaatst als je ze in de banner toestaat, per categorie: functioneel (extra functies), analytisch (Google Analytics: welke pagina’s bezocht worden) en advertenties (YouTube-video’s die op sommige pagina’s zijn ingesloten; op deze website tonen we geen advertenties). Google Tag Manager plaatst zelf geen cookies, en elke tag die hij laadt volgt jouw keuze. Je kunt je keuze op elk moment wijzigen of intrekken.",
             "De toestemmingsbanner stelt de tabel hieronder automatisch op aan de hand van wat hij op deze website vindt; je ziet hier dus de cookies die we echt gebruiken.",
             "Sessieopslag van dit browsertabblad: als je binnenkomt, onthoudt de website in de sessieopslag van het tabblad (sleutel petprep.utm) de utm_*-tags van de link waarmee je kwam en de hostnaam van de eerste andere website waar je vandaan kwam. Het is geen cookie, blijft in je browser, wordt gewist als je het tabblad sluit en wordt alleen naar ons gestuurd als je een e-mailformulier verstuurt en toestemming geeft, zodat we zien van welke campagne de aanmelding komt.",
-            "Lokale opslag van deze browser: als je de balk of het venster voor aanmelding voor de app sluit, of je e-mailadres achterlaat in een formulier voor vroege toegang, noteert de website dat in de lokale opslag van je browser (sleutel petprep.prompt: het tijdstip van sluiten en dat er een aanmelding is gedaan; geen e-mailadres en geen identificatie), zodat de vraag niet opnieuw komt. Het is geen cookie, blijft in je browser en wordt nooit naar ons gestuurd.",
+            "Lokale opslag van deze browser: als je de balk of het venster voor aanmelding voor de app sluit, of je e-mailadres achterlaat in een formulier voor vroege toegang, noteert de website dat in de lokale opslag van je browser (sleutel petprep.prompt: het tijdstip van sluiten en dat er een aanmelding is gedaan; geen e-mailadres en geen identificatie), zodat de vraag niet opnieuw komt. Het is geen cookie, blijft in je browser en wordt nooit naar ons gestuurd. Kies je een plaats in de lijst met trimsalons, dan onthoudt de site die op dezelfde manier (sleutel petprep.groomerTown).",
           ],
           settings: "Cookie-instellingen wijzigen",
           fallback: "De lijst met cookies wordt geladen met de toestemmingsbanner. Zie je de banner niet, sta dan scripts toe op deze pagina of mail naar {privacyEmail}.",
@@ -870,8 +872,9 @@ const nl: Dictionary = {
                 "Als je een huisdier, een kind of het account verwijdert terwijl een gekochte challenge nog loopt, geldt de aankoop als gebruikt: die gaat niet over naar een ander huisdier en verwijderen is geen terugbetaling. De app waarschuwt je vooraf en vraagt om bevestiging.",
                 "Op petprep.si kun je een cadeaubon voor de challenge van 12 weken en de afdrukbare set De huisdierbelofte (pdf) kopen. De betaling loopt via Stripe Managed Payments: de verkoper is Link, een dienst van Stripe, die de btw rekent, het betaalbewijs en de factuur stuurt en vragen over betalingen en geschillen behandelt; op je afschrift staat LINK.COM*. Ook de betalingsvoorwaarden die bij het afrekenen worden getoond, gelden. {distributor} verkoopt deze producten namens {company}; {company} is verantwoordelijk voor de bon, de code, de set en de klantenservice.",
                 "Cadeaubon: één bon is één challenge van 12 weken voor één huisdier, met elke diersoort en elk ras in de app. Je krijgt de code op de pagina na de betaling en per e-mail. De bon is 12 maanden geldig vanaf de aankoop. Een ouder wisselt hem in op petprep.si door in te loggen op het eigen PetPrep-account; daarna wijst de ouder de challenge in de app toe aan een huisdier, en dan beginnen de 12 weken. Een ingewisselde challenge vervalt niet.",
-                "Terugbetaling van een bon: een niet-ingewisselde bon kan binnen 14 dagen na aankoop worden terugbetaald; mail naar {helloEmail} met het bestelnummer uit de e-mail. Een ingewisselde bon wordt niet terugbetaald. In sommige gevallen kan Link een aankoop zelf terugbetalen (binnen 60 dagen). Na elke terugbetaling werkt de code niet meer; was hij al ingewisseld, dan wordt de gekochte challenge ingetrokken zoals hierboven beschreven voor terugbetalingen. Je wettelijke consumentenrechten blijven gelden.",
+                "Terugbetaling van een bon: een niet-ingewisselde bon kan binnen 14 dagen na aankoop worden terugbetaald; mail naar {helloEmail} met het bestelnummer uit de e-mail. Een ingewisselde bon wordt niet terugbetaald, tenzij de wet of de voorwaarden van Link je dat recht geven. In sommige gevallen kan Link een aankoop zelf terugbetalen (binnen 60 dagen). Na elke terugbetaling werkt de code niet meer; was hij al ingewisseld, dan wordt de gekochte challenge ingetrokken zoals hierboven beschreven voor terugbetalingen. Je wettelijke consumentenrechten blijven gelden.",
                 "De huisdierbelofte: je downloadt de pdf-bestanden via de links op de pagina na de betaling en in de e-mail. Na een terugbetaling werken de links niet meer.",
+                "Herroepingsrecht: ben je consument in de Europese Unie, dan kun je een aankoop op deze website (de bon of de set “De huisdierbelofte”) binnen 14 dagen zonder opgave van reden herroepen. Mail naar {helloEmail} met het bestelnummer of neem contact op met de klantenservice van Link. Voor aankopen in de App Store of Google Play vraag je de terugbetaling aan bij Apple of Google, die daar de betalingen en terugbetalingen afhandelen.",
                 "Het e-mailadres van de koper gebruiken we alleen om de code of de links naar de set te sturen en voor hulp bij de bestelling (privacybeleid, punt 2).",
               ],
             },
@@ -911,13 +914,13 @@ const nl: Dictionary = {
             {
               heading: "9. Intellectueel eigendom",
               paragraphs: [
-                "PetPrep, het logo, het ontwerp, de software en de inhoud zijn eigendom van {company}. Je mag de app en de afbeeldingen, video’s en het certificaat van je huisdier persoonlijk en niet-commercieel binnen je gezin gebruiken – bijvoorbeeld door ze met familie te delen.",
+                "PetPrep, het logo, het ontwerp, de software en de inhoud zijn eigendom van {company} of haar licentiegevers. Je mag de app en de afbeeldingen, video’s en het certificaat van je huisdier persoonlijk en niet-commercieel binnen je gezin gebruiken – bijvoorbeeld door ze met familie te delen.",
               ],
             },
             {
               heading: "10. Aansprakelijkheid",
               paragraphs: [
-                "We doen ons best om PetPrep beschikbaar en juist te houden, maar de dienst wordt geleverd “zoals hij is” en is ook afhankelijk van diensten van derden (de appstores, Apple Gezondheid, Health Connect, pushmeldingen, de AI-dienst) waar wij geen invloed op hebben. Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor indirecte schade of voor beslissingen over het kopen of adopteren van een echt huisdier. Niets in deze voorwaarden beperkt de rechten die je als consument hebt op grond van dwingend recht.",
+                "We doen ons best om PetPrep beschikbaar en juist te houden, maar de dienst is ook afhankelijk van diensten van derden (de appstores, Apple Gezondheid, Health Connect, pushmeldingen, de AI-dienst) waar wij geen invloed op hebben. Voor zover de wet dat toestaat, zijn we niet aansprakelijk voor indirecte schade of voor beslissingen over het kopen of adopteren van een echt huisdier. Niets in deze voorwaarden beperkt de rechten die je als consument hebt op grond van dwingend recht. We staan ervoor in dat de app en betaalde digitale inhoud aan de overeenkomst voldoen, zoals het consumentenrecht voorschrijft; werkt iets niet zoals het hoort, mail dan naar {helloEmail}.",
               ],
             },
             {
@@ -935,7 +938,7 @@ const nl: Dictionary = {
             {
               heading: "13. Recht en geschillen",
               paragraphs: [
-                "Op deze voorwaarden is het recht van de Republiek Slovenië van toepassing. Consumenten kunnen zich ook beroepen op de dwingende bescherming van het land waar ze wonen en gebruikmaken van het EU-platform voor onlinegeschillenbeslechting.",
+                "Op deze voorwaarden is het recht van de Republiek Slovenië van toepassing. Consumenten kunnen zich ook beroepen op de dwingende bescherming van het land waar ze wonen. Klopt er iets niet, mail dan eerst naar {helloEmail}; we proberen het samen op te lossen. We erkennen geen enkele instantie voor buitengerechtelijke beslechting van consumentengeschillen als bevoegd voor geschillen met ons. Dat doet niets af aan je recht om naar de rechter te stappen.",
               ],
             },
             {

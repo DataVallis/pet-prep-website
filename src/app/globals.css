@@ -138,6 +138,22 @@
   }
 }
 
+/* Full screen: show the whole frame. The inline players crop to their 9:16 box with object-cover, which
+   also applies in full screen and zooms a portrait reel to fill a landscape monitor. Unlayered so it
+   wins over the utilities; two rules because an unknown selector drops the whole list. */
+video:fullscreen {
+  object-fit: contain;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: #000;
+}
+video:-webkit-full-screen {
+  object-fit: contain;
+  aspect-ratio: auto;
+  border-radius: 0;
+  background: #000;
+}
+
 .prose-legal h2 {
   font-family: var(--font-display);
   font-weight: 700;

@@ -97,10 +97,8 @@ export const site = {
     linkedin: "https://www.linkedin.com/company/petprep/",
     handle: "@petprep.si",
   },
-  /** Legal texts are drafts until reviewed by a lawyer; a notice is shown while false. */
-  legalReviewed: false,
   /** Last change of the privacy policy and terms (shown on those pages only). */
-  legalUpdated: "2026-12-22",
+  legalUpdated: "2026-12-23",
   /** Google Analytics 4 (consent banner: Kockica, src/components/Kockica.tsx). Analytics only runs after consent (Consent Mode v2). */
   gaMeasurementId: "G-CGSBN9N46F",
   /** Google Tag Manager container (David 2026-11-05). */

@@ -1,9 +1,10 @@
 /**
- * Partner inquiry form logic (M6-S03). Pure functions (only the site language list is imported): unit-tested with node:test.
+ * Partner inquiry form logic (M6-S03). Pure functions (only the site language list and the fake-domain check are imported): unit-tested with node:test.
  * The form posts JSON to <API base>/api/partner-inquiries (PetPrep API; contract in
  * docs of pet-prep). Nothing here logs form data.
  */
 import { isLocale, type Locale } from "../i18n/config.ts";
+import { isFakeEmail } from "./emailDomain.ts";
 export const partnerTypes = ["series", "sponsored_content", "insurer", "directory", "shelter", "other"] as const;
 export type PartnerInquiryType = (typeof partnerTypes)[number];
 
@@ -52,7 +53,7 @@ export function validate(f: PartnerForm): FieldError[] {
   if (!f.company.trim() || f.company.trim().length > LIMITS.company) out.push("company");
   if (!f.contact_name.trim() || f.contact_name.trim().length > LIMITS.contact_name) out.push("contact_name");
   const email = f.email.trim();
-  if (email.length > LIMITS.email || !EMAIL_RE.test(email)) out.push("email");
+  if (email.length > LIMITS.email || !EMAIL_RE.test(email) || isFakeEmail(email)) out.push("email");
   if (!isPartnerType(f.type)) out.push("type");
   if (!f.message.trim() || f.message.trim().length > LIMITS.message) out.push("message");
   if (!f.consent) out.push("consent");

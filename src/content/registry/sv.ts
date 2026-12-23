@@ -653,9 +653,9 @@ const sv: RegistryCopy = {
     // Search terms people use ("ragdollkatt", "temperament"); "temperament" only when the page has an intro about it.
     metaTitle: (name, one, species, hasIntro) =>
       species === "dog"
-        ? `${name}: ${hasIntro ? "temperament, " : ""}motion, storlek och skötsel | PetPrep`
+        ? `${name}: ${hasIntro ? "temperament, " : ""}vikt, livslängd och vem den passar`
         : species === "cat"
-          ? `${/katt/i.test(name) ? name : /hår$/.test(name) ? `${name.replace(/^(\p{L}+)t\s/u, "$1 ")}skatt` : /\s/.test(name) ? `${name}-katt` : `${name}katt`}: ${hasIntro ? "temperament, " : ""}pälsvård, storlek och livslängd | PetPrep`
+          ? `${/katt/i.test(name) ? name : /hår$/.test(name) ? `${name.replace(/^(\p{L}+)t\s/u, "$1 ")}skatt` : /\s/.test(name) ? `${name}-katt` : `${name}katt`}: ${hasIntro ? "temperament, " : ""}vikt, livslängd och vem den passar`
           : `${name} (${lc(one)}): behov, livslängd och skötsel | PetPrep`,
     metaFacts: (name, facts) => `${name}: ${facts.join("; ")}. Källor, hälsa och köpråd.`,
     metaLabels: { weight: "vikt", exercise: "motion", lifespan: "livslängd" },
