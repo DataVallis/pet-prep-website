@@ -37,8 +37,6 @@ const fi: Dictionary = {
     planned: "Suunnitteilla",
     plannedNote:
       "Tällä sivulla kerrotaan, mitä rakennamme seuraavaksi. Ominaisuus ei ole vielä sovelluksessa, ja yksityiskohdat voivat muuttua.",
-    legalDraft:
-      "Viimeistelemme tätä tekstiä juristiemme kanssa ennen virallista julkaisua. Ota yhteyttä, jos jokin on epäselvää.",
     lastUpdated: "Päivitetty viimeksi",
     breadcrumbHome: "Etusivu",
     screensNote: "Tällä sivustolla näkyvät sovellusnäkymät ovat esikatseluja; valmis sovellus voi näyttää hieman erilaiselta.",

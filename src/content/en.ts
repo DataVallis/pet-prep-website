@@ -36,8 +36,6 @@ const en: Dictionary = {
     planned: "Planned",
     plannedNote:
       "This page describes what we are building next. It is not available in the app yet, and details may change.",
-    legalDraft:
-      "This text is being finalised with our legal advisors before the public launch. Contact us if anything is unclear.",
     lastUpdated: "Last updated",
     breadcrumbHome: "Home",
     screensNote: "App screens shown on this site are product previews; the final app may look slightly different.",

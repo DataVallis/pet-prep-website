@@ -37,8 +37,6 @@ const cs: Dictionary = {
     planned: "Plánováno",
     plannedNote:
       "Tato stránka popisuje, na čem právě pracujeme. V aplikaci zatím není a podrobnosti se ještě mohou změnit.",
-    legalDraft:
-      "Tento text ještě před veřejným spuštěním dolaďujeme s právními poradci. Kdyby vám cokoli nebylo jasné, napište nám.",
     lastUpdated: "Naposledy aktualizováno",
     breadcrumbHome: "Domů",
     screensNote: "Obrazovky aplikace na tomto webu jsou jen náhledy; hotová aplikace může vypadat trochu jinak.",

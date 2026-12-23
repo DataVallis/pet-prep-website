@@ -37,8 +37,6 @@ const da: Dictionary = {
     planned: "Planlagt",
     plannedNote:
       "Denne side beskriver det vi bygger som det næste. Det findes endnu ikke i appen, og detaljerne kan ændre sig.",
-    legalDraft:
-      "Teksten bliver gjort færdig sammen med vores juridiske rådgivere før den offentlige lancering. Kontakt os hvis noget er uklart.",
     lastUpdated: "Senest opdateret",
     breadcrumbHome: "Forside",
     screensNote: "Skærmbillederne på denne side er forhåndsvisninger – den færdige app kan se lidt anderledes ud.",

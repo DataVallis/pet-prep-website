@@ -37,8 +37,6 @@ const de: Dictionary = {
     planned: "Geplant",
     plannedNote:
       "Diese Seite beschreibt, was wir als Nächstes entwickeln. Es ist noch nicht in der App verfügbar, und Details können sich ändern.",
-    legalDraft:
-      "Dieser Text wird vor dem öffentlichen Start mit unseren Rechtsberatern abgestimmt. Wenn etwas unklar ist, schreiben Sie uns.",
     lastUpdated: "Zuletzt aktualisiert",
     breadcrumbHome: "Startseite",
     screensNote: "Die App-Bildschirme auf dieser Website sind Produktvorschauen; die fertige App kann leicht anders aussehen.",

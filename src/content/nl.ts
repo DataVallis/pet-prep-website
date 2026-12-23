@@ -37,8 +37,6 @@ const nl: Dictionary = {
     planned: "Gepland",
     plannedNote:
       "Op deze pagina lees je wat we hierna gaan bouwen. Het zit nog niet in de app en details kunnen nog veranderen.",
-    legalDraft:
-      "Deze tekst wordt voor de officiële lancering samen met onze juridische adviseurs afgerond. Neem contact met ons op als iets onduidelijk is.",
     lastUpdated: "Laatst bijgewerkt",
     breadcrumbHome: "Home",
     screensNote: "De schermen van de app op deze site zijn voorbeelden; de definitieve app kan er iets anders uitzien.",

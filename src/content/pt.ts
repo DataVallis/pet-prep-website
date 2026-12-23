@@ -37,8 +37,6 @@ const pt: Dictionary = {
     planned: "Planeado",
     plannedNote:
       "Esta página descreve o que vamos construir a seguir. Ainda não está disponível na aplicação e os detalhes podem mudar.",
-    legalDraft:
-      "Este texto está a ser finalizado com os nossos consultores jurídicos antes do lançamento público. Contacta-nos se algo não estiver claro.",
     lastUpdated: "Última atualização",
     breadcrumbHome: "Início",
     screensNote: "Os ecrãs da aplicação mostrados neste site são pré-visualizações do produto; a aplicação final pode ter um aspeto ligeiramente diferente.",

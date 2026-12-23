@@ -37,8 +37,6 @@ const hr: Dictionary = {
     planned: "U planu",
     plannedNote:
       "Ova stranica opisuje ono što gradimo sljedeće. U aplikaciji to još nije dostupno, a pojedinosti se mogu promijeniti.",
-    legalDraft:
-      "Ovaj tekst prije javnog lansiranja dovršavamo s pravnim savjetnicima. Ako ti nešto nije jasno, javi nam se.",
     lastUpdated: "Posljednje ažuriranje",
     breadcrumbHome: "Početna",
     screensNote: "Zasloni na ovoj stranici služe kao pregled proizvoda; konačna aplikacija može izgledati malo drukčije.",
