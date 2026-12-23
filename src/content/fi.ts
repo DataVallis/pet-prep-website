@@ -667,6 +667,7 @@ const fi: Dictionary = {
               heading: "2. Mitä keräämme",
               items: [
                 "Vanhemman tili: nimi (miten perheesi sinua kutsuu), sähköpostiosoite, salasana (tallennetaan vain turvallisena tiivisteenä), laitteesi aikavyöhyke sekä aika, jolloin hyväksyit käyttöehdot ja tämän selosteen.",
+                "Kirjautuminen Googlella tai Applella (sovelluksessa): salasanan sijaan tallennamme Googlen tai Applen tilin tunnisteen, vahvistetun sähköpostiosoitteesi (Applella se voi olla välitysosoite, joka piilottaa omasi) ja nimen, jonka ne välittävät meille.",
                 "Hoitajaprofiili (lapsi tai aikuinen, joka hoitaa lemmikkiä): enintään 30 merkin lempinimi ja halutessasi syntymävuosi – aikuisella se jätetään tyhjäksi. Ei sähköpostia, salasanaa, sukunimeä eikä syntymäaikaa.",
                 "Laitteet: puhelimen malli (esimerkiksi ”iPhone”, ei koskaan käyttäjän puhelimelle antamaa nimeä) sekä ilmoituksia varten push-tunniste, alusta ja sovelluksen versio.",
                 "Hoitotoiminta: simulaation toiminnot (ruokinta, vesi, siivous, lenkit), päivittäiset askelmäärät (tai pyörätuolin työnnöt mukautetussa tilassa – ks. kohdat 3 ja 4), pisteet ja raportit.",
@@ -681,6 +682,8 @@ const fi: Dictionary = {
                 "”Mistä kuulit PetPrepistä?” (sovellus): vapaaehtoinen kysymys rekisteröitymisen yhteydessä tai kerran myöhemmin vanhemman näkymässä. Tallennamme valitsemasi vastauksen (esimerkiksi ystävät tai perhe, Instagram, koulu tai päiväkoti, hakukone), vain vaihtoehdoissa ”Muu” tai ”Mainos” enintään 60 merkin lyhyen lisätiedon sekä vastauksen ajankohdan. Kysymme vain vanhemmilta.",
                 "Näkymän avaukset (sovellus): kun vanhempi avaa vanhemman näkymän, kirjaamme ajankohdan ja sen, mikä näkymän avasi (sovelluksen käynnistys, sovellukseen palaaminen tai ilmoituksen napautus), enintään kerran 30 minuutissa. Näin näemme, käyttävätkö vanhemmat PetPrepiä todella haasteen aikana. Kirjaukset eivät sisällä lapsen tietoja, ja ne poistetaan automaattisesti 400 päivän jälkeen.",
                 "”Meillä on oikea lemmikki” (sovellus, valmisteilla): jos avaat tämän osion, kirjaamme, milloin avasit sen ensimmäisen ja viimeisen kerran. Jos vastaat, tallennamme valitsemasi hinnan (vain maksuton, 2,99 € tai 5,99 € kuukaudessa) ja vain, jos valitset ”Ilmoita, kun se on saatavilla”, sähköpostiosoitteen ilmoitusta varten. Siellä ei myydä mitään. Voit perua ilmoituksen milloin tahansa samassa kohdassa sovelluksessa.",
+                "Ostot sovelluksessa: saamme kaupalta RevenueCatin kautta tiedon ostetusta tuotteesta ja kaupasta, tapahtumanumeron, oston tai palautuksen ajankohdan ja vanhemman tilin sisäisen tunnisteen. Emme koskaan saa korttitietoja.",
+                "Palvelinlokit: kun sovellus tai tämä sivusto ottaa yhteyden palvelimeemme, palvelin kirjaa IP-osoitteen, ajan, pyydetyn osoitteen sekä sovelluksen tai selaimen tyypin. Käytämme tietoja vain tietoturvaan ja vianetsintään; vain uusimmat merkinnät säilytetään, ja vanhemmat korvautuvat automaattisesti.",
               ],
             },
             {
@@ -697,7 +700,7 @@ const fi: Dictionary = {
             {
               heading: "4. Mukautettu tila (pyörätuolin työnnöt)",
               paragraphs: [
-                "Mukautettu tila on tarkoitettu pyörätuolia käyttäville lapsille: lenkki laskee silloin askelten sijaan pyörätuolin työntöjä. Tila tulee sovellukseen seuraavassa päivityksessä; alla kerromme, mitä tietoja käsittelemme, jos vanhempi ottaa sen käyttöön.",
+                "Mukautettu tila on tarkoitettu pyörätuolia käyttäville lapsille: lenkki laskee silloin askelten sijaan pyörätuolin työntöjä. Vanhempi ottaa tilan käyttöön sovelluksessa; alla kerromme, mitä tietoja silloin käsittelemme.",
                 "Jos vanhempi ottaa mukautetun tilan käyttöön lapselle, tallennamme vain tiedon siitä, että tila on käytössä. Emme kysy emmekä tallenna syytä, diagnoosia tai terveydentilaa.",
                 "Kun tila on käytössä, lapsen puhelimen sovellus lukee askelten sijaan vain pyörätuolin työnnöt – Apple Terveydestä (Apple Watchin tallentamina) erillisellä lukuluvalla. Androidilla sovellus ei lue työntöjä; sen sijaan vanhempi kirjaa lenkkiminuutit. Liikeanturia ei silloin käytetä. Palvelimellemme lähetetään vain kuluvan päivän työntöjen määrä; merkitsemme kyseiselle päivälle, että se lasketaan työntöinä.",
                 "Vanhempi voi kirjata mukautetussa tilassa olevalle lapselle lenkkiminuutteja (vain kuluvalle päivälle). Tallennamme päivämäärän, minuuttimäärän ja sen, kuka vanhempi lenkin kirjasi.",
@@ -753,14 +756,15 @@ const fi: Dictionary = {
                 "Palvelinpalvelu: Hetzner Online (palvelimet EU:ssa).",
                 "Tekoälykuvien ja -videoiden luonti: fal.ai (saa vain lemmikin kuvauksen).",
                 "Push-ilmoitukset: Apple Push Notification service ja Firebase Cloud Messaging Expon kautta; ilmoituksen otsikkona voi olla lemmikin nimi, jos olet antanut sille nimen, mutta lapsen nimeä ilmoituksissa ei koskaan ole.",
-                "Ostot: Apple App Store ja Google Play; ostojen hallinta RevenueCatin kautta, kun ostot otetaan käyttöön.",
+                "Ostot: Apple App Store ja Google Play; ostojen hallinta RevenueCatin kautta (saa vanhemman tilin sisäisen tunnisteen ja oston tiedot, ei koskaan lapsen tietoja).",
                 "Varhaisen käyttöoikeuden sähköpostit ja PetPrepin uutiset: Klaviyo. Se saa sähköpostiosoitteen, kielen, sivun ja valitun rodun, jos valitsit sellaisen, jokaisesta tämän verkkosivuston varhaisen käyttöoikeuden ilmoittautumisesta. Testistä ja laskurista tehdyt uutistilaukset pysyvät palvelimellamme ja siirretään Klaviyoon, kun aloitamme uutisten lähettämisen.",
                 "Verkkosivuston evästesuostumus: Kockica (tallentaa suostumusvalintasi).",
                 "Verkkosivuston analytiikka: Google Analytics 4, tarjoajana Google Ireland Ltd., vain suostumuksellasi; Google Analytics 4 ei tallenna IP-osoitteita.",
                 "Sivuston tagien hallinta: Google Tag Manager, tarjoajana Google Ireland Ltd.; ei itse aseta evästeitä, ja sen lataamat tagit noudattavat suostumustasi.",
                 "Upotetut videot: YouTube, tarjoajana Google Ireland Ltd. (youtube-nocookie.com), latautuvat vasta, kun painat toistoa ja sallit markkinointievästeet.",
                 "Maksut tällä sivustolla: Stripe (Managed Payments). Myyjä on Link, Stripen palvelu: se veloittaa arvonlisäveron, lähettää kuitin ja laskun sekä hoitaa maksuihin liittyvät kysymykset ja riidat; tiliotteellasi näkyy LINK.COM*. Maksut käsittelee Stripe Technology Europe Ltd. (Irlanti) tai muu Stripe-yhtiö. Maksun yhteydessä syöttämiisi tietoihin sovelletaan myös [Stripen tietosuojakäytäntöä](https://stripe.com/privacy); Stripe voi siirtää tietoja EU:n ulkopuolelle omin suojatoimin. Näiden myyntien Stripe-tilin haltija on {distributor}, joka myy {company}:n puolesta.",
-                "Tilaukseen liittyvät sähköpostit (lahjakortin koodi, paketin linkit): lähetetään omalta sähköpostipalvelimeltamme.",
+                "Tilaukseen (lahjakortin koodi, paketin linkit) ja tiliin (sähköpostiosoitteen vahvistuskoodit ja salasanakoodit) liittyvät sähköpostit: lähetetään omalta sähköpostipalvelimeltamme.",
+                "Siirrot EU:n ulkopuolelle: osa näistä palveluntarjoajista (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) voi käsitellä tietoja myös Yhdysvalloissa. Siirto perustuu EU:n ja Yhdysvaltojen tietosuojakehykseen (Data Privacy Framework), jos palveluntarjoaja on sertifioitu, ja muutoin Euroopan komission hyväksymiin vakiosopimuslausekkeisiin. Lisätietoja saat osoitteesta {privacyEmail}.",
               ],
             },
             {
@@ -773,7 +777,7 @@ const fi: Dictionary = {
             {
               heading: "11. Oikeutesi",
               paragraphs: [
-                "Sinulla on oikeus tarkastaa, oikaista, siirtää ja poistaa tietosi, vastustaa käsittelyä ja rajoittaa sitä sekä tehdä valitus valvontaviranomaiselle – Sloveniassa tietosuojavaltuutetulle (Informacijski pooblaščenec). Sovelluksessa voit viedä kaikki perheesi tiedot tiedostona (Control → Account → Export my data, eli Hallinta → Tili → Vie tietoni) ja poistaa lapsen profiilin tai koko tilisi. Kaikissa muissa asioissa kirjoita osoitteeseen {privacyEmail}.",
+                "Sinulla on oikeus tarkastaa, oikaista, siirtää ja poistaa tietosi, vastustaa käsittelyä ja rajoittaa sitä sekä tehdä valitus valvontaviranomaiselle – Sloveniassa tietosuojavaltuutetulle (Informacijski pooblaščenec). Sovelluksessa voit viedä kaikki perheesi tiedot tiedostona (Control → Account → Export my data, eli Hallinta → Tili → Vie tietoni) ja poistaa lapsen profiilin tai koko tilisi. Kaikissa muissa asioissa kirjoita osoitteeseen {privacyEmail}. Sinulla on myös oikeus saada tietosi koneellisesti luettavassa muodossa, ja voit peruuttaa antamasi suostumuksen milloin tahansa; se ei vaikuta ennen peruutusta tehtyyn käsittelyyn. Vastaamme pyyntöihin kuukauden kuluessa. Tiliin tarvitaan nimi ja sähköpostiosoite, kaikki muu on vapaaehtoista. Emme tee automaattisia päätöksiä, joilla olisi oikeudellisia tai vastaavia merkittäviä vaikutuksia sinuun tai lapseesi.",
               ],
             },
             {
@@ -803,7 +807,7 @@ const fi: Dictionary = {
             "Välttämättömät evästeet pitävät verkkosivuston toiminnassa ja muistavat suostumusvalintasi. Kaikki muut evästeet asetetaan vain, jos sallit ne bannerissa, luokittain: toiminnalliset (lisätoiminnot), analytiikka (Google Analytics: mitä sivuja vieraillaan) ja markkinointi (joillekin sivuille upotetut YouTube-videot; emme näytä mainoksia tällä sivustolla). Google Tag Manager ei itse aseta evästeitä, ja jokainen sen lataama tagi noudattaa valintaasi. Voit muuttaa tai perua valintasi milloin tahansa.",
             "Suostumusbanneri luo alla olevan taulukon automaattisesti sen perusteella, mitä se löytää tältä sivustolta, joten siinä ovat ne evästeet, joita todella käytämme.",
             "Tämän selainvälilehden istuntotallennus: kun saavut, sivusto muistaa välilehden istuntotallennuksessa (avain petprep.utm) linkin utm_*-tunnisteet, jota kautta tulit, ja ensimmäisen toisen verkkosivuston isäntänimen, jolta tulit. Se ei ole eväste, pysyy selaimessasi, poistetaan, kun suljet välilehden, ja lähetetään meille vain, jos lähetät sähköpostilomakkeen ja annat suostumuksen, jotta näemme, miltä kampanjalta ilmoittautuminen tulee.",
-            "Tämän selaimen paikallinen tallennustila: kun suljet sovellukseen ilmoittautumisen palkin tai ikkunan tai jätät sähköpostiosoitteesi varhaisen käyttöoikeuden lomakkeeseen, sivusto merkitsee sen selaimesi paikalliseen tallennustilaan (avain petprep.prompt: sulkemisaika ja tieto siitä, että ilmoittautuminen on tehty; ei sähköpostiosoitetta eikä tunnistetta), jotta se ei kysy uudelleen. Se ei ole eväste, pysyy selaimessasi eikä sitä koskaan lähetetä meille.",
+            "Tämän selaimen paikallinen tallennustila: kun suljet sovellukseen ilmoittautumisen palkin tai ikkunan tai jätät sähköpostiosoitteesi varhaisen käyttöoikeuden lomakkeeseen, sivusto merkitsee sen selaimesi paikalliseen tallennustilaan (avain petprep.prompt: sulkemisaika ja tieto siitä, että ilmoittautuminen on tehty; ei sähköpostiosoitetta eikä tunnistetta), jotta se ei kysy uudelleen. Se ei ole eväste, pysyy selaimessasi eikä sitä koskaan lähetetä meille. Jos valitset paikkakunnan trimmaamojen luettelosta, sivusto muistaa sen samalla tavalla (avain petprep.groomerTown).",
           ],
           settings: "Muuta evästeasetuksia",
           fallback: "Evästeluettelo latautuu suostumusbannerin mukana. Jos et näe sitä, salli skriptit tällä sivulla tai kirjoita osoitteeseen {privacyEmail}.",
@@ -868,8 +872,9 @@ const fi: Dictionary = {
                 "Jos poistat lemmikin, lapsen tai tilin, kun ostettu haaste on vielä käynnissä, osto katsotaan käytetyksi: se ei siirry toiselle lemmikille, eikä poistaminen ole hyvitys. Sovellus varoittaa sinua ensin ja pyytää vahvistuksen.",
                 "Sivustolta petprep.si voit ostaa lahjakortin 12 viikon haasteeseen ja tulostettavan Lemmikkilupaus-paketin (PDF). Maksu tapahtuu Stripe Managed Paymentsin kautta: myyjä on Link, Stripen palvelu, joka veloittaa arvonlisäveron, lähettää kuitin ja laskun sekä hoitaa maksuihin liittyvät kysymykset ja riidat; tiliotteellasi näkyy LINK.COM*. Myös maksun yhteydessä näytettävät maksuehdot ovat voimassa. {distributor} myy näitä tuotteita {company}:n puolesta; lahjakortista, koodista, paketista ja tuesta vastaa {company}.",
                 "Lahjakortti: yksi lahjakortti on yksi 12 viikon haaste yhdelle lemmikille, millä tahansa sovelluksen lajilla ja rodulla. Saat koodin sivulla maksun jälkeen ja sähköpostitse. Lahjakortti on voimassa 12 kuukautta ostosta. Vanhempi lunastaa sen sivustolla petprep.si kirjautumalla PetPrep-tililleen ja antaa sitten haasteen lemmikille sovelluksessa; silloin 12 viikkoa alkaa. Lunastettu haaste ei vanhene.",
-                "Lahjakortin palautus: lunastamaton lahjakortti voidaan palauttaa 14 päivän kuluessa ostosta; kirjoita osoitteeseen {helloEmail} ja kerro sähköpostissa oleva tilausnumero. Lunastettua lahjakorttia ei palauteta. Joissakin tapauksissa Link voi palauttaa oston rahat itse (60 päivän kuluessa). Jokaisen palautuksen jälkeen koodi ei enää toimi; jos se oli jo lunastettu, ostettu haaste peruutetaan, kuten yllä palautuksista kerrotaan. Lakisääteiset kuluttajan oikeutesi säilyvät.",
+                "Lahjakortin palautus: lunastamaton lahjakortti voidaan palauttaa 14 päivän kuluessa ostosta; kirjoita osoitteeseen {helloEmail} ja kerro sähköpostissa oleva tilausnumero. Lunastettua lahjakorttia ei palauteta, ellei laki tai Linkin ehdot anna sinulle tätä oikeutta. Joissakin tapauksissa Link voi palauttaa oston rahat itse (60 päivän kuluessa). Jokaisen palautuksen jälkeen koodi ei enää toimi; jos se oli jo lunastettu, ostettu haaste peruutetaan, kuten yllä palautuksista kerrotaan. Lakisääteiset kuluttajan oikeutesi säilyvät.",
                 "Lemmikkilupaus: lataat PDF-tiedostot maksun jälkeen sivun ja sähköpostin linkeistä. Palautuksen jälkeen linkit eivät enää toimi.",
+                "Peruuttamisoikeus: jos olet kuluttaja Euroopan unionissa, voit peruuttaa tällä sivustolla tehdyn oston (lahjakortti tai Lemmikkilupaus-paketti) 14 päivän kuluessa ilmoittamatta syytä. Kirjoita osoitteeseen {helloEmail} ja kerro tilausnumero tai ota yhteyttä Linkin asiakastukeen. App Storessa tai Google Playssa tehtyjen ostojen palautusta pyydetään Applelta tai Googlelta, jotka hoitavat siellä maksut ja palautukset.",
                 "Ostajan sähköpostiosoitetta käytämme vain koodin tai paketin linkkien lähettämiseen ja tilaukseen liittyvään tukeen (tietosuojakäytäntö, kohta 2).",
               ],
             },
@@ -909,13 +914,13 @@ const fi: Dictionary = {
             {
               heading: "9. Immateriaalioikeudet",
               paragraphs: [
-                "PetPrep, sen logo, ulkoasu, ohjelmisto ja sisältö kuuluvat yritykselle {company}. Voit käyttää sovellusta sekä lemmikkisi kuvia, videoita ja todistusta perheesi henkilökohtaiseen, ei-kaupalliseen käyttöön – esimerkiksi jakaa niitä sukulaisille.",
+                "PetPrep, sen logo, ulkoasu, ohjelmisto ja sisältö kuuluvat yritykselle {company} tai sen lisenssinantajille. Voit käyttää sovellusta sekä lemmikkisi kuvia, videoita ja todistusta perheesi henkilökohtaiseen, ei-kaupalliseen käyttöön – esimerkiksi jakaa niitä sukulaisille.",
               ],
             },
             {
               heading: "10. Vastuu",
               paragraphs: [
-                "Pyrimme pitämään PetPrepin saatavilla ja tarkkana, mutta palvelu tarjotaan sellaisenaan; se on myös riippuvainen muiden palveluista (sovelluskaupat, Apple Terveys, Health Connect, push-ilmoitukset, tekoälypalvelu), joita emme hallitse. Lain sallimissa rajoissa emme vastaa välillisistä vahingoista emmekä päätöksistä ostaa tai adoptoida oikea lemmikki. Mikään näissä ehdoissa ei rajoita oikeuksia, jotka sinulla on kuluttajana pakottavan lainsäädännön nojalla.",
+                "Pyrimme pitämään PetPrepin saatavilla ja tarkkana, mutta palvelu on myös riippuvainen muiden palveluista (sovelluskaupat, Apple Terveys, Health Connect, push-ilmoitukset, tekoälypalvelu), joita emme hallitse. Lain sallimissa rajoissa emme vastaa välillisistä vahingoista emmekä päätöksistä ostaa tai adoptoida oikea lemmikki. Mikään näissä ehdoissa ei rajoita oikeuksia, jotka sinulla on kuluttajana pakottavan lainsäädännön nojalla. Vastaamme siitä, että sovellus ja maksullinen digitaalinen sisältö ovat sopimuksen mukaisia, kuten kuluttajansuojalainsäädäntö edellyttää; jos jokin ei toimi niin kuin pitäisi, kirjoita osoitteeseen {helloEmail}.",
               ],
             },
             {
@@ -933,7 +938,7 @@ const fi: Dictionary = {
             {
               heading: "13. Sovellettava laki ja riidat",
               paragraphs: [
-                "Näihin ehtoihin sovelletaan Slovenian tasavallan lakia. Kuluttajat voivat lisäksi vedota asuinmaansa pakottavaan kuluttajansuojaan ja käyttää EU:n verkkovälitteistä riidanratkaisufoorumia.",
+                "Näihin ehtoihin sovelletaan Slovenian tasavallan lakia. Kuluttajat voivat lisäksi vedota asuinmaansa pakottavaan kuluttajansuojaan. Jos jokin on vialla, kirjoita ensin osoitteeseen {helloEmail}, niin yritämme ratkaista asian yhdessä. Emme tunnusta mitään tuomioistuimen ulkopuolista kuluttajariitojen ratkaisuelintä toimivaltaiseksi kanssamme syntyvissä riidoissa. Tämä ei vaikuta oikeuteesi viedä asia tuomioistuimeen.",
               ],
             },
             {

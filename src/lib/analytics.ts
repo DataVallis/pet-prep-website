@@ -1,6 +1,6 @@
 /**
- * One Google Analytics event from the browser. gtag.js only exists once ConsentAndAnalytics loaded it; with analytics
- * consent denied, Consent Mode sends it as a cookieless ping (no identifier). Never throws: analytics is optional.
+ * One Google Analytics event from the browser. gtag.js loads only after the visitor allows analytics; until
+ * then the event just waits in this page's dataLayer and nothing is sent. Never throws: analytics is optional.
  * Parameters carry only what the page shows (no e-mail, no name, nothing about a child).
  */
 export function track(event: string, params: Record<string, string>): void {

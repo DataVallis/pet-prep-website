@@ -667,6 +667,7 @@ const de: Dictionary = {
               heading: "2. Was wir erheben",
               items: [
                 "Elternkonto: Name (wie Ihre Familie Sie nennt), E-Mail-Adresse, Passwort (nur als sicherer Hash gespeichert), die Zeitzone Ihres Geräts sowie der Zeitpunkt, zu dem Sie die Nutzungsbedingungen und diese Erklärung akzeptiert haben.",
+                "Anmeldung mit Google oder Apple (in der App): Statt eines Passworts speichern wir die Kontokennung von Google oder Apple, Ihre bestätigte E-Mail-Adresse (bei Apple kann das eine Weiterleitungsadresse sein, die Ihre eigene verbirgt) und den Namen, den der Anbieter uns übermittelt.",
                 "Betreuerprofil (ein Kind oder ein Erwachsener, der sich um das Haustier kümmert): ein Spitzname mit bis zu 30 Zeichen und optional ein Geburtsjahr – bei Erwachsenen leer. Keine E-Mail, kein Passwort, kein Nachname, kein Geburtsdatum.",
                 "Geräte: das Handymodell (zum Beispiel „iPhone“, nie ein Name, den der Nutzer dem Handy gegeben hat) sowie für Benachrichtigungen ein Push-Token, die Plattform und die App-Version.",
                 "Pflegeaktivität: Handlungen in der Simulation (Füttern, Wasser, Saubermachen, Spaziergänge), tägliche Schrittsummen (bzw. Summen der Rollstuhlschübe im angepassten Modus – siehe Abschnitte 3 und 4), Scores und Berichte.",
@@ -681,6 +682,8 @@ const de: Dictionary = {
                 "„Wie haben Sie von PetPrep erfahren?“ (App): eine freiwillige Frage bei der Registrierung oder einmal später im Eltern-Dashboard. Wir speichern die gewählte Antwort (zum Beispiel Freunde oder Familie, Instagram, Schule oder Kindergarten, Suchmaschine), nur bei „Sonstiges“ oder „Werbung“ eine kurze Notiz von bis zu 60 Zeichen, und den Zeitpunkt der Antwort. Gefragt werden nur Eltern.",
                 "Öffnungen des Dashboards (App): Wenn ein Elternteil das Eltern-Dashboard öffnet, speichern wir den Zeitpunkt und den Anlass (App-Start, Rückkehr in die App oder Tippen auf eine Benachrichtigung), höchstens einmal alle 30 Minuten. So sehen wir, ob Eltern PetPrep während der Challenge wirklich nutzen. Die Einträge enthalten keine Daten über Kinder und werden nach 400 Tagen automatisch gelöscht.",
                 "„Wir haben ein echtes Tier“ (App, in Vorbereitung): Wenn Sie diesen Bereich öffnen, speichern wir, wann Sie ihn zum ersten und zum letzten Mal geöffnet haben. Wenn Sie antworten, speichern wir den gewählten Preis (nur kostenlos, 2,99 € oder 5,99 € pro Monat) und, nur wenn Sie „Benachrichtigen, sobald verfügbar“ ankreuzen, die E-Mail-Adresse für die Benachrichtigung. Dort wird nichts verkauft. Die Benachrichtigung können Sie jederzeit an derselben Stelle in der App widerrufen.",
+                "In-App-Käufe: Vom Store erhalten wir über RevenueCat, welches Produkt in welchem Store gekauft wurde, die Transaktionsnummer, den Zeitpunkt des Kaufs oder der Erstattung und die interne Kennung des Elternkontos. Kartendaten erhalten wir nie.",
+                "Serverprotokolle: Wenn die App oder diese Website unseren Server kontaktiert, protokolliert er die IP-Adresse, die Uhrzeit, die aufgerufene Adresse und die Art der App oder des Browsers. Wir nutzen das nur für Sicherheit und Fehlersuche; nur die neuesten Einträge bleiben erhalten, ältere werden automatisch überschrieben.",
               ],
             },
             {
@@ -697,7 +700,7 @@ const de: Dictionary = {
             {
               heading: "4. Angepasster Modus (Rollstuhlschübe)",
               paragraphs: [
-                "Der angepasste Modus ist für Kinder, die einen Rollstuhl nutzen: Der Spaziergang zählt dann Rollstuhlschübe statt Schritte. Er kommt mit dem nächsten App-Update in die App; im Folgenden beschreiben wir, welche Daten wir verarbeiten, wenn ein Elternteil ihn einschaltet.",
+                "Der angepasste Modus ist für Kinder, die einen Rollstuhl nutzen: Der Spaziergang zählt dann Rollstuhlschübe statt Schritte. Ein Elternteil schaltet ihn in der App ein; im Folgenden beschreiben wir, welche Daten wir dann verarbeiten.",
                 "Schaltet ein Elternteil den angepassten Modus für ein Kind ein, speichern wir nur die Tatsache, dass er eingeschaltet ist. Wir fragen nicht nach einem Grund, einer Diagnose oder einem Gesundheitszustand und speichern nichts davon.",
                 "Solange er eingeschaltet ist, liest die App auf dem Handy des Kindes statt Schritten nur Rollstuhlschübe – aus Apple Health (von einer Apple Watch erfasst), mit einer eigenen Berechtigung nur zum Lesen. Auf Android liest die App keine Schübe; stattdessen trägt ein Elternteil die Spaziergangsminuten ein. Den Bewegungssensor nutzt sie dann nicht. Nur die heutige Zahl der Schübe geht an unseren Server; wir vermerken für diesen Tag, dass Schübe gezählt werden.",
                 "Ein Elternteil kann für ein Kind im angepassten Modus Spaziergangsminuten eintragen (nur für heute). Wir speichern das Datum, die Zahl der Minuten und welcher Elternteil den Spaziergang eingetragen hat.",
@@ -753,14 +756,15 @@ const de: Dictionary = {
                 "Hosting: Hetzner Online (Server in der EU).",
                 "Erstellung von KI-Bildern und -Videos: fal.ai (erhält nur die Beschreibung des Haustiers).",
                 "Push-Benachrichtigungen: Apple Push Notification service und Firebase Cloud Messaging über Expo; der Titel einer Benachrichtigung kann der Name des Haustiers sein, wenn Sie ihm einen gegeben haben, der Name des Kindes ist jedoch nie enthalten.",
-                "Käufe: Apple App Store und Google Play; Kaufverwaltung über RevenueCat, sobald Käufe freigeschaltet sind.",
+                "Käufe: Apple App Store und Google Play; Kaufverwaltung über RevenueCat (erhält die interne Kennung des Elternkontos und Daten zum Kauf, niemals Daten des Kindes).",
                 "E-Mails zum frühen Zugang und PetPrep-News: Klaviyo. Es erhält die E-Mail-Adresse, die Sprache, die Seite und, falls gewählt, die Rasse jeder Anmeldung zum frühen Zugang auf dieser Website. Anmeldungen zu den News über das Quiz und den Rechner bleiben auf unserem Server und werden an Klaviyo übergeben, sobald wir die News versenden.",
                 "Cookie-Einwilligung auf der Website: Kockica (speichert Ihre Einwilligungsentscheidung).",
                 "Website-Analyse: Google Analytics 4 von Google Ireland Ltd., nur mit Ihrer Einwilligung; IP-Adressen werden von Google Analytics 4 nicht gespeichert.",
                 "Tag-Verwaltung der Website: Google Tag Manager von Google Ireland Ltd.; setzt selbst keine Cookies, die geladenen Tags richten sich nach Ihrer Einwilligung.",
                 "Eingebettete Videos: YouTube von Google Ireland Ltd. (youtube-nocookie.com), werden erst geladen, wenn Sie auf Abspielen tippen und Werbe-Cookies erlauben.",
                 "Zahlungen auf dieser Website: Stripe (Managed Payments). Verkäufer ist Link, ein Dienst von Stripe: Link berechnet die MwSt., sendet Beleg und Rechnung und bearbeitet Zahlungsfragen und Streitigkeiten; auf Ihrem Kontoauszug steht LINK.COM*. Die Zahlungen verarbeitet Stripe Technology Europe Ltd. (Irland) oder ein anderes Stripe-Unternehmen. Für die Daten, die Sie an der Kasse eingeben, gilt auch die [Datenschutzerklärung von Stripe](https://stripe.com/privacy); Stripe kann Daten mit eigenen Garantien außerhalb der EU übermitteln. Inhaber des Stripe-Kontos für diese Verkäufe ist {distributor}, der im Namen von {company} verkauft.",
-                "E-Mails zur Bestellung (Gutscheincode, Links zum Set): werden von unserem eigenen Mailserver gesendet.",
+                "E-Mails zur Bestellung (Gutscheincode, Links zum Set) und zum Konto (Codes zur E-Mail-Bestätigung und für das Passwort): werden von unserem eigenen Mailserver gesendet.",
+                "Übermittlung außerhalb der EU: Einige dieser Anbieter (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) können Daten auch in den USA verarbeiten. Grundlage ist das EU-US Data Privacy Framework, soweit der Anbieter zertifiziert ist, andernfalls die von der Europäischen Kommission genehmigten Standardvertragsklauseln. Einzelheiten erfahren Sie unter {privacyEmail}.",
               ],
             },
             {
@@ -773,7 +777,7 @@ const de: Dictionary = {
             {
               heading: "11. Ihre Rechte",
               paragraphs: [
-                "Sie haben das Recht auf Auskunft, Berichtigung, Datenübertragbarkeit und Löschung Ihrer Daten, auf Einschränkung der Verarbeitung und Widerspruch gegen sie sowie auf Beschwerde bei einer Aufsichtsbehörde – in Slowenien beim Informationsbeauftragten (Informacijski pooblaščenec). In der App können Sie alle Daten Ihrer Familie als Datei exportieren (Control → Account → Export my data) und das Profil eines Kindes oder Ihr ganzes Konto löschen. Für alles andere schreiben Sie an {privacyEmail}.",
+                "Sie haben das Recht auf Auskunft, Berichtigung, Datenübertragbarkeit und Löschung Ihrer Daten, auf Einschränkung der Verarbeitung und Widerspruch gegen sie sowie auf Beschwerde bei einer Aufsichtsbehörde – in Slowenien beim Informationsbeauftragten (Informacijski pooblaščenec). In der App können Sie alle Daten Ihrer Familie als Datei exportieren (Control → Account → Export my data) und das Profil eines Kindes oder Ihr ganzes Konto löschen. Für alles andere schreiben Sie an {privacyEmail}. Eine erteilte Einwilligung können Sie jederzeit widerrufen; die Verarbeitung vor dem Widerruf bleibt davon unberührt. Wir beantworten Anfragen innerhalb eines Monats. Für ein Konto brauchen wir einen Namen und eine E-Mail-Adresse, alles andere ist freiwillig. Wir treffen keine automatisierten Entscheidungen, die für Sie oder Ihr Kind rechtliche oder ähnlich erhebliche Folgen haben.",
               ],
             },
             {
@@ -803,7 +807,7 @@ const de: Dictionary = {
             "Notwendige Cookies halten die Website funktionsfähig und speichern Ihre Einwilligungsentscheidung. Alle anderen Cookies werden nur gesetzt, wenn Sie sie im Banner erlauben, nach Kategorie: Funktion (zusätzliche Funktionen), Analyse (Google Analytics: welche Seiten besucht werden) und Werbung (auf einigen Seiten eingebettete YouTube-Videos; auf dieser Website schalten wir keine Werbung). Google Tag Manager selbst setzt keine Cookies, und jedes Tag, das er lädt, richtet sich nach Ihrer Entscheidung. Sie können Ihre Entscheidung jederzeit ändern oder widerrufen.",
             "Die folgende Tabelle erstellt das Einwilligungsbanner automatisch aus dem, was es auf dieser Website erkennt; sie listet daher die Cookies, die wir tatsächlich verwenden.",
             "Sitzungsspeicher dieses Browser-Tabs: Beim Besuch merkt sich die Website im Sitzungsspeicher des Tabs (Schlüssel petprep.utm) die utm_*-Parameter des Links, über den Sie gekommen sind, und den Hostnamen der ersten anderen Website, von der Sie kamen. Das ist kein Cookie, bleibt in Ihrem Browser, wird beim Schließen des Tabs gelöscht und wird nur dann an uns gesendet, wenn Sie ein E-Mail-Formular absenden und einwilligen, damit wir sehen, aus welcher Kampagne die Anmeldung stammt.",
-            "Lokaler Speicher dieses Browsers: Wenn Sie die Leiste oder das Fenster zur App-Anmeldung schließen oder Ihre E-Mail-Adresse in einem Formular für den frühen Zugang hinterlassen, vermerkt die Website dies im lokalen Speicher Ihres Browsers (Schlüssel petprep.prompt: Zeitpunkt des Schließens und die Angabe, dass eine Anmeldung erfolgt ist; keine E-Mail-Adresse und keine Kennung), damit sie nicht erneut fragt. Das ist kein Cookie, bleibt in Ihrem Browser und wird nie an uns gesendet.",
+            "Lokaler Speicher dieses Browsers: Wenn Sie die Leiste oder das Fenster zur App-Anmeldung schließen oder Ihre E-Mail-Adresse in einem Formular für den frühen Zugang hinterlassen, vermerkt die Website dies im lokalen Speicher Ihres Browsers (Schlüssel petprep.prompt: Zeitpunkt des Schließens und die Angabe, dass eine Anmeldung erfolgt ist; keine E-Mail-Adresse und keine Kennung), damit sie nicht erneut fragt. Das ist kein Cookie, bleibt in Ihrem Browser und wird nie an uns gesendet. Wenn Sie in der Liste der Hundesalons einen Ort auswählen, merkt sich die Website ihn auf dieselbe Weise (Schlüssel petprep.groomerTown).",
           ],
           settings: "Cookie-Einstellungen ändern",
           fallback: "Die Cookie-Liste wird mit dem Einwilligungsbanner geladen. Wenn Sie sie nicht sehen, erlauben Sie Skripte auf dieser Seite oder schreiben Sie an {privacyEmail}.",
@@ -868,8 +872,9 @@ const de: Dictionary = {
                 "Wenn Sie ein Haustier, ein Kind oder das Konto löschen, während eine gekaufte Challenge noch läuft, bleibt der Kauf verbraucht: Er geht nicht auf ein anderes Haustier über, und Löschen ist keine Erstattung. Die App warnt Sie vorher und bittet um Bestätigung.",
                 "Auf petprep.si können Sie einen Geschenkgutschein für die 12-wöchige Challenge und das druckbare Haustier-Versprechen (PDF) kaufen. Die Zahlung läuft über Stripe Managed Payments: Verkäufer ist Link, ein Dienst von Stripe, der die MwSt. berechnet, Beleg und Rechnung sendet und Zahlungsfragen und Streitigkeiten bearbeitet; auf Ihrem Kontoauszug steht LINK.COM*. Es gelten auch die an der Kasse angezeigten Zahlungsbedingungen. {distributor} verkauft diese Produkte im Namen von {company}; für Gutschein, Code, Set und Support ist {company} verantwortlich.",
                 "Geschenkgutschein: Ein Gutschein ist eine 12-wöchige Challenge für ein Haustier, mit jeder Tierart und Rasse in der App. Den Code erhalten Sie auf der Seite nach der Zahlung und per E-Mail. Der Gutschein gilt 12 Monate ab Kauf. Eltern lösen ihn auf petprep.si ein, indem sie sich in ihrem PetPrep-Konto anmelden, und weisen die Challenge dann in der App einem Haustier zu; dann beginnen die 12 Wochen. Eine eingelöste Challenge verfällt nicht.",
-                "Erstattung eines Gutscheins: Ein nicht eingelöster Gutschein kann innerhalb von 14 Tagen nach dem Kauf erstattet werden; schreiben Sie an {helloEmail} mit der Bestellnummer aus der E-Mail. Ein eingelöster Gutschein wird nicht erstattet. In manchen Fällen kann Link einen Kauf selbst erstatten (innerhalb von 60 Tagen). Nach jeder Erstattung funktioniert der Code nicht mehr; war er schon eingelöst, wird die gekaufte Challenge wie oben für Erstattungen beschrieben entzogen. Ihre gesetzlichen Verbraucherrechte bleiben unberührt.",
+                "Erstattung eines Gutscheins: Ein nicht eingelöster Gutschein kann innerhalb von 14 Tagen nach dem Kauf erstattet werden; schreiben Sie an {helloEmail} mit der Bestellnummer aus der E-Mail. Ein eingelöster Gutschein wird nicht erstattet, es sei denn, das Gesetz oder die Bedingungen von Link geben Ihnen dieses Recht. In manchen Fällen kann Link einen Kauf selbst erstatten (innerhalb von 60 Tagen). Nach jeder Erstattung funktioniert der Code nicht mehr; war er schon eingelöst, wird die gekaufte Challenge wie oben für Erstattungen beschrieben entzogen. Ihre gesetzlichen Verbraucherrechte bleiben unberührt.",
                 "Haustier-Versprechen: Die PDF-Dateien laden Sie über die Links auf der Seite nach der Zahlung und in der E-Mail herunter. Nach einer Erstattung funktionieren die Links nicht mehr.",
+                "Widerrufsrecht: Wenn Sie Verbraucher in der Europäischen Union sind, können Sie einen Kauf auf dieser Website (den Gutschein oder das Set Haustier-Versprechen) innerhalb von 14 Tagen ohne Angabe von Gründen widerrufen. Schreiben Sie mit der Bestellnummer an {helloEmail} oder wenden Sie sich an den Kundendienst von Link. Bei Käufen im App Store oder bei Google Play beantragen Sie die Erstattung bei Apple oder Google, die dort Zahlungen und Erstattungen abwickeln.",
                 "Die E-Mail-Adresse des Käufers verwenden wir nur, um den Code oder die Links zum Set zu senden und für den Support zur Bestellung (Datenschutzerklärung, Abschnitt 2).",
               ],
             },
@@ -909,13 +914,13 @@ const de: Dictionary = {
             {
               heading: "9. Geistiges Eigentum",
               paragraphs: [
-                "PetPrep, sein Logo, Design, seine Software und Inhalte gehören {company}. Sie dürfen die App sowie die Bilder, Videos und das Zertifikat Ihres Haustiers für den persönlichen, nicht kommerziellen Gebrauch Ihrer Familie nutzen – zum Beispiel, um sie mit Verwandten zu teilen.",
+                "PetPrep, sein Logo, Design, seine Software und Inhalte gehören {company} oder ihren Lizenzgebern. Sie dürfen die App sowie die Bilder, Videos und das Zertifikat Ihres Haustiers für den persönlichen, nicht kommerziellen Gebrauch Ihrer Familie nutzen – zum Beispiel, um sie mit Verwandten zu teilen.",
               ],
             },
             {
               heading: "10. Haftung",
               paragraphs: [
-                "Wir arbeiten daran, dass PetPrep verfügbar und korrekt ist, der Dienst wird jedoch so bereitgestellt, wie er ist; er ist auch auf Dienste Dritter angewiesen (die App-Stores, Apple Health, Health Connect, Push-Benachrichtigungen, den KI-Dienst), die wir nicht kontrollieren. Soweit gesetzlich zulässig, haften wir nicht für mittelbare Schäden oder für Entscheidungen über den Kauf oder die Adoption eines echten Haustiers. Nichts in diesen Bedingungen schränkt Rechte ein, die Ihnen als Verbraucher nach zwingendem Recht zustehen.",
+                "Wir arbeiten daran, dass PetPrep verfügbar und korrekt ist, der Dienst ist jedoch auch auf Dienste Dritter angewiesen (die App-Stores, Apple Health, Health Connect, Push-Benachrichtigungen, den KI-Dienst), die wir nicht kontrollieren. Soweit gesetzlich zulässig, haften wir nicht für mittelbare Schäden oder für Entscheidungen über den Kauf oder die Adoption eines echten Haustiers. Nichts in diesen Bedingungen schränkt Rechte ein, die Ihnen als Verbraucher nach zwingendem Recht zustehen. Dafür, dass die App und bezahlte digitale Inhalte dem Vertrag entsprechen, stehen wir nach dem Verbraucherrecht ein; wenn etwas nicht so funktioniert, wie es sollte, schreiben Sie an {helloEmail}.",
               ],
             },
             {
@@ -933,7 +938,7 @@ const de: Dictionary = {
             {
               heading: "13. Recht und Streitigkeiten",
               paragraphs: [
-                "Für diese Bedingungen gilt das Recht der Republik Slowenien. Verbraucher können sich auch auf die zwingenden Schutzvorschriften des Landes berufen, in dem sie leben, und die EU-Plattform zur Online-Streitbeilegung nutzen.",
+                "Für diese Bedingungen gilt das Recht der Republik Slowenien. Verbraucher können sich auch auf die zwingenden Schutzvorschriften des Landes berufen, in dem sie leben. Wenn etwas nicht stimmt, schreiben Sie bitte zuerst an {helloEmail}; wir versuchen, das Problem gemeinsam zu lösen. Wir erkennen keine Stelle zur außergerichtlichen Beilegung von Verbraucherstreitigkeiten als zuständig für Streitigkeiten mit uns an. Ihr Recht, vor Gericht zu gehen, bleibt davon unberührt.",
               ],
             },
             {
