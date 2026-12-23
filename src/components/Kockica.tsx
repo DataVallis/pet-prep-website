@@ -18,6 +18,9 @@ let api: DVConsentApi | undefined;
 /** True once the visitor allowed analytics or advertising cookies (GoogleTagManager waits for it). */
 export const tagsAllowed = (): boolean => !!api && (api.acceptedCategory("analytics") || api.acceptedCategory("marketing"));
 
+/** True once the visitor allowed Meta Pixel (advertising cookies); MetaPixel waits for it. */
+export const adsAllowed = (): boolean => !!api && api.acceptedService("metaPixel");
+
 /**
  * Calls back when the stored choice of a returning visitor is read (cc:onConsent, on every page load) and after every
  * new choice. These are window events of the banner engine under Kockica; its own onChange misses returning visitors.
@@ -39,10 +42,12 @@ if (typeof window !== "undefined") {
     controller: { name: `${site.company.legalName}, ${site.company.city}` },
     policyUrl: COOKIE_POLICY[lang] ?? COOKIE_POLICY.en!,
     languages: [...locales],
-    // gtag.js and gtm.js load after this (next/script), so Kockica cannot see them on load — declare them.
-    services: ["ga4", "gtm"],
+    // gtag.js, gtm.js and Meta's fbevents.js load after this (next/script), so Kockica cannot see them on load — declare them.
+    services: ["ga4", "gtm", "metaPixel"],
     // No request to Google before consent. "advanced" would load the tags and send cookieless pings for everyone.
     googleMode: "basic",
+    // 1: Meta Pixel joined the advertising category on 2026-12-23, so everyone is asked again.
+    revision: 1,
   });
 }
 
