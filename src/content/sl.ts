@@ -36,8 +36,6 @@ const sl: Dictionary = {
     planned: "V načrtu",
     plannedNote:
       "Ta stran opisuje, kaj gradimo naslednje. V aplikaciji še ni na voljo, podrobnosti se lahko še spremenijo.",
-    legalDraft:
-      "Besedilo pred javnim začetkom dokončujemo s pravnimi svetovalci. Če vam karkoli ni jasno, nam pišite.",
     lastUpdated: "Zadnja posodobitev",
     breadcrumbHome: "Domov",
     screensNote: "Zasloni aplikacije na tej strani so predogled; končna aplikacija se lahko nekoliko razlikuje.",

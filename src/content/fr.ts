@@ -37,8 +37,6 @@ const fr: Dictionary = {
     planned: "Prévu",
     plannedNote:
       "Cette page présente ce que nous préparons pour la suite. Ce n’est pas encore disponible dans l’application, et certains détails peuvent changer.",
-    legalDraft:
-      "Ce texte est en cours de finalisation avec nos conseillers juridiques avant le lancement public. Contactez-nous si un point n’est pas clair.",
     lastUpdated: "Dernière mise à jour",
     breadcrumbHome: "Accueil",
     screensNote: "Les écrans de l’application montrés sur ce site sont des aperçus : la version finale pourra légèrement différer.",
