@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { locales, pathFor } from "../i18n/config.ts";
 import { giftPath, AUTH_RETURN_PATH } from "./gift.ts";
-import { metaCall, pixelAllowedOn } from "./metaPixel.ts";
+import { metaCall, metaTrack, pixelAllowedOn, pixelPageView, preparePixel, stopPixel } from "./metaPixel.ts";
 
 test("the pixel is silent on pages for children and on private pages, in every language", () => {
   for (const l of locales) {
@@ -35,4 +35,31 @@ test("nothing from Meta is in the page before consent", () => {
   assert.match(src("../components/MetaPixel.tsx"), /subscribeConsent, adsAllowed, \(\) => false/);
   assert.match(src("../components/Kockica.tsx"), /acceptedService\("metaPixel"\)/);
   assert.doesNotMatch(src("../app/[locale]/layout.tsx"), /facebook\.(com|net)/);
+});
+
+const queueOf = (w: { fbq?: { queue: unknown[][] } }): unknown[][] => w.fbq?.queue ?? [];
+
+test("nothing waits for a slow script (a page for children may open meanwhile) and nothing is sent after a withdrawal", () => {
+  const w: { location: { pathname: string }; fbq?: { queue: unknown[][] } } = { location: { pathname: "/sl" } };
+  const g = globalThis as { window?: unknown };
+  g.window = w;
+  try {
+    preparePixel();
+    metaTrack("begin_checkout", { item_id: "gift" });
+    w.location.pathname = pathFor("sl", "kids");
+    pixelPageView("1");
+    assert.deepEqual(queueOf(w), []);
+    w.location.pathname = "/sl/cenik";
+    pixelPageView("1");
+    metaTrack("begin_checkout", { item_id: "gift" });
+    pixelPageView("1");
+    assert.deepEqual(queueOf(w).map((c) => c.slice(0, 2)), [["consent", "grant"], ["set", "autoConfig"], ["init", "1"], ["track", "PageView"], ["track", "InitiateCheckout"], ["consent", "grant"], ["track", "PageView"]]);
+    const queue = queueOf(w);
+    stopPixel();
+    const n = queue.length;
+    metaTrack("begin_checkout", { item_id: "gift" });
+    assert.equal(queue.length, n);
+  } finally {
+    delete g.window;
+  }
 });

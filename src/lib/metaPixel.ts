@@ -42,44 +42,59 @@ export function metaCall(event: string, params: Record<string, string>): unknown
   return [e.standard ? "track" : "trackCustom", e.name, own];
 }
 
-/** Does nothing until the pixel has started, so nothing is kept for later from a visitor who has not consented. */
+/** fbevents.js has arrived and got our settings. Until then no event is kept: a queued one would be sent from the page open at that later moment. */
+let ready = false;
+/** The visitor's consent as last seen: after a withdrawal our own code stops calling Meta's script. */
+let active = false;
+
+/** Does nothing until Meta's script runs, so nothing is kept for later from a visitor who has not consented. */
 export function metaTrack(event: string, params: Record<string, string> = {}): void {
   try {
     const fbq = (window as unknown as PixelWindow).fbq;
     const call = metaCall(event, params);
-    if (fbq && call && pixelAllowedOn(window.location.pathname)) fbq(...call);
+    if (ready && active && fbq && call && pixelAllowedOn(window.location.pathname)) fbq(...call);
   } catch {
     /* ad measurement is optional */
   }
 }
 
-/** Meta's base code without its script tag: defines `fbq` (a queue until fbevents.js arrives). Call only with consent. */
-export function startPixel(id: string): void {
+/** The empty `fbq` that fbevents.js expects to find. Call before the script is added, only with consent. */
+export function preparePixel(): void {
   const w = window as unknown as PixelWindow;
-  if (!w.fbq) {
-    const n = function (...args: unknown[]) {
-      if (n.callMethod) n.callMethod(...args);
-      else n.queue.push(args);
-    } as Fbq;
-    n.push = n;
-    n.loaded = true;
-    n.version = "2.0";
-    n.queue = [];
-    // Page views inside the site are sent by MetaPixel.tsx, which skips the pages above.
-    n.disablePushState = true;
-    w.fbq = n;
-    w._fbq ??= n;
-    n("set", "autoConfig", false, id);
-    n("init", id);
+  if (w.fbq) return;
+  const n = function (...args: unknown[]) {
+    if (n.callMethod) n.callMethod(...args);
+    else n.queue.push(args);
+  } as Fbq;
+  n.push = n;
+  n.loaded = true;
+  n.version = "2.0";
+  n.queue = [];
+  // Page views inside the site are sent by MetaPixel.tsx, which skips the pages above.
+  n.disablePushState = true;
+  w.fbq = n;
+  w._fbq ??= n;
+}
+
+/**
+ * One page view of the page that is open now; the first call also sets the pixel up. Call only with consent and after
+ * fbevents.js has loaded. The address is read here again: Meta reports the page that is open when it sends.
+ */
+export function pixelPageView(id: string): void {
+  const fbq = (window as unknown as PixelWindow).fbq;
+  if (!fbq || !pixelAllowedOn(window.location.pathname)) return;
+  active = true;
+  fbq("consent", "grant");
+  if (!ready) {
+    fbq("set", "autoConfig", false, id);
+    fbq("init", id);
+    ready = true;
   }
-  w.fbq("consent", "grant");
+  fbq("track", "PageView");
 }
 
 /** After a withdrawal the script stays on the open page but sends nothing. */
 export function stopPixel(): void {
+  active = false;
   (window as unknown as PixelWindow).fbq?.("consent", "revoke");
-}
-
-export function pixelPageView(): void {
-  (window as unknown as PixelWindow).fbq?.("track", "PageView");
 }
