@@ -667,6 +667,7 @@ const sv: Dictionary = {
               heading: "2. Vad vi samlar in",
               items: [
                 "Föräldrakonto: namn (det du vill bli kallad i familjen), e-postadress, lösenord (sparas bara som en säker hash), enhetens tidszon och tidpunkten då du godkände villkoren och den här policyn.",
+                "Inloggning med Google eller Apple (i appen): i stället för ett lösenord sparar vi kontots id från Google eller Apple, din bekräftade e-postadress (hos Apple kan det vara en vidarebefordringsadress som döljer din egen) och namnet de skickar till oss.",
                 "Skötarprofil (ett barn eller en vuxen som tar hand om djuret): ett smeknamn på högst 30 tecken och, om du vill, ett födelseår – tomt för en vuxen. Ingen e-post, inget lösenord, inget efternamn och inget födelsedatum.",
                 "Enheter: mobilmodellen (till exempel ”iPhone”, aldrig ett namn som användaren har gett mobilen) samt, för aviseringar, en push-token, plattform och appversion.",
                 "Skötselaktivitet: handlingar i simuleringen (mat, vatten, städning, promenader), antal steg per dag (eller antal armtag med rullstol i anpassat läge – se avsnitt 3 och 4), poäng och rapporter.",
@@ -681,6 +682,8 @@ const sv: Dictionary = {
                 "”Hur fick du höra talas om PetPrep?” (appen): en frivillig fråga när du registrerar dig, eller en gång senare i föräldravyn. Vi sparar svaret du väljer (till exempel vänner eller familj, Instagram, skola eller förskola, sökmotor), en kort anteckning på högst 60 tecken bara vid ”Annat” eller ”Annons”, och tidpunkten för svaret. Bara föräldrar får frågan.",
                 "Öppningar av föräldravyn (appen): när en förälder öppnar föräldravyn sparar vi tidpunkten och vad som öppnade den (appstart, återgång till appen eller tryck på en avisering), högst en gång per 30 minuter. Så ser vi om föräldrar verkligen använder PetPrep under utmaningen. Uppgifterna innehåller inget om barnet och raderas automatiskt efter 400 dagar.",
                 "”Vi har skaffat ett riktigt djur” (appen, under förberedelse): om du öppnar den här delen sparar vi när du öppnade den första och sista gången. Om du svarar sparar vi priset du valde (bara gratis, 2,99 € eller 5,99 € i månaden) och, bara om du kryssar i ”Meddela mig när det finns”, e-postadressen att meddela. Där säljs ingenting. Du kan när som helst återkalla meddelandet på samma ställe i appen.",
+                "Köp i appen: från butiken får vi via RevenueCat veta vilken produkt som köptes och i vilken butik, transaktionsnumret, tidpunkten för köpet eller återbetalningen och föräldrakontots interna id. Vi får aldrig kortuppgifter.",
+                "Serverloggar: när appen eller den här webbplatsen kontaktar vår server registrerar servern IP-adress, tid, begärd adress och typ av app eller webbläsare. Vi använder detta bara för säkerhet och felsökning; endast de senaste posterna sparas och äldre skrivs över automatiskt.",
               ],
             },
             {
@@ -697,7 +700,7 @@ const sv: Dictionary = {
             {
               heading: "4. Anpassat läge (armtag med rullstol)",
               paragraphs: [
-                "Anpassat läge är till för barn som använder rullstol: promenaden räknar då armtag med rullstolen i stället för steg. Det kommer till appen med nästa uppdatering; nedan beskriver vi vilka data vi behandlar om en förälder slår på det.",
+                "Anpassat läge är till för barn som använder rullstol: promenaden räknar då armtag med rullstolen i stället för steg. En förälder slår på det i appen; nedan beskriver vi vilka data vi behandlar då.",
                 "Om en förälder slår på anpassat läge för ett barn sparar vi bara att det är påslaget. Vi frågar inte efter och sparar inte någon orsak, diagnos eller något hälsotillstånd.",
                 "Medan det är påslaget läser appen på barnets mobil bara armtag med rullstolen i stället för steg – från Apple Hälsa (registrerade av en Apple Watch), med en separat behörighet för bara läsning. På Android läser appen inte armtag; i stället registrerar en förälder promenadminuterna. Rörelsesensorn används då inte. Bara dagens antal armtag skickas till vår server; vi noterar för den dagen att armtag räknas.",
                 "En förälder kan registrera promenadminuter för ett barn i anpassat läge (bara för i dag). Vi sparar datum, antal minuter och vilken förälder som registrerade promenaden.",
@@ -753,14 +756,15 @@ const sv: Dictionary = {
                 "Drift: Hetzner Online (servrar inom EU).",
                 "AI-generering av bilder och videor: fal.ai (får bara beskrivningen av djuret).",
                 "Push-aviseringar: Apple Push Notification service och Firebase Cloud Messaging via Expo; en aviserings rubrik kan vara djurets namn, om du har gett det ett, men aviseringarna innehåller aldrig barnets namn.",
-                "Köp: Apple App Store och Google Play; hantering av köp via RevenueCat när köpen blir tillgängliga.",
+                "Köp: Apple App Store och Google Play; hantering av köp via RevenueCat (får föräldrakontots interna id och uppgifter om köpet, aldrig barnets data).",
                 "Mejl om tidig tillgång och PetPrep-nyheter: Klaviyo. Det får e-postadressen, språket, sidan och, om du valde en, rasen för varje anmälan till tidig tillgång på den här webbplatsen. Anmälningar till nyheterna via quizet och kalkylatorn finns kvar på vår server och förs över till Klaviyo när vi börjar skicka nyheterna.",
                 "Cookiesamtycke på webbplatsen: Kockica (sparar ditt val om samtycke).",
                 "Webbanalys: Google Analytics 4 från Google Ireland Ltd., bara med ditt samtycke; IP-adresser sparas inte av Google Analytics 4.",
                 "Tagghantering på webbplatsen: Google Tag Manager från Google Ireland Ltd.; sätter själv inga cookies, och taggarna den laddar följer ditt samtycke.",
                 "Inbäddade videor: YouTube från Google Ireland Ltd. (youtube-nocookie.com), laddas först när du trycker på spela upp och tillåter marknadsföringscookies.",
                 "Betalningar på den här webbplatsen: Stripe (Managed Payments). Säljare är Link, en tjänst från Stripe: Link tar ut moms, skickar kvitto och faktura och hanterar betalfrågor och tvister; på ditt kontoutdrag står LINK.COM*. Betalningarna behandlas av Stripe Technology Europe Ltd. (Irland) eller ett annat Stripe-bolag. För uppgifterna du anger i kassan gäller också [Stripes integritetspolicy](https://stripe.com/privacy); Stripe kan föra över uppgifter utanför EU med egna skyddsåtgärder. Stripe-kontot för den här försäljningen innehas av {distributor}, som säljer för räkning av {company}.",
-                "E-post om ordern (presentkortskod, länkar till paketet): skickas från vår egen e-postserver.",
+                "E-post om ordern (presentkortskod, länkar till paketet) och om kontot (koder för att bekräfta e-postadressen och för lösenordet): skickas från vår egen e-postserver.",
+                "Överföring utanför EU: några av dessa leverantörer (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) kan även behandla data i USA. Överföringen grundar sig på ramverket för dataskydd mellan EU och USA (Data Privacy Framework) om leverantören är certifierad, och annars på de standardavtalsklausuler som Europeiska kommissionen har godkänt. Skriv till {privacyEmail} om du vill veta mer.",
               ],
             },
             {
@@ -773,7 +777,7 @@ const sv: Dictionary = {
             {
               heading: "11. Dina rättigheter",
               paragraphs: [
-                "Du har rätt att få tillgång till, rätta, exportera och radera dina data, att invända mot och begränsa behandlingen samt att klaga hos en tillsynsmyndighet – i Slovenien informationskommissionären (Informacijski pooblaščenec). I appen kan du exportera all familjens data som en fil (Control → Account → Export my data) och radera ett barns profil eller hela ditt konto. För allt annat, skriv till {privacyEmail}.",
+                "Du har rätt att få tillgång till, rätta, exportera och radera dina data, att invända mot och begränsa behandlingen samt att klaga hos en tillsynsmyndighet – i Slovenien informationskommissionären (Informacijski pooblaščenec). I appen kan du exportera all familjens data som en fil (Control → Account → Export my data) och radera ett barns profil eller hela ditt konto. För allt annat, skriv till {privacyEmail}. Du har också rätt att få dina data i ett maskinläsbart format och du kan när som helst återkalla ett samtycke; det påverkar inte behandlingen före återkallelsen. Vi svarar på förfrågningar inom en månad. För ett konto behövs ett namn och en e-postadress, allt annat är frivilligt. Vi fattar inga automatiserade beslut som har rättsliga eller liknande betydande följder för dig eller ditt barn.",
               ],
             },
             {
@@ -803,7 +807,7 @@ const sv: Dictionary = {
             "Nödvändiga cookies håller webbplatsen igång och kommer ihåg ditt val om samtycke. Alla andra cookies sätts bara om du tillåter dem i bannern, per kategori: funktionella (extra funktioner), analys (Google Analytics: vilka sidor som besöks) och marknadsföring (YouTube-videor inbäddade på vissa sidor; vi visar inga annonser på den här webbplatsen). Google Tag Manager sätter själv inga cookies, och varje tagg som den laddar följer ditt val. Du kan när som helst ändra eller återkalla ditt val.",
             "Tabellen nedan skapas automatiskt av samtyckesbannern utifrån vad den hittar på den här webbplatsen, så den visar de cookies vi faktiskt använder.",
             "Sessionslagring för den här webbläsarfliken: när du kommer in kommer webbplatsen ihåg i flikens sessionslagring (nyckel petprep.utm) utm_*-taggarna i länken du kom via och värdnamnet på den första andra webbplatsen du kom från. Det är ingen kaka, finns kvar i din webbläsare, raderas när du stänger fliken och skickas till oss bara om du skickar ett e-postformulär och ger ditt samtycke, så att vi ser vilken kampanj anmälan kommer från.",
-            "Lokal lagring i den här webbläsaren: när du stänger fältet eller rutan för anmälan till appen, eller lämnar din e-postadress i ett formulär för tidig tillgång, noterar webbplatsen det i webbläsarens lokala lagring (nyckel petprep.prompt: tidpunkten då du stängde och att en anmälan har gjorts; ingen e-postadress och ingen identifierare) så att den inte frågar igen. Det är ingen kaka, finns kvar i din webbläsare och skickas aldrig till oss.",
+            "Lokal lagring i den här webbläsaren: när du stänger fältet eller rutan för anmälan till appen, eller lämnar din e-postadress i ett formulär för tidig tillgång, noterar webbplatsen det i webbläsarens lokala lagring (nyckel petprep.prompt: tidpunkten då du stängde och att en anmälan har gjorts; ingen e-postadress och ingen identifierare) så att den inte frågar igen. Det är ingen kaka, finns kvar i din webbläsare och skickas aldrig till oss. Om du väljer en ort i listan över hundsalonger kommer webbplatsen ihåg den på samma sätt (nyckel petprep.groomerTown).",
           ],
           settings: "Ändra cookieinställningar",
           fallback: "Listan över cookies laddas tillsammans med samtyckesbannern. Om du inte ser den, tillåt skript på den här sidan eller skriv till {privacyEmail}.",
@@ -868,8 +872,9 @@ const sv: Dictionary = {
                 "Om du raderar ett djur, ett barn eller kontot medan en köpt utmaning fortfarande pågår förblir köpet förbrukat: det flyttas inte till ett annat djur och radering är ingen återbetalning. Appen varnar dig först och ber dig bekräfta.",
                 "På petprep.si kan du köpa ett presentkort för 12-veckorsutmaningen och det utskrivbara paketet Husdjurslöftet (pdf). Betalningen går via Stripe Managed Payments: säljare är Link, en tjänst från Stripe, som tar ut moms, skickar kvitto och faktura och hanterar betalfrågor och tvister; på ditt kontoutdrag står LINK.COM*. De betalningsvillkor som visas i kassan gäller också. {distributor} säljer dessa produkter för räkning av {company}; {company} ansvarar för presentkortet, koden, paketet och supporten.",
                 "Presentkort: ett presentkort är en 12-veckorsutmaning för ett djur, med valfri art och ras i appen. Du får koden på sidan efter betalningen och via e-post. Presentkortet gäller i 12 månader från köpet. En förälder löser in det på petprep.si genom att logga in på sitt PetPrep-konto. Därefter tilldelar föräldern utmaningen till ett djur i appen; då börjar de 12 veckorna. En inlöst utmaning går inte ut.",
-                "Återbetalning av presentkort: ett presentkort som inte har lösts in kan återbetalas inom 14 dagar från köpet; skriv till {helloEmail} med ordernumret från e-posten. Ett inlöst presentkort återbetalas inte. I vissa fall kan Link själv återbetala ett köp (inom 60 dagar). Efter varje återbetalning fungerar koden inte längre; om den redan hade lösts in dras den köpta utmaningen tillbaka enligt vad som står ovan om återbetalningar. Dina lagstadgade konsumenträttigheter påverkas inte.",
+                "Återbetalning av presentkort: ett presentkort som inte har lösts in kan återbetalas inom 14 dagar från köpet; skriv till {helloEmail} med ordernumret från e-posten. Ett inlöst presentkort återbetalas inte, om inte lagen eller Links villkor ger dig den rätten. I vissa fall kan Link själv återbetala ett köp (inom 60 dagar). Efter varje återbetalning fungerar koden inte längre; om den redan hade lösts in dras den köpta utmaningen tillbaka enligt vad som står ovan om återbetalningar. Dina lagstadgade konsumenträttigheter påverkas inte.",
                 "Husdjurslöftet: du laddar ner pdf-filerna via länkarna på sidan efter betalningen och i e-posten. Efter en återbetalning fungerar länkarna inte längre.",
+                "Ångerrätt: om du är konsument i Europeiska unionen kan du ångra ett köp på den här webbplatsen (presentkortet eller paketet Husdjurslöftet) inom 14 dagar utan att ange något skäl. Skriv till {helloEmail} med ordernumret eller kontakta Links kundtjänst. För köp i App Store eller Google Play begär du återbetalning hos Apple eller Google, som sköter betalningar och återbetalningar där.",
                 "Köparens e-postadress använder vi bara för att skicka koden eller länkarna till paketet och för hjälp med ordern (integritetspolicyn, punkt 2).",
               ],
             },
@@ -909,13 +914,13 @@ const sv: Dictionary = {
             {
               heading: "9. Immateriella rättigheter",
               paragraphs: [
-                "PetPrep, dess logotyp, design, programvara och innehåll tillhör {company}. Du får använda appen, liksom ditt djurs bilder, videor och diplom, för familjens personliga, icke-kommersiella bruk – till exempel för att dela dem med släktingar.",
+                "PetPrep, dess logotyp, design, programvara och innehåll tillhör {company} eller dess licensgivare. Du får använda appen, liksom ditt djurs bilder, videor och diplom, för familjens personliga, icke-kommersiella bruk – till exempel för att dela dem med släktingar.",
               ],
             },
             {
               heading: "10. Ansvar",
               paragraphs: [
-                "Vi arbetar för att PetPrep ska vara tillgängligt och korrekt, men tjänsten tillhandahålls i befintligt skick; den är också beroende av andras tjänster (appbutikerna, Apple Hälsa, Health Connect, push-aviseringar, AI-tjänsten) som vi inte kontrollerar. I den utsträckning lagen tillåter ansvarar vi inte för indirekt skada eller för beslut om att köpa eller adoptera ett riktigt husdjur. Ingenting i dessa villkor begränsar de rättigheter du har som konsument enligt tvingande lag.",
+                "Vi arbetar för att PetPrep ska vara tillgängligt och korrekt, men tjänsten är också beroende av andras tjänster (appbutikerna, Apple Hälsa, Health Connect, push-aviseringar, AI-tjänsten) som vi inte kontrollerar. I den utsträckning lagen tillåter ansvarar vi inte för indirekt skada eller för beslut om att köpa eller adoptera ett riktigt husdjur. Ingenting i dessa villkor begränsar de rättigheter du har som konsument enligt tvingande lag. Vi ansvarar för att appen och betalt digitalt innehåll stämmer överens med avtalet, som konsumentlagstiftningen kräver; om något inte fungerar som det ska, skriv till {helloEmail}.",
               ],
             },
             {
@@ -933,7 +938,7 @@ const sv: Dictionary = {
             {
               heading: "13. Lag och tvister",
               paragraphs: [
-                "Dessa villkor regleras av slovensk lag. Konsumenter kan också åberopa det tvingande skyddet i det land där de bor och använda EU:s plattform för tvistlösning online.",
+                "Dessa villkor regleras av slovensk lag. Konsumenter kan också åberopa det tvingande skyddet i det land där de bor. Om något är fel, skriv först till {helloEmail} så försöker vi lösa det tillsammans. Vi erkänner inget organ för tvistlösning utanför domstol som behörigt i konsumenttvister med oss. Det påverkar inte din rätt att vända dig till domstol.",
               ],
             },
             {

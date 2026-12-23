@@ -721,6 +721,7 @@ const en: Dictionary = {
               heading: "2. What we collect",
               items: [
                 "Parent account: name (how your family calls you), email address, password (stored only as a secure hash), your device's time zone, and the time you accepted the terms and this policy.",
+                "Sign-in with Google or Apple (in the app): instead of a password we store the account identifier from Google or Apple, your verified email address (with Apple this may be a relay address that hides yours) and the name they pass on to us.",
                 "Carer profile (a child or an adult who cares for the pet): a nickname of up to 30 characters and, optionally, a birth year — left empty for an adult. No email, password, surname or date of birth.",
                 "Devices: the phone model (for example “iPhone”, never a name the user gave the phone), and for notifications a push token, platform and app version.",
                 "Care activity: actions in the simulation (feeding, water, cleaning, walks), daily step totals (or wheelchair push totals in adapted mode — see sections 3 and 4), scores and reports.",
@@ -735,6 +736,8 @@ const en: Dictionary = {
                 "\"Where did you hear about PetPrep?\" (app): an optional question at sign-up, or once later on the parent dashboard. We store the answer you choose (for example friends or family, Instagram, school or kindergarten, search), a short note of up to 60 characters only for \"Other\" or \"Ad\", and the time of the answer. Only parents are asked.",
                 "Dashboard opens (app): when a parent opens the parent dashboard, we record the time and what opened it (starting the app, returning to it or tapping a notification), at most once every 30 minutes. This tells us whether parents really use PetPrep during the challenge. The records contain no child data and are deleted automatically after 400 days.",
                 "\"We got a real pet\" (app, in preparation): if you open this section, we record the first and the last time you opened it. If you answer, we store the price you chose (free only, €2.99 or €5.99 a month) and, only if you tick \"Let me know when it's available\", the email address to notify. Nothing is sold there. You can withdraw the notification at any time in the same place in the app.",
+                "In-app purchases: from the store, through RevenueCat, we receive which product was bought, in which store, the transaction number, the time of the purchase or refund and the internal ID of the parent account. We never receive card details.",
+                "Server logs: when the app or this website contacts our server, the server records the IP address, the time, the address requested and the type of app or browser. We use this only for security and troubleshooting; only the newest entries are kept and older ones are overwritten automatically.",
               ],
             },
             {
@@ -751,7 +754,7 @@ const en: Dictionary = {
             {
               heading: "4. Adapted mode (wheelchair pushes)",
               paragraphs: [
-                "Adapted mode is for children who use a wheelchair: the walk then counts wheelchair pushes instead of steps. It comes to the app with the next app update; below we describe what data we process if a parent turns it on.",
+                "Adapted mode is for children who use a wheelchair: the walk then counts wheelchair pushes instead of steps. A parent turns it on in the app; below we describe what data we process if they do.",
                 "If a parent turns on adapted mode for a child, we store only the fact that it is on. We do not ask for or store a reason, diagnosis or health condition.",
                 "While it is on, the app on the child's phone reads only wheelchair pushes instead of steps — from Apple Health (recorded by an Apple Watch), with a separate read-only permission. On Android the app does not read pushes; instead, a parent logs the walk minutes. It does not use the motion sensor then. Only today's push count goes to our server; we note on that day that it counts pushes.",
                 "A parent can log walk minutes for a child in adapted mode (for today only). We store the date, the number of minutes and which parent logged the walk.",
@@ -807,14 +810,15 @@ const en: Dictionary = {
                 "Hosting: Hetzner Online (servers in the EU).",
                 "AI image and video generation: fal.ai (receives only the pet description).",
                 "Push notifications: Apple Push Notification service and Firebase Cloud Messaging via Expo; a notification's title may be the pet's name, if you gave it one, but notifications never contain the child's name.",
-                "Purchases: Apple App Store and Google Play; purchase management through RevenueCat when purchases go live.",
+                "Purchases: Apple App Store and Google Play; purchase management through RevenueCat (receives the internal ID of the parent account and data about the purchase, never the child's data).",
                 "Early access and PetPrep news emails: Klaviyo. It receives the email address, the language, the page and, if you chose one, the breed of each early access sign-up on this website. News sign-ups from the quiz and the calculator stay on our server and are passed to Klaviyo when we start sending the news.",
                 "Website cookie consent: Kockica (stores your consent choice).",
                 "Website analytics: Google Analytics 4 by Google Ireland Ltd., only with your consent; IP addresses are not stored by Google Analytics 4.",
                 "Website tag management: Google Tag Manager by Google Ireland Ltd.; sets no cookies itself, and the tags it loads follow your consent choice.",
                 "Embedded videos: YouTube by Google Ireland Ltd. (youtube-nocookie.com), loaded only after you press play and allow advertising cookies.",
                 "Payments on this website: Stripe (Managed Payments). The seller is Link, a Stripe service: it charges VAT, sends the receipt and invoice and handles payment questions and disputes; your statement shows LINK.COM*. Payments are processed by Stripe Technology Europe Ltd. (Ireland) or another Stripe company. For the data you enter at checkout, [Stripe's privacy policy](https://stripe.com/privacy) also applies; Stripe may transfer data outside the EU under its own safeguards. The Stripe account for these sales is held by {distributor}, which sells on behalf of {company}.",
-                "Order emails (voucher code, kit links): sent from our own mail server.",
+                "Order emails (voucher code, kit links) and account emails (email confirmation and password codes): sent from our own mail server.",
+                "Transfers outside the EU: some of these providers (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) may also process data in the United States. Such transfers rely on the EU-US Data Privacy Framework where the provider is certified, and otherwise on the standard contractual clauses approved by the European Commission. For details, write to {privacyEmail}.",
               ],
             },
             {
@@ -827,7 +831,7 @@ const en: Dictionary = {
             {
               heading: "11. Your rights",
               paragraphs: [
-                "You have the right to access, correct, export and delete your data, to object to and restrict processing, and to complain to a supervisory authority — in Slovenia the Information Commissioner (Informacijski pooblaščenec). In the app you can export all your family's data as a file (Control → Account → Export my data) and delete a child's profile or your whole account. For anything else, write to {privacyEmail}.",
+                "You have the right to access, correct, export and delete your data, to object to and restrict processing, and to complain to a supervisory authority — in Slovenia the Information Commissioner (Informacijski pooblaščenec). In the app you can export all your family's data as a file (Control → Account → Export my data) and delete a child's profile or your whole account. For anything else, write to {privacyEmail}. You also have the right to receive your data in a machine-readable form, and you can withdraw any consent at any time; this does not affect processing before the withdrawal. We answer requests within one month. An account needs a name and an email address; everything else is optional. We do not make automated decisions that have legal or similarly significant effects on you or your child.",
               ],
             },
             {
@@ -857,7 +861,7 @@ const en: Dictionary = {
             "Necessary cookies keep the website working and remember your consent choice. All other cookies are set only if you allow them in the banner, by category: functional (extra features), analytics (Google Analytics: which pages are visited) and advertising (YouTube videos embedded on some pages; we do not run ads on this website). Google Tag Manager itself sets no cookies, and every tag it loads follows your choice. You can change or withdraw your choice at any time.",
             "The table below is generated automatically by the consent banner from what it finds on this website, so it lists the cookies we actually use.",
             "Session storage of this browser tab: when you arrive, the site remembers in the tab’s session storage (key petprep.utm) the utm_* tags of the link you came by and the host name of the first other website you came from. It is not a cookie, stays in your browser, is deleted when you close the tab and is sent to us only if you submit an email form and give your consent, so we can see which campaign the sign-up came from.",
-            "Local storage of this browser: when you close the app sign-up bar or pop-up, or leave your email in an early-access form, the site notes this in your browser’s local storage (key petprep.prompt: the time you closed it and that a sign-up was made; no email address and no identifier) so that it does not ask again. It is not a cookie, stays in your browser and is never sent to us.",
+            "Local storage of this browser: when you close the app sign-up bar or pop-up, or leave your email in an early-access form, the site notes this in your browser’s local storage (key petprep.prompt: the time you closed it and that a sign-up was made; no email address and no identifier) so that it does not ask again. It is not a cookie, stays in your browser and is never sent to us. If you choose a town in the list of grooming salons, the site remembers it in the same way (key petprep.groomerTown).",
           ],
           settings: "Change cookie settings",
           fallback: "The cookie list loads with the consent banner. If you do not see it, allow scripts on this page or write to {privacyEmail}.",
@@ -922,8 +926,9 @@ const en: Dictionary = {
                 "If you delete a pet, a child or the account while a purchased challenge is still running, the purchase stays used: it does not move to another pet and deleting is not a refund. The app warns you first and asks you to confirm.",
                 "On petprep.si you can buy a gift voucher for the 12-week challenge and the printable Pet Promise Kit (PDF). Payment goes through Stripe Managed Payments: the seller is Link, a Stripe service, which charges VAT, sends the receipt and invoice and handles payment questions and disputes; your statement shows LINK.COM*. The payment terms shown at checkout also apply. {distributor} sells these products on behalf of {company}; {company} is responsible for the voucher, the code, the kit and support.",
                 "Gift voucher: one voucher is one 12-week challenge for one pet, with any species and breed in the app. You get the code on the page after payment and by email. The voucher is valid for 12 months from purchase. A parent redeems it on petprep.si by signing in to their PetPrep account and then assigns the challenge to a pet in the app; the 12 weeks start then. A redeemed challenge does not expire.",
-                "Voucher refunds: an unredeemed voucher can be refunded within 14 days of purchase; write to {helloEmail} with the order number from the email. A redeemed voucher is not refunded. In some cases Link may refund a purchase on its own (within 60 days). After any refund the code no longer works; if it was already redeemed, the purchased challenge is withdrawn as described above for refunds. Your statutory consumer rights are not affected.",
+                "Voucher refunds: an unredeemed voucher can be refunded within 14 days of purchase; write to {helloEmail} with the order number from the email. A redeemed voucher is not refunded, unless the law or Link's terms give you that right. In some cases Link may refund a purchase on its own (within 60 days). After any refund the code no longer works; if it was already redeemed, the purchased challenge is withdrawn as described above for refunds. Your statutory consumer rights are not affected.",
                 "Pet Promise Kit: you download the PDF files through the links on the page after payment and in the email. After a refund the links no longer work.",
+                "Right of withdrawal: if you are a consumer in the European Union, you can withdraw from a purchase on this website (the voucher or the Pet Promise Kit) within 14 days without giving a reason. Write to {helloEmail} with the order number, or contact Link's customer support. For purchases in the App Store or Google Play, request a refund from Apple or Google, which handle payments and refunds there.",
                 "We use the buyer's email address only to send the code or the kit links and for support with the order (privacy policy, section 2).",
               ],
             },
@@ -963,13 +968,13 @@ const en: Dictionary = {
             {
               heading: "9. Intellectual property",
               paragraphs: [
-                "PetPrep, its logo, design, software and content belong to {company}. You may use the app, and your pet's images, videos and certificate, for your family's personal, non-commercial use — for example, sharing them with relatives.",
+                "PetPrep, its logo, design, software and content belong to {company} or its licensors. You may use the app, and your pet's images, videos and certificate, for your family's personal, non-commercial use — for example, sharing them with relatives.",
               ],
             },
             {
               heading: "10. Liability",
               paragraphs: [
-                "We work to keep PetPrep available and accurate, but the service is provided as it is; it also relies on services of others (the app stores, Apple Health, Health Connect, push notifications, the AI service) that we do not control. To the extent permitted by law, we are not liable for indirect damage or for decisions about buying or adopting a real pet. Nothing in these terms limits rights you have as a consumer under mandatory law.",
+                "We work to keep PetPrep available and accurate, but it also relies on services of others (the app stores, Apple Health, Health Connect, push notifications, the AI service) that we do not control. To the extent permitted by law, we are not liable for indirect damage or for decisions about buying or adopting a real pet. Nothing in these terms limits rights you have as a consumer under mandatory law. We are responsible for the app and paid digital content conforming to the contract, as consumer law requires; if something does not work as it should, write to {helloEmail}.",
               ],
             },
             {
@@ -987,7 +992,7 @@ const en: Dictionary = {
             {
               heading: "13. Law and disputes",
               paragraphs: [
-                "These terms are governed by the law of the Republic of Slovenia. Consumers may also rely on the mandatory protections of the country where they live and use the EU online dispute resolution platform.",
+                "These terms are governed by the law of the Republic of Slovenia. Consumers may also rely on the mandatory protections of the country where they live. If something is wrong, write to {helloEmail} first and we will try to resolve it together. We do not recognise any out-of-court consumer dispute resolution provider as competent for resolving consumer disputes with us. This does not affect your right to go to court.",
               ],
             },
             {

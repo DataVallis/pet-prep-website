@@ -667,6 +667,7 @@ const pt: Dictionary = {
               heading: "2. O que recolhemos",
               items: [
                 "Conta do pai ou da mãe: nome (como a tua família te chama), endereço de e-mail, palavra-passe (guardada apenas como hash seguro), o fuso horário do teu dispositivo e o momento em que aceitaste os termos e esta política.",
+                "Início de sessão com Google ou Apple (na aplicação): em vez de uma palavra-passe, guardamos o identificador da conta Google ou Apple, o teu endereço de e-mail verificado (com a Apple pode ser um endereço de reencaminhamento que oculta o teu) e o nome que nos transmitem.",
                 "Perfil de cuidador (uma criança ou um adulto que cuida do animal): uma alcunha com até 30 caracteres e, opcionalmente, o ano de nascimento – deixado em branco no caso de um adulto. Sem e-mail, palavra-passe, apelido nem data de nascimento.",
                 "Dispositivos: o modelo do telemóvel (por exemplo, «iPhone», nunca um nome que o utilizador tenha dado ao telemóvel) e, para as notificações, um token push, a plataforma e a versão da aplicação.",
                 "Atividade de cuidados: ações na simulação (alimentação, água, limpeza, passeios), totais diários de passos (ou totais de impulsos da cadeira de rodas no modo adaptado – ver secções 3 e 4), pontuações e relatórios.",
@@ -681,6 +682,8 @@ const pt: Dictionary = {
                 "«Como conheceste o PetPrep?» (app): uma pergunta opcional no registo, ou uma única vez mais tarde no painel dos pais. Guardamos a resposta que escolhes (por exemplo amigos ou família, Instagram, escola ou jardim de infância, motor de pesquisa), uma nota curta de até 60 caracteres apenas para «Outro» ou «Anúncio», e a hora da resposta. Só os pais são questionados.",
                 "Aberturas do painel (app): quando um dos pais abre o painel dos pais, registamos a hora e o que o abriu (início da app, regresso à app ou toque numa notificação), no máximo uma vez a cada 30 minutos. Assim sabemos se os pais usam mesmo o PetPrep durante o desafio. Estes registos não contêm dados da criança e são apagados automaticamente após 400 dias.",
                 "«Já temos um animal a sério» (app, em preparação): se abrires esta secção, registamos a primeira e a última vez que a abriste. Se responderes, guardamos o preço escolhido (só grátis, 2,99\u00a0€ ou 5,99\u00a0€ por mês) e, só se marcares «Avisa-me quando estiver disponível», o e-mail para te avisar. Ali não se vende nada. Podes retirar o aviso a qualquer momento no mesmo sítio da app.",
+                "Compras na aplicação: através da RevenueCat, a loja comunica-nos que produto foi comprado e em que loja, o número da transação, a hora da compra ou do reembolso e o identificador interno da conta do pai ou da mãe. Nunca recebemos os dados do cartão.",
+                "Registos do servidor: quando a aplicação ou este site contacta o nosso servidor, este regista o endereço IP, a hora, o endereço pedido e o tipo de aplicação ou navegador. Usamos estes dados apenas para segurança e resolução de problemas; só são mantidas as entradas mais recentes e as mais antigas são substituídas automaticamente.",
               ],
             },
             {
@@ -697,7 +700,7 @@ const pt: Dictionary = {
             {
               heading: "4. Modo adaptado (impulsos da cadeira de rodas)",
               paragraphs: [
-                "O modo adaptado destina-se a crianças que usam cadeira de rodas: o passeio passa a contar impulsos da cadeira de rodas em vez de passos. Chega à aplicação com a próxima atualização; abaixo descrevemos que dados tratamos se um pai ou uma mãe o ativar.",
+                "O modo adaptado destina-se a crianças que usam cadeira de rodas: o passeio passa a contar impulsos da cadeira de rodas em vez de passos. É um pai ou uma mãe que o ativa na aplicação; abaixo descrevemos que dados tratamos nesse caso.",
                 "Se um pai ou uma mãe ativar o modo adaptado para um filho, guardamos apenas o facto de estar ativado. Não pedimos nem guardamos um motivo, diagnóstico ou condição de saúde.",
                 "Enquanto está ativado, a aplicação no telemóvel da criança lê apenas os impulsos da cadeira de rodas em vez dos passos – do Apple Health (registados por um Apple Watch), com uma autorização própria, só de leitura. No Android, a aplicação não lê impulsos; em vez disso, um pai ou uma mãe regista os minutos de passeio. Nesse caso não usa o sensor de movimento. Só o número de impulsos de hoje chega ao nosso servidor; registamos nesse dia que se contam impulsos.",
                 "No modo adaptado, um pai ou uma mãe pode registar minutos de passeio de um filho (apenas para o dia de hoje). Guardamos a data, o número de minutos e qual dos pais registou o passeio.",
@@ -753,14 +756,15 @@ const pt: Dictionary = {
                 "Alojamento: Hetzner Online (servidores na UE).",
                 "Geração de imagens e vídeos por IA: fal.ai (recebe apenas a descrição do animal).",
                 "Notificações push: Apple Push Notification service e Firebase Cloud Messaging através da Expo; o título de uma notificação pode ser o nome do animal, se lhe deste um, mas as notificações nunca contêm o nome da criança.",
-                "Compras: Apple App Store e Google Play; gestão das compras através da RevenueCat quando as compras ficarem disponíveis.",
+                "Compras: Apple App Store e Google Play; gestão das compras através da RevenueCat (recebe o identificador interno da conta do pai ou da mãe e os dados da compra, nunca os dados da criança).",
                 "E-mails de acesso antecipado e novidades do PetPrep: Klaviyo. Recebe o endereço de e-mail, o idioma, a página e, se escolheste uma, a raça de cada inscrição no acesso antecipado neste site. As inscrições nas novidades feitas no questionário e na calculadora ficam no nosso servidor e passam para o Klaviyo quando começarmos a enviar as novidades.",
                 "Consentimento de cookies do site: Kockica (guarda a tua escolha de consentimento).",
                 "Análise do site: Google Analytics 4, da Google Ireland Ltd., apenas com o teu consentimento; o Google Analytics 4 não guarda endereços IP.",
                 "Gestão de etiquetas do site: Google Tag Manager, da Google Ireland Ltd.; não instala cookies por si só, e as etiquetas que carrega respeitam o teu consentimento.",
                 "Vídeos incorporados: YouTube, da Google Ireland Ltd. (youtube-nocookie.com), só carregados depois de carregares em reproduzir e permitires os cookies de publicidade.",
                 "Pagamentos neste site: Stripe (Managed Payments). O vendedor é a Link, um serviço da Stripe: cobra o IVA, envia o recibo e a fatura e trata das questões de pagamento e das disputas; no teu extrato aparece LINK.COM*. Os pagamentos são processados pela Stripe Technology Europe Ltd. (Irlanda) ou outra empresa da Stripe. Para os dados que introduzes no pagamento aplica-se também a [política de privacidade da Stripe](https://stripe.com/privacy); a Stripe pode transferir dados para fora da UE com as suas próprias garantias. A conta Stripe destas vendas pertence a {distributor}, que vende em nome da {company}.",
-                "E-mails da encomenda (código do vale, ligações do kit): enviados a partir do nosso próprio servidor de correio.",
+                "E-mails da encomenda (código do vale, ligações do kit) e da conta (códigos para confirmar o e-mail e para a palavra-passe): enviados a partir do nosso próprio servidor de correio.",
+                "Transferências para fora da UE: alguns destes prestadores (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) podem também tratar dados nos Estados Unidos. Estas transferências assentam no Quadro de Privacidade de Dados UE-EUA (Data Privacy Framework), quando o prestador está certificado, e, nos restantes casos, nas cláusulas contratuais-tipo aprovadas pela Comissão Europeia. Para mais detalhes, escreve para {privacyEmail}.",
               ],
             },
             {
@@ -773,7 +777,7 @@ const pt: Dictionary = {
             {
               heading: "11. Os teus direitos",
               paragraphs: [
-                "Tens direito a aceder aos teus dados, retificá-los, exportá-los e apagá-los, a opor-te ao tratamento e a pedir a sua limitação, e a apresentar reclamação a uma autoridade de controlo – na Eslovénia, o Comissário para a Informação (Informacijski pooblaščenec). Na aplicação podes exportar todos os dados da tua família num ficheiro (Control → Account → Export my data, «Exportar os meus dados») e eliminar o perfil de um filho ou a tua conta inteira. Para tudo o resto, escreve para {privacyEmail}.",
+                "Tens direito a aceder aos teus dados, retificá-los, exportá-los e apagá-los, a opor-te ao tratamento e a pedir a sua limitação, e a apresentar reclamação a uma autoridade de controlo – na Eslovénia, o Comissário para a Informação (Informacijski pooblaščenec). Na aplicação podes exportar todos os dados da tua família num ficheiro (Control → Account → Export my data, «Exportar os meus dados») e eliminar o perfil de um filho ou a tua conta inteira. Para tudo o resto, escreve para {privacyEmail}. Tens também direito a receber os teus dados num formato de leitura automática e podes retirar qualquer consentimento a qualquer momento, sem que isso afete o tratamento anterior. Respondemos aos pedidos no prazo de um mês. Para uma conta precisamos de um nome e de um endereço de e-mail; tudo o resto é opcional. Não tomamos decisões automatizadas com efeitos jurídicos ou igualmente significativos para ti ou para o teu filho.",
               ],
             },
             {
@@ -803,7 +807,7 @@ const pt: Dictionary = {
             "Os cookies necessários mantêm o site a funcionar e memorizam a tua escolha de consentimento. Todos os outros cookies só são instalados se os permitires no banner, por categoria: funcionais (funções adicionais), analíticos (Google Analytics: que páginas são visitadas) e de publicidade (vídeos do YouTube incorporados em algumas páginas; não mostramos anúncios neste site). O Google Tag Manager não instala cookies por si só, e cada etiqueta que carrega respeita a tua escolha. Podes alterar ou retirar a tua escolha a qualquer momento.",
             "A tabela abaixo é gerada automaticamente pelo banner de consentimento a partir do que deteta neste site, por isso indica os cookies que usamos de facto.",
             "Armazenamento de sessão deste separador do navegador: quando chegas, o site guarda no armazenamento de sessão do separador (chave petprep.utm) as etiquetas utm_* da ligação por onde chegaste e o nome do anfitrião do primeiro outro site de onde vens. Não é um cookie, fica no teu navegador, é apagado quando fechas o separador e só nos é enviado se submeteres um formulário de e-mail e deres o teu consentimento, para vermos de que campanha vem a inscrição.",
-            "Armazenamento local deste navegador: quando fechas a barra ou a janela de inscrição na app, ou deixas o teu e-mail num formulário de acesso antecipado, o site regista isso no armazenamento local do teu navegador (chave petprep.prompt: a hora em que a fechaste e que foi feita uma inscrição; sem endereço de e-mail e sem identificador) para não voltar a perguntar. Não é um cookie, fica no teu navegador e nunca nos é enviado.",
+            "Armazenamento local deste navegador: quando fechas a barra ou a janela de inscrição na app, ou deixas o teu e-mail num formulário de acesso antecipado, o site regista isso no armazenamento local do teu navegador (chave petprep.prompt: a hora em que a fechaste e que foi feita uma inscrição; sem endereço de e-mail e sem identificador) para não voltar a perguntar. Não é um cookie, fica no teu navegador e nunca nos é enviado. Se escolheres uma localidade na lista de salões de tosquia, o site memoriza-a da mesma forma (chave petprep.groomerTown).",
           ],
           settings: "Alterar definições de cookies",
           fallback: "A lista de cookies carrega com o banner de consentimento. Se não a vires, permite scripts nesta página ou escreve para {privacyEmail}.",
@@ -868,8 +872,9 @@ const pt: Dictionary = {
                 "Se eliminares um animal, um filho ou a conta enquanto um desafio comprado ainda está a decorrer, a compra fica usada: não passa para outro animal e eliminar não é um reembolso. A aplicação avisa-te primeiro e pede-te confirmação.",
                 "Em petprep.si podes comprar um vale-oferta para o desafio de 12 semanas e o kit imprimível A promessa do animal (PDF). O pagamento é feito através da Stripe Managed Payments: o vendedor é a Link, um serviço da Stripe, que cobra o IVA, envia o recibo e a fatura e trata das questões de pagamento e das disputas; no teu extrato aparece LINK.COM*. Aplicam-se também as condições de pagamento mostradas no pagamento. {distributor} vende estes produtos em nome da {company}; a {company} é responsável pelo vale, pelo código, pelo kit e pelo apoio.",
                 "Vale-oferta: um vale é um desafio de 12 semanas para um animal, com qualquer espécie e raça da app. Recebes o código na página depois do pagamento e por e-mail. O vale é válido durante 12 meses a contar da compra. Um dos pais resgata-o em petprep.si, iniciando sessão na sua conta PetPrep, e depois atribui o desafio a um animal na app; é aí que começam as 12 semanas. Um desafio resgatado não expira.",
-                "Reembolso do vale: um vale não resgatado pode ser reembolsado nos 14 dias seguintes à compra; escreve para {helloEmail} com o número de encomenda do e-mail. Um vale resgatado não é reembolsado. Em alguns casos a Link pode reembolsar uma compra por iniciativa própria (até 60 dias). Depois de qualquer reembolso o código deixa de funcionar; se já tinha sido resgatado, o desafio comprado é retirado como descrito acima para os reembolsos. Os teus direitos legais de consumidor não são afetados.",
+                "Reembolso do vale: um vale não resgatado pode ser reembolsado nos 14 dias seguintes à compra; escreve para {helloEmail} com o número de encomenda do e-mail. Um vale resgatado não é reembolsado, salvo se a lei ou os termos da Link te derem esse direito. Em alguns casos a Link pode reembolsar uma compra por iniciativa própria (até 60 dias). Depois de qualquer reembolso o código deixa de funcionar; se já tinha sido resgatado, o desafio comprado é retirado como descrito acima para os reembolsos. Os teus direitos legais de consumidor não são afetados.",
                 "A promessa do animal: transferes os ficheiros PDF através das ligações da página depois do pagamento e do e-mail. Depois de um reembolso, as ligações deixam de funcionar.",
+                "Direito de livre resolução: se és consumidor na União Europeia, podes desistir de uma compra neste site (o vale ou o kit «A promessa do animal») no prazo de 14 dias, sem indicar o motivo. Escreve para {helloEmail} com o número da encomenda ou contacta o apoio ao cliente da Link. Para compras na App Store ou no Google Play, pede o reembolso à Apple ou à Google, que aí tratam dos pagamentos e reembolsos.",
                 "Usamos o e-mail do comprador apenas para enviar o código ou as ligações do kit e para apoio à encomenda (política de privacidade, secção 2).",
               ],
             },
@@ -909,13 +914,13 @@ const pt: Dictionary = {
             {
               heading: "9. Propriedade intelectual",
               paragraphs: [
-                "O PetPrep, o seu logótipo, design, software e conteúdos pertencem a {company}. Podes usar a aplicação, bem como as imagens, os vídeos e o certificado do teu animal, para uso pessoal e não comercial da tua família – por exemplo, partilhá-los com familiares.",
+                "O PetPrep, o seu logótipo, design, software e conteúdos pertencem a {company} ou aos seus licenciantes. Podes usar a aplicação, bem como as imagens, os vídeos e o certificado do teu animal, para uso pessoal e não comercial da tua família – por exemplo, partilhá-los com familiares.",
               ],
             },
             {
               heading: "10. Responsabilidade",
               paragraphs: [
-                "Trabalhamos para manter o PetPrep disponível e correto, mas o serviço é prestado tal como está; depende também de serviços de terceiros (as lojas de aplicações, o Apple Health, o Health Connect, as notificações push, o serviço de IA) que não controlamos. Na medida em que a lei o permite, não somos responsáveis por danos indiretos nem por decisões sobre comprar ou adotar um animal a sério. Nada nestes termos limita os direitos que tens enquanto consumidor ao abrigo de legislação imperativa.",
+                "Trabalhamos para manter o PetPrep disponível e correto, mas o serviço depende também de serviços de terceiros (as lojas de aplicações, o Apple Health, o Health Connect, as notificações push, o serviço de IA) que não controlamos. Na medida em que a lei o permite, não somos responsáveis por danos indiretos nem por decisões sobre comprar ou adotar um animal a sério. Nada nestes termos limita os direitos que tens enquanto consumidor ao abrigo de legislação imperativa. Respondemos pela conformidade da aplicação e dos conteúdos digitais pagos com o contrato, como exige a legislação de defesa do consumidor; se algo não funcionar como devia, escreve para {helloEmail}.",
               ],
             },
             {
@@ -933,7 +938,7 @@ const pt: Dictionary = {
             {
               heading: "13. Lei aplicável e litígios",
               paragraphs: [
-                "Estes termos regem-se pela lei da República da Eslovénia. Os consumidores podem também invocar as proteções imperativas do país onde vivem e recorrer à plataforma europeia de resolução de litígios em linha.",
+                "Estes termos regem-se pela lei da República da Eslovénia. Os consumidores podem também invocar as proteções imperativas do país onde vivem. Se algo correr mal, escreve primeiro para {helloEmail} e tentaremos resolver o problema em conjunto. Não reconhecemos nenhuma entidade de resolução extrajudicial de litígios de consumo como competente para litígios connosco. Isto não afeta o teu direito de recorrer aos tribunais.",
               ],
             },
             {

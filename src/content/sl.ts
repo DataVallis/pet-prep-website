@@ -721,6 +721,7 @@ const sl: Dictionary = {
               heading: "2. Kaj zbiramo",
               items: [
                 "Račun starša: ime (kako vas kliče družina), e-poštni naslov, geslo (shranjeno samo kot varna zgoščena vrednost), časovni pas vaše naprave in čas, ko ste sprejeli pogoje in to politiko.",
+                "Prijava z Googlom ali Applom (v aplikaciji): namesto gesla shranimo oznako računa pri Googlu ali Applu, vaš potrjeni e-poštni naslov (pri Applu je to lahko posredovalni naslov, ki skrije vašega) in ime, ki nam ga posredujeta.",
                 "Profil skrbnika (otrok ali odrasel, ki skrbi za ljubljenčka): vzdevek do 30 znakov in po želji letnica rojstva – pri odraslem je ne vpišete. Brez e-pošte, gesla, priimka ali datuma rojstva.",
                 "Naprave: model telefona (na primer „iPhone“, nikoli ime, ki ga je telefonu dal uporabnik), za obvestila pa žeton naprave, vrsta sistema in različica aplikacije.",
                 "Oskrba ljubljenčka: dejanja v simulaciji (hranjenje, voda, čiščenje, sprehodi), dnevno število korakov (ali potiskov invalidskega vozička v prilagojenem načinu – glejte točki 3 in 4), ocene in poročila.",
@@ -735,6 +736,8 @@ const sl: Dictionary = {
                 "»Kje ste izvedeli za PetPrep?« (aplikacija): neobvezno vprašanje ob registraciji ali enkrat pozneje na nadzorni plošči. Shranimo izbrani odgovor (na primer prijatelji ali družina, Instagram, šola ali vrtec, iskalnik), pri »Drugo« ali »Oglas« kratek zapis do 60 znakov ter čas odgovora. Sprašujemo samo starše.",
                 "Odpiranja nadzorne plošče (aplikacija): ko starš odpre nadzorno ploščo, zapišemo čas in povod (zagon aplikacije, vrnitev vanjo ali dotik obvestila), največ enkrat na 30 minut. Tako vidimo, ali starši PetPrep med izzivom res uporabljajo. Zapisi ne vsebujejo podatkov o otroku in se samodejno izbrišejo po 400 dneh.",
                 "»Dobili smo pravo žival« (aplikacija, v pripravi): če ta del odprete, zapišemo, kdaj ste ga odprli prvič in kdaj nazadnje. Če odgovorite, shranimo izbrano ceno (samo brezplačno, 2,99 € ali 5,99 € na mesec) in samo, če označite »Obvestite me, ko bo na voljo«, e-naslov za obvestilo. Tam ničesar ne prodajamo. Obvestilo lahko kadar koli prekličete na istem mestu v aplikaciji.",
+                "Nakupi v aplikaciji: iz trgovine prek storitve RevenueCat prejmemo podatek, kateri izdelek je bil kupljen in v kateri trgovini, številko transakcije, čas nakupa ali vračila ter interno oznako računa starša. Podatkov o kartici nikoli ne prejmemo.",
+                "Strežniški dnevniki: ko se aplikacija ali ta stran poveže z našim strežnikom, ta zapiše naslov IP, čas, zahtevani naslov ter vrsto aplikacije ali brskalnika. To uporabljamo samo za varnost in odpravljanje napak; hranijo se le najnovejši zapisi, starejši se samodejno prepišejo.",
               ],
             },
             {
@@ -751,7 +754,7 @@ const sl: Dictionary = {
             {
               heading: "4. Prilagojen način (potiski invalidskega vozička)",
               paragraphs: [
-                "Prilagojen način je namenjen otrokom, ki uporabljajo invalidski voziček: sprehod takrat šteje potiske vozička namesto korakov. V aplikacijo pride z naslednjo posodobitvijo; spodaj opisujemo, katere podatke obdelamo, če ga starš vklopi.",
+                "Prilagojen način je namenjen otrokom, ki uporabljajo invalidski voziček: sprehod takrat šteje potiske vozička namesto korakov. Starš ga vklopi v aplikaciji; spodaj opisujemo, katere podatke obdelamo v tem primeru.",
                 "Če starš prilagojen način pri otroku vklopi, shranimo samo podatek, da je vklopljen. Razloga, diagnoze ali zdravstvenega stanja ne sprašujemo in ne shranjujemo.",
                 "Ko je način vklopljen, aplikacija na otrokovem telefonu namesto korakov bere samo potiske invalidskega vozička – iz aplikacije Apple Zdravje (zapiše jih Apple Watch), z ločenim dovoljenjem samo za branje. Na Androidu aplikacija potiskov ne bere; namesto tega minute sprehoda vpiše starš. Senzorja gibanja takrat ne uporablja. Na strežnik gre samo današnje število potiskov; pri dnevu zapišemo, da gre za potiske.",
                 "Starš lahko za otroka v prilagojenem načinu vpiše minute sprehoda (samo za danes). Shranimo datum, število minut in kateri starš je sprehod vpisal.",
@@ -807,14 +810,15 @@ const sl: Dictionary = {
                 "Gostovanje: Hetzner Online (strežniki v EU).",
                 "Ustvarjanje AI slik in videov: fal.ai (prejme samo opis ljubljenčka).",
                 "Potisna obvestila: Apple Push Notification service in Firebase Cloud Messaging prek Expo; naslov obvestila je lahko ime ljubljenčka, če ste mu ga dali, imena otroka pa obvestila nikoli ne vsebujejo.",
-                "Nakupi: Apple App Store in Google Play; upravljanje nakupov prek RevenueCat, ko bodo nakupi na voljo.",
+                "Nakupi: Apple App Store in Google Play; upravljanje nakupov prek storitve RevenueCat (prejme interno oznako računa starša in podatke o nakupu, nikoli podatkov otroka).",
                 "E-pošta za zgodnji dostop in novice PetPrep: Klaviyo. Prejme e-poštni naslov, jezik, stran in pasmo, če ste jo izbrali, vsake prijave na zgodnji dostop na tej spletni strani. Prijave na novice iz kviza in kalkulatorja ostanejo na našem strežniku; v Klaviyo jih prenesemo, ko začnemo pošiljati novice.",
                 "Privolitev za piškotke na spletni strani: Kockica (shrani vašo izbiro).",
                 "Analitika spletne strani: Google Analytics 4 podjetja Google Ireland Ltd., samo z vašo privolitvijo; Google Analytics 4 ne shranjuje naslovov IP.",
                 "Upravljanje oznak na spletni strani: Google Tag Manager podjetja Google Ireland Ltd.; sam ne nastavlja piškotkov, oznake, ki jih naloži, pa upoštevajo vašo privolitev.",
                 "Vdelani videi: YouTube podjetja Google Ireland Ltd. (youtube-nocookie.com), naložijo se šele, ko kliknete predvajanje in dovolite oglaševalske piškotke.",
                 "Plačila na tej spletni strani: Stripe (Managed Payments). Prodajalec je Link, storitev Stripa: obračuna DDV, pošlje potrdilo in račun ter rešuje vprašanja o plačilu in spore; na izpisku vidite LINK.COM*. Plačila obdela Stripe Technology Europe Ltd. (Irska) ali druga družba Stripe. Za podatke, ki jih vpišete v blagajni, velja tudi [Stripova politika zasebnosti](https://stripe.com/privacy); Stripe lahko podatke prenese izven EU z lastnimi zaščitnimi ukrepi. Račun Stripe za to prodajo ima {distributor}, ki prodaja v imenu {company}.",
-                "E-pošta o naročilu (koda bona, povezave do kompleta): pošljemo jo z lastnega poštnega strežnika.",
+                "E-pošta o naročilu (koda bona, povezave do kompleta) in o računu (kode za potrditev e-naslova in geslo): pošljemo jo z lastnega poštnega strežnika.",
+                "Prenosi zunaj EU: nekateri od teh ponudnikov (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) lahko podatke obdelujejo tudi v ZDA. Prenos temelji na okviru za varstvo podatkov med EU in ZDA (Data Privacy Framework), če je ponudnik vanj vključen, sicer pa na standardnih pogodbenih določilih, ki jih je odobrila Evropska komisija. Za podrobnosti pišite na {privacyEmail}.",
               ],
             },
             {
@@ -827,7 +831,7 @@ const sl: Dictionary = {
             {
               heading: "11. Vaše pravice",
               paragraphs: [
-                "Imate pravico do dostopa, popravka, izvoza in izbrisa podatkov, do ugovora in omejitve obdelave ter do pritožbe pri nadzornem organu – v Sloveniji je to Informacijski pooblaščenec. V aplikaciji lahko vse podatke družine izvozite v datoteko (Nadzor → Račun → Izvozi moje podatke) ter izbrišete profil otroka ali celoten račun. Za vse drugo pišite na {privacyEmail}.",
+                "Imate pravico do dostopa, popravka, izvoza in izbrisa podatkov, do ugovora in omejitve obdelave ter do pritožbe pri nadzornem organu – v Sloveniji je to Informacijski pooblaščenec. V aplikaciji lahko vse podatke družine izvozite v datoteko (Nadzor → Račun → Izvozi moje podatke) ter izbrišete profil otroka ali celoten račun. Za vse drugo pišite na {privacyEmail}. Imate tudi pravico, da svoje podatke prejmete v strojno berljivi obliki, vsako privolitev pa lahko kadar koli prekličete; to ne vpliva na obdelavo pred preklicem. Na zahteve odgovorimo v enem mesecu. Za račun potrebujemo ime in e-poštni naslov, vse drugo je prostovoljno. Ne sprejemamo avtomatiziranih odločitev, ki bi imele za vas ali otroka pravne ali podobno pomembne učinke.",
               ],
             },
             {
@@ -857,7 +861,7 @@ const sl: Dictionary = {
             "Nujni piškotki skrbijo za delovanje strani in si zapomnijo vašo izbiro glede piškotkov. Vse druge piškotke nastavimo samo, če jih dovolite v pasici, po kategorijah: funkcionalni (dodatne funkcije), analitični (Google Analytics: katere strani obiskovalci odpirajo) in oglaševalski (videi z YouTuba, vdelani na nekaterih straneh; oglasov na tej spletni strani ne prikazujemo). Google Tag Manager sam ne nastavlja piškotkov, vsaka oznaka, ki jo naloži, pa upošteva vašo izbiro. Izbiro lahko kadar koli spremenite ali prekličete.",
             "Spodnjo tabelo samodejno ustvari pasica za privolitev glede na to, kar zazna na tej spletni strani, zato prikazuje piškotke, ki jih dejansko uporabljamo.",
             "Seansko shranjevanje zavihka brskalnika: ob prihodu si spletna stran v seanskem pomnilniku zavihka (ključ petprep.utm) zapomni oznake utm_* povezave, po kateri ste prišli, in ime gostitelja prve druge spletne strani, od koder ste prišli. To ni piškotek, ostane v vašem brskalniku, se izbriše, ko zaprete zavihek, in nam ga pošljete samo, če oddate obrazec z e-naslovom in date privolitev, da vidimo, iz katere akcije je prijava.",
-            "Lokalna shramba brskalnika: ko zaprete vrstico ali okno za prijavo na aplikacijo ali oddate e-naslov v obrazcu za zgodnji dostop, si spletna stran to zapiše v lokalno shrambo vašega brskalnika (ključ petprep.prompt: čas zaprtja in podatek, da je bila prijava oddana; brez e-naslova in brez identifikatorja), da vas ne sprašuje znova. To ni piškotek, ostane v vašem brskalniku in se nam nikoli ne pošlje.",
+            "Lokalna shramba brskalnika: ko zaprete vrstico ali okno za prijavo na aplikacijo ali oddate e-naslov v obrazcu za zgodnji dostop, si spletna stran to zapiše v lokalno shrambo vašega brskalnika (ključ petprep.prompt: čas zaprtja in podatek, da je bila prijava oddana; brez e-naslova in brez identifikatorja), da vas ne sprašuje znova. To ni piškotek, ostane v vašem brskalniku in se nam nikoli ne pošlje. Če v seznamu salonov za nego izberete kraj, si ga stran zapomni na enak način (ključ petprep.groomerTown).",
           ],
           settings: "Spremeni nastavitve piškotkov",
           fallback: "Seznam piškotkov se naloži skupaj s pasico za piškotke. Če ga ne vidite, dovolite skripte na tej strani ali pišite na {privacyEmail}.",
@@ -922,8 +926,9 @@ const sl: Dictionary = {
                 "Če izbrišete ljubljenčka, otroka ali račun, pri katerem je kupljen izziv še v teku, ostane nakup porabljen: ne prenese se na drugega ljubljenčka in izbris ne pomeni vračila kupnine. Aplikacija vas na to prej opozori in zahteva potrditev.",
                 "Na petprep.si lahko kupite darilni bon za 12-tedenski izziv in natisljiv komplet Obljuba o ljubljenčku (PDF). Plačilo poteka prek Stripe Managed Payments: prodajalec je Link, storitev Stripa, ki obračuna DDV, pošlje potrdilo in račun ter rešuje vprašanja o plačilu in spore; na izpisku vidite LINK.COM*. Veljajo tudi plačilni pogoji, prikazani v blagajni. Te izdelke v imenu {company} prodaja {distributor}; za bon, kodo, komplet in podporo odgovarja {company}.",
                 "Darilni bon: en bon je en 12-tedenski izziv za enega ljubljenčka, s katero koli vrsto in pasmo v aplikaciji. Kodo dobite na strani po plačilu in po e-pošti. Bon velja 12 mesecev od nakupa. Starš ga unovči na petprep.si s prijavo v svoj račun PetPrep in nato izziv v aplikaciji dodeli ljubljenčku; takrat začne teči 12 tednov. Unovčen izziv ne poteče.",
-                "Vračilo bona: neunovčen bon lahko vrnemo v 14 dneh od nakupa; pišite na {helloEmail} s številko naročila iz e-pošte. Unovčenega bona ne vračamo. Link lahko v nekaterih primerih nakup vrne sam (v 60 dneh). Po vsakem vračilu koda ne deluje več; če je bila že unovčena, se kupljen izziv odvzame, kot je zgoraj opisano za vračila. Vaše zakonske pravice potrošnika ostanejo nespremenjene.",
+                "Vračilo bona: neunovčen bon lahko vrnemo v 14 dneh od nakupa; pišite na {helloEmail} s številko naročila iz e-pošte. Unovčenega bona ne vračamo, razen če vam to pravico daje zakon ali pogoji storitve Link. Link lahko v nekaterih primerih nakup vrne sam (v 60 dneh). Po vsakem vračilu koda ne deluje več; če je bila že unovčena, se kupljen izziv odvzame, kot je zgoraj opisano za vračila. Vaše zakonske pravice potrošnika ostanejo nespremenjene.",
                 "Obljuba o ljubljenčku: datoteke PDF prenesete prek povezav na strani po plačilu in v e-pošti. Po vračilu kupnine povezave ne delujejo več.",
+                "Pravica do odstopa: če ste potrošnik v Evropski uniji, lahko od nakupa na tej spletni strani (darilni bon ali komplet Obljuba o ljubljenčku) odstopite v 14 dneh brez navedbe razloga. Pišite na {helloEmail} s številko naročila ali se obrnite na podporo storitve Link. Pri nakupih v App Store ali Google Play vračilo zahtevajte pri Applu ali Googlu, ki tam vodita plačila in vračila.",
                 "E-naslov kupca uporabimo samo za pošiljanje kode ali povezav do kompleta in za podporo pri naročilu (politika zasebnosti, točka 2).",
               ],
             },
@@ -963,13 +968,13 @@ const sl: Dictionary = {
             {
               heading: "9. Intelektualna lastnina",
               paragraphs: [
-                "PetPrep, njegov logotip, oblikovanje, programska oprema in vsebina pripadajo podjetju {company}. Aplikacijo ter slike, videe in certifikat svojega ljubljenčka lahko uporabljate za osebno, nekomercialno rabo svoje družine, na primer jih delite s sorodniki.",
+                "PetPrep, njegov logotip, oblikovanje, programska oprema in vsebina pripadajo podjetju {company} ali njegovim dajalcem licenc. Aplikacijo ter slike, videe in certifikat svojega ljubljenčka lahko uporabljate za osebno, nekomercialno rabo svoje družine, na primer jih delite s sorodniki.",
               ],
             },
             {
               heading: "10. Odgovornost",
               paragraphs: [
-                "Trudimo se, da je PetPrep dosegljiv in točen, vendar je storitev na voljo takšna, kot je; opira se tudi na storitve drugih (trgovine, Apple Zdravje, Health Connect, potisna obvestila, AI storitev), na katere nimamo vpliva. V obsegu, ki ga dovoljuje zakon, ne odgovarjamo za posredno škodo ali za odločitve o nakupu ali posvojitvi pravega ljubljenčka. Nič v teh pogojih ne omejuje pravic, ki jih imate kot potrošnik po prisilnih predpisih.",
+                "Trudimo se, da je PetPrep dosegljiv in točen, vendar se opira tudi na storitve drugih (trgovine, Apple Zdravje, Health Connect, potisna obvestila, AI storitev), na katere nimamo vpliva. V obsegu, ki ga dovoljuje zakon, ne odgovarjamo za posredno škodo ali za odločitve o nakupu ali posvojitvi pravega ljubljenčka. Nič v teh pogojih ne omejuje pravic, ki jih imate kot potrošnik po prisilnih predpisih. Za skladnost aplikacije in plačljivih digitalnih vsebin s pogodbo odgovarjamo, kot določajo predpisi o varstvu potrošnikov; če kaj ne deluje, kot bi moralo, pišite na {helloEmail}.",
               ],
             },
             {
@@ -987,7 +992,7 @@ const sl: Dictionary = {
             {
               heading: "13. Pravo in spori",
               paragraphs: [
-                "Za te pogoje velja pravo Republike Slovenije. Potrošniki se lahko sklicujejo tudi na prisilne predpise države, v kateri živijo, in uporabijo evropsko platformo za spletno reševanje sporov.",
+                "Za te pogoje velja pravo Republike Slovenije. Potrošniki se lahko sklicujejo tudi na prisilne predpise države, v kateri živijo. Če je kaj narobe, najprej pišite na {helloEmail} in poskusili bomo težavo rešiti skupaj. Nobenega izvajalca izvensodnega reševanja potrošniških sporov ne priznavamo kot pristojnega za reševanje potrošniškega spora z nami. To ne vpliva na vašo pravico do sodnega varstva.",
               ],
             },
             {

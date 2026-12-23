@@ -667,6 +667,7 @@ const pl: Dictionary = {
               heading: "2. Jakie dane zbieramy",
               items: [
                 "Konto rodzica: imię (tak, jak nazywa cię rodzina), adres e-mail, hasło (przechowywane wyłącznie jako bezpieczny skrót), strefa czasowa twojego urządzenia oraz czas zaakceptowania regulaminu i niniejszej polityki.",
+                "Logowanie przez Google lub Apple (w aplikacji): zamiast hasła przechowujemy identyfikator konta Google lub Apple, twój potwierdzony adres e-mail (w przypadku Apple może to być adres przekazujący, który ukrywa twój) oraz imię, które nam przekazują.",
                 "Profil opiekuna (dziecka lub osoby dorosłej, która opiekuje się zwierzęciem): pseudonim o długości do 30 znaków i opcjonalnie rok urodzenia – w przypadku osoby dorosłej pozostawiony pusty. Bez e-maila, hasła, nazwiska i daty urodzenia.",
                 "Urządzenia: model telefonu (na przykład „iPhone”, nigdy nazwa nadana telefonowi przez użytkownika), a na potrzeby powiadomień token push, platforma i wersja aplikacji.",
                 "Aktywność opiekuńcza: czynności w symulacji (karmienie, woda, sprzątanie, spacery), dzienne sumy kroków (lub w trybie dostosowanym sumy pchnięć wózka – zob. sekcje 3 i 4), wyniki i raporty.",
@@ -681,6 +682,8 @@ const pl: Dictionary = {
                 "„Skąd znasz PetPrep?” (aplikacja): dobrowolne pytanie przy rejestracji albo jeden raz później w panelu rodzica. Zapisujemy wybraną odpowiedź (na przykład znajomi lub rodzina, Instagram, szkoła lub przedszkole, wyszukiwarka), krótką notatkę do 60 znaków tylko przy „Inne” lub „Reklama” oraz czas odpowiedzi. Pytamy wyłącznie rodziców.",
                 "Otwarcia panelu (aplikacja): gdy rodzic otwiera panel rodzica, zapisujemy czas i to, co go otworzyło (uruchomienie aplikacji, powrót do niej lub dotknięcie powiadomienia), najwyżej raz na 30 minut. Dzięki temu widzimy, czy rodzice naprawdę korzystają z PetPrep w trakcie wyzwania. Zapisy nie zawierają danych dziecka i są automatycznie usuwane po 400 dniach.",
                 "„Mamy prawdziwe zwierzę” (aplikacja, w przygotowaniu): jeśli otworzysz tę część, zapisujemy, kiedy ją otwarto po raz pierwszy i ostatni. Jeśli odpowiesz, zapisujemy wybraną cenę (tylko za darmo, 2,99 € lub 5,99 € miesięcznie) i — tylko jeśli zaznaczysz „Powiadom mnie, gdy będzie dostępne” — adres e-mail do powiadomienia. Niczego tam nie sprzedajemy. Powiadomienie możesz w każdej chwili wycofać w tym samym miejscu aplikacji.",
+                "Zakupy w aplikacji: ze sklepu, za pośrednictwem RevenueCat, otrzymujemy informację, jaki produkt i w którym sklepie kupiono, numer transakcji, czas zakupu lub zwrotu oraz wewnętrzny identyfikator konta rodzica. Nigdy nie otrzymujemy danych karty.",
+                "Dzienniki serwera: gdy aplikacja lub ta strona łączy się z naszym serwerem, zapisuje on adres IP, czas, żądany adres oraz rodzaj aplikacji lub przeglądarki. Używamy tego wyłącznie do celów bezpieczeństwa i usuwania błędów; przechowywane są tylko najnowsze wpisy, starsze są automatycznie nadpisywane.",
               ],
             },
             {
@@ -697,7 +700,7 @@ const pl: Dictionary = {
             {
               heading: "4. Tryb dostosowany (pchnięcia wózka)",
               paragraphs: [
-                "Tryb dostosowany jest przeznaczony dla dzieci poruszających się na wózku: spacer liczy wtedy pchnięcia wózka zamiast kroków. Pojawi się w aplikacji z następną aktualizacją; poniżej opisujemy, jakie dane przetwarzamy, jeśli rodzic go włączy.",
+                "Tryb dostosowany jest przeznaczony dla dzieci poruszających się na wózku: spacer liczy wtedy pchnięcia wózka zamiast kroków. Rodzic włącza go w aplikacji; poniżej opisujemy, jakie dane wtedy przetwarzamy.",
                 "Jeśli rodzic włączy tryb dostosowany dla dziecka, przechowujemy wyłącznie informację, że jest włączony. Nie pytamy o powód, diagnozę ani stan zdrowia i ich nie przechowujemy.",
                 "Gdy tryb jest włączony, aplikacja na telefonie dziecka odczytuje zamiast kroków wyłącznie pchnięcia wózka – z Apple Health (rejestrowane przez Apple Watch), na podstawie osobnego uprawnienia tylko do odczytu. Na Androidzie aplikacja nie odczytuje pchnięć; zamiast tego rodzic wpisuje minuty spaceru. Nie korzysta wtedy z czujnika ruchu. Na nasz serwer trafia wyłącznie dzisiejsza liczba pchnięć; przy danym dniu zaznaczamy, że liczone są pchnięcia.",
                 "Rodzic może wpisać minuty spaceru dziecka w trybie dostosowanym (tylko za dzisiejszy dzień). Przechowujemy datę, liczbę minut i informację, który rodzic wpisał spacer.",
@@ -753,14 +756,15 @@ const pl: Dictionary = {
                 "Hosting: Hetzner Online (serwery w UE).",
                 "Generowanie obrazów i filmów AI: fal.ai (otrzymuje wyłącznie opis zwierzęcia).",
                 "Powiadomienia push: Apple Push Notification service i Firebase Cloud Messaging za pośrednictwem Expo; tytułem powiadomienia może być imię zwierzęcia, jeśli zostało mu nadane, ale powiadomienia nigdy nie zawierają imienia dziecka.",
-                "Zakupy: Apple App Store i Google Play; zarządzanie zakupami przez RevenueCat, gdy zakupy zostaną uruchomione.",
+                "Zakupy: Apple App Store i Google Play; zarządzanie zakupami przez RevenueCat (otrzymuje wewnętrzny identyfikator konta rodzica i dane o zakupie, nigdy dane dziecka).",
                 "E-maile o wczesnym dostępie i nowościach PetPrep: Klaviyo. Otrzymuje adres e-mail, język, stronę i, jeśli została wybrana, rasę z każdego zapisu na wczesny dostęp na tej stronie. Zapisy na nowości z quizu i kalkulatora zostają na naszym serwerze i trafią do Klaviyo, gdy zaczniemy wysyłać nowości.",
                 "Zgoda na pliki cookie na stronie: Kockica (przechowuje twój wybór dotyczący zgody).",
                 "Analityka strony: Google Analytics 4 od Google Ireland Ltd., wyłącznie za twoją zgodą; Google Analytics 4 nie przechowuje adresów IP.",
                 "Zarządzanie tagami na stronie: Google Tag Manager od Google Ireland Ltd.; sam nie ustawia plików cookie, a ładowane przez niego tagi respektują twoją zgodę.",
                 "Osadzone filmy: YouTube od Google Ireland Ltd. (youtube-nocookie.com), ładowane dopiero po naciśnięciu odtwarzania i zgodzie na reklamowe pliki cookie.",
                 "Płatności w tym serwisie: Stripe (Managed Payments). Sprzedawcą jest Link, usługa Stripe: nalicza VAT, wysyła potwierdzenie i fakturę oraz obsługuje pytania o płatności i spory; na wyciągu widzisz LINK.COM*. Płatności przetwarza Stripe Technology Europe Ltd. (Irlandia) lub inna spółka Stripe. Do danych wpisanych przy płatności ma zastosowanie także [polityka prywatności Stripe](https://stripe.com/privacy); Stripe może przekazywać dane poza UE z własnymi zabezpieczeniami. Konto Stripe dla tej sprzedaży należy do {distributor}, który sprzedaje w imieniu {company}.",
-                "E-maile dotyczące zamówienia (kod bonu, linki do zestawu): wysyłane z naszego własnego serwera pocztowego.",
+                "E-maile dotyczące zamówienia (kod bonu, linki do zestawu) i konta (kody do potwierdzenia adresu e-mail i do hasła): wysyłane z naszego własnego serwera pocztowego.",
+                "Przekazywanie danych poza UE: niektórzy z tych dostawców (Apple, Google, Expo, RevenueCat, Klaviyo, Stripe) mogą przetwarzać dane także w Stanach Zjednoczonych. Podstawą jest wtedy unijno-amerykańskie porozumienie o ochronie danych (Data Privacy Framework), jeśli dostawca ma certyfikat, a w pozostałych przypadkach standardowe klauzule umowne zatwierdzone przez Komisję Europejską. Aby poznać szczegóły, napisz na {privacyEmail}.",
               ],
             },
             {
@@ -773,7 +777,7 @@ const pl: Dictionary = {
             {
               heading: "11. Twoje prawa",
               paragraphs: [
-                "Masz prawo dostępu do swoich danych, ich sprostowania, eksportu i usunięcia, prawo do sprzeciwu wobec przetwarzania i do jego ograniczenia oraz prawo do wniesienia skargi do organu nadzorczego – w Słowenii jest to Komisarz ds. Informacji (Informacijski pooblaščenec). W aplikacji możesz wyeksportować wszystkie dane swojej rodziny do pliku (Zarządzanie → Konto → Eksportuj moje dane) oraz usunąć profil dziecka lub całe konto. W pozostałych sprawach napisz na {privacyEmail}.",
+                "Masz prawo dostępu do swoich danych, ich sprostowania, eksportu i usunięcia, prawo do sprzeciwu wobec przetwarzania i do jego ograniczenia oraz prawo do wniesienia skargi do organu nadzorczego – w Słowenii jest to Komisarz ds. Informacji (Informacijski pooblaščenec). W aplikacji możesz wyeksportować wszystkie dane swojej rodziny do pliku (Zarządzanie → Konto → Eksportuj moje dane) oraz usunąć profil dziecka lub całe konto. W pozostałych sprawach napisz na {privacyEmail}. Masz także prawo otrzymać swoje dane w formacie nadającym się do odczytu maszynowego, a każdą zgodę możesz wycofać w dowolnym momencie; nie wpływa to na przetwarzanie przed jej wycofaniem. Na wnioski odpowiadamy w ciągu miesiąca. Do założenia konta potrzebne są imię i adres e-mail, reszta jest dobrowolna. Nie podejmujemy zautomatyzowanych decyzji, które wywoływałyby skutki prawne lub podobnie istotne dla ciebie lub twojego dziecka.",
               ],
             },
             {
@@ -803,7 +807,7 @@ const pl: Dictionary = {
             "Niezbędne pliki cookie zapewniają działanie strony i zapamiętują twój wybór dotyczący zgody. Wszystkie inne pliki cookie są ustawiane tylko wtedy, gdy pozwolisz na to w banerze, według kategorii: funkcjonalne (dodatkowe funkcje), analityczne (Google Analytics: które strony są odwiedzane) i reklamowe (filmy z YouTube osadzone na niektórych stronach; na tej stronie nie wyświetlamy reklam). Sam Google Tag Manager nie ustawia plików cookie, a każdy tag, który ładuje, respektuje twój wybór. Swój wybór możesz w każdej chwili zmienić lub wycofać.",
             "Poniższą tabelę automatycznie tworzy baner zgody na podstawie tego, co wykrywa na tej stronie, więc pokazuje pliki cookie, których faktycznie używamy.",
             "Pamięć sesji tej karty przeglądarki: gdy wchodzisz na stronę, zapamiętuje ona w pamięci sesji karty (klucz petprep.utm) znaczniki utm_* linku, przez który trafiasz na stronę, oraz nazwę hosta pierwszej innej strony, z której na nią trafiasz. To nie jest plik cookie, zostaje w twojej przeglądarce, jest usuwana po zamknięciu karty i trafia do nas tylko wtedy, gdy wyślesz formularz z adresem e-mail i wyrazisz zgodę, abyśmy widzieli, z której kampanii pochodzi zapis.",
-            "Pamięć lokalna tej przeglądarki: gdy zamykasz pasek lub okno zapisu do aplikacji albo zostawiasz e-mail w formularzu wczesnego dostępu, strona zapisuje to w pamięci lokalnej twojej przeglądarki (klucz petprep.prompt: czas zamknięcia oraz informacja, że dokonano zapisu; bez adresu e-mail i bez identyfikatora), żeby nie pytać ponownie. To nie jest plik cookie, zostaje w twojej przeglądarce i nigdy do nas nie trafia.",
+            "Pamięć lokalna tej przeglądarki: gdy zamykasz pasek lub okno zapisu do aplikacji albo zostawiasz e-mail w formularzu wczesnego dostępu, strona zapisuje to w pamięci lokalnej twojej przeglądarki (klucz petprep.prompt: czas zamknięcia oraz informacja, że dokonano zapisu; bez adresu e-mail i bez identyfikatora), żeby nie pytać ponownie. To nie jest plik cookie, zostaje w twojej przeglądarce i nigdy do nas nie trafia. Jeśli wybierzesz miejscowość na liście salonów pielęgnacji, strona zapamięta ją w ten sam sposób (klucz petprep.groomerTown).",
           ],
           settings: "Zmień ustawienia plików cookie",
           fallback: "Lista plików cookie wczytuje się razem z banerem zgody. Jeśli jej nie widzisz, zezwól na skrypty na tej stronie albo napisz na {privacyEmail}.",
@@ -868,8 +872,9 @@ const pl: Dictionary = {
                 "Jeśli usuniesz zwierzę, dziecko lub konto, gdy kupione wyzwanie wciąż trwa, zakup pozostaje wykorzystany: nie przechodzi na inne zwierzę, a usunięcie nie jest zwrotem. Aplikacja najpierw cię ostrzega i prosi o potwierdzenie.",
                 "Na petprep.si możesz kupić bon podarunkowy na 12-tygodniowe wyzwanie oraz zestaw do druku Obietnica dla zwierzaka (PDF). Płatność odbywa się przez Stripe Managed Payments: sprzedawcą jest Link, usługa Stripe, która nalicza VAT, wysyła potwierdzenie i fakturę oraz obsługuje pytania o płatności i spory; na wyciągu widzisz LINK.COM*. Obowiązują też warunki płatności pokazane przy płatności. {distributor} sprzedaje te produkty w imieniu {company}; za bon, kod, zestaw i pomoc odpowiada {company}.",
                 "Bon podarunkowy: jeden bon to jedno 12-tygodniowe wyzwanie dla jednego zwierzęcia, z dowolnym gatunkiem i rasą w aplikacji. Kod otrzymujesz na stronie po płatności i e-mailem. Bon jest ważny 12 miesięcy od zakupu. Rodzic realizuje go na petprep.si, logując się na swoje konto PetPrep, a potem przypisuje wyzwanie zwierzęciu w aplikacji; wtedy zaczyna się 12 tygodni. Zrealizowane wyzwanie nie wygasa.",
-                "Zwrot bonu: niezrealizowany bon można zwrócić w ciągu 14 dni od zakupu; napisz na {helloEmail}, podając numer zamówienia z e-maila. Zrealizowany bon nie podlega zwrotowi. W niektórych przypadkach Link może sam zwrócić pieniądze za zakup (w ciągu 60 dni). Po każdym zwrocie kod przestaje działać; jeśli został już zrealizowany, kupione wyzwanie zostaje cofnięte tak, jak opisano wyżej dla zwrotów. Twoje ustawowe prawa konsumenta pozostają bez zmian.",
+                "Zwrot bonu: niezrealizowany bon można zwrócić w ciągu 14 dni od zakupu; napisz na {helloEmail}, podając numer zamówienia z e-maila. Zrealizowany bon nie podlega zwrotowi, chyba że prawo lub warunki Link dają ci takie uprawnienie. W niektórych przypadkach Link może sam zwrócić pieniądze za zakup (w ciągu 60 dni). Po każdym zwrocie kod przestaje działać; jeśli został już zrealizowany, kupione wyzwanie zostaje cofnięte tak, jak opisano wyżej dla zwrotów. Twoje ustawowe prawa konsumenta pozostają bez zmian.",
                 "Obietnica dla zwierzaka: pliki PDF pobierasz z linków na stronie po płatności i w e-mailu. Po zwrocie pieniędzy linki przestają działać.",
+                "Prawo odstąpienia: jeśli jesteś konsumentem w Unii Europejskiej, możesz odstąpić od zakupu na tej stronie (bonu lub zestawu „Obietnica dla zwierzaka”) w ciągu 14 dni bez podania przyczyny. Napisz na {helloEmail}, podając numer zamówienia, albo skontaktuj się z obsługą klienta Link. W przypadku zakupów w App Store lub Google Play o zwrot poproś Apple lub Google, które obsługują tam płatności i zwroty.",
                 "Adresu e-mail kupującego używamy tylko do wysłania kodu lub linków do zestawu i do pomocy przy zamówieniu (polityka prywatności, punkt 2).",
               ],
             },
@@ -909,13 +914,13 @@ const pl: Dictionary = {
             {
               heading: "9. Własność intelektualna",
               paragraphs: [
-                "PetPrep, jego logo, projekt, oprogramowanie i treści należą do {company}. Aplikacji oraz obrazów, filmów i certyfikatu swojego zwierzęcia możesz używać do osobistego, niekomercyjnego użytku twojej rodziny – na przykład udostępniając je krewnym.",
+                "PetPrep, jego logo, projekt, oprogramowanie i treści należą do {company} lub jej licencjodawców. Aplikacji oraz obrazów, filmów i certyfikatu swojego zwierzęcia możesz używać do osobistego, niekomercyjnego użytku twojej rodziny – na przykład udostępniając je krewnym.",
               ],
             },
             {
               heading: "10. Odpowiedzialność",
               paragraphs: [
-                "Dokładamy starań, aby PetPrep był dostępny i rzetelny, ale usługa jest świadczona w takim stanie, w jakim jest; opiera się też na usługach innych podmiotów (sklepy z aplikacjami, Apple Health, Health Connect, powiadomienia push, usługa AI), na które nie mamy wpływu. W zakresie dozwolonym przez prawo nie odpowiadamy za szkody pośrednie ani za decyzje o kupnie lub adopcji prawdziwego zwierzęcia. Żadne postanowienie niniejszego regulaminu nie ogranicza praw przysługujących ci jako konsumentowi na mocy bezwzględnie obowiązujących przepisów.",
+                "Dokładamy starań, aby PetPrep był dostępny i rzetelny, ale usługa opiera się też na usługach innych podmiotów (sklepy z aplikacjami, Apple Health, Health Connect, powiadomienia push, usługa AI), na które nie mamy wpływu. W zakresie dozwolonym przez prawo nie odpowiadamy za szkody pośrednie ani za decyzje o kupnie lub adopcji prawdziwego zwierzęcia. Żadne postanowienie niniejszego regulaminu nie ogranicza praw przysługujących ci jako konsumentowi na mocy bezwzględnie obowiązujących przepisów. Odpowiadamy za zgodność aplikacji i płatnych treści cyfrowych z umową, zgodnie z prawem konsumenckim; jeśli coś nie działa tak, jak powinno, napisz na {helloEmail}.",
               ],
             },
             {
@@ -933,7 +938,7 @@ const pl: Dictionary = {
             {
               heading: "13. Prawo właściwe i spory",
               paragraphs: [
-                "Niniejszy regulamin podlega prawu Republiki Słowenii. Konsumenci mogą również korzystać z bezwzględnie obowiązującej ochrony kraju, w którym mieszkają, oraz z unijnej platformy internetowego rozstrzygania sporów (ODR).",
+                "Niniejszy regulamin podlega prawu Republiki Słowenii. Konsumenci mogą również korzystać z bezwzględnie obowiązującej ochrony kraju, w którym mieszkają. Jeśli coś jest nie tak, najpierw napisz na {helloEmail}, a spróbujemy wspólnie rozwiązać problem. Nie uznajemy żadnego podmiotu zajmującego się pozasądowym rozwiązywaniem sporów konsumenckich za właściwy do rozstrzygania sporów z nami. Nie wpływa to na twoje prawo do drogi sądowej.",
               ],
             },
             {
