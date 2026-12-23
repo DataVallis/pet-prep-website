@@ -103,6 +103,8 @@ export const site = {
   gaMeasurementId: "G-CGSBN9N46F",
   /** Google Tag Manager container (David 2026-11-05). */
   gtmId: "GTM-5JBNQD93",
+  /** Meta Pixel "PetPrep" (David 2026-12-23), only after consent to advertising cookies (src/components/MetaPixel.tsx). */
+  metaPixelId: "1829458071499090",
   price: { challenge: 49.99, currency: "EUR", weeks: 12 },
 } as const;
 

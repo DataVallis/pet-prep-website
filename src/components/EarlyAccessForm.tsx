@@ -8,6 +8,7 @@ import { breedFromSearch } from "@/lib/earlyAccess";
 import { midName } from "@/lib/breedName";
 import { isFakeEmail } from "@/lib/emailDomain";
 import { browserContext, EARLY_ACCESS_CONSENT_VERSION, postEmailSignup } from "@/lib/emailSignup";
+import { metaTrack } from "@/lib/metaPixel";
 import { SIGNED_UP_EVENT, writeMemory } from "@/lib/appPrompt";
 
 type Copy = Dictionary["earlyAccess"];
@@ -111,6 +112,7 @@ export function EarlyAccessForm({
       if (a !== "ok" && a !== "proto") console.error("[early-access] our database did not accept the sign-up:", a);
       if (!k.ok) console.error("[early-access] Klaviyo did not accept the sign-up:", k.status);
       setState("done");
+      metaTrack("early_access_signup");
       let store: Storage | null = null;
       try { store = window.localStorage; } catch { /* blocked */ }
       writeMemory(store, { signedUp: true });
