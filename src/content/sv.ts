@@ -737,6 +737,7 @@ const sv: Dictionary = {
                 "För att förstå om PetPrep är till nytta och hur familjer hittar det: svaret på ”Hur fick du höra talas om PetPrep?”, öppningar av föräldravyn och svar i ”Vi har skaffat ett riktigt djur” (berättigat intresse; frågan är frivillig och vi tittar bara på uppgifterna som summor).",
                 "För att meddela dig när ”Vi har skaffat ett riktigt djur” finns, om du kryssade i ”Meddela mig när det finns” (samtycke – du kan när som helst återkalla det i appen).",
                 "För att skicka nyheter, tips och erbjudanden från PetPrep till dig via e-post om du kryssade i det när du skapade kontot i appen eller slog på det i appens inställningar (samtycke – du kan när som helst återkalla det i appen eller via länken i varje meddelande).",
+                "För att mejla dig om tjänsten: när provperioden snart tar slut eller har tagit slut, när ingen har skött om husdjuret på ett tag och när utmaningen är avslutad. Vi skickar dessa mejl från vår egen server; de kan innehålla husdjurets namn men aldrig barnets (berättigat intresse – du kan stänga av dem via länken i varje sådant mejl). Vi raderar de skickade kopiorna efter 90 dagar.",
               ],
             },
             {

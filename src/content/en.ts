@@ -791,6 +791,7 @@ const en: Dictionary = {
                 "To understand whether PetPrep is useful and how families find it: the answer to \"Where did you hear about PetPrep?\", dashboard opens and answers in \"We got a real pet\" (legitimate interest; the question is optional and we look at the data only as totals).",
                 "To let you know when \"We got a real pet\" is available, if you ticked \"Let me know when it's available\" (consent – you can withdraw it at any time in the app).",
                 "To send you PetPrep news, tips and offers by email if you ticked this when creating your account in the app or turned it on in the app's settings (consent – you can withdraw it at any time in the app or with the link in every message).",
+                "To email you about the service when your trial is about to end or has ended, when nobody has cared for the pet for a while and when the challenge is finished. We send these emails from our own server; they may contain the pet's name but never the child's (legitimate interest – you can switch them off with the link in every such email). We delete the sent copies after 90 days.",
               ],
             },
             {

@@ -737,6 +737,7 @@ const pl: Dictionary = {
                 "Aby zrozumieć, czy PetPrep jest przydatny i jak rodziny go znajdują: odpowiedź na „Skąd znasz PetPrep?”, otwarcia panelu i odpowiedzi w „Mamy prawdziwe zwierzę” (prawnie uzasadniony interes; pytanie jest dobrowolne, a dane analizujemy tylko jako sumy).",
                 "Aby powiadomić Cię, gdy „Mamy prawdziwe zwierzę” będzie dostępne, jeśli zaznaczysz „Powiadom mnie, gdy będzie dostępne” (zgoda – możesz ją w każdej chwili wycofać w aplikacji).",
                 "Aby wysyłać Ci e-mailem nowości, porady i oferty PetPrep, jeśli zaznaczono to przy zakładaniu konta w aplikacji lub włączono w jej ustawieniach (zgoda – można ją wycofać w każdej chwili w aplikacji lub za pomocą linku w każdej wiadomości).",
+                "Aby informować Cię e-mailem o usłudze: gdy okres próbny wkrótce się skończy lub już się skończył, gdy przez pewien czas nikt nie opiekował się zwierzakiem oraz gdy wyzwanie dobiegło końca. Te wiadomości wysyłamy z własnego serwera; mogą zawierać imię zwierzaka, ale nigdy imię dziecka (prawnie uzasadniony interes – można je wyłączyć linkiem w każdej takiej wiadomości). Wysłane kopie usuwamy po 90 dniach.",
               ],
             },
             {

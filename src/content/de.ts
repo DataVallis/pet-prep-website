@@ -737,6 +737,7 @@ const de: Dictionary = {
                 "Um zu verstehen, ob PetPrep nützlich ist und wie Familien es finden: die Antwort auf „Wie haben Sie von PetPrep erfahren?“, Öffnungen des Dashboards und Antworten in „Wir haben ein echtes Tier“ (berechtigtes Interesse; die Frage ist freiwillig und wir betrachten die Daten nur als Gesamtzahlen).",
                 "Um Sie zu benachrichtigen, sobald „Wir haben ein echtes Tier“ verfügbar ist, wenn Sie „Benachrichtigen, sobald verfügbar“ angekreuzt haben (Einwilligung – jederzeit in der App widerrufbar).",
                 "Um Ihnen Neuigkeiten, Tipps und Angebote von PetPrep per E-Mail zu senden, wenn Sie dies beim Anlegen Ihres Kontos in der App angekreuzt oder in den Einstellungen der App eingeschaltet haben (Einwilligung – Sie können sie jederzeit in der App oder über den Link in jeder Nachricht widerrufen).",
+                "Um Sie per E-Mail über den Dienst zu informieren: wenn die Testphase bald endet oder beendet ist, wenn sich eine Weile niemand um das Tier gekümmert hat und wenn die Challenge abgeschlossen ist. Diese E-Mails senden wir von unserem eigenen Server; sie können den Namen des Tieres enthalten, aber nie den des Kindes (berechtigtes Interesse – Sie können sie über den Link in jeder dieser E-Mails abschalten). Die gesendeten Kopien löschen wir nach 90 Tagen.",
               ],
             },
             {

@@ -737,6 +737,7 @@ const hr: Dictionary = {
                 "Da shvatimo je li PetPrep koristan i kako ga obitelji pronalaze: odgovor na „Kako je PetPrep došao do tebe?“, otvaranja nadzorne ploče i odgovori u „Dobili smo pravog ljubimca“ (legitimni interes; pitanje je neobavezno, a podatke gledamo samo kao ukupne brojke).",
                 "Da te obavijestimo kad „Dobili smo pravog ljubimca“ bude dostupno, ako označiš „Obavijesti me kad bude dostupno“ (privola – možeš je u bilo kojem trenutku povući u aplikaciji).",
                 "Da vam e-poštom šaljemo novosti, savjete i ponude PetPrepa ako ste to označili pri otvaranju računa u aplikaciji ili uključili u njezinim postavkama (privola – možete je povući u bilo kojem trenutku u aplikaciji ili putem poveznice u svakoj poruci).",
+                "Da vas e-poštom obavijestimo o usluzi: kad probno razdoblje uskoro završava ili je završilo, kad se neko vrijeme nitko nije brinuo za ljubimca i kad je izazov završen. Te poruke šaljemo s vlastitog poslužitelja; mogu sadržavati ime ljubimca, ali nikad ime djeteta (legitimni interes – možete ih isključiti putem poveznice u svakoj takvoj poruci). Poslane kopije brišemo nakon 90 dana.",
               ],
             },
             {

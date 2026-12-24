@@ -737,6 +737,7 @@ const it: Dictionary = {
                 "Per capire se PetPrep è utile e come le famiglie lo trovano: la risposta a «Come hai conosciuto PetPrep?», le aperture del pannello e le risposte in «Abbiamo un animale vero» (interesse legittimo; la domanda è facoltativa e guardiamo i dati solo come totali).",
                 "Per avvisarti quando «Abbiamo un animale vero» sarà disponibile, se hai spuntato «Avvisami quando sarà disponibile» (consenso – puoi revocarlo in qualsiasi momento nell’app).",
                 "Per inviarti via email novità, consigli e offerte di PetPrep, se lo hai selezionato creando il tuo account nell’app o lo hai attivato nelle sue impostazioni (consenso: puoi revocarlo in qualsiasi momento nell’app o con il link in ogni messaggio).",
+                "Per informarti via email sul servizio: quando il periodo di prova sta per finire o è finito, quando nessuno si è preso cura dell’animale da un po’ e quando la sfida è conclusa. Inviamo queste email dal nostro server; possono contenere il nome dell’animale, ma mai quello del bambino (interesse legittimo: puoi disattivarle con il link in ognuna di queste email). Eliminiamo le copie inviate dopo 90 giorni.",
               ],
             },
             {

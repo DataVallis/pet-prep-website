@@ -737,6 +737,7 @@ const cs: Dictionary = {
                 "Abychom pochopili, zda je PetPrep užitečný a jak ho rodiny nacházejí: odpověď na „Jak jste se o PetPrep dozvěděli?“, otevření přehledu a odpovědi v části „Máme skutečné zvíře“ (oprávněný zájem; otázka je nepovinná a údaje sledujeme jen jako souhrnná čísla).",
                 "Abychom vám dali vědět, až bude „Máme skutečné zvíře“ dostupné, pokud jste zaškrtli „Dejte mi vědět, až to bude dostupné“ (souhlas – můžete ho kdykoli odvolat v aplikaci).",
                 "Abychom vám e-mailem posílali novinky, tipy a nabídky PetPrep, pokud jste to zaškrtli při vytváření účtu v aplikaci nebo zapnuli v jejím nastavení (souhlas – můžete ho kdykoli odvolat v aplikaci nebo odkazem v každé zprávě).",
+                "Abychom vás e-mailem informovali o službě: že zkušební období brzy skončí nebo už skončilo, že se o mazlíčka nějakou dobu nikdo nestaral a že výzva skončila. Tyto e-maily posíláme z vlastního serveru; mohou obsahovat jméno mazlíčka, nikdy však jméno dítěte (oprávněný zájem – můžete je vypnout odkazem v každém takovém e-mailu). Odeslané kopie mažeme po 90 dnech.",
               ],
             },
             {

@@ -791,6 +791,7 @@ const sl: Dictionary = {
                 "Da razumemo, ali je PetPrep koristen in kako ga družine najdejo: odgovor na »Kje ste izvedeli za PetPrep?«, odpiranja nadzorne plošče in odgovori v »Dobili smo pravo žival« (zakoniti interes; vprašanje je neobvezno, podatke gledamo samo kot skupne številke).",
                 "Da vas obvestimo, ko bo »Dobili smo pravo žival« na voljo, če ste označili »Obvestite me, ko bo na voljo« (privolitev – prekličete jo lahko kadar koli v aplikaciji).",
                 "Da vam po e-pošti pošiljamo novice, nasvete in ponudbe PetPrep, če ste to označili ob ustvarjanju računa v aplikaciji ali vklopili v njenih nastavitvah (privolitev – prekličete jo lahko kadar koli v aplikaciji ali s povezavo v vsakem sporočilu).",
+                "Da vam po e-pošti sporočimo pomembno o storitvi: da se preizkus izteka ali je potekel, da za ljubljenčka nekaj časa ni nihče skrbel in da je izziv končan. Ta sporočila pošiljamo z lastnega strežnika; v njih je lahko ime ljubljenčka, nikoli pa ime otroka (zakoniti interes – izklopite jih lahko s povezavo v vsakem takem sporočilu). Poslane kopije izbrišemo po 90 dneh.",
               ],
             },
             {

@@ -737,6 +737,7 @@ const da: Dictionary = {
                 "For at forstå, om PetPrep er nyttigt, og hvordan familier finder det: svaret på »Hvor har du hørt om PetPrep?«, åbninger af oversigten og svar i »Vi har fået et rigtigt dyr« (legitim interesse; spørgsmålet er frivilligt, og vi ser kun på oplysningerne som samlede tal).",
                 "For at give dig besked, når »Vi har fået et rigtigt dyr« er klar, hvis du satte flueben ved »Giv mig besked, når det er klar« (samtykke – du kan til enhver tid trække det tilbage i appen).",
                 "For at sende dig nyheder, tips og tilbud fra PetPrep på e-mail, hvis du satte flueben ved det, da du oprettede din konto i appen, eller slog det til i appens indstillinger (samtykke – du kan til enhver tid trække det tilbage i appen eller via linket i hver besked).",
+                "For at skrive til dig på e-mail om tjenesten: når prøveperioden snart slutter eller er slut, når ingen har passet kæledyret i et stykke tid, og når udfordringen er afsluttet. Vi sender disse e-mails fra vores egen server; de kan indeholde kæledyrets navn, men aldrig barnets (legitim interesse – du kan slå dem fra via linket i hver af disse e-mails). Vi sletter de sendte kopier efter 90 dage.",
               ],
             },
             {

@@ -737,6 +737,7 @@ const pt: Dictionary = {
                 "Para perceber se o PetPrep é útil e como as famílias o encontram: a resposta a «Como conheceste o PetPrep?», as aberturas do painel e as respostas em «Já temos um animal a sério» (interesse legítimo; a pergunta é opcional e só olhamos para os dados como totais).",
                 "Para te avisar quando «Já temos um animal a sério» estiver disponível, se marcaste «Avisa-me quando estiver disponível» (consentimento – podes retirá-lo a qualquer momento na app).",
                 "Para te enviarmos por e-mail novidades, conselhos e ofertas do PetPrep, se o assinalaste ao criar a conta na app ou o ativaste nas definições (consentimento – podes retirá-lo a qualquer momento na app ou através da ligação em cada mensagem).",
+                "Para te informarmos por e-mail sobre o serviço: quando o período experimental está a terminar ou terminou, quando ninguém cuidou do animal durante algum tempo e quando o desafio terminou. Enviamos estes e-mails a partir do nosso próprio servidor; podem conter o nome do animal, mas nunca o da criança (interesse legítimo – podes desativá-los através da ligação em cada um destes e-mails). Eliminamos as cópias enviadas ao fim de 90 dias.",
               ],
             },
             {

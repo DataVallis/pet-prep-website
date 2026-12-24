@@ -737,6 +737,7 @@ const fr: Dictionary = {
                 "Pour comprendre si PetPrep est utile et comment les familles le découvrent : la réponse à « Comment avez-vous connu PetPrep ? », les ouvertures du tableau de bord et les réponses dans « Nous avons un vrai animal » (intérêt légitime ; la question est facultative et nous n’examinons les données que sous forme de totaux).",
                 "Pour vous prévenir quand « Nous avons un vrai animal » sera disponible, si vous avez coché « Prévenez-moi quand ce sera disponible » (consentement – vous pouvez le retirer à tout moment dans l’application).",
                 "Pour vous envoyer par e-mail les actualités, conseils et offres de PetPrep, si vous avez coché cette case en créant votre compte dans l’application ou activé cette option dans ses réglages (consentement – vous pouvez le retirer à tout moment dans l’application ou via le lien présent dans chaque message).",
+                "Pour vous informer par e-mail au sujet du service : lorsque la période d’essai se termine bientôt ou est terminée, lorsque personne ne s’est occupé de l’animal depuis un moment et lorsque le défi est terminé. Nous envoyons ces e-mails depuis notre propre serveur ; ils peuvent contenir le nom de l’animal, mais jamais celui de l’enfant (intérêt légitime – vous pouvez les désactiver via le lien présent dans chacun de ces e-mails). Nous supprimons les copies envoyées au bout de 90 jours.",
               ],
             },
             {

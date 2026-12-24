@@ -737,6 +737,7 @@ const nl: Dictionary = {
                 "Om te begrijpen of PetPrep nuttig is en hoe gezinnen het vinden: het antwoord op ‘Hoe heb je over PetPrep gehoord?’, het openen van het dashboard en antwoorden in ‘We hebben een echt huisdier’ (gerechtvaardigd belang; de vraag is vrijwillig en we bekijken de gegevens alleen als totalen).",
                 "Om je te laten weten wanneer ‘We hebben een echt huisdier’ beschikbaar is, als je ‘Laat het me weten als het beschikbaar is’ hebt aangevinkt (toestemming – je kunt die op elk moment in de app intrekken).",
                 "Om je per e-mail nieuws, tips en aanbiedingen van PetPrep te sturen, als je dit hebt aangevinkt bij het aanmaken van je account in de app of hebt ingeschakeld in de instellingen (toestemming – je kunt die op elk moment intrekken in de app of via de link in elk bericht).",
+                "Om je per e-mail te informeren over de dienst: als de proefperiode bijna afloopt of is afgelopen, als er een tijdje niemand voor het huisdier heeft gezorgd en als de challenge is afgerond. We sturen deze e-mails vanaf onze eigen server; de naam van het huisdier kan erin staan, maar nooit die van het kind (gerechtvaardigd belang – je kunt ze uitzetten via de link in elk van deze e-mails). We verwijderen de verzonden kopieën na 90 dagen.",
               ],
             },
             {

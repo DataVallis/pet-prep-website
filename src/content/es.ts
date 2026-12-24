@@ -737,6 +737,7 @@ const es: Dictionary = {
                 "Para entender si PetPrep es útil y cómo lo encuentran las familias: la respuesta a «¿Cómo conociste PetPrep?», las aperturas del panel y las respuestas en «Ya tenemos una mascota de verdad» (interés legítimo; la pregunta es opcional y solo miramos los datos como totales).",
                 "Para avisarte cuando «Ya tenemos una mascota de verdad» esté disponible, si marcaste «Avísame cuando esté disponible» (consentimiento – puedes retirarlo en cualquier momento en la app).",
                 "Para enviarte por correo novedades, consejos y ofertas de PetPrep si lo marcaste al crear tu cuenta en la app o lo activaste en sus ajustes (consentimiento: puedes retirarlo en cualquier momento en la app o con el enlace de cada mensaje).",
+                "Para informarte por correo sobre el servicio: cuando el periodo de prueba está a punto de terminar o ha terminado, cuando nadie ha cuidado de la mascota durante un tiempo y cuando el reto ha finalizado. Enviamos estos correos desde nuestro propio servidor; pueden incluir el nombre de la mascota, pero nunca el del menor (interés legítimo: puedes desactivarlos con el enlace de cada uno de estos correos). Eliminamos las copias enviadas a los 90 días.",
               ],
             },
             {

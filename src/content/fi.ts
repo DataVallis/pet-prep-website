@@ -737,6 +737,7 @@ const fi: Dictionary = {
                 "Ymmärtääksemme, onko PetPrep hyödyllinen ja miten perheet löytävät sen: vastaus kysymykseen ”Mistä kuulit PetPrepistä?”, näkymän avaukset ja vastaukset osiossa ”Meillä on oikea lemmikki” (oikeutettu etu; kysymys on vapaaehtoinen, ja tarkastelemme tietoja vain kokonaismäärinä).",
                 "Ilmoittaaksemme sinulle, kun ”Meillä on oikea lemmikki” on saatavilla, jos valitsit ”Ilmoita, kun se on saatavilla” (suostumus – voit perua sen milloin tahansa sovelluksessa).",
                 "Jotta voimme lähettää sinulle PetPrepin uutisia, vinkkejä ja tarjouksia sähköpostitse, jos valitsit tämän luodessasi tilin sovelluksessa tai otit sen käyttöön sovelluksen asetuksissa (suostumus – voit perua sen milloin tahansa sovelluksessa tai jokaisen viestin linkistä).",
+                "Jotta voimme kertoa sinulle sähköpostitse palvelusta: kun kokeilujakso on päättymässä tai päättynyt, kun kukaan ei ole hoitanut lemmikkiä vähään aikaan ja kun haaste on päättynyt. Lähetämme nämä viestit omalta palvelimeltamme; niissä voi olla lemmikin nimi mutta ei koskaan lapsen nimeä (oikeutettu etu – voit poistaa ne käytöstä jokaisen tällaisen viestin linkistä). Poistamme lähetetyt kopiot 90 päivän kuluttua.",
               ],
             },
             {
