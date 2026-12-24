@@ -790,6 +790,7 @@ const sl: Dictionary = {
                 "Za prodajo in dostavo nakupov na tej spletni strani (pošiljanje kode bona ali kompleta, podpora, vračila in spori) (izvajanje pogodbe) ter za hrambo evidenc o naročilih, ki jo zahteva zakon (zakonska obveznost).",
                 "Da razumemo, ali je PetPrep koristen in kako ga družine najdejo: odgovor na »Kje ste izvedeli za PetPrep?«, odpiranja nadzorne plošče in odgovori v »Dobili smo pravo žival« (zakoniti interes; vprašanje je neobvezno, podatke gledamo samo kot skupne številke).",
                 "Da vas obvestimo, ko bo »Dobili smo pravo žival« na voljo, če ste označili »Obvestite me, ko bo na voljo« (privolitev – prekličete jo lahko kadar koli v aplikaciji).",
+                "Da imamo stike urejene in razumemo, katere družine uporabljajo PetPrep, v storitvi Klaviyo (podatki so našteti v točki 9; zakoniti interes – ugovarjate lahko kadar koli na {privacyEmail} in vaše podatke tam izbrišemo).",
               ],
             },
             {
@@ -812,7 +813,7 @@ const sl: Dictionary = {
                 "Ustvarjanje AI slik in videov: fal.ai (prejme samo opis ljubljenčka).",
                 "Potisna obvestila: Apple Push Notification service in Firebase Cloud Messaging prek Expo; naslov obvestila je lahko ime ljubljenčka, če ste mu ga dali, imena otroka pa obvestila nikoli ne vsebujejo.",
                 "Nakupi: Apple App Store in Google Play; upravljanje nakupov prek storitve RevenueCat (prejme interno oznako računa starša in podatke o nakupu, nikoli podatkov otroka).",
-                "E-pošta za zgodnji dostop in novice PetPrep: Klaviyo. Prejme e-poštni naslov, jezik, stran in pasmo, če ste jo izbrali, vsake prijave na zgodnji dostop na tej spletni strani. Prijave na novice iz kviza in kalkulatorja ostanejo na našem strežniku; v Klaviyo jih prenesemo, ko začnemo pošiljati novice.",
+                "E-pošta in stiki: Klaviyo. Za vsakogar, ki se na tej spletni strani prijavi na zgodnji dostop ali novice, v aplikaciji označi »Obvestite me, ko bo na voljo« ali ustvari račun starša, prejme e-poštni naslov, jezik, datum prijave in podatek, od kod je prijava prišla; pri prijavah na spletni strani tudi stran ter žival in pasmo, če ste ju izbrali; pri računu starša tudi datum registracije, ali ima družina v aplikaciji psa ali mačko ter ali uporablja preizkus oziroma je kaj kupila. Nikoli ne prejme podatkov otroka ali katerega koli imena. Račun starša ne pomeni privolitve v novice: pošiljamo jih samo tistim, ki so vanje privolili.",
                 "Privolitev za piškotke na spletni strani: Kockica (shrani vašo izbiro).",
                 "Analitika spletne strani: Google Analytics 4 podjetja Google Ireland Ltd., samo z vašo privolitvijo; Google Analytics 4 ne shranjuje naslovov IP.",
                 "Merjenje naših oglasov: Meta Pixel podjetja Meta Platforms Ireland Ltd., samo če dovolite oglaševalske piškotke. Meta prejme naslov strani, ki jo obiščete, tehnične podatke o brskalniku in napravi, vaš naslov IP in identifikatorje piškotkov ter podatek, da ste kliknili gumb trgovine, začeli nakup ali oddali e-naslov (samega e-naslova nikoli). Na naših straneh za otroke se ne izvaja. Za zbiranje teh podatkov in njihov prenos Meti smo z Meto skupni upravljavci; nadaljnjo obdelavo opisuje [Metin pravilnik o zasebnosti](https://www.facebook.com/privacy/policy/).",

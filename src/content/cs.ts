@@ -736,6 +736,7 @@ const cs: Dictionary = {
                 "K prodeji a dodání nákupů na tomto webu (zaslání kódu poukazu nebo sady, podpora, vrácení peněz a spory) (plnění smlouvy) a k uchování záznamů o objednávkách, které vyžaduje zákon (právní povinnost).",
                 "Abychom pochopili, zda je PetPrep užitečný a jak ho rodiny nacházejí: odpověď na „Jak jste se o PetPrep dozvěděli?“, otevření přehledu a odpovědi v části „Máme skutečné zvíře“ (oprávněný zájem; otázka je nepovinná a údaje sledujeme jen jako souhrnná čísla).",
                 "Abychom vám dali vědět, až bude „Máme skutečné zvíře“ dostupné, pokud jste zaškrtli „Dejte mi vědět, až to bude dostupné“ (souhlas – můžete ho kdykoli odvolat v aplikaci).",
+                "Abychom měli kontakty v pořádku a rozuměli tomu, které rodiny PetPrep používají, ve službě Klaviyo (údaje jsou uvedeny v bodě 9; oprávněný zájem – kdykoli můžete vznést námitku na {privacyEmail} a vaše údaje tam smažeme).",
               ],
             },
             {
@@ -758,7 +759,7 @@ const cs: Dictionary = {
                 "Generování obrázků a videí AI: fal.ai (dostává jen popis zvířete).",
                 "Push oznámení: Apple Push Notification service a Firebase Cloud Messaging přes Expo; názvem oznámení může být jméno mazlíčka, pokud jste mu ho dali, jméno dítěte však oznámení nikdy neobsahují.",
                 "Nákupy: Apple App Store a Google Play; správa nákupů přes RevenueCat (dostává interní označení účtu rodiče a údaje o nákupu, nikdy údaje dítěte).",
-                "E-maily k předběžnému přístupu a novinky PetPrep: Klaviyo. Dostává e-mailovou adresu, jazyk, stránku a případně zvolené plemeno z každého přihlášení k předběžnému přístupu na tomto webu. Přihlášení k novinkám z kvízu a kalkulačky zůstávají na našem serveru a do Klaviyo je předáme, až začneme novinky rozesílat.",
+                "E-maily a kontakty: Klaviyo. O každém, kdo se na tomto webu přihlásí k předběžnému přístupu nebo k novinkám, v aplikaci zaškrtne „Dejte mi vědět, až to bude dostupné“ nebo si vytvoří rodičovský účet, dostává e-mailovou adresu, jazyk, datum přihlášení a údaj, odkud přihlášení přišlo; u přihlášení na webu také stránku a případně zvolené zvíře a plemeno; u rodičovského účtu také datum registrace, zda má rodina v aplikaci psa nebo kočku a zda využívá zkušební období nebo něco koupila. Nikdy nedostává údaje dítěte ani žádná jména. Rodičovský účet neznamená souhlas s novinkami: posíláme je jen těm, kdo s nimi souhlasili.",
                 "Souhlas s cookies na webu: Kockica (ukládá vaši volbu souhlasu).",
                 "Analytika webu: Google Analytics 4 od Google Ireland Ltd., jen s vaším souhlasem; Google Analytics 4 IP adresy neukládá.",
                 "Měření našich reklam: Meta Pixel od Meta Platforms Ireland Ltd., jen pokud povolíte reklamní cookies. Meta obdrží adresu navštívené stránky, technické údaje o prohlížeči a zařízení, vaši IP adresu a identifikátory cookies a informaci, že jste klepli na tlačítko obchodu s aplikacemi, zahájili nákup nebo zanechali e-mail (nikdy samotnou e-mailovou adresu). Na našich stránkách pro děti neběží. Za shromažďování těchto údajů a jejich předání společnosti Meta odpovídáme s Metou jako společní správci; další zpracování popisují [zásady ochrany soukromí společnosti Meta](https://www.facebook.com/privacy/policy/).",
