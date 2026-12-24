@@ -147,7 +147,7 @@ export const investorsCopy = {
     ],
     retention: "A family that adopts after the challenge stays with PetPrep for the pet's 10–15 years, not for 12 weeks. A family that is not ready yet plays on with new chapters — and families who already own a pet can start with “My real pet” directly.",
     stageTag: "Stage",
-    stage: "Pre-launch, in closed beta on iOS and Android. App Store and Google Play launch next.",
+    stage: "Launched in the App Store and on Google Play in December 2026.",
   },
   team: {
     eyebrow: "Team",

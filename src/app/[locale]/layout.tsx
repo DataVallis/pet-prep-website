@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { isLocale, locales, localeMeta, pathFor, screenLocale } from "@/i18n/config";
 import { getDictionary } from "@/content";
-import { site } from "@/lib/site";
+import { liveStores, site } from "@/lib/site";
 import { graph, organizationLd, websiteLd } from "@/lib/jsonld";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -73,7 +73,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           formCopy={dict.earlyAccess}
           privacyHref={pathFor(locale, "privacy")}
           screenSrc={`/screens/${screenLocale(locale)}/hud.webp`}
-          stores={site.launchState === "live" && site.stores.ios && site.stores.android ? { ios: site.stores.ios, android: site.stores.android, iosLabel: dict.cta.ios, androidLabel: dict.cta.android, barLabel: dict.cta.primary } : null}
+          stores={liveStores ? { ...liveStores, iosLabel: dict.cta.ios, androidLabel: dict.cta.android, barLabel: dict.cta.primary } : null}
         />
         {/* No third-party scripts on the gift thanks / redeem pages and /auth/return (code, sign-in e-mail and password or the sign-in token are there): M6-S01, M6-S01b. */}
         <PrivatePageGate>

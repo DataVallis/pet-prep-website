@@ -165,7 +165,7 @@ const de: Dictionary = {
       title: "Sehen Sie, wie es funktioniert.",
       text: "Von der Wahl des Haustiers und der Vertragsunterschrift über Schule, Spaziergänge und Fellpflege bis zum Zertifikat – alles, was Ihr Kind in 12 Wochen tut, und alles, was Sie im Dashboard sehen. Curio, unser Maskottchen, sagt nur Hallo; das Haustier in der App ist ein lebensechter KI-Hund.",
       alt: "PetPrep-Promovideo: App-Bildschirme, ein Kind, das sich um einen Hund kümmert, ein Elternteil, das den Care Score verfolgt.",
-      note: "Das Video ist auf Englisch. Die App ist noch nicht öffentlich im App Store und bei Google Play erhältlich – melden Sie sich für den frühen Zugang an.",
+      note: "Das Video ist auf Englisch. PetPrep ist für iPhone im App Store und für Android bei Google Play erhältlich.",
     },
     promise: {
       quote: "Jede Familie kennt den Satz „Ich verspreche, ich kümmere mich darum.“ PetPrep macht aus dem Versprechen einen",
@@ -406,7 +406,7 @@ const de: Dictionary = {
           heading: "Außerdem in Ihrer App",
           columns: 3,
           items: [
-            { title: "Die Wünsche Ihres Kindes", text: "Sie sehen, was sich Ihr Kind gewünscht hat, und wählen Kaufen oder Jetzt nicht. Kaufen ist möglich, sobald die Artikel im App Store und bei Google Play sind." },
+            { title: "Die Wünsche Ihres Kindes", text: "Sie sehen, was sich Ihr Kind gewünscht hat, und wählen Kaufen oder Jetzt nicht." },
             { title: "Pflege-Erinnerungen", text: "Bei Rassen, die zum Hundefriseur oder gebadet werden müssen, erhalten Sie eine Erinnerung mit Datum. Haken Sie sie ab; sie wirkt sich nie auf den Score Ihres Kindes aus." },
             { title: "Ein Name für das Haustier", text: "Geben Sie dem Haustier einen Namen und ändern Sie ihn jederzeit – etwa passend zum echten Tier, das später einzieht." },
             { title: "Ein Handy für die Familie", text: "Mit „Spielen als“ wechselt das Handy in das Spiel Ihres Kindes. Zurück zur Elternansicht geht es immer nur mit Ihrer Anmeldung." },
@@ -474,7 +474,7 @@ const de: Dictionary = {
           items: [
             { q: "Müssen wir zuerst die 12-Wochen-Challenge machen?", a: "Nein. „Mein echtes Haustier“ wird ein eigenes Produkt mit Abo. Sie können starten, sobald es verfügbar ist — auch wenn Ihr Haustier schon bei Ihnen lebt und Sie die Challenge nie gemacht haben. Wie abgerechnet wird, steht noch nicht fest." },
             { q: "Was passiert mit dem virtuellen Haustier?", a: "Es bleibt. Das virtuelle Haustier und „Mein echtes Haustier“ sind zwei getrennte Bereiche der App, eine Familie kann also beides haben — zum Beispiel einen echten Hund, während ein jüngeres Kind noch mit einem virtuellen übt." },
-            { q: "Wann ist es verfügbar und was kostet es?", a: "Es ist geplant; ein Datum und einen Preis gibt es noch nicht. Melden Sie sich für den frühen Zugang an, dann sagen wir Bescheid, sobald es startet." },
+            { q: "Wann ist es verfügbar und was kostet es?", a: "Es ist geplant; ein Datum und einen Preis gibt es noch nicht." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const de: Dictionary = {
             ["Leckerlis, 10er-Packung", "2,99 €"],
             ["Willkommenspaket: Bett + Näpfe + Spielzeug", "15,99 € (statt 17,97 €)"],
           ],
-          note: "Ihr Kind kann sich in der App schon Dinge wünschen; kaufen kann man sie, sobald die Artikel im App Store und bei Google Play verfügbar sind. Die Preise gelten für Slowenien; der Store zeigt den Preis für Ihr Land.",
+          note: "Ihr Kind wünscht sich in der App Dinge, und Sie kaufen sie über den App Store oder Google Play. Die Preise gelten für Slowenien; der Store zeigt den Preis für Ihr Land.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const de: Dictionary = {
       meta: {
         title: "In PetPrep investieren – von der Haustier-Bereitschaft zur lebenslangen Tierbetreuung",
         description:
-          "PetPrep macht aus dem Versprechen eines Kindes einen Beweis, bevor eine Familie ein Haustier bekommt, und wird dann zum KI-Assistenten für dessen ganzes Leben. Vor dem Start; Unterlagen auf Anfrage.",
+          "PetPrep macht aus dem Versprechen eines Kindes einen Beweis, bevor eine Familie ein Haustier bekommt, und wird dann zum KI-Assistenten für dessen ganzes Leben. Für iPhone und Android erhältlich; Unterlagen auf Anfrage.",
       },
       eyebrow: "Investoren",
       title: "Von einer 12-wöchigen Challenge zu einer Beziehung über 10–15 Jahre.",
@@ -605,7 +605,7 @@ const de: Dictionary = {
         "In der App",
       ],
             ["12-wöchige PetPrep Challenge", "49,99 € pro Haustier, Einmalkauf", "Beschlossen"],
-            ["Wünsche – Dinge für das Haustier (rein optisch)", "In-App-Käufe: 5,99 € pro Artikel, Leckerlis 2,99 € für 10, Paket 15,99 €; auch in der kostenlosen Woche", "Gebaut, Store-Kauf folgt in Kürze"],
+            ["Wünsche – Dinge für das Haustier (rein optisch)", "In-App-Käufe: 5,99 € pro Artikel, Leckerlis 2,99 € für 10, Paket 15,99 €; auch in der kostenlosen Woche", "In der App verfügbar"],
             ["Partnerangebote", "Provisionen von Shops, Versicherern, Tierärzten und Trainern", "Geplant"],
             ["KI-Assistent für das echte Haustier", "Abonnement", "Geplant"],
             ["DNA-Tests für Hunde und Katzen", "Testverkauf und Partnerprovision", "Geplant"],
@@ -626,7 +626,7 @@ const de: Dictionary = {
           type: "prose",
           heading: "Phase",
           paragraphs: [
-            "PetPrep steht vor dem Start, eine geschlossene Beta ist geplant. Erster Markt sind Slowenien und die Region, danach folgen DACH und Großbritannien; das Produkt ist von Anfang an für eine weltweite Lokalisierung gebaut.",
+            "PetPrep ist seit Dezember 2026 im App Store und bei Google Play erhältlich. Erster Markt sind Slowenien und die Region, danach folgen DACH und Großbritannien; das Produkt ist von Anfang an für eine weltweite Lokalisierung gebaut.",
             "Gründer: David Tacer, Softwareentwickler und Unternehmer. Mehr [über uns](page:about).",
           ],
         },

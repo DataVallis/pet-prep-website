@@ -165,7 +165,7 @@ const fr: Dictionary = {
       title: "Découvrez comment ça marche.",
       text: "Du choix de l’animal et de la signature du contrat jusqu’au certificat, en passant par l’école, les promenades et le toilettage : tout ce que fait votre enfant en 12 semaines, et tout ce que vous voyez sur le tableau de bord. Curio, notre mascotte, se contente de dire bonjour : l’animal de l’application est un chien virtuel généré par IA, plus vrai que nature.",
       alt: "Vidéo de présentation de PetPrep : écrans de l’application, un enfant qui s’occupe d’un chien, un parent qui suit le Care Score.",
-      note: "La vidéo est en anglais. L’application n’est pas encore disponible publiquement sur l’App Store et Google Play – inscrivez-vous pour l’accès anticipé.",
+      note: "La vidéo est en anglais. PetPrep est disponible sur iPhone dans l’App Store et sur Android dans Google Play.",
     },
     promise: {
       quote: "Toutes les familles ont déjà entendu « Promis, je m’en occuperai. » PetPrep transforme cette promesse en",
@@ -406,7 +406,7 @@ const fr: Dictionary = {
           heading: "Aussi dans votre application",
           columns: 3,
           items: [
-            { title: "Les souhaits de votre enfant", text: "Voyez ce que votre enfant a demandé et choisissez Acheter ou Pas maintenant. L’achat sera possible dès que les objets seront sur l’App Store et Google Play." },
+            { title: "Les souhaits de votre enfant", text: "Voyez ce que votre enfant a demandé et choisissez Acheter ou Pas maintenant." },
             { title: "Rappels de soins", text: "Pour les races qui ont besoin du toiletteur ou d’un bain, vous recevez un rappel daté. Marquez-le comme fait ; il n’influence jamais le score de votre enfant." },
             { title: "Un nom pour l’animal", text: "Donnez un nom à l’animal et changez-le quand vous voulez – par exemple pour qu’il corresponde au vrai animal que vous adopterez plus tard." },
             { title: "Un seul téléphone pour la famille", text: "Avec Jouer en tant que, le téléphone passe au jeu de votre enfant. Pour revenir à la vue parent, il faut toujours votre connexion." },
@@ -474,7 +474,7 @@ const fr: Dictionary = {
           items: [
             { q: "Faut-il d'abord faire le défi de 12 semaines ?", a: "Non. « Mon vrai animal » sera un produit à part entière, avec un abonnement. Vous pourrez commencer dès qu'il sera disponible, même si votre animal vit déjà avec vous et que vous n'avez jamais fait le défi. Le mode de facturation n'est pas encore décidé." },
             { q: "Que devient l'animal virtuel ?", a: "Il reste. L'animal virtuel et « Mon vrai animal » sont deux espaces séparés de l'appli : une famille peut avoir les deux, par exemple un vrai chien et un enfant plus jeune qui s'entraîne encore avec un animal virtuel." },
-            { q: "Quand sera-t-il disponible, et à quel prix ?", a: "Il est prévu ; il n'y a pas encore de date ni de prix. Inscrivez-vous à l'accès anticipé et nous vous préviendrons à son ouverture." },
+            { q: "Quand sera-t-il disponible, et à quel prix ?", a: "Il est prévu ; il n'y a pas encore de date ni de prix." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const fr: Dictionary = {
             ["Friandises, paquet de 10", "2,99 €"],
             ["Pack de bienvenue : panier + gamelles + jouet", "15,99 € (au lieu de 17,97 €)"],
           ],
-          note: "Votre enfant peut déjà demander des objets dans l’application ; l’achat sera possible dès que les objets seront disponibles sur l’App Store et Google Play. Les prix indiqués sont ceux de la Slovénie ; la boutique affiche le prix de votre pays.",
+          note: "Votre enfant demande des objets dans l’application et vous les achetez via l’App Store ou Google Play. Les prix indiqués sont ceux de la Slovénie ; la boutique affiche le prix de votre pays.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const fr: Dictionary = {
       meta: {
         title: "Investir dans PetPrep – de la préparation à l’accueil d’un animal aux soins de toute une vie",
         description:
-          "PetPrep transforme la promesse d’un enfant en preuve avant que la famille n’accueille un animal, puis devient un assistant IA pour toute sa vie. Avant lancement ; note sur demande.",
+          "PetPrep transforme la promesse d’un enfant en preuve avant que la famille n’accueille un animal, puis devient un assistant IA pour toute sa vie. Disponible sur iPhone et Android ; note sur demande.",
       },
       eyebrow: "Investisseurs",
       title: "D’un Challenge de 12 semaines à une relation de 10 à 15 ans.",
@@ -605,7 +605,7 @@ const fr: Dictionary = {
         "Dans l’app",
       ],
             ["PetPrep Challenge de 12 semaines", "49,99 € par animal, achat unique", "Décidé"],
-            ["Souhaits – objets pour l’animal (purement esthétiques)", "Achats intégrés : 5,99 € par objet, friandises 2,99 € les 10, lot 15,99 € ; aussi pendant la semaine gratuite", "Développé, achat en boutique bientôt disponible"],
+            ["Souhaits – objets pour l’animal (purement esthétiques)", "Achats intégrés : 5,99 € par objet, friandises 2,99 € les 10, lot 15,99 € ; aussi pendant la semaine gratuite", "Disponible dans l’application"],
             ["Offres partenaires", "Commissions des boutiques, assureurs, vétérinaires et éducateurs", "Prévu"],
             ["Assistant IA pour le vrai animal", "Abonnement", "Prévu"],
             ["Tests ADN pour chiens et chats", "Vente de tests et commission partenaire", "Prévu"],
@@ -626,7 +626,7 @@ const fr: Dictionary = {
           type: "prose",
           heading: "Stade",
           paragraphs: [
-            "PetPrep est en phase de prélancement, avec une bêta fermée prévue. Le premier marché est la Slovénie et la région, suivi de la zone DACH et du Royaume-Uni ; le produit est conçu dès le premier jour pour être localisé dans le monde entier.",
+            "PetPrep est disponible sur l’App Store et Google Play depuis décembre 2026. Le premier marché est la Slovénie et la région, suivi de la zone DACH et du Royaume-Uni ; le produit est conçu dès le premier jour pour être localisé dans le monde entier.",
             "Fondateur : David Tacer, développeur de logiciels et entrepreneur. Pour en savoir plus : [à propos de nous](page:about).",
           ],
         },

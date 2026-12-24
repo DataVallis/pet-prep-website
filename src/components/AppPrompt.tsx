@@ -9,6 +9,7 @@ import { track } from "@/lib/analytics";
 import { midName } from "@/lib/breedName";
 import { BAR_SCROLL_PX, barAllowed, copyKey, isPromptVariant, POPUP_MIN_MS, popupAllowed, PROMPT_SOURCE, promptSection, readMemory, scrolledEnough, SIGNED_UP_EVENT, writeMemory, type PromptVariant } from "@/lib/appPrompt";
 import { EarlyAccessForm } from "./EarlyAccessForm";
+import { StoreLinks } from "./StoreLinks";
 
 type Breed = { id: string; name: string; species: "dog" | "cat"; image: string };
 type PageHint = { variant: PromptVariant; breed?: Breed };
@@ -206,10 +207,12 @@ export function AppPrompt({
               )}
               <div className="mt-5 sm:mt-6">
               {stores ? (
-                <div className="flex flex-wrap gap-3">
-                  <a href={stores.ios} target="_blank" rel="noopener noreferrer" className="btn btn-primary" onClick={() => track("app_prompt_store", { store: "ios", prompt: opened.from })}>{stores.iosLabel}</a>
-                  <a href={stores.android} target="_blank" rel="noopener noreferrer" className="btn btn-primary" onClick={() => track("app_prompt_store", { store: "android", prompt: opened.from })}>{stores.androidLabel}</a>
-                </div>
+                <StoreLinks
+                  stores={stores}
+                  labels={{ ios: stores.iosLabel, android: stores.androidLabel }}
+                  section={promptSection(opened.from, opened.variant, !!opened.breed)}
+                  onStore={(store) => track("app_prompt_store", { store, prompt: opened.from })}
+                />
               ) : (
                 <EarlyAccessForm
                   locale={locale}

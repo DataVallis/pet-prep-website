@@ -23,7 +23,7 @@ import { Cite, FactList, TagChips } from "@/components/registry/Facts";
 import { CompareView } from "@/components/registry/CompareView";
 import { ShareButton } from "@/components/registry/ShareButton";
 import { PortraitColours } from "@/components/registry/PortraitColours";
-import { absoluteUrl } from "@/lib/site";
+import { absoluteUrl, liveStores } from "@/lib/site";
 import { CareFoodLink, CareFoodPage, careFoodMetadata, careFoodParams, resolveCareFood } from "@/components/care/CarePages";
 import { isCareSlug } from "@/content/care/care";
 import { groomers } from "@/content/groomers";
@@ -620,7 +620,7 @@ export default async function BreedOrComparePage({ params }: PageProps<"/[locale
         <div className="mt-14 flex flex-wrap items-start justify-between gap-6 rounded-[30px] bg-mint px-6 py-10 sm:px-10">
           <div className="flex max-w-md flex-col gap-2">
             <p className="font-display text-[28px] font-extrabold leading-tight tracking-[-0.02em] sm:text-[34px]">{dict.home.final.title}</p>
-            <p className="leading-relaxed">{dict.earlyAccess.text}</p>
+            <p className="leading-relaxed">{liveStores ? dict.home.final.text : dict.earlyAccess.text}</p>
           </div>
           <div className="w-full max-w-[560px]"><StoreButtons locale={locale} dict={dict} section="breed_cta" breed={{ id: breed.id, name: breed.name[locale], species: r.species.id as "dog" | "cat" }} /></div>
         </div>

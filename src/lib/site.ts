@@ -83,10 +83,10 @@ export const site = {
    * "prelaunch": the app is not in the stores yet; calls to action ask for early access by email.
    * "live": calls to action link to the stores below.
    */
-  launchState: "prelaunch" as "prelaunch" | "live",
+  launchState: "live" as "prelaunch" | "live",
   stores: {
-    ios: "", // TODO(David): App Store URL at launch
-    android: "", // TODO(David): Google Play URL at launch
+    ios: "https://apps.apple.com/app/id6818167116",
+    android: "https://play.google.com/store/apps/details?id=com.datavallis.petprep",
   },
   social: {
     // Add profile URLs when they exist; they are used in structured data (sameAs).
@@ -116,3 +116,7 @@ export function absoluteUrl(path: string): string {
   if (path === "/" || path === "") return site.url;
   return site.url + (path.startsWith("/") ? path : `/${path}`);
 }
+
+/** Store links once the app is live in both stores; null means the site still asks for an e-mail (early access). */
+export const liveStores: { ios: string; android: string } | null =
+  site.launchState === "live" && site.stores.ios && site.stores.android ? { ios: site.stores.ios, android: site.stores.android } : null;

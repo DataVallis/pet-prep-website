@@ -165,7 +165,7 @@ const pt: Dictionary = {
       title: "Vê como funciona.",
       text: "Da escolha do animal e da assinatura do contrato até à escola, aos passeios, à escovagem e ao certificado – tudo o que o teu filho faz em 12 semanas e tudo o que vês no painel. O Curio, a nossa mascote, só vem dizer olá; o animal da aplicação é um cão de IA realista.",
       alt: "Vídeo promocional do PetPrep: ecrãs da aplicação, uma criança a cuidar de um cão, um pai a acompanhar o Care Score.",
-      note: "O vídeo está em inglês. A aplicação ainda não está disponível ao público na App Store nem no Google Play – inscreve-te para teres acesso antecipado.",
+      note: "O vídeo está em inglês. O PetPrep está disponível para iPhone na App Store e para Android no Google Play.",
     },
     promise: {
       quote: "Todas as famílias já ouviram «Prometo que tomo conta dele». O PetPrep transforma a promessa numa",
@@ -406,7 +406,7 @@ const pt: Dictionary = {
           heading: "Também na tua aplicação",
           columns: 3,
           items: [
-            { title: "Os desejos do teu filho", text: "Vês o que o teu filho pediu e escolhes Comprar ou Agora não. A compra fica disponível quando os artigos estiverem na App Store e no Google Play." },
+            { title: "Os desejos do teu filho", text: "Vês o que o teu filho pediu e escolhes Comprar ou Agora não." },
             { title: "Lembretes de cuidados", text: "Para raças que precisam de tosquia ou banho, recebes um lembrete com data. Marca-o como feito; nunca afeta a pontuação do teu filho." },
             { title: "Um nome para o animal", text: "Dá um nome ao animal e muda-o quando quiseres – por exemplo, para coincidir com o animal verdadeiro que levarem para casa mais tarde." },
             { title: "Um telemóvel para a família", text: "Com Jogar como, o telemóvel passa para o jogo do teu filho. Para voltar à vista dos pais é sempre preciso o teu início de sessão." },
@@ -474,7 +474,7 @@ const pt: Dictionary = {
           items: [
             { q: "Temos de fazer primeiro o desafio de 12 semanas?", a: "Não. «O meu animal a sério» vai ser um produto próprio, com subscrição. Podem começar assim que estiver disponível, mesmo que o vosso animal já viva convosco e nunca tenham feito o desafio. A forma de pagamento ainda não está decidida." },
             { q: "O que acontece ao animal virtual?", a: "Fica. O animal virtual e «O meu animal a sério» são duas partes separadas da app, por isso uma família pode ter as duas — por exemplo, um cão a sério e um filho mais novo que ainda treina com um virtual." },
-            { q: "Quando vai estar disponível e quanto vai custar?", a: "Está planeado; ainda não há data nem preço. Inscrevam-se no acesso antecipado e avisamos quando abrir." },
+            { q: "Quando vai estar disponível e quanto vai custar?", a: "Está planeado; ainda não há data nem preço." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const pt: Dictionary = {
             ["Guloseimas, pacote de 10", "2,99\u00a0€"],
             ["Pacote de boas-vindas: cama + tigelas + brinquedo", "15,99\u00a0€ (em vez de 17,97\u00a0€)"],
           ],
-          note: "O teu filho já pode pedir coisas na aplicação; podem ser compradas assim que os artigos estiverem disponíveis na App Store e no Google Play. Os preços são os da Eslovénia; a loja mostra o preço do teu país.",
+          note: "O teu filho pede coisas na aplicação e tu compra-las através da App Store ou do Google Play. Os preços são os da Eslovénia; a loja mostra o preço do teu país.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const pt: Dictionary = {
       meta: {
         title: "Investe no PetPrep – da preparação para um animal aos cuidados para toda a vida",
         description:
-          "O PetPrep transforma a promessa de uma criança numa prova antes de a família ter um animal e depois torna-se um assistente de IA para toda a vida dele. Pré-lançamento; resumo mediante pedido.",
+          "O PetPrep transforma a promessa de uma criança numa prova antes de a família ter um animal e depois torna-se um assistente de IA para toda a vida dele. Disponível para iPhone e Android; resumo mediante pedido.",
       },
       eyebrow: "Investidores",
       title: "De um desafio de 12 semanas a uma relação de 10–15 anos.",
@@ -605,7 +605,7 @@ const pt: Dictionary = {
         "Na app",
       ],
             ["Desafio PetPrep de 12 semanas", "49,99\u00a0€ por animal, compra única", "Decidido"],
-            ["Desejos – coisas para o animal (só estéticas)", "Compras na app: 5,99\u00a0€ por artigo, guloseimas 2,99\u00a0€ por 10, pacote 15,99\u00a0€; também durante a semana grátis", "Desenvolvido; compra na loja em breve"],
+            ["Desejos – coisas para o animal (só estéticas)", "Compras na app: 5,99\u00a0€ por artigo, guloseimas 2,99\u00a0€ por 10, pacote 15,99\u00a0€; também durante a semana grátis", "Disponível na aplicação"],
             ["Ofertas de parceiros", "Comissões de lojas, seguradoras, veterinários e treinadores", "Planeado"],
             ["Assistente de IA para o animal a sério", "Subscrição", "Planeado"],
             ["Testes de ADN para cães e gatos", "Venda de testes e comissão de parceiros", "Planeado"],
@@ -626,7 +626,7 @@ const pt: Dictionary = {
           type: "prose",
           heading: "Fase",
           paragraphs: [
-            "O PetPrep está em pré-lançamento, com uma beta fechada planeada. O primeiro mercado é a Eslovénia e a região, seguindo-se a região DACH e o Reino Unido; o produto foi pensado desde o primeiro dia para ser localizado em qualquer país.",
+            "O PetPrep está disponível na App Store e no Google Play desde dezembro de 2026. O primeiro mercado é a Eslovénia e a região, seguindo-se a região DACH e o Reino Unido; o produto foi pensado desde o primeiro dia para ser localizado em qualquer país.",
             "Fundador: David Tacer, programador de software e empreendedor. Mais [sobre nós](page:about).",
           ],
         },

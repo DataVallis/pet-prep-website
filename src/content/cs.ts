@@ -165,7 +165,7 @@ const cs: Dictionary = {
       title: "Podívejte se, jak to funguje.",
       text: "Od výběru mazlíčka a podpisu smlouvy přes školu, procházky a péči o srst až po certifikát – všechno, co vaše dítě za 12 týdnů zažije, i všechno, co uvidíte v přehledu. Curio, náš maskot, jen pozdraví; mazlíček v aplikaci je realistický AI pes.",
       alt: "Propagační video PetPrep: obrazovky aplikace, dítě starající se o psa, rodič sleduje Care Score.",
-      note: "Aplikace zatím není veřejně dostupná v App Store a Google Play – přihlaste se k předběžnému přístupu.",
+      note: "PetPrep je k dispozici pro iPhone v App Store a pro Android v Google Play.",
     },
     promise: {
       quote: "V každé rodině zazní „Slibuju, že se o něj budu starat.“ PetPrep promění slib v",
@@ -406,7 +406,7 @@ const cs: Dictionary = {
           heading: "Ve vaší aplikaci také",
           columns: 3,
           items: [
-            { title: "Přání vašeho dítěte", text: "Vidíte, o co dítě poprosilo, a zvolíte Koupit nebo Teď ne. Koupit půjde, až budou věci v App Store a Google Play." },
+            { title: "Přání vašeho dítěte", text: "Vidíte, o co dítě poprosilo, a zvolíte Koupit nebo Teď ne." },
             { title: "Připomínky péče", text: "U plemen, která potřebují psí salon nebo koupání, dostanete připomínku s datem. Označte ji jako hotovou; na skóre dítěte nikdy nemá vliv." },
             { title: "Jméno pro mazlíčka", text: "Dejte mazlíčkovi jméno a změňte ho, kdykoli chcete – třeba aby odpovídalo skutečnému zvířeti, které si později přivedete domů." },
             { title: "Jeden telefon pro celou rodinu", text: "Volbou Hrát jako přepnete telefon do hry dítěte. Zpět do rodičovského přehledu se vždy dostanete jen se svým přihlášením." },
@@ -474,7 +474,7 @@ const cs: Dictionary = {
           items: [
             { q: "Musíme nejdřív absolvovat dvanáctitýdenní výzvu?", a: "Ne. „Můj skutečný mazlíček“ bude samostatný produkt s předplatným. Začít můžete, jakmile bude k dispozici – i když u vás mazlíček už žije a výzvu jste nikdy nedělali. Způsob placení zatím není rozhodnutý." },
             { q: "Co bude s virtuálním mazlíčkem?", a: "Zůstane. Virtuální mazlíček a „Můj skutečný mazlíček“ jsou dvě oddělené části aplikace, takže rodina může mít obojí – třeba skutečného psa a mladší dítě, které ještě trénuje s virtuálním." },
-            { q: "Kdy bude k dispozici a kolik bude stát?", a: "Je v plánu; datum ani cenu zatím nemáme. Přihlaste se k přednostnímu přístupu a dáme vám vědět, až bude spuštěný." },
+            { q: "Kdy bude k dispozici a kolik bude stát?", a: "Je v plánu; datum ani cenu zatím nemáme." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const cs: Dictionary = {
             ["Pamlsky, balení po 10 kusech", "2,99 €"],
             ["Uvítací balíček: pelíšek + misky + hračka", "15,99 € (místo 17,97 €)"],
           ],
-          note: "Dítě už může v aplikaci prosit o věci; koupit je půjde, až budou k dispozici v App Store a Google Play. Uvedené ceny platí pro Slovinsko; obchod ukáže cenu pro vaši zemi.",
+          note: "Dítě si v aplikaci říká o věci a vy je kupujete přes App Store nebo Google Play. Uvedené ceny platí pro Slovinsko; obchod ukáže cenu pro vaši zemi.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const cs: Dictionary = {
       meta: {
         title: "Investujte do PetPrepu – od připravenosti na mazlíčka k péči na celý život",
         description:
-          "PetPrep promění slib dítěte v důkaz dřív, než si rodina pořídí mazlíčka, a poté se stane AI asistentem na celý jeho život. Před spuštěním; podklady na vyžádání.",
+          "PetPrep promění slib dítěte v důkaz dřív, než si rodina pořídí mazlíčka, a poté se stane AI asistentem na celý jeho život. K dispozici pro iPhone a Android; podklady na vyžádání.",
       },
       eyebrow: "Investoři",
       title: "Od 12týdenní výzvy ke vztahu na 10–15 let.",
@@ -605,7 +605,7 @@ const cs: Dictionary = {
         "V aplikaci",
       ],
             ["12týdenní výzva PetPrep", "49,99 € za mazlíčka, jednorázový nákup", "Rozhodnuto"],
-            ["Přání – věci pro mazlíčka (jen vzhled)", "Nákupy v aplikaci: 5,99 € za věc, pamlsky 2,99 € za 10, balíček 15,99 €; i během týdne zdarma", "Hotovo, nákup v obchodě brzy"],
+            ["Přání – věci pro mazlíčka (jen vzhled)", "Nákupy v aplikaci: 5,99 € za věc, pamlsky 2,99 € za 10, balíček 15,99 €; i během týdne zdarma", "K dispozici v aplikaci"],
             ["Nabídky partnerů", "Provize od obchodů, pojišťoven, veterinářů a trenérů", "Plánováno"],
             ["AI asistent pro skutečného mazlíčka", "Předplatné", "Plánováno"],
             ["DNA testy pro psy a kočky", "Prodej testů a provize od partnerů", "Plánováno"],
@@ -626,7 +626,7 @@ const cs: Dictionary = {
           type: "prose",
           heading: "Fáze",
           paragraphs: [
-            "PetPrep je před spuštěním, plánujeme uzavřenou betu. Prvním trhem je Slovinsko a okolní region, poté země DACH a Spojené království; produkt je od prvního dne připravený na lokalizaci do celého světa.",
+            "PetPrep je od prosince 2026 k dispozici v App Store a Google Play. Prvním trhem je Slovinsko a okolní region, poté země DACH a Spojené království; produkt je od prvního dne připravený na lokalizaci do celého světa.",
             "Zakladatel: David Tacer, vývojář softwaru a podnikatel. Více [o nás](page:about).",
           ],
         },

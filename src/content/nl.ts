@@ -165,7 +165,7 @@ const nl: Dictionary = {
       title: "Bekijk hoe het werkt.",
       text: "Van het kiezen van een huisdier en het tekenen van het contract tot school, wandelingen, vachtverzorging en het certificaat – alles wat je kind in 12 weken doet en alles wat jij op het dashboard ziet. Curio, onze mascotte, komt alleen even gedag zeggen; het huisdier in de app is een levensechte AI-hond.",
       alt: "Promovideo van PetPrep: schermen van de app, een kind dat voor een hond zorgt, een ouder die de Care Score volgt.",
-      note: "De app is nog niet openbaar beschikbaar in de App Store en Google Play – meld je aan voor vroege toegang.",
+      note: "PetPrep is beschikbaar voor iPhone in de App Store en voor Android in Google Play.",
     },
     promise: {
       quote: "Elk gezin kent het: “Ik beloof dat ik er goed voor zorg.” PetPrep maakt van die belofte",
@@ -406,7 +406,7 @@ const nl: Dictionary = {
           heading: "Ook in je app",
           columns: 3,
           items: [
-            { title: "De wensen van je kind", text: "Je ziet waar je kind om vroeg en kiest Kopen of Nu niet. Kopen kan zodra de spullen in de App Store en Google Play staan." },
+            { title: "De wensen van je kind", text: "Je ziet waar je kind om vroeg en kiest Kopen of Nu niet." },
             { title: "Verzorgingsherinneringen", text: "Bij rassen die naar de trimsalon of in bad moeten, krijg je een herinnering met een datum. Vink hem af; het telt nooit mee in de score van je kind." },
             { title: "Een naam voor het huisdier", text: "Geef het huisdier een naam en verander hem wanneer je wilt – bijvoorbeeld zodat hij past bij het echte dier dat later thuiskomt." },
             { title: "Eén telefoon voor het gezin", text: "Met Spelen als schakelt de telefoon naar het spel van je kind. Terug naar de oudervisie kan altijd alleen met jouw aanmelding." },
@@ -474,7 +474,7 @@ const nl: Dictionary = {
           items: [
             { q: "Moeten we eerst de 12-wekenchallenge doen?", a: "Nee. “Mijn echte huisdier” wordt een eigen product met een abonnement. Je kunt beginnen zodra het beschikbaar is, ook als je huisdier al bij je woont en je de challenge nooit hebt gedaan. Hoe het wordt afgerekend, is nog niet besloten." },
             { q: "Wat gebeurt er met het virtuele huisdier?", a: "Dat blijft. Het virtuele huisdier en “Mijn echte huisdier” zijn twee aparte delen van de app, dus een gezin kan allebei hebben – bijvoorbeeld een echte hond, terwijl een jonger kind nog oefent met een virtuele." },
-            { q: "Wanneer komt het en wat gaat het kosten?", a: "Het is gepland; er is nog geen datum en geen prijs. Meld je aan voor vroege toegang, dan laten we het je weten zodra het opengaat." },
+            { q: "Wanneer komt het en wat gaat het kosten?", a: "Het is gepland; er is nog geen datum en geen prijs." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const nl: Dictionary = {
             ["Snoepjes, pak van 10", "€ 2,99"],
             ["Welkomstpakket: mand + bakken + speeltje", "€ 15,99 (in plaats van € 17,97)"],
           ],
-          note: "Je kind kan in de app al om spullen vragen; kopen kan zodra de artikelen beschikbaar zijn in de App Store en Google Play. De prijzen gelden voor Slovenië; in de store zie je de prijs voor jouw land.",
+          note: "Je kind vraagt in de app om spullen en jij koopt ze via de App Store of Google Play. De prijzen gelden voor Slovenië; in de store zie je de prijs voor jouw land.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const nl: Dictionary = {
       meta: {
         title: "Investeer in PetPrep – van klaar voor een huisdier tot levenslange zorg",
         description:
-          "PetPrep maakt van de belofte van een kind bewijs voordat een gezin een huisdier neemt, en wordt daarna een AI-assistent voor het hele leven van het dier. Nog voor de lancering; brief op aanvraag.",
+          "PetPrep maakt van de belofte van een kind bewijs voordat een gezin een huisdier neemt, en wordt daarna een AI-assistent voor het hele leven van het dier. Beschikbaar voor iPhone en Android; brief op aanvraag.",
       },
       eyebrow: "Investeerders",
       title: "Van een challenge van 12 weken naar een relatie van 10–15 jaar.",
@@ -605,7 +605,7 @@ const nl: Dictionary = {
         "In de app",
       ],
             ["PetPrep Challenge van 12 weken", "€ 49,99 per huisdier, eenmalige aankoop", "Vastgesteld"],
-            ["Wensen – spullen voor het huisdier (alleen voor de sier)", "In-app-aankopen: € 5,99 per stuk, snoepjes € 2,99 voor 10, pakket € 15,99; ook in de gratis week", "Gebouwd, aankoop in de store volgt binnenkort"],
+            ["Wensen – spullen voor het huisdier (alleen voor de sier)", "In-app-aankopen: € 5,99 per stuk, snoepjes € 2,99 voor 10, pakket € 15,99; ook in de gratis week", "Beschikbaar in de app"],
             ["Aanbiedingen van partners", "Commissies van winkels, verzekeraars, dierenartsen en trainers", "Gepland"],
             ["AI-assistent voor het echte huisdier", "Abonnement", "Gepland"],
             ["DNA-tests voor honden en katten", "Verkoop van tests en commissie van partners", "Gepland"],
@@ -626,7 +626,7 @@ const nl: Dictionary = {
           type: "prose",
           heading: "Fase",
           paragraphs: [
-            "PetPrep bevindt zich nog vóór de lancering; een gesloten bèta staat gepland. De eerste markt is Slovenië en de regio, daarna volgen Duitsland, Oostenrijk en Zwitserland (DACH) en het Verenigd Koninkrijk; het product is vanaf dag één gebouwd voor lokalisatie wereldwijd.",
+            "PetPrep is sinds december 2026 beschikbaar in de App Store en Google Play. De eerste markt is Slovenië en de regio, daarna volgen Duitsland, Oostenrijk en Zwitserland (DACH) en het Verenigd Koninkrijk; het product is vanaf dag één gebouwd voor lokalisatie wereldwijd.",
             "Oprichter: David Tacer, softwareontwikkelaar en ondernemer. Meer [over ons](page:about).",
           ],
         },

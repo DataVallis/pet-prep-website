@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { QUESTION_COUNT, decodeAnswers, encodeAnswers, rankBreeds, type QuizOutcome, type QuizPick } from "@/lib/breedQuiz";
 import { sendQuizEvent, sendQuizLead, type LeadResult } from "@/lib/breedQuizEvents";
 import type { QuizCopy } from "@/content/quiz/types";
@@ -10,6 +10,8 @@ import type { EmailStrings, SponsorStrings } from "@/content/quiz";
 import type { QuizBreedView } from "@/lib/breedQuizData";
 import { midName } from "@/lib/breedName";
 import { withBreed } from "@/lib/earlyAccess";
+import type { StoreUrls } from "@/lib/stores";
+import { StoreCta } from "@/components/StoreLinks";
 
 const card = "rounded-[22px] bg-white shadow-[0_1px_2px_rgba(18,22,20,0.04),0_10px_30px_rgba(18,22,20,0.06)]";
 const fill = (t: string, v: Record<string, string | number>) => t.replace(/\{(\w+)\}/g, (_, k: string) => String(v[k] ?? ""));
@@ -22,6 +24,8 @@ type Props = {
   breeds: QuizBreedView[];
   labels: QuizLabels;
   appHref: string;
+  /** Store links once the app is live: a phone opens its own store instead of `appHref`. */
+  stores: StoreUrls | null;
   partnersHref: string;
   /** Path of this page without a query (the result link adds ?a=…). */
   path: string;
@@ -124,7 +128,7 @@ export function BreedQuiz(props: Props) {
           <h2 ref={heading} tabIndex={-1} className="font-display text-[clamp(26px,3.4vw,36px)] font-extrabold leading-tight outline-none">{copy.notNowTitle}</h2>
           <p className="text-[18px] leading-relaxed">{copy.notNowText}</p>
           <div className="flex flex-wrap gap-3">
-            <Link href={props.appHref} className="btn btn-primary">{copy.notNowCta}</Link>
+            <AppLink stores={props.stores} href={props.appHref} className="btn btn-primary">{copy.notNowCta}</AppLink>
             <button type="button" onClick={restart} className="btn btn-secondary">{copy.restart}</button>
           </div>
         </div>
@@ -173,7 +177,12 @@ export function BreedQuiz(props: Props) {
   );
 }
 
-function PickCard({ pick, breed, rank, copy, labels, appHref, locale }: { pick: QuizPick; breed: QuizBreedView; rank: number } & Props) {
+/** To the app: the visitor's own store once live, the early-access form before. */
+function AppLink({ stores, href, onClick, className, children }: { stores: StoreUrls | null; href: string; onClick?: () => void; className: string; children: ReactNode }) {
+  return stores ? <StoreCta stores={stores} href={href} section="quiz" className={className} onClick={onClick}>{children}</StoreCta> : <Link href={href} className={className} onClick={onClick}>{children}</Link>;
+}
+
+function PickCard({ pick, breed, rank, copy, labels, appHref, stores, locale }: { pick: QuizPick; breed: QuizBreedView; rank: number } & Props) {
   const lab = (t: string) => labels.tags[t] ?? t;
   const suits = [...pick.fits.map((f) => (f === "size" ? copy.fitSize : copy.fitExercise)), ...pick.matched.map(lab)];
   const consider = [...pick.clashes.filter((t) => t === "size" || t === "exercise").map((t) => (t === "size" ? copy.clashSize : copy.clashExercise)), ...pick.consider.map(lab)];
@@ -199,7 +208,7 @@ function PickCard({ pick, breed, rank, copy, labels, appHref, locale }: { pick: 
           </div>
         ) : null}
         <div className="mt-auto flex flex-col gap-2 pt-2">
-          <Link href={withBreed(appHref, breed.id)} onClick={() => sendQuizEvent("app_click", locale, [breed.id])} className="btn btn-primary !whitespace-normal text-center">{fill(copy.tryCta, { name: breed.name, mid: midName(breed.name, locale) })}</Link>
+          <AppLink stores={stores} href={withBreed(appHref, breed.id)} onClick={() => sendQuizEvent("app_click", locale, [breed.id])} className="btn btn-primary !whitespace-normal text-center">{fill(copy.tryCta, { name: breed.name, mid: midName(breed.name, locale) })}</AppLink>
           {breed.calc ? <Link href={breed.calc} onClick={() => sendQuizEvent("calculator_click", locale, [breed.id])} className="btn btn-secondary !whitespace-normal text-center">{copy.calcLink}</Link> : null}
           <Link href={breed.reg} className="rich-link flex min-h-11 items-center justify-center">{copy.seeBreed}</Link>
         </div>

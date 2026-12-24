@@ -165,7 +165,7 @@ const sv: Dictionary = {
       title: "Se hur det fungerar.",
       text: "Från att välja djur och signera kontraktet till skola, promenader, pälsvård och diplomet – allt ditt barn gör under 12 veckor och allt du ser i föräldravyn. Curio, vår maskot, säger bara hej; djuret i appen är en verklighetstrogen AI-hund.",
       alt: "Reklamvideo för PetPrep: appskärmar, ett barn som tar hand om en hund, en förälder som följer Care Score.",
-      note: "Appen är ännu inte offentligt tillgänglig i App Store och Google Play – anmäl dig för tidig tillgång.",
+      note: "PetPrep finns för iPhone i App Store och för Android på Google Play.",
     },
     promise: {
       quote: "Alla föräldrar har hört ”Jag lovar att ta hand om den.” PetPrep gör löftet till",
@@ -406,7 +406,7 @@ const sv: Dictionary = {
           heading: "Också i din app",
           columns: 3,
           items: [
-            { title: "Ditt barns önskningar", text: "Du ser vad ditt barn har önskat och väljer Köp eller Inte nu. Köp blir möjligt när sakerna finns i App Store och Google Play." },
+            { title: "Ditt barns önskningar", text: "Du ser vad ditt barn har önskat och väljer Köp eller Inte nu." },
             { title: "Påminnelser om skötsel", text: "För raser som behöver hundfrisör eller bad får du en påminnelse med datum. Bocka av den; den påverkar aldrig ditt barns poäng." },
             { title: "Ett namn på djuret", text: "Ge djuret ett namn och ändra det när du vill – till exempel så att det stämmer med det riktiga djur ni tar hem senare." },
             { title: "En telefon för familjen", text: "Med Spela som växlar telefonen till ditt barns spel. Tillbaka till föräldravyn kommer du alltid bara med din inloggning." },
@@ -474,7 +474,7 @@ const sv: Dictionary = {
           items: [
             { q: "Måste vi göra 12-veckorsutmaningen först?", a: "Nej. ”Mitt riktiga husdjur” blir en egen produkt med abonnemang. Ni kan börja så snart den finns, även om husdjuret redan bor hos er och ni aldrig har gjort utmaningen. Hur betalningen ska fungera är inte bestämt än." },
             { q: "Vad händer med det virtuella husdjuret?", a: "Det finns kvar. Det virtuella husdjuret och ”Mitt riktiga husdjur” är två separata delar av appen, så en familj kan ha båda – till exempel en riktig hund medan ett yngre barn fortfarande övar med en virtuell." },
-            { q: "När kommer den och vad kommer den att kosta?", a: "Den är planerad; det finns ännu inget datum och inget pris. Anmäl er till tidig tillgång så hör vi av oss när den öppnar." },
+            { q: "När kommer den och vad kommer den att kosta?", a: "Den är planerad; det finns ännu inget datum och inget pris." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const sv: Dictionary = {
             ["Godbitar, förpackning med 10", "2,99 €"],
             ["Välkomstpaket: bädd + skålar + leksak", "15,99 € (i stället för 17,97 €)"],
           ],
-          note: "Ditt barn kan redan önska saker i appen; de kan köpas så snart sakerna finns i App Store och Google Play. Priserna gäller i Slovenien; butiken visar priset för ditt land.",
+          note: "Ditt barn önskar sig saker i appen och du köper dem via App Store eller Google Play. Priserna gäller i Slovenien; butiken visar priset för ditt land.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const sv: Dictionary = {
       meta: {
         title: "Investera i PetPrep – från förberedelse inför husdjur till omsorg under djurets hela liv",
         description:
-          "PetPrep gör ett barns löfte till bevis innan familjen skaffar husdjur och blir sedan en AI-assistent under djurets hela liv. Före lansering. Investerarbrief på begäran.",
+          "PetPrep gör ett barns löfte till bevis innan familjen skaffar husdjur och blir sedan en AI-assistent under djurets hela liv. Finns för iPhone och Android. Investerarbrief på begäran.",
       },
       eyebrow: "Investerare",
       title: "Från en utmaning på 12 veckor till en relation på 10–15 år.",
@@ -605,7 +605,7 @@ const sv: Dictionary = {
         "I appen",
       ],
             ["12-veckorsutmaningen PetPrep", "49,99 € per djur, engångsköp", "Beslutat"],
-            ["Önskningar – saker till djuret (bara utseende)", "Köp i appen: 5,99 € per sak, godbitar 2,99 € för 10, paket 15,99 €; även under den gratis veckan", "Byggt, köp via butikerna kommer snart"],
+            ["Önskningar – saker till djuret (bara utseende)", "Köp i appen: 5,99 € per sak, godbitar 2,99 € för 10, paket 15,99 €; även under den gratis veckan", "Finns i appen"],
             ["Partnererbjudanden", "Provision från butiker, försäkringsbolag, veterinärer och hundtränare", "Planerat"],
             ["AI-assistent för det riktiga djuret", "Prenumeration", "Planerat"],
             ["DNA-test för hundar och katter", "Försäljning av test och partnerprovision", "Planerat"],
@@ -626,7 +626,7 @@ const sv: Dictionary = {
           type: "prose",
           heading: "Utvecklingsfas",
           paragraphs: [
-            "PetPrep befinner sig före lansering, och en sluten beta är planerad. Den första marknaden är Slovenien och regionen, följd av DACH och Storbritannien; produkten är byggd för att lokaliseras globalt från första dagen.",
+            "PetPrep har funnits i App Store och på Google Play sedan december 2026. Den första marknaden är Slovenien och regionen, följd av DACH och Storbritannien; produkten är byggd för att lokaliseras globalt från första dagen.",
             "Grundare: David Tacer, mjukvaruutvecklare och entreprenör. Mer [om oss](page:about).",
           ],
         },

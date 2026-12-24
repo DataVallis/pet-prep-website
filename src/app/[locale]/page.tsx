@@ -8,9 +8,9 @@ import { resolveRef } from "@/lib/links";
 import { RichText } from "@/components/RichText";
 import { JsonLd } from "@/components/JsonLd";
 import { HeroVisual } from "@/components/HeroVisual";
-import { EARLY_ACCESS_ID, PrimaryCta, StoreButtons } from "@/components/Cta";
+import { EARLY_ACCESS_ID, StoreButtons } from "@/components/Cta";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
-import { site } from "@/lib/site";
+import { liveStores } from "@/lib/site";
 import { Pricing } from "@/components/Pricing";
 import { ShopStrip } from "@/components/shop/Storefront";
 import { Faq } from "@/components/Faq";
@@ -76,11 +76,11 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
           </p>
           <h1 className="h-display text-[clamp(44px,6vw,76px)]">{h.hero.title}</h1>
           <p className="max-w-[540px] text-[19px] leading-relaxed text-muted sm:text-xl">{h.hero.lead}</p>
-          {site.launchState === "live" ? (
-            <div className="flex flex-wrap gap-3">
-              <PrimaryCta locale={locale} dict={dict} className="!min-h-14 !px-6 !text-[17px]" />
-              <Link href={pathFor(locale, "howItWorks")} className="btn btn-secondary !min-h-14 !px-6 !text-[17px]">
-                {dict.cta.secondary}
+          {liveStores ? (
+            <div className="flex flex-col gap-4">
+              <StoreButtons locale={locale} dict={dict} section="hero" />
+              <Link href={pathFor(locale, "howItWorks")} className="inline-flex items-center gap-2 self-start font-semibold text-mint-text hover:underline">
+                {dict.cta.secondary} <Arrow />
               </Link>
             </div>
           ) : (

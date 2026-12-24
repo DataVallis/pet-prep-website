@@ -165,7 +165,7 @@ const hr: Dictionary = {
       title: "Pogledaj kako funkcionira.",
       text: "Od odabira ljubimca i potpisivanja ugovora do škole, šetnji, njege i certifikata – sve što tvoje dijete radi 12 tjedana i sve što vidiš na nadzornoj ploči. Curio, naša maskota, samo te pozdravlja; ljubimac u aplikaciji je AI pas koji izgleda kao pravi.",
       alt: "Promotivni videozapis PetPrepa: zasloni aplikacije, dijete koje se brine o psu, roditelj koji prati Care Score.",
-      note: "Aplikacija još nije javno dostupna u trgovinama App Store i Google Play – prijavi se za rani pristup.",
+      note: "PetPrep je dostupan za iPhone u trgovini App Store i za Android u trgovini Google Play.",
     },
     promise: {
       quote: "Svaka obitelj čuje „Obećavam da ću se brinuti o njemu.“ PetPrep pretvara obećanje u",
@@ -406,7 +406,7 @@ const hr: Dictionary = {
           heading: "I u tvojoj aplikaciji",
           columns: 3,
           items: [
-            { title: "Želje tvog djeteta", text: "Vidiš što je dijete tražilo i biraš Kupi ili Ne sada. Kupnja će biti moguća kad stvari budu u trgovinama App Store i Google Play." },
+            { title: "Želje tvog djeteta", text: "Vidiš što je dijete tražilo i biraš Kupi ili Ne sada." },
             { title: "Podsjetnici za njegu", text: "Kod pasmina kojima trebaju frizer ili kupanje dobivaš podsjetnik s datumom. Označi ga kao obavljen; nikad ne utječe na djetetov rezultat." },
             { title: "Ime za ljubimca", text: "Daj ljubimcu ime i promijeni ga kad god želiš – na primjer da odgovara pravoj životinji koju kasnije dovedete kući." },
             { title: "Jedan mobitel za obitelj", text: "S opcijom Igraj kao mobitel prelazi u djetetovu igru. Natrag u roditeljski prikaz uvijek se vraćaš samo svojom prijavom." },
@@ -474,7 +474,7 @@ const hr: Dictionary = {
           items: [
             { q: "Moramo li prvo odraditi 12-tjedni izazov?", a: "Ne. „Moj pravi ljubimac“ bit će zaseban proizvod s pretplatom. Možete početi čim bude dostupan, čak i ako ljubimac već živi s vama, a izazov nikad niste radili. Način naplate još nije određen." },
             { q: "Što se događa s virtualnim ljubimcem?", a: "Ostaje. Virtualni ljubimac i „Moj pravi ljubimac“ dva su odvojena dijela aplikacije, pa obitelj može imati oboje — primjerice pravog psa, dok mlađe dijete još vježba s virtualnim." },
-            { q: "Kada će biti dostupan i koliko će koštati?", a: "U planu je; datuma ni cijene još nema. Prijavite se za rani pristup i javit ćemo vam kad se otvori." },
+            { q: "Kada će biti dostupan i koliko će koštati?", a: "U planu je; datuma ni cijene još nema." },
           ],
         },
       ],
@@ -504,7 +504,7 @@ const hr: Dictionary = {
             ["Poslastice, pakiranje od 10", "2,99 €"],
             ["Paket dobrodošlice: ležaljka + zdjelice + igračka", "15,99 € (umjesto 17,97 €)"],
           ],
-          note: "Dijete već može tražiti stvari u aplikaciji; kupiti ih se može čim budu dostupne u trgovinama App Store i Google Play. Cijene vrijede za Sloveniju; trgovina prikazuje cijenu za tvoju zemlju.",
+          note: "Dijete u aplikaciji traži stvari, a ti ih kupuješ putem trgovine App Store ili Google Play. Cijene vrijede za Sloveniju; trgovina prikazuje cijenu za tvoju zemlju.",
         },
         {
           type: "table",
@@ -577,7 +577,7 @@ const hr: Dictionary = {
       meta: {
         title: "Investiraj u PetPrep – od spremnosti za ljubimca do brige za cijeli život",
         description:
-          "PetPrep pretvara djetetovo obećanje u dokaz prije nego što obitelj nabavi ljubimca, a zatim postaje AI asistent za cijeli njegov život. Prije lansiranja; sažetak na zahtjev.",
+          "PetPrep pretvara djetetovo obećanje u dokaz prije nego što obitelj nabavi ljubimca, a zatim postaje AI asistent za cijeli njegov život. Dostupno za iPhone i Android; sažetak na zahtjev.",
       },
       eyebrow: "Investitori",
       title: "Od 12-tjednog izazova do odnosa od 10 do 15 godina.",
@@ -605,7 +605,7 @@ const hr: Dictionary = {
         "U aplikaciji",
       ],
             ["12-tjedni izazov PetPrep", "49,99 € po ljubimcu, jednokratna kupnja", "Odlučeno"],
-            ["Želje – stvari za ljubimca (samo izgled)", "Kupnje u aplikaciji: 5,99 € po stvari, poslastice 2,99 € za 10, paket 15,99 €; i u besplatnom tjednu", "Izrađeno, kupnja u trgovini uskoro"],
+            ["Želje – stvari za ljubimca (samo izgled)", "Kupnje u aplikaciji: 5,99 € po stvari, poslastice 2,99 € za 10, paket 15,99 €; i u besplatnom tjednu", "Dostupno u aplikaciji"],
             ["Ponude partnera", "Provizije trgovina, osiguravatelja, veterinara i trenera", "U planu"],
             ["AI asistent za pravog ljubimca", "Pretplata", "U planu"],
             ["DNK testovi za pse i mačke", "Prodaja testova i provizija partnera", "U planu"],
@@ -626,7 +626,7 @@ const hr: Dictionary = {
           type: "prose",
           heading: "Faza",
           paragraphs: [
-            "PetPrep je u fazi prije lansiranja, a planirana je zatvorena beta. Prvo tržište je Slovenija s regijom, zatim slijede zemlje DACH-a i Ujedinjeno Kraljevstvo; proizvod je od prvog dana građen za lokalizaciju diljem svijeta.",
+            "PetPrep je od prosinca 2026. dostupan u trgovinama App Store i Google Play. Prvo tržište je Slovenija s regijom, zatim slijede zemlje DACH-a i Ujedinjeno Kraljevstvo; proizvod je od prvog dana građen za lokalizaciju diljem svijeta.",
             "Osnivač: David Tacer, programer i poduzetnik. Više [o nama](page:about).",
           ],
         },

@@ -164,7 +164,7 @@ const en: Dictionary = {
       title: "See how it works.",
       text: "From choosing the pet and signing the contract to school, walks, grooming and the certificate — everything your child does in 12 weeks, and everything you see on the dashboard. Curio, our mascot, just says hello; the pet in the app is a lifelike AI dog.",
       alt: "PetPrep promo video: app screens, a child caring for a dog, a parent following the Care Score.",
-      note: "The app is not yet public in the App Store and Google Play — sign up for early access.",
+      note: "PetPrep is available for iPhone in the App Store and for Android on Google Play.",
     },
     promise: {
       quote: "Every family hears “I promise I'll take care of it.” PetPrep turns the promise into",
@@ -405,7 +405,7 @@ const en: Dictionary = {
           heading: "Also in your app",
           columns: 3,
           items: [
-            { title: "Your child's wishes", text: "See what your child asked for and choose Buy or Not now. Buying opens once the items are in the App Store and Google Play." },
+            { title: "Your child's wishes", text: "See what your child asked for and choose Buy or Not now." },
             { title: "Care reminders", text: "For breeds that need a groomer or a bath, you get a reminder with a date. Mark it done; it never affects your child's score." },
             { title: "A name for the pet", text: "Give the pet a name and change it anytime — for example to match the real pet you bring home later." },
             { title: "One phone for the family", text: "Play as switches the phone to your child's game. Getting back to the parent view always needs your sign-in." },
@@ -473,7 +473,7 @@ const en: Dictionary = {
           items: [
             { q: "Do we need to do the 12-week challenge first?", a: "No. “My real pet” will be a product of its own, with a subscription. You will be able to start as soon as it is available, even if your pet already lives with you and you never did the challenge. How it is billed is not decided yet." },
             { q: "What happens to the virtual pet?", a: "It stays. The virtual pet and “My real pet” are two separate parts of the app, so a family can have both — for example a real dog, and a younger child who is still practising with a virtual one." },
-            { q: "When will it be available, and what will it cost?", a: "It is planned, and there is no date or price yet. Join early access and we will let you know when it opens." },
+            { q: "When will it be available, and what will it cost?", a: "It is planned, and there is no date or price yet." },
           ],
         },
       ],
@@ -503,7 +503,7 @@ const en: Dictionary = {
             ["Treats, pack of 10", "€2.99"],
             ["Welcome bundle: bed + bowls + toy", "€15.99 (instead of €17.97)"],
           ],
-          note: "Your child can already ask for things in the app; buying opens once the items are available in the App Store and Google Play. Prices are for Slovenia; the store shows the price for your country.",
+          note: "Your child asks for things in the app and you buy them through the App Store or Google Play. Prices are for Slovenia; the store shows the price for your country.",
         },
         {
           type: "table",
@@ -631,7 +631,7 @@ const en: Dictionary = {
       meta: {
         title: "Invest in PetPrep — from pet readiness to lifelong pet care",
         description:
-          "PetPrep turns a child's promise into proof before a family gets a pet, then becomes an AI assistant for its whole life. Pre-launch; brief on request.",
+          "PetPrep turns a child's promise into proof before a family gets a pet, then becomes an AI assistant for its whole life. Available for iPhone and Android; brief on request.",
       },
       eyebrow: "Investors",
       title: "From a 12-week challenge to a 10–15-year relationship.",
@@ -659,7 +659,7 @@ const en: Dictionary = {
         "In the app",
       ],
             ["12-week PetPrep Challenge", "€49.99 per pet, one-time purchase", "Decided"],
-            ["Wishes — things for the pet (looks only)", "In-app purchases: €5.99 per item, treats €2.99 for 10, bundle €15.99; also during the free week", "Built, store purchase coming soon"],
+            ["Wishes — things for the pet (looks only)", "In-app purchases: €5.99 per item, treats €2.99 for 10, bundle €15.99; also during the free week", "Available in the app"],
             ["Partner offers", "Commissions from stores, insurers, vets and trainers", "Planned"],
             ["AI assistant for the real pet", "Subscription", "Planned"],
             ["DNA tests for dogs and cats", "Test sales and partner commission", "Planned"],
@@ -680,7 +680,7 @@ const en: Dictionary = {
           type: "prose",
           heading: "Stage",
           paragraphs: [
-            "PetPrep is pre-launch, with a closed beta planned. The first market is Slovenia and the region, followed by DACH and the UK; the product is built for global localization from day one.",
+            "PetPrep launched in the App Store and on Google Play in December 2026. The first market is Slovenia and the region, followed by DACH and the UK; the product is built for global localization from day one.",
             "Founder: David Tacer, software developer and entrepreneur. More [about us](page:about).",
           ],
         },
