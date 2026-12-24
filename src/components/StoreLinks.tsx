@@ -2,37 +2,46 @@
 
 import Link from "next/link";
 import { useSyncExternalStore, type MouseEvent, type ReactNode } from "react";
+import type { Locale } from "@/i18n/config";
 import { track } from "@/lib/analytics";
+import { storeBadge } from "@/lib/storeBadges";
 import { storeForDevice, type Store, type StoreUrls } from "@/lib/stores";
 
 const never = () => () => {};
 const deviceStore = () => storeForDevice(navigator.userAgent, navigator.maxTouchPoints);
 
+const badgeSize = { header: "h-9 min-[375px]:h-10", sm: "h-10", md: "h-14", lg: "h-[60px] sm:h-16" };
+
 /**
- * Store buttons: a phone sees only its own store, a computer both. The server renders both, so they also work
- * without JavaScript. GA event `store_click` with the store and the place on the site.
+ * Store buttons (the official badges): a phone sees only its own store, a computer both. The server renders both, so
+ * they also work without JavaScript; with `ownOnly` nothing is shown until a phone is recognised (narrow header).
+ * GA event `store_click` with the store and the place on the site.
  */
-export function StoreLinks({ stores, labels, section, onStore }: { stores: StoreUrls; labels: Record<Store, string>; section: string; onStore?: (store: Store) => void }) {
+export function StoreLinks({ stores, locale, labels, section, size = "md", ownOnly = false, onStore }: { stores: StoreUrls; locale: Locale; labels: Record<Store, string>; section: string; size?: keyof typeof badgeSize; ownOnly?: boolean; onStore?: (store: Store) => void }) {
   const own = useSyncExternalStore<Store | null>(never, deviceStore, () => null);
-  const shown: Store[] = own ? [own] : ["ios", "android"];
+  const shown: Store[] = own ? [own] : ownOnly ? [] : ["ios", "android"];
+  if (!shown.length) return null;
   return (
-    <div className="flex flex-wrap gap-3">
-      {shown.map((s) => (
-        <a
-          key={s}
-          href={stores[s]}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn btn-primary"
-          onClick={() => {
-            track("store_click", { store: s, section });
-            onStore?.(s);
-          }}
-        >
-          <PhoneIcon />
-          {labels[s]}
-        </a>
-      ))}
+    <div className={`flex gap-3 ${size === "header" ? "" : "flex-wrap"}`}>
+      {shown.map((s) => {
+        const badge = storeBadge(s, locale);
+        return (
+          <a
+            key={s}
+            href={stores[s]}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 rounded-[10px] transition-transform hover:-translate-y-0.5 motion-reduce:transform-none"
+            onClick={() => {
+              track("store_click", { store: s, section });
+              onStore?.(s);
+            }}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={badge.src} alt={labels[s]} width={badge.width} height={badge.height} className={`${badgeSize[size]} w-auto max-w-none`} />
+          </a>
+        );
+      })}
     </div>
   );
 }
@@ -60,13 +69,4 @@ export function StoreCta({ stores, href, section, className, onClick, children }
     target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
   }
   return <Link href={href} className={className} onClick={go}>{children}</Link>;
-}
-
-function PhoneIcon() {
-  return (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="6" y="2" width="12" height="20" rx="3" />
-      <path d="M11 18h2" />
-    </svg>
-  );
 }

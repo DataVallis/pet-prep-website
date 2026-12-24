@@ -3,6 +3,8 @@ import { pathFor, type Locale, type PageKey } from "@/i18n/config";
 import type { Dictionary } from "@/content/types";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { PrimaryCta } from "./Cta";
+import { StoreLinks } from "./StoreLinks";
+import { liveStores } from "@/lib/site";
 import { MobileMenu } from "./MobileMenu";
 import { NavLink, DESKTOP_ITEM, DESKTOP_ACTIVE } from "./NavLink";
 import { KidsMobile } from "./kids/Kids";
@@ -55,7 +57,7 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       </div>
     </div>
     <header className="sticky top-0 z-30 border-b border-line bg-fog/90 backdrop-blur-md">
-      <div className="container-page flex h-16 items-center gap-3 xl:gap-6">
+      <div className="container-page flex h-16 items-center gap-2 sm:gap-3 xl:gap-6">
         <Link href={pathFor(locale, "home")} className="flex shrink-0 items-center" aria-label={`PetPrep — ${dict.nav.home}`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/petprep-logo-horizontal.svg" alt="PetPrep" width={128} height={32} className="h-8 w-auto" />
@@ -77,8 +79,19 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         </nav>
 
         <div className="ml-auto hidden shrink-0 items-center gap-3 xl:flex">
-          <PrimaryCta locale={locale} dict={dict} className="!min-h-10 !px-4 !text-[15px]" />
+          {liveStores ? (
+            <StoreLinks stores={liveStores} locale={locale} labels={{ ios: dict.cta.ios, android: dict.cta.android }} section="header" size="header" />
+          ) : (
+            <PrimaryCta locale={locale} dict={dict} className="!min-h-10 !px-4 !text-[15px]" />
+          )}
         </div>
+
+        {/* Phones and tablets: the badge of the visitor's own store, always in sight (David 2026-12-24). */}
+        {liveStores ? (
+          <div className="ml-auto max-[359px]:hidden xl:hidden [&:not(:empty)+details]:ml-0">
+            <StoreLinks stores={liveStores} locale={locale} labels={{ ios: dict.cta.ios, android: dict.cta.android }} section="header" size="header" ownOnly />
+          </div>
+        ) : null}
 
         {/* Mobile menu: opens without JavaScript; with JS it closes on navigation */}
         <MobileMenu

@@ -68,17 +68,18 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <JsonLd data={graph(webPageLd(locale, "home", h.meta.title, h.meta.description), appLd(locale, dict))} />
 
       {/* Hero */}
-      <section className="container-page grid items-center gap-12 pb-20 pt-12 lg:grid-cols-[1fr_1.05fr] lg:pt-16">
-        <div className="flex flex-col gap-6">
+      <section className="container-page grid items-center gap-12 pb-20 pt-10 lg:grid-cols-[1fr_1.05fr]">
+        <div className="flex flex-col gap-5">
           <p className="inline-flex items-center gap-2 self-start rounded-full bg-mint-tint py-1.5 pl-2 pr-3 text-[13px] font-semibold">
             <span className="h-2 w-2 rounded-full bg-ok" aria-hidden="true" />
             {h.hero.eyebrow}
           </p>
-          <h1 className="h-display text-[clamp(44px,6vw,76px)]">{h.hero.title}</h1>
+          <h1 className="h-display text-[clamp(40px,5vw,64px)]">{h.hero.title}</h1>
           <p className="max-w-[540px] text-[19px] leading-relaxed text-muted sm:text-xl">{h.hero.lead}</p>
           {liveStores ? (
             <div className="flex flex-col gap-4">
-              <StoreButtons locale={locale} dict={dict} section="hero" />
+              <p className="text-xl font-bold">{dict.cta.primary}</p>
+              <StoreButtons locale={locale} dict={dict} section="hero" size="lg" />
               <Link href={pathFor(locale, "howItWorks")} className="inline-flex items-center gap-2 self-start font-semibold text-mint-text hover:underline">
                 {dict.cta.secondary} <Arrow />
               </Link>
@@ -311,7 +312,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
           <div className="flex flex-[1_1_460px] flex-col gap-4">
             <h2 className="h-display text-[clamp(36px,4.6vw,60px)]">{h.final.title}</h2>
             <p className="max-w-[460px] text-lg leading-relaxed">{h.final.text}</p>
-            <div className="mt-2"><StoreButtons locale={locale} dict={dict} section="home_cta" /></div>
+            <div className="mt-2"><StoreButtons locale={locale} dict={dict} section="home_cta" size="lg" /></div>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/petprep-mark.svg" alt="" width={220} height={220} className="h-auto w-[180px] sm:w-[220px]" />
