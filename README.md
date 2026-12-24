@@ -151,7 +151,7 @@ server-side (`src/lib/klaviyo.ts`, API revision `2026-07-15`): profile import wi
 `petprep_signup_source`, `petprep_signup_page` and, when a breed was chosen, `petprep_breed` (id) + `petprep_breed_name`
 (English name; only ids of the register are accepted), then a subscription to the list with email marketing consent. If the
 list has double opt-in, Klaviyo sends the confirmation email. Our database is only called when the consent sentence is shown (`showConsent`). **Success = either request accepted**, unless our API refuses the address itself (422 on `email` → »enter a valid e-mail«); a failure of one is only
-logged (`console.error`) and never shown. The Klaviyo call stays: it is what starts a welcome flow for a new sign-up. The server's hourly sync (pet-prep M6-S19) sends every contact and app parent as a silent import, without any e-mail.
+logged (`console.error`) and never shown. The Klaviyo call stays: it is what starts a welcome flow for a new sign-up. The server's hourly sync (pet-prep M6-S19) sends everyone who agreed to news, on the website or in the app, as a silent import, without any e-mail.
 **Breed:** when the page URL has `?breed=<id>` (quiz result button, the calculator's »try PetPrep« button, any link built with
 `withBreed()` / `earlyAccessHref(locale, breed)` in `src/lib/earlyAccess.ts`) the form shows »Zgodnji dostop za pasmo: francoski
 buldog« (`earlyAccess.forBreed`, 15 languages; the id is resolved to the name and species via the register's slim index `/registry/<dog|cat>/index.<locale>.json`, fetched only when the URL has a breed; unknown ids are ignored) and sends
