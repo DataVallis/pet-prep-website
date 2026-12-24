@@ -15,7 +15,7 @@ export const pageUpdated: Record<RouteKey, string> = {
   partners: "2026-11-17",
   investors: "2026-12-13",
   contact: "2026-10-10",
-  privacy: "2026-12-06",
+  privacy: "2026-12-24",
   terms: "2026-12-13",
   childSafety: "2026-11-11",
   deleteAccount: "2026-10-20",
