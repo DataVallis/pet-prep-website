@@ -14,7 +14,7 @@ import { StoreLinks } from "./StoreLinks";
 type Breed = { id: string; name: string; species: "dog" | "cat"; image: string };
 type PageHint = { variant: PromptVariant; breed?: Breed };
 type Opened = PageHint & { from: "popup" | "bar" };
-type Stores = { ios: string; android: string; iosLabel: string; androidLabel: string; barLabel: string } | null;
+type Stores = { ios: string; android: string; iosLabel: string; androidLabel: string } | null;
 
 function storage(): Storage | null {
   try { return window.localStorage; } catch { return null; }
@@ -46,7 +46,7 @@ function ownFormVisible(): boolean {
 /**
  * Bar at the bottom of the screen + one pop-up, on every page that allows it (lib/appPrompt.ts, docs/APP_SIGNUP_PROMPT.md).
  * Both ask for the same thing as the page's own call to action: an e-mail for early access to the app — or, once the app
- * is live, a tap on a store button. The pop-up opens once per visit, after the visitor has spent 8 s on the page and seen
+ * is live, a tap on a store badge (in the bar itself, without opening the pop-up). The pop-up opens once per visit, after the visitor has spent 8 s on the page and seen
  * half of it (or moves the pointer out of the top of the window), never over the cookie banner, another dialog or while
  * they are typing; it is a bottom sheet on a phone, not a full-screen wall. Sign-ups go through EarlyAccessForm
  * (source `app_prompt`, section `popup_<wording>` / `bar_<wording>`).
@@ -162,9 +162,20 @@ export function AppPrompt({
           <div className="container-page flex items-center gap-2 py-2 sm:gap-3 sm:py-2.5">
             <div className="flex min-w-0 flex-1 items-center gap-3 sm:justify-center sm:gap-5 sm:pl-11">
               <p className="min-w-0 flex-1 text-[14px] font-medium leading-tight sm:flex-none sm:text-base">{barCare ? copy.care.title : copy.barText}</p>
-              <button type="button" onClick={() => open("bar")} className="btn btn-mint !min-h-11 shrink-0 !px-3.5 !text-[14px] sm:!px-5 sm:!text-[15px]">
-                {stores ? stores.barLabel : copy.barButton}
-              </button>
+              {stores ? (
+                <StoreLinks
+                  stores={stores}
+                  locale={locale}
+                  labels={{ ios: stores.iosLabel, android: stores.androidLabel }}
+                  section={`bar_${barCare ? "care" : "default"}`}
+                  size="sm"
+                  onStore={(store) => track("app_prompt_store", { store, prompt: "bar" })}
+                />
+              ) : (
+                <button type="button" onClick={() => open("bar")} className="btn btn-mint !min-h-11 shrink-0 !px-3.5 !text-[14px] sm:!px-5 sm:!text-[15px]">
+                  {copy.barButton}
+                </button>
+              )}
             </div>
             <button type="button" onClick={closeBar} aria-label={copy.close} className="-mr-1 grid size-11 shrink-0 place-items-center rounded-full border border-graphite-3 text-muted-dark hover:text-fog">
               <CloseIcon />
@@ -209,6 +220,7 @@ export function AppPrompt({
               {stores ? (
                 <StoreLinks
                   stores={stores}
+                  locale={locale}
                   labels={{ ios: stores.iosLabel, android: stores.androidLabel }}
                   section={promptSection(opened.from, opened.variant, !!opened.breed)}
                   onStore={(store) => track("app_prompt_store", { store, prompt: opened.from })}

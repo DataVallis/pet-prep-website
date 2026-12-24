@@ -40,8 +40,8 @@ A new page that must stay quiet renders `<AppPromptHint variant="none" />`; noth
 The breed name is shown above the headline in its dictionary form, so no language has to decline it.
 
 **The app is live** (`liveStores` in `src/lib/site.ts`, public launch 2026-12-25): the pop-up shows store buttons instead
-of the e-mail form — on a phone only the visitor's own store, on a computer both (`StoreLinks`) — and the bar's button
-carries `cta.primary`. The e-mail form comes back when `launchState` is `"prelaunch"`.
+of the e-mail form — on a phone only the visitor's own store, on a computer both (`StoreLinks`) — and the bar
+carries the same store badges instead of a button, so the store is one tap away (David 2026-12-24). The e-mail form comes back when `launchState` is `"prelaunch"`.
 
 ## Remembering the answer
 

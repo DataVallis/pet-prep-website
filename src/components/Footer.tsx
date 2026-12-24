@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { englishOnlyPages, pathFor, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/content/types";
-import { site } from "@/lib/site";
+import { liveStores, site } from "@/lib/site";
+import { storeTrademarks } from "@/lib/storeBadges";
 import { companyAddress, companyIdLabels, companyTaxId } from "@/content";
 import { registry } from "@/content/registry/registry";
 import { speciesHref } from "@/lib/registry/views";
+import { StoreButtons } from "./Cta";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { promiseKitConfig, promiseKitFooterHref } from "@/lib/promiseKit";
 import { sales } from "@/content/promise-kit/sales.ts";
@@ -19,6 +21,13 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (
     <footer className="on-dark bg-graphite text-muted-dark">
       <div className="container-page flex flex-col gap-10 pb-10 pt-14">
+        {/* The app's store badges on every page (David 2026-12-24). */}
+        {liveStores ? (
+          <div className="flex flex-col gap-5 border-b border-graphite-3 pb-10 md:flex-row md:items-center md:justify-between">
+            <p className="font-display text-[28px] font-extrabold leading-tight tracking-[-0.02em] text-fog">{dict.cta.primary}</p>
+            <StoreButtons locale={locale} dict={dict} section="site_footer" />
+          </div>
+        ) : null}
         {/* Even grid: brand column + five link columns (David 2026-10-25: no empty middle; 2026-12-07: balanced columns).
             Below xl the brand block sits on its own row so long German / Finnish labels never run off the edge. */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-5 lg:gap-x-8 xl:grid-cols-[minmax(0,1.4fr)_repeat(5,minmax(0,1fr))] xl:gap-x-10">
@@ -121,6 +130,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <p className="w-full text-[12px] leading-relaxed">
             {dict.footer.company} {site.company.legalName}, {companyAddress(locale)} · {taxLabel} {taxValue} · {ids.registration} {site.company.registrationNumber}
           </p>
+          {liveStores ? <p className="w-full text-[12px] leading-relaxed">{storeTrademarks[locale]}</p> : null}
         </div>
       </div>
     </footer>

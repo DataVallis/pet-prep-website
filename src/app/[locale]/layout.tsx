@@ -73,7 +73,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           formCopy={dict.earlyAccess}
           privacyHref={pathFor(locale, "privacy")}
           screenSrc={`/screens/${screenLocale(locale)}/hud.webp`}
-          stores={liveStores ? { ...liveStores, iosLabel: dict.cta.ios, androidLabel: dict.cta.android, barLabel: dict.cta.primary } : null}
+          stores={liveStores ? { ...liveStores, iosLabel: dict.cta.ios, androidLabel: dict.cta.android } : null}
         />
         {/* No third-party scripts on the gift thanks / redeem pages and /auth/return (code, sign-in e-mail and password or the sign-in token are there): M6-S01, M6-S01b. */}
         <PrivatePageGate>

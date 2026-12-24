@@ -53,7 +53,7 @@ export function PrimaryCta({
 }
 
 /** Store buttons once live; the early-access form before launch. */
-export function StoreButtons({ locale, dict, tone = "mint", section = "footer", breed }: { locale: Locale; dict: Dictionary; tone?: "light" | "dark" | "mint"; section?: string; breed?: { id: string; name: string; species: "dog" | "cat" } }) {
-  if (liveStores) return <StoreLinks stores={liveStores} labels={{ ios: dict.cta.ios, android: dict.cta.android }} section={section} />;
+export function StoreButtons({ locale, dict, tone = "mint", section = "footer", size, breed }: { locale: Locale; dict: Dictionary; tone?: "light" | "dark" | "mint"; section?: string; size?: "sm" | "md" | "lg"; breed?: { id: string; name: string; species: "dog" | "cat" } }) {
+  if (liveStores) return <StoreLinks stores={liveStores} locale={locale} labels={{ ios: dict.cta.ios, android: dict.cta.android }} section={section} size={size} />;
   return <EarlyAccessForm locale={locale} copy={dict.earlyAccess} privacyHref={pathFor(locale, "privacy")} tone={tone} section={section} breed={breed} />;
 }
