@@ -98,11 +98,13 @@ export const site = {
     handle: "@petprep.si",
   },
   /** Last change of the privacy policy and terms (shown on those pages only). */
-  legalUpdated: "2026-12-23",
+  legalUpdated: "2026-12-24",
   /** Google Analytics 4 (consent banner: Kockica, src/components/Kockica.tsx). Analytics only runs after consent (Consent Mode v2). */
   gaMeasurementId: "G-CGSBN9N46F",
   /** Google Tag Manager container (David 2026-11-05). */
   gtmId: "GTM-5JBNQD93",
+  /** Meta Pixel "PetPrep" (David 2026-12-23), only after consent to advertising cookies (src/components/MetaPixel.tsx). */
+  metaPixelId: "1829458071499090",
   price: { challenge: 49.99, currency: "EUR", weeks: 12 },
 } as const;
 

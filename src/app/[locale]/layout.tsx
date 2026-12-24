@@ -11,6 +11,7 @@ import { UtmCapture } from "@/components/UtmCapture";
 import { ConsentDefaults, GoogleAnalytics } from "@/components/ConsentAndAnalytics";
 import { GoogleTagManager } from "@/components/GoogleTagManager";
 import { Kockica } from "@/components/Kockica";
+import { MetaPixel } from "@/components/MetaPixel";
 import { AppPrompt } from "@/components/AppPrompt";
 import { PrivatePageGate } from "@/components/gift/PrivatePageGate";
 import { fontClasses } from "../fonts";
@@ -79,6 +80,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <GoogleAnalytics />
           <GoogleTagManager />
         </PrivatePageGate>
+        {/* Has its own page rule (lib/metaPixel.ts): the private pages above and the pages for children. */}
+        <MetaPixel />
       </body>
     </html>
   );

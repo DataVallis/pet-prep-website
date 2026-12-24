@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/content/types";
+import { track } from "@/lib/analytics";
 import { midName } from "@/lib/breedName";
 import { BAR_SCROLL_PX, barAllowed, copyKey, isPromptVariant, POPUP_MIN_MS, popupAllowed, PROMPT_SOURCE, promptSection, readMemory, scrolledEnough, SIGNED_UP_EVENT, writeMemory, type PromptVariant } from "@/lib/appPrompt";
 import { EarlyAccessForm } from "./EarlyAccessForm";
@@ -40,10 +41,6 @@ function ownFormVisible(): boolean {
     if (r.height > 0 && r.bottom > 0 && r.top < window.innerHeight) return true;
   }
   return false;
-}
-
-function track(event: string, params: Record<string, string>) {
-  try { (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", event, params); } catch { /* analytics is optional */ }
 }
 
 /**
