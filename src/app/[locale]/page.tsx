@@ -11,7 +11,6 @@ import { HeroVisual } from "@/components/HeroVisual";
 import { EARLY_ACCESS_ID, StoreButtons } from "@/components/Cta";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
 import { liveStores } from "@/lib/site";
-import { ProductHuntBadge } from "@/components/ProductHuntBadge";
 import { Pricing } from "@/components/Pricing";
 import { ShopStrip } from "@/components/shop/Storefront";
 import { Faq } from "@/components/Faq";
@@ -98,7 +97,6 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
               <li key={t} className="flex items-center gap-1.5"><Check className="text-mint-text" />{t}</li>
             ))}
           </ul>
-          <ProductHuntBadge locale={locale} section="hero" />
         </div>
         <HeroVisual locale={locale} dict={dict} />
       </section>
