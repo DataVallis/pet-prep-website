@@ -7,6 +7,7 @@ import { companyAddress, companyIdLabels, companyTaxId } from "@/content";
 import { registry } from "@/content/registry/registry";
 import { speciesHref } from "@/lib/registry/views";
 import { StoreButtons } from "./Cta";
+import { ProductHuntBadge } from "./ProductHuntBadge";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { promiseKitConfig, promiseKitFooterHref } from "@/lib/promiseKit";
 import { sales } from "@/content/promise-kit/sales.ts";
@@ -25,7 +26,10 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
         {liveStores ? (
           <div className="flex flex-col gap-5 border-b border-graphite-3 pb-10 md:flex-row md:items-center md:justify-between">
             <p className="font-display text-[28px] font-extrabold leading-tight tracking-[-0.02em] text-fog">{dict.cta.primary}</p>
-            <StoreButtons locale={locale} dict={dict} section="site_footer" />
+            <div className="flex flex-wrap items-center gap-3">
+              <StoreButtons locale={locale} dict={dict} section="site_footer" />
+              <ProductHuntBadge locale={locale} section="site_footer" />
+            </div>
           </div>
         ) : null}
         {/* Even grid: brand column + five link columns (David 2026-10-25: no empty middle; 2026-12-07: balanced columns).
