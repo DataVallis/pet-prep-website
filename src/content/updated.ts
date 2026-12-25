@@ -26,5 +26,5 @@ export const pageUpdated: Record<RouteKey, string> = {
   curio: "2026-10-25",
   care: "2026-10-31",
   coloring: "2026-12-17",
-  kids: "2026-10-31",
+  kids: "2026-12-25",
 };
