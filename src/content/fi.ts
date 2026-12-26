@@ -472,9 +472,9 @@ const fi: Dictionary = {
           id: "real-pet",
           heading: "Kysymyksiä osiosta ”Oma oikea lemmikki”",
           items: [
-            { q: "Pitääkö meidän tehdä ensin 12 viikon haaste?", a: "Ei. ”Oma oikea lemmikki” on oma tuotteensa tilauksella. Voitte aloittaa heti, kun se on saatavilla – vaikka lemmikki asuisi jo kanssanne ettekä olisi koskaan tehneet haastetta. Laskutustapaa ei ole vielä päätetty." },
+            { q: "Pitääkö meidän tehdä ensin 12 viikon haaste?", a: "Ei. ”Oma oikea lemmikki” on oma tuotteensa tilauksella. Voitte aloittaa heti, kun se on saatavilla – vaikka lemmikki asuisi jo kanssanne ettekä olisi koskaan tehneet haastetta. Maksu on kuukausittainen, ja tilauksen voi perua kaupassa." },
             { q: "Mitä virtuaaliselle lemmikille tapahtuu?", a: "Se jää. Virtuaalinen lemmikki ja ”Oma oikea lemmikki” ovat sovelluksen kaksi erillistä osaa, joten perheellä voi olla molemmat – esimerkiksi oikea koira, kun nuorempi lapsi harjoittelee vielä virtuaalisen kanssa." },
-            { q: "Milloin se tulee ja mitä se maksaa?", a: "Se on suunnitteilla; päivämäärää tai hintaa ei vielä ole." },
+            { q: "Milloin se tulee ja mitä se maksaa?", a: "Päivämäärää ei vielä ole. Avustaja chatin ja muistutusten kanssa maksaa 5,99 € kuukaudessa, tai 10,99 € kuukaudessa, kun mukana on 10 minuuttia puheluita. Kaikki hinnat ovat [hinnastosivulla](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const fi: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Toiveet – tavaroita lemmikillesi",
           intro:
             "Sovelluksessa lapsi toivoo tavaroita lemmikilleen; sinä päätät ja ostat. Lapsi ei koskaan näe hintaa. Tavarat muuttavat vain ulkonäköä, eivät koskaan tarpeita, Care Scorea tai todistusta. Saatavilla myös maksuttoman viikon aikana sekä perheiden jo olemassa oleville maksuttomille lemmikeille.",
@@ -509,15 +510,31 @@ const fi: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "Myöhemmin: uusia lukuja",
+          priceList: true,
+          heading: "Tulossa: uusia lukuja",
           intro: "12 viikon haaste on lemmikkinne tarinan ensimmäinen luku. Suunnittelemme seuraavia lukuja saman lemmikin kanssa – jokaisella oma tavoite, oma loppu ja uusi todistus.",
-          head: ["Luku", "Mitä lapsi oppii", "Tila"],
+          head: ["Luku", "Mitä lapsi oppii", "Hinta"],
           rows: [
             ["1 – 12 viikon haaste", "Pennun tai vanhemman lemmikin päivittäinen hoito: ruoka, vesi, siivous, oikeat lenkit, käskyt", "49,99 €, kertamaksu"],
-            ["2 – Teini", "Itsepäiset päivät ja kärsivällinen koulutus, ensimmäinen loma lemmikkivahdin kanssa, eläinlääkärikäynti", "Suunnitteilla"],
-            ["3 – Vanhuus", "Ikääntyneen lemmikin hoito: rauhallisemmat lenkit, enemmän lepoa, tiheämmät käynnit eläinlääkärissä", "Suunnitteilla"],
+            ["2 – Teini (8 viikkoa)", "Itsepäiset päivät ja kärsivällinen koulutus, ensimmäinen loma lemmikkivahdin kanssa, eläinlääkärikäynti", "19,99 €, kertamaksu · tulossa"],
+            ["3 – Vanhuus (6 viikkoa)", "Ikääntyneen lemmikin hoito: rauhallisemmat lenkit, enemmän lepoa, tiheämmät käynnit eläinlääkärissä", "14,99 €, kertamaksu · tulossa"],
+            ["2 + 3 yhdessä", "Molemmat luvut yhdellä ostoksella", "29,99 € (erikseen 34,98 €) · tulossa"],
           ],
-          note: "Jokainen luku on kertaostos, ei tilaus. Lukujen 2 ja 3 hinnat eivät ole vielä lopullisia. Luvut koskevat virtuaalista lemmikkiä; ”Oma oikea lemmikki” on erillinen tuote.",
+          note: "Luvut 2 ja 3 eivät ole vielä myynnissä. Ne tulevat ensin koirille, jotka saapuivat pentuina; luku 3 seuraa lukua 2. Jokainen luku on kertaostos, ei tilaus. Hinnat koskevat Sloveniaa; kauppa näyttää maasi hinnan. Luvut koskevat virtuaalista lemmikkiä; ”Oma oikea lemmikki” on erillinen tuote.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Tulossa: ”Oma oikea lemmikki”",
+          intro: "Perheille, joilla on oikea koira tai kissa, myös ilman 12 viikon haastetta. Tekoälyavustaja ei korvaa eläinlääkäriä eikä koskaan tee diagnoosia. [Lisää osiosta ”Oma oikea lemmikki”](page:afterAdoption)",
+          head: ["Paketti", "Mitä saatte", "Hinta"],
+          rows: [
+            ["Avustaja", "Hoitopäiväkirja, muistutukset rokotuksista ja eläinlääkäristä sekä chat tekoälyavustajan kanssa", "5,99 € kuukaudessa · tulossa"],
+            ["Avustaja ja puhelut", "Kaikki Avustaja-paketin sisältö ja 10 minuuttia puheluita kuukaudessa: te soitatte, tekoälyavustaja vastaa", "10,99 € kuukaudessa · tulossa"],
+            ["10 lisäminuuttia puheluita", "Kertaostos; käyttämättömät minuutit eivät vanhene", "4,99 €, kertamaksu · tulossa"],
+          ],
+          note: "Ei vielä myynnissä, eikä päivämäärää ole vielä. Kyseessä on kuukausitilaus, jonka voi perua App Storessa tai Google Playssa. Hinnat koskevat Sloveniaa; kauppa näyttää maasi hinnan. Virtuaalisessa lemmikissä ei ole tilausta.",
         },
         {
           type: "faq",

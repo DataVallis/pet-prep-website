@@ -472,9 +472,9 @@ const es: Dictionary = {
           id: "real-pet",
           heading: "Preguntas sobre «Mi mascota real»",
           items: [
-            { q: "¿Tenemos que hacer antes el reto de 12 semanas?", a: "No. «Mi mascota real» será un producto propio, con suscripción. Podréis empezar en cuanto esté disponible, aunque vuestra mascota ya viva con vosotros y nunca hayáis hecho el reto. Aún no está decidido cómo se cobrará." },
+            { q: "¿Tenemos que hacer antes el reto de 12 semanas?", a: "No. «Mi mascota real» será un producto propio, con suscripción. Podréis empezar en cuanto esté disponible, aunque vuestra mascota ya viva con vosotros y nunca hayáis hecho el reto. Se paga cada mes y se puede cancelar en la tienda." },
             { q: "¿Qué pasa con la mascota virtual?", a: "Se queda. La mascota virtual y «Mi mascota real» son dos partes separadas de la app, así que una familia puede tener las dos: por ejemplo, un perro de verdad y un hijo pequeño que todavía practica con uno virtual." },
-            { q: "¿Cuándo estará disponible y cuánto costará?", a: "Está prevista; todavía no hay fecha ni precio." },
+            { q: "¿Cuándo estará disponible y cuánto costará?", a: "Todavía no hay fecha. El asistente con chat y recordatorios costará 5,99 € al mes, o 10,99 € al mes con 10 minutos de llamadas. Todos los precios están en la [página de precios](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const es: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Deseos: cosas para tu mascota",
           intro:
             "En la app, tu hijo pide cosas para su mascota; tú decides y compras. Tu hijo nunca ve un precio. Los artículos solo cambian el aspecto: nunca las necesidades, el Care Score ni el certificado. También disponible durante la semana gratis y para las mascotas gratuitas que las familias ya tienen.",
@@ -509,15 +510,31 @@ const es: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "Más adelante: nuevos capítulos",
+          priceList: true,
+          heading: "Próximamente: nuevos capítulos",
           intro: "El reto de 12 semanas es el capítulo 1 de la historia de tu mascota. Estamos preparando los siguientes capítulos con la misma mascota, cada uno con su objetivo, su final y un nuevo certificado.",
-          head: ["Capítulo", "Qué aprende tu hijo", "Estado"],
+          head: ["Capítulo", "Qué aprende tu hijo", "Precio"],
           rows: [
             ["1 — El reto de 12 semanas", "Cuidado diario de un cachorro o de una mascota mayor: comidas, agua, limpieza, paseos reales, órdenes", "49,99 €, pago único"],
-            ["2 — Adolescente", "Días de cabezonería y adiestramiento con paciencia, las primeras vacaciones con un cuidador, una visita al veterinario", "Previsto"],
-            ["3 — Vejez", "Cuidar de una mascota en su vejez: paseos más tranquilos, más descanso, más revisiones en el veterinario", "Previsto"],
+            ["2 — Adolescente (8 semanas)", "Días de cabezonería y adiestramiento con paciencia, las primeras vacaciones con un cuidador, una visita al veterinario", "19,99 €, pago único · próximamente"],
+            ["3 — Vejez (6 semanas)", "Cuidar de una mascota en su vejez: paseos más tranquilos, más descanso, más revisiones en el veterinario", "14,99 €, pago único · próximamente"],
+            ["2 + 3 juntos", "Los dos capítulos en una sola compra", "29,99 € (en vez de 34,98 €) · próximamente"],
           ],
-          note: "Cada capítulo será un pago único, no una suscripción. Los precios de los capítulos 2 y 3 aún no son definitivos. Los capítulos son para la mascota virtual; «Mi mascota real» es un producto aparte.",
+          note: "Los capítulos 2 y 3 aún no están a la venta. Llegarán primero para los perros que llegaron de cachorros; el capítulo 3 sigue al capítulo 2. Cada capítulo será un pago único, no una suscripción. Los precios son los de Eslovenia; la tienda muestra el precio de tu país. Los capítulos son para la mascota virtual; «Mi mascota real» es un producto aparte.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Próximamente: «Mi mascota real»",
+          intro: "Para familias con un perro o un gato de verdad, también sin el reto de 12 semanas. El asistente de IA no sustituye al veterinario y nunca da un diagnóstico. [Más sobre «Mi mascota real»](page:afterAdoption)",
+          head: ["Paquete", "Qué incluye", "Precio"],
+          rows: [
+            ["Asistente", "Un diario de cuidados, recordatorios de vacunas y veterinario, y un chat con el asistente de IA", "5,99 € al mes · próximamente"],
+            ["Asistente con llamadas", "Todo lo del paquete Asistente y 10 minutos de llamadas al mes: tú llamas y el asistente de IA contesta", "10,99 € al mes · próximamente"],
+            ["10 minutos más de llamadas", "Pago único; los minutos que no uses no caducan", "4,99 €, pago único · próximamente"],
+          ],
+          note: "Aún no está a la venta y todavía no hay fecha. Será una suscripción mensual que puedes cancelar en App Store o Google Play. Los precios son los de Eslovenia; la tienda muestra el precio de tu país. La mascota virtual no tiene suscripción.",
         },
         {
           type: "faq",

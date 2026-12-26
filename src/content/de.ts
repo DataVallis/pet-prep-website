@@ -472,9 +472,9 @@ const de: Dictionary = {
           id: "real-pet",
           heading: "Fragen zu „Mein echtes Haustier“",
           items: [
-            { q: "Müssen wir zuerst die 12-Wochen-Challenge machen?", a: "Nein. „Mein echtes Haustier“ wird ein eigenes Produkt mit Abo. Sie können starten, sobald es verfügbar ist — auch wenn Ihr Haustier schon bei Ihnen lebt und Sie die Challenge nie gemacht haben. Wie abgerechnet wird, steht noch nicht fest." },
+            { q: "Müssen wir zuerst die 12-Wochen-Challenge machen?", a: "Nein. „Mein echtes Haustier“ wird ein eigenes Produkt mit Abo. Sie können starten, sobald es verfügbar ist — auch wenn Ihr Haustier schon bei Ihnen lebt und Sie die Challenge nie gemacht haben. Sie zahlen monatlich und können im Store kündigen." },
             { q: "Was passiert mit dem virtuellen Haustier?", a: "Es bleibt. Das virtuelle Haustier und „Mein echtes Haustier“ sind zwei getrennte Bereiche der App, eine Familie kann also beides haben — zum Beispiel einen echten Hund, während ein jüngeres Kind noch mit einem virtuellen übt." },
-            { q: "Wann ist es verfügbar und was kostet es?", a: "Es ist geplant; ein Datum und einen Preis gibt es noch nicht." },
+            { q: "Wann ist es verfügbar und was kostet es?", a: "Ein Datum gibt es noch nicht. Der Assistent mit Chat und Erinnerungen wird 5,99 € pro Monat kosten, mit zusätzlich 10 Gesprächsminuten 10,99 € pro Monat. Alle Preise stehen auf der [Preisseite](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const de: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Wünsche – Dinge für Ihr Haustier",
           intro:
             "In der App wünscht sich Ihr Kind Dinge für sein Haustier; Sie entscheiden und kaufen. Ihr Kind sieht nie einen Preis. Die Artikel sind rein optisch: Sie ändern nie die Bedürfnisse, den Care Score oder das Zertifikat. Auch in der kostenlosen Woche und für kostenlose Haustiere verfügbar, die Familien schon haben.",
@@ -509,15 +510,31 @@ const de: Dictionary = {
         {
           type: "table",
           id: "chapters",
+          priceList: true,
           heading: "Später: neue Kapitel",
           intro: "Die 12-Wochen-Challenge ist Kapitel 1 der Geschichte Ihres Haustiers. Wir planen die nächsten Kapitel mit demselben Haustier — jedes mit eigenem Ziel, eigenem Ende und einem neuen Zertifikat.",
-          head: ["Kapitel", "Was Ihr Kind lernt", "Status"],
+          head: ["Kapitel", "Was Ihr Kind lernt", "Preis"],
           rows: [
             ["1 — Die 12-Wochen-Challenge", "Tägliche Pflege für einen Welpen oder ein älteres Tier: Mahlzeiten, Wasser, Saubermachen, echte Spaziergänge, Kommandos", "49,99 €, einmalig"],
-            ["2 — Teenager", "Sture Tage und geduldiges Training, der erste Urlaub mit Tiersitter, ein Tierarztbesuch", "Geplant"],
-            ["3 — Alter", "Pflege eines Haustiers im Alter: ruhigere Spaziergänge, mehr Ruhe, häufigere Kontrollen beim Tierarzt", "Geplant"],
+            ["2 — Teenager (8 Wochen)", "Sture Tage und geduldiges Training, der erste Urlaub mit Tiersitter, ein Tierarztbesuch", "19,99 €, einmalig · kommt später"],
+            ["3 — Alter (6 Wochen)", "Pflege eines Haustiers im Alter: ruhigere Spaziergänge, mehr Ruhe, häufigere Kontrollen beim Tierarzt", "14,99 €, einmalig · kommt später"],
+            ["2 + 3 zusammen", "Beide Kapitel in einem Kauf", "29,99 € (statt 34,98 €) · kommt später"],
           ],
-          note: "Jedes Kapitel wird ein einmaliger Kauf, kein Abo. Die Preise für Kapitel 2 und 3 stehen noch nicht fest. Kapitel gelten für das virtuelle Haustier; „Mein echtes Haustier“ ist ein eigenes Produkt.",
+          note: "Die Kapitel 2 und 3 sind noch nicht erhältlich. Sie kommen zuerst für Hunde, die als Welpen eingezogen sind; Kapitel 3 folgt auf Kapitel 2. Jedes Kapitel wird ein einmaliger Kauf, kein Abo. Die Preise gelten für Slowenien; der Store zeigt den Preis für Ihr Land. Kapitel gelten für das virtuelle Haustier; „Mein echtes Haustier“ ist ein eigenes Produkt.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Später: „Mein echtes Haustier“",
+          intro: "Für Familien mit einem echten Hund oder einer echten Katze, auch ohne die 12-Wochen-Challenge. Der KI-Assistent ersetzt keinen Tierarzt und stellt nie eine Diagnose. [Mehr über „Mein echtes Haustier“](page:afterAdoption)",
+          head: ["Paket", "Was Sie bekommen", "Preis"],
+          rows: [
+            ["Assistent", "Pflegetagebuch, Erinnerungen an Impfungen und Tierarzttermine und ein Chat mit dem KI-Assistenten", "5,99 € pro Monat · kommt später"],
+            ["Assistent mit Anrufen", "Alles aus dem Paket Assistent, dazu 10 Gesprächsminuten im Monat: Sie rufen an, der KI-Assistent antwortet", "10,99 € pro Monat · kommt später"],
+            ["10 zusätzliche Gesprächsminuten", "Einmaliger Kauf; nicht genutzte Minuten verfallen nicht", "4,99 €, einmalig · kommt später"],
+          ],
+          note: "Noch nicht erhältlich, ein Datum gibt es noch nicht. Es wird ein Monatsabo, das Sie im App Store oder bei Google Play kündigen können. Die Preise gelten für Slowenien; der Store zeigt den Preis für Ihr Land. Für das virtuelle Haustier gibt es kein Abo.",
         },
         {
           type: "faq",

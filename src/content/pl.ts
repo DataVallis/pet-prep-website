@@ -472,9 +472,9 @@ const pl: Dictionary = {
           id: "real-pet",
           heading: "Pytania o „Moje prawdziwe zwierzę”",
           items: [
-            { q: "Czy najpierw musimy przejść 12-tygodniowe wyzwanie?", a: "Nie. „Moje prawdziwe zwierzę” będzie osobnym produktem z subskrypcją. Możecie zacząć, gdy tylko będzie dostępne — nawet jeśli zwierzę już z wami mieszka, a wyzwania nigdy nie robiliście. Sposób rozliczania nie jest jeszcze ustalony." },
+            { q: "Czy najpierw musimy przejść 12-tygodniowe wyzwanie?", a: "Nie. „Moje prawdziwe zwierzę” będzie osobnym produktem z subskrypcją. Możecie zacząć, gdy tylko będzie dostępne — nawet jeśli zwierzę już z wami mieszka, a wyzwania nigdy nie robiliście. Płaci się co miesiąc, a anulować można w sklepie." },
             { q: "Co się stanie z wirtualnym zwierzęciem?", a: "Zostaje. Wirtualne zwierzę i „Moje prawdziwe zwierzę” to dwie osobne części aplikacji, więc rodzina może mieć oba — na przykład prawdziwego psa, a młodsze dziecko nadal ćwiczy z wirtualnym." },
-            { q: "Kiedy będzie dostępne i ile będzie kosztować?", a: "Jest w planach; nie ma jeszcze daty ani ceny." },
+            { q: "Kiedy będzie dostępne i ile będzie kosztować?", a: "Nie ma jeszcze daty. Asystent z czatem i przypomnieniami będzie kosztować 5,99 € miesięcznie, a z 10 minutami rozmów 10,99 € miesięcznie. Wszystkie ceny są na [stronie z cenami](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const pl: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Życzenia – rzeczy dla twojego zwierzęcia",
           intro:
             "W aplikacji dziecko prosi o rzeczy dla swojego zwierzęcia; ty decydujesz i kupujesz. Dziecko nigdy nie widzi ceny. Rzeczy zmieniają tylko wygląd: nigdy potrzeby, Care Score ani certyfikat. Dostępne też w darmowym tygodniu i dla darmowych zwierząt, które rodziny już mają.",
@@ -509,15 +510,31 @@ const pl: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "W planach: nowe rozdziały",
+          priceList: true,
+          heading: "W przygotowaniu: nowe rozdziały",
           intro: "12-tygodniowe wyzwanie to rozdział 1 historii waszego zwierzęcia. Planujemy kolejne rozdziały z tym samym zwierzęciem — każdy z własnym celem, własnym zakończeniem i nowym certyfikatem.",
-          head: ["Rozdział", "Czego uczy się dziecko", "Status"],
+          head: ["Rozdział", "Czego uczy się dziecko", "Cena"],
           rows: [
             ["1 — 12-tygodniowe wyzwanie", "Codzienna opieka nad szczeniakiem lub starszym zwierzęciem: posiłki, woda, sprzątanie, prawdziwe spacery, komendy", "49,99 €, jednorazowo"],
-            ["2 — Nastolatek", "Uparte dni i cierpliwa nauka, pierwsze wakacje z opiekunem, wizyta u weterynarza", "Planowane"],
-            ["3 — Starość", "Opieka nad zwierzęciem w podeszłym wieku: spokojniejsze spacery, więcej odpoczynku, częstsze wizyty kontrolne u weterynarza", "Planowane"],
+            ["2 — Nastolatek (8 tygodni)", "Uparte dni i cierpliwa nauka, pierwsze wakacje z opiekunem, wizyta u weterynarza", "19,99 €, jednorazowo · w przygotowaniu"],
+            ["3 — Starość (6 tygodni)", "Opieka nad zwierzęciem w podeszłym wieku: spokojniejsze spacery, więcej odpoczynku, częstsze wizyty kontrolne u weterynarza", "14,99 €, jednorazowo · w przygotowaniu"],
+            ["2 + 3 razem", "Oba rozdziały w jednym zakupie", "29,99 € (zamiast 34,98 €) · w przygotowaniu"],
           ],
-          note: "Każdy rozdział będzie jednorazowym zakupem, nie subskrypcją. Ceny rozdziałów 2 i 3 nie są jeszcze ostateczne. Rozdziały dotyczą wirtualnego zwierzęcia; „Moje prawdziwe zwierzę” to osobny produkt.",
+          note: "Rozdziały 2 i 3 nie są jeszcze w sprzedaży. Najpierw pojawią się dla psów, które trafiły do was jako szczenięta; rozdział 3 następuje po rozdziale 2. Każdy rozdział będzie jednorazowym zakupem, nie subskrypcją. Ceny dotyczą Słowenii; sklep pokazuje cenę dla twojego kraju. Rozdziały dotyczą wirtualnego zwierzęcia; „Moje prawdziwe zwierzę” to osobny produkt.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "W przygotowaniu: „Moje prawdziwe zwierzę”",
+          intro: "Dla rodzin z prawdziwym psem lub kotem, także bez 12-tygodniowego wyzwania. Asystent AI nie zastępuje weterynarza i nigdy nie stawia diagnozy. [Więcej o „Moim prawdziwym zwierzęciu”](page:afterAdoption)",
+          head: ["Pakiet", "Co zawiera", "Cena"],
+          rows: [
+            ["Asystent", "Dziennik opieki, przypomnienia o szczepieniach i wizytach u weterynarza oraz czat z asystentem AI", "5,99 € miesięcznie · w przygotowaniu"],
+            ["Asystent z rozmowami", "Wszystko z pakietu Asystent i 10 minut rozmów miesięcznie: ty dzwonisz, asystent AI odbiera", "10,99 € miesięcznie · w przygotowaniu"],
+            ["Dodatkowe 10 minut rozmów", "Jednorazowy zakup; niewykorzystane minuty nie przepadają", "4,99 €, jednorazowo · w przygotowaniu"],
+          ],
+          note: "Jeszcze nie w sprzedaży i nie ma jeszcze daty. Będzie to miesięczna subskrypcja, którą można anulować w App Store lub Google Play. Ceny dotyczą Słowenii; sklep pokazuje cenę dla twojego kraju. Wirtualne zwierzę nie wymaga subskrypcji.",
         },
         {
           type: "faq",

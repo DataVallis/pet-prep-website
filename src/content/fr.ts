@@ -472,9 +472,9 @@ const fr: Dictionary = {
           id: "real-pet",
           heading: "Questions sur « Mon vrai animal »",
           items: [
-            { q: "Faut-il d'abord faire le défi de 12 semaines ?", a: "Non. « Mon vrai animal » sera un produit à part entière, avec un abonnement. Vous pourrez commencer dès qu'il sera disponible, même si votre animal vit déjà avec vous et que vous n'avez jamais fait le défi. Le mode de facturation n'est pas encore décidé." },
+            { q: "Faut-il d'abord faire le défi de 12 semaines ?", a: "Non. « Mon vrai animal » sera un produit à part entière, avec un abonnement. Vous pourrez commencer dès qu'il sera disponible, même si votre animal vit déjà avec vous et que vous n'avez jamais fait le défi. Vous payez chaque mois et pouvez résilier dans la boutique." },
             { q: "Que devient l'animal virtuel ?", a: "Il reste. L'animal virtuel et « Mon vrai animal » sont deux espaces séparés de l'appli : une famille peut avoir les deux, par exemple un vrai chien et un enfant plus jeune qui s'entraîne encore avec un animal virtuel." },
-            { q: "Quand sera-t-il disponible, et à quel prix ?", a: "Il est prévu ; il n'y a pas encore de date ni de prix." },
+            { q: "Quand sera-t-il disponible, et à quel prix ?", a: "Il n'y a pas encore de date. L'assistant avec discussion et rappels coûtera 5,99 € par mois, ou 10,99 € par mois avec 10 minutes d'appel en plus. Tous les prix sont sur la [page des tarifs](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const fr: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Souhaits – des objets pour votre animal",
           intro:
             "Dans l’app, votre enfant demande des objets pour son animal ; vous décidez et achetez. Votre enfant ne voit jamais de prix. Les objets ne changent que l’apparence : jamais les besoins, le Care Score ni le certificat. Aussi disponibles pendant la semaine gratuite et pour les animaux gratuits que des familles ont déjà.",
@@ -509,15 +510,31 @@ const fr: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "Prévu : de nouveaux chapitres",
+          priceList: true,
+          heading: "À venir : de nouveaux chapitres",
           intro: "Le défi de 12 semaines est le chapitre 1 de l'histoire de votre animal. Nous préparons les chapitres suivants avec le même animal, chacun avec son objectif, sa fin et un nouveau certificat.",
-          head: ["Chapitre", "Ce que votre enfant apprend", "Statut"],
+          head: ["Chapitre", "Ce que votre enfant apprend", "Prix"],
           rows: [
             ["1 — Le défi de 12 semaines", "Les soins quotidiens d'un chiot ou d'un animal plus âgé : repas, eau, nettoyage, vraies promenades, ordres", "49,99 €, achat unique"],
-            ["2 — Ado", "Les jours de têtes de mule et l'éducation patiente, les premières vacances avec un pet-sitter, une visite chez le vétérinaire", "Prévu"],
-            ["3 — Vieillesse", "Prendre soin d'un animal âgé : promenades plus douces, plus de repos, visites plus fréquentes chez le vétérinaire", "Prévu"],
+            ["2 — Ado (8 semaines)", "Les jours de têtes de mule et l'éducation patiente, les premières vacances avec un pet-sitter, une visite chez le vétérinaire", "19,99 €, achat unique · à venir"],
+            ["3 — Vieillesse (6 semaines)", "Prendre soin d'un animal âgé : promenades plus douces, plus de repos, visites plus fréquentes chez le vétérinaire", "14,99 €, achat unique · à venir"],
+            ["2 + 3 ensemble", "Les deux chapitres en un seul achat", "29,99 € (au lieu de 34,98 €) · à venir"],
           ],
-          note: "Chaque chapitre sera un achat unique, pas un abonnement. Les prix des chapitres 2 et 3 ne sont pas encore fixés. Les chapitres concernent l'animal virtuel ; « Mon vrai animal » est un produit à part.",
+          note: "Les chapitres 2 et 3 ne sont pas encore en vente. Ils arriveront d'abord pour les chiens adoptés chiots ; le chapitre 3 suit le chapitre 2. Chaque chapitre sera un achat unique, pas un abonnement. Les prix indiqués sont ceux de la Slovénie ; la boutique affiche le prix de votre pays. Les chapitres concernent l'animal virtuel ; « Mon vrai animal » est un produit à part.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "À venir : « Mon vrai animal »",
+          intro: "Pour les familles qui ont un vrai chien ou un vrai chat, même sans le défi de 12 semaines. L'assistant IA ne remplace pas un vétérinaire et ne pose jamais de diagnostic. [En savoir plus sur « Mon vrai animal »](page:afterAdoption)",
+          head: ["Formule", "Ce que vous obtenez", "Prix"],
+          rows: [
+            ["Assistant", "Un carnet de soins, des rappels pour les vaccins et le vétérinaire, et une discussion avec l'assistant IA", "5,99 € par mois · à venir"],
+            ["Assistant avec appels", "Tout ce que comprend la formule Assistant, plus 10 minutes d'appel par mois : vous téléphonez, l'assistant IA répond", "10,99 € par mois · à venir"],
+            ["10 minutes d'appel en plus", "Achat unique ; les minutes non utilisées n'expirent pas", "4,99 €, achat unique · à venir"],
+          ],
+          note: "Pas encore en vente, et il n'y a pas encore de date. Ce sera un abonnement mensuel, résiliable dans l'App Store ou Google Play. Les prix indiqués sont ceux de la Slovénie ; la boutique affiche le prix de votre pays. L'animal virtuel est sans abonnement.",
         },
         {
           type: "faq",

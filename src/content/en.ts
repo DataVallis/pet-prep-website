@@ -471,9 +471,9 @@ const en: Dictionary = {
           id: "real-pet",
           heading: "Questions about “My real pet”",
           items: [
-            { q: "Do we need to do the 12-week challenge first?", a: "No. “My real pet” will be a product of its own, with a subscription. You will be able to start as soon as it is available, even if your pet already lives with you and you never did the challenge. How it is billed is not decided yet." },
+            { q: "Do we need to do the 12-week challenge first?", a: "No. “My real pet” will be a product of its own, with a subscription. You will be able to start as soon as it is available, even if your pet already lives with you and you never did the challenge. You pay monthly and can cancel in the store." },
             { q: "What happens to the virtual pet?", a: "It stays. The virtual pet and “My real pet” are two separate parts of the app, so a family can have both — for example a real dog, and a younger child who is still practising with a virtual one." },
-            { q: "When will it be available, and what will it cost?", a: "It is planned, and there is no date or price yet." },
+            { q: "When will it be available, and what will it cost?", a: "There is no date yet. It will cost €5.99 a month for the assistant with chat and reminders, or €10.99 a month with 10 minutes of calls as well. All prices are on the [pricing page](page:pricing)." },
           ],
         },
       ],
@@ -492,6 +492,7 @@ const en: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Wishes — things for your pet",
           intro:
             "In the app, your child asks for things for their pet; you decide and buy. Your child never sees a price. Items are looks only: they never change needs, the Care Score or the certificate. Also available during the free week and for free pets families already have.",
@@ -508,15 +509,31 @@ const en: Dictionary = {
         {
           type: "table",
           id: "chapters",
+          priceList: true,
           heading: "Coming later: new chapters",
           intro: "The 12-week challenge is chapter 1 of your pet's story. We are planning the next chapters with the same pet — each with its own goal, its own ending and a new certificate.",
-          head: ["Chapter", "What your child learns", "Status"],
+          head: ["Chapter", "What your child learns", "Price"],
           rows: [
             ["1 — The 12-week challenge", "Daily care for a puppy or an older pet: meals, water, cleaning up, real walks, commands", "€49.99, one-time"],
-            ["2 — Teenager", "Stubborn days and patient training, the first holiday with a pet-sitter, a visit to the vet", "Planned"],
-            ["3 — Senior years", "Caring for a pet in its senior years: gentler walks, more rest, more check-ups at the vet", "Planned"],
+            ["2 — Teenager (8 weeks)", "Stubborn days and patient training, the first holiday with a pet-sitter, a visit to the vet", "€19.99, one-time · coming later"],
+            ["3 — Senior years (6 weeks)", "Caring for a pet in its senior years: gentler walks, more rest, more check-ups at the vet", "€14.99, one-time · coming later"],
+            ["2 + 3 together", "Both chapters in one purchase", "€29.99 (instead of €34.98) · coming later"],
           ],
-          note: "Each chapter will be a one-time purchase, not a subscription. Prices for chapters 2 and 3 are not final yet. Chapters are for the virtual pet; “My real pet” is a separate product.",
+          note: "Chapters 2 and 3 are not on sale yet. They come first for dogs that arrived as puppies, and chapter 3 follows chapter 2. Each chapter will be a one-time purchase, not a subscription. Prices are for Slovenia; the store shows the price for your country. Chapters are for the virtual pet; “My real pet” is a separate product.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Coming later: “My real pet”",
+          intro: "For families with a real dog or cat, also without the 12-week challenge. The AI assistant does not replace a vet and never gives a diagnosis. [More about “My real pet”](page:afterAdoption)",
+          head: ["Package", "What you get", "Price"],
+          rows: [
+            ["Assistant", "A care diary, reminders for vaccinations and the vet, and a chat with the AI assistant", "€5.99 a month · coming later"],
+            ["Assistant with calls", "Everything in Assistant, plus 10 minutes of calls a month: you phone, the AI assistant answers", "€10.99 a month · coming later"],
+            ["10 extra call minutes", "One-time purchase; unused minutes do not expire", "€4.99, one-time · coming later"],
+          ],
+          note: "Not on sale yet, and there is no date. It will be a monthly subscription that you can cancel in the App Store or Google Play. Prices are for Slovenia; the store shows the price for your country. The virtual pet has no subscription.",
         },
         {
           type: "faq",

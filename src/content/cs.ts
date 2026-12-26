@@ -472,9 +472,9 @@ const cs: Dictionary = {
           id: "real-pet",
           heading: "Otázky k části „Můj skutečný mazlíček“",
           items: [
-            { q: "Musíme nejdřív absolvovat dvanáctitýdenní výzvu?", a: "Ne. „Můj skutečný mazlíček“ bude samostatný produkt s předplatným. Začít můžete, jakmile bude k dispozici – i když u vás mazlíček už žije a výzvu jste nikdy nedělali. Způsob placení zatím není rozhodnutý." },
+            { q: "Musíme nejdřív absolvovat dvanáctitýdenní výzvu?", a: "Ne. „Můj skutečný mazlíček“ bude samostatný produkt s předplatným. Začít můžete, jakmile bude k dispozici – i když u vás mazlíček už žije a výzvu jste nikdy nedělali. Platí se měsíčně a zrušit ho můžete v obchodě." },
             { q: "Co bude s virtuálním mazlíčkem?", a: "Zůstane. Virtuální mazlíček a „Můj skutečný mazlíček“ jsou dvě oddělené části aplikace, takže rodina může mít obojí – třeba skutečného psa a mladší dítě, které ještě trénuje s virtuálním." },
-            { q: "Kdy bude k dispozici a kolik bude stát?", a: "Je v plánu; datum ani cenu zatím nemáme." },
+            { q: "Kdy bude k dispozici a kolik bude stát?", a: "Datum zatím není. Asistent s chatem a připomínkami bude stát 5,99 € měsíčně, s 10 minutami hovorů navíc 10,99 € měsíčně. Všechny ceny najdete na [stránce s cenami](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const cs: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Přání – věci pro vašeho mazlíčka",
           intro:
             "V aplikaci si dítě žádá věci pro své zvíře; vy rozhodnete a koupíte. Dítě nikdy nevidí cenu. Věci mění jen vzhled: nikdy potřeby, Care Score ani certifikát. Dostupné i během týdne zdarma a pro zvířata zdarma, která rodiny už mají.",
@@ -509,15 +510,31 @@ const cs: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "Později: nové kapitoly",
+          priceList: true,
+          heading: "Připravujeme: nové kapitoly",
           intro: "Dvanáctitýdenní výzva je 1. kapitola příběhu vašeho mazlíčka. Připravujeme další kapitoly se stejným mazlíčkem – každou s vlastním cílem, vlastním koncem a novým certifikátem.",
-          head: ["Kapitola", "Co se dítě naučí", "Stav"],
+          head: ["Kapitola", "Co se dítě naučí", "Cena"],
           rows: [
             ["1 – Dvanáctitýdenní výzva", "Každodenní péče o štěně nebo staršího mazlíčka: krmení, voda, úklid, skutečné procházky, povely", "49,99 €, jednorázově"],
-            ["2 – Puberťák", "Tvrdohlavé dny a trpělivý výcvik, první dovolená s hlídáním, návštěva veterináře", "Plánováno"],
-            ["3 – Stáří", "Péče o mazlíčka ve stáří: klidnější procházky, víc odpočinku, častější prohlídky u veterináře", "Plánováno"],
+            ["2 – Puberťák (8 týdnů)", "Tvrdohlavé dny a trpělivý výcvik, první dovolená s hlídáním, návštěva veterináře", "19,99 €, jednorázově · připravujeme"],
+            ["3 – Stáří (6 týdnů)", "Péče o mazlíčka ve stáří: klidnější procházky, víc odpočinku, častější prohlídky u veterináře", "14,99 €, jednorázově · připravujeme"],
+            ["2 + 3 dohromady", "Obě kapitoly v jednom nákupu", "29,99 € (místo 34,98 €) · připravujeme"],
           ],
-          note: "Každá kapitola bude jednorázový nákup, ne předplatné. Ceny 2. a 3. kapitoly zatím nejsou konečné. Kapitoly jsou pro virtuálního mazlíčka; „Můj skutečný mazlíček“ je samostatný produkt.",
+          note: "Kapitoly 2 a 3 zatím nejsou v prodeji. Nejdřív budou pro psy, kteří přišli jako štěňata; 3. kapitola navazuje na 2. Každá kapitola bude jednorázový nákup, ne předplatné. Uvedené ceny platí pro Slovinsko; obchod ukáže cenu pro vaši zemi. Kapitoly jsou pro virtuálního mazlíčka; „Můj skutečný mazlíček“ je samostatný produkt.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Připravujeme: „Můj skutečný mazlíček“",
+          intro: "Pro rodiny se skutečným psem nebo kočkou, i bez dvanáctitýdenní výzvy. AI asistent nenahrazuje veterináře a nikdy nestanovuje diagnózu. [Více o části „Můj skutečný mazlíček“](page:afterAdoption)",
+          head: ["Balíček", "Co dostanete", "Cena"],
+          rows: [
+            ["Asistent", "Deník péče, připomínky očkování a veterináře a chat s AI asistentem", "5,99 € měsíčně · připravujeme"],
+            ["Asistent s hovory", "Vše z balíčku Asistent a k tomu 10 minut hovorů měsíčně: vy zavoláte, AI asistent to zvedne", "10,99 € měsíčně · připravujeme"],
+            ["Dalších 10 minut hovorů", "Jednorázový nákup; nevyužité minuty nepropadají", "4,99 €, jednorázově · připravujeme"],
+          ],
+          note: "Zatím není v prodeji a datum ještě neznáme. Půjde o měsíční předplatné, které zrušíte v App Store nebo Google Play. Uvedené ceny platí pro Slovinsko; obchod ukáže cenu pro vaši zemi. Virtuální mazlíček je bez předplatného.",
         },
         {
           type: "faq",

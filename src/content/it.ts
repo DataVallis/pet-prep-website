@@ -472,9 +472,9 @@ const it: Dictionary = {
           id: "real-pet",
           heading: "Domande su «Il mio animale vero»",
           items: [
-            { q: "Dobbiamo prima fare la sfida di 12 settimane?", a: "No. «Il mio animale vero» sarà un prodotto a sé, con abbonamento. Potrete iniziare appena sarà disponibile, anche se il vostro animale vive già con voi e non avete mai fatto la sfida. Le modalità di pagamento non sono ancora decise." },
+            { q: "Dobbiamo prima fare la sfida di 12 settimane?", a: "No. «Il mio animale vero» sarà un prodotto a sé, con abbonamento. Potrete iniziare appena sarà disponibile, anche se il vostro animale vive già con voi e non avete mai fatto la sfida. Si paga ogni mese e si può disdire nello store." },
             { q: "Che fine fa l'animale virtuale?", a: "Resta. L'animale virtuale e «Il mio animale vero» sono due parti separate dell'app, quindi una famiglia può avere entrambi: per esempio un cane vero e un figlio più piccolo che si esercita ancora con uno virtuale." },
-            { q: "Quando sarà disponibile e quanto costerà?", a: "È in programma; non ci sono ancora una data né un prezzo." },
+            { q: "Quando sarà disponibile e quanto costerà?", a: "Non c'è ancora una data. L'assistente con chat e promemoria costerà 5,99 € al mese, oppure 10,99 € al mese con 10 minuti di chiamate. Tutti i prezzi sono nella [pagina dei prezzi](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const it: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Desideri — oggetti per il tuo animale",
           intro:
             "Nell’app tuo figlio chiede degli oggetti per il suo animale; tu decidi e acquisti. Tuo figlio non vede mai un prezzo. Gli oggetti cambiano solo l’aspetto: mai i bisogni, il Care Score o il certificato. Disponibili anche durante la settimana gratis e per gli animali gratuiti che le famiglie hanno già.",
@@ -509,15 +510,31 @@ const it: Dictionary = {
         {
           type: "table",
           id: "chapters",
+          priceList: true,
           heading: "In arrivo: nuovi capitoli",
           intro: "La sfida di 12 settimane è il capitolo 1 della storia del vostro animale. Stiamo preparando i capitoli successivi con lo stesso animale, ognuno con il suo obiettivo, il suo finale e un nuovo certificato.",
-          head: ["Capitolo", "Cosa impara vostro figlio", "Stato"],
+          head: ["Capitolo", "Cosa impara vostro figlio", "Prezzo"],
           rows: [
             ["1 — La sfida di 12 settimane", "Cura quotidiana di un cucciolo o di un animale più grande: pasti, acqua, pulizia, passeggiate vere, comandi", "49,99 €, una tantum"],
-            ["2 — Adolescente", "Giorni di testardaggine e addestramento paziente, la prima vacanza con un pet sitter, una visita dal veterinario", "Previsto"],
-            ["3 — Vecchiaia", "Prendersi cura di un animale anziano: passeggiate più tranquille, più riposo, controlli più frequenti dal veterinario", "Previsto"],
+            ["2 — Adolescente (8 settimane)", "Giorni di testardaggine e addestramento paziente, la prima vacanza con un pet sitter, una visita dal veterinario", "19,99 €, una tantum · in arrivo"],
+            ["3 — Vecchiaia (6 settimane)", "Prendersi cura di un animale anziano: passeggiate più tranquille, più riposo, controlli più frequenti dal veterinario", "14,99 €, una tantum · in arrivo"],
+            ["2 + 3 insieme", "Entrambi i capitoli in un solo acquisto", "29,99 € (invece di 34,98 €) · in arrivo"],
           ],
-          note: "Ogni capitolo sarà un acquisto una tantum, non un abbonamento. I prezzi dei capitoli 2 e 3 non sono ancora definitivi. I capitoli riguardano l'animale virtuale; «Il mio animale vero» è un prodotto separato.",
+          note: "I capitoli 2 e 3 non sono ancora in vendita. Arriveranno prima per i cani arrivati da cuccioli; il capitolo 3 segue il capitolo 2. Ogni capitolo sarà un acquisto una tantum, non un abbonamento. I prezzi si riferiscono alla Slovenia; lo store mostra il prezzo per il tuo Paese. I capitoli riguardano l'animale virtuale; «Il mio animale vero» è un prodotto separato.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "In arrivo: «Il mio animale vero»",
+          intro: "Per le famiglie con un cane o un gatto vero, anche senza la sfida di 12 settimane. L'assistente IA non sostituisce il veterinario e non fa mai diagnosi. [Scopri di più su «Il mio animale vero»](page:afterAdoption)",
+          head: ["Pacchetto", "Cosa include", "Prezzo"],
+          rows: [
+            ["Assistente", "Un diario delle cure, promemoria per vaccini e veterinario e una chat con l'assistente IA", "5,99 € al mese · in arrivo"],
+            ["Assistente con chiamate", "Tutto quello che c'è nel pacchetto Assistente, più 10 minuti di chiamate al mese: tu telefoni, l'assistente IA risponde", "10,99 € al mese · in arrivo"],
+            ["10 minuti di chiamate in più", "Acquisto una tantum; i minuti non usati non scadono", "4,99 €, una tantum · in arrivo"],
+          ],
+          note: "Non è ancora in vendita e non c'è ancora una data. Sarà un abbonamento mensile che puoi disdire nell'App Store o su Google Play. I prezzi si riferiscono alla Slovenia; lo store mostra il prezzo per il tuo Paese. L'animale virtuale non ha abbonamento.",
         },
         {
           type: "faq",

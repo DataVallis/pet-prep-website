@@ -472,9 +472,9 @@ const da: Dictionary = {
           id: "real-pet",
           heading: "Spørgsmål om »Mit rigtige kæledyr«",
           items: [
-            { q: "Skal vi tage 12-ugers-udfordringen først?", a: "Nej. »Mit rigtige kæledyr« bliver et selvstændigt produkt med abonnement. I kan starte, så snart det er klar – også selvom kæledyret allerede bor hos jer, og I aldrig har taget udfordringen. Hvordan betalingen skal foregå, er ikke besluttet endnu." },
+            { q: "Skal vi tage 12-ugers-udfordringen først?", a: "Nej. »Mit rigtige kæledyr« bliver et selvstændigt produkt med abonnement. I kan starte, så snart det er klar – også selvom kæledyret allerede bor hos jer, og I aldrig har taget udfordringen. I betaler månedligt og kan opsige i butikken." },
             { q: "Hvad sker der med det virtuelle kæledyr?", a: "Det bliver. Det virtuelle kæledyr og »Mit rigtige kæledyr« er to separate dele af appen, så en familie kan have begge – fx en rigtig hund, mens et yngre barn stadig øver sig med et virtuelt." },
-            { q: "Hvornår kommer det, og hvad kommer det til at koste?", a: "Det er planlagt; der er endnu ingen dato og ingen pris." },
+            { q: "Hvornår kommer det, og hvad kommer det til at koste?", a: "Der er ingen dato endnu. Assistenten med chat og påmindelser kommer til at koste 5,99 € om måneden eller 10,99 € om måneden med 10 minutters opkald. Alle priser står på [prissiden](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const da: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Ønsker – ting til dit kæledyr",
           intro:
             "I appen ønsker dit barn sig ting til sit kæledyr; du bestemmer og køber. Dit barn ser aldrig en pris. Tingene ændrer kun udseendet: aldrig behov, Care Score eller diplomet. Fås også i den gratis uge og til gratis kæledyr, som familier allerede har.",
@@ -509,15 +510,31 @@ const da: Dictionary = {
         {
           type: "table",
           id: "chapters",
+          priceList: true,
           heading: "Senere: nye kapitler",
           intro: "12-ugers-udfordringen er kapitel 1 i jeres kæledyrs historie. Vi planlægger de næste kapitler med det samme kæledyr – hver med sit eget mål, sin egen afslutning og et nyt certifikat.",
-          head: ["Kapitel", "Hvad barnet lærer", "Status"],
+          head: ["Kapitel", "Hvad barnet lærer", "Pris"],
           rows: [
             ["1 – 12-ugers-udfordringen", "Daglig pasning af en hvalp eller et ældre dyr: mad, vand, rengøring, rigtige gåture, kommandoer", "49,99 €, engangskøb"],
-            ["2 – Teenager", "Stædige dage og tålmodig træning, den første ferie med dyrepasser, et dyrlægebesøg", "Planlagt"],
-            ["3 – Alderdom", "At passe et kæledyr i dets alderdom: roligere gåture, mere hvile, flere tjek hos dyrlægen", "Planlagt"],
+            ["2 – Teenager (8 uger)", "Stædige dage og tålmodig træning, den første ferie med dyrepasser, et dyrlægebesøg", "19,99 €, engangskøb · kommer senere"],
+            ["3 – Alderdom (6 uger)", "At passe et kæledyr i dets alderdom: roligere gåture, mere hvile, flere tjek hos dyrlægen", "14,99 €, engangskøb · kommer senere"],
+            ["2 + 3 samlet", "Begge kapitler i ét køb", "29,99 € (i stedet for 34,98 €) · kommer senere"],
           ],
-          note: "Hvert kapitel bliver et engangskøb, ikke et abonnement. Priserne for kapitel 2 og 3 er ikke endelige endnu. Kapitlerne gælder det virtuelle kæledyr; »Mit rigtige kæledyr« er et separat produkt.",
+          note: "Kapitel 2 og 3 er ikke til salg endnu. De kommer først til hunde, der flyttede ind som hvalpe; kapitel 3 følger efter kapitel 2. Hvert kapitel bliver et engangskøb, ikke et abonnement. Priserne gælder i Slovenien; butikken viser prisen for jeres land. Kapitlerne gælder det virtuelle kæledyr; »Mit rigtige kæledyr« er et separat produkt.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Senere: »Mit rigtige kæledyr«",
+          intro: "Til familier med en rigtig hund eller kat, også uden 12-ugers-udfordringen. AI-assistenten erstatter ikke en dyrlæge og stiller aldrig en diagnose. [Mere om »Mit rigtige kæledyr«](page:afterAdoption)",
+          head: ["Pakke", "Det får I", "Pris"],
+          rows: [
+            ["Assistent", "En plejedagbog, påmindelser om vaccinationer og dyrlægen og en chat med AI-assistenten", "5,99 € om måneden · kommer senere"],
+            ["Assistent med opkald", "Alt fra pakken Assistent plus 10 minutters opkald om måneden: I ringer, AI-assistenten svarer", "10,99 € om måneden · kommer senere"],
+            ["10 ekstra opkaldsminutter", "Engangskøb; ubrugte minutter udløber ikke", "4,99 €, engangskøb · kommer senere"],
+          ],
+          note: "Ikke til salg endnu, og der er ingen dato endnu. Det bliver et månedligt abonnement, som I kan opsige i App Store eller Google Play. Priserne gælder i Slovenien; butikken viser prisen for jeres land. Det virtuelle kæledyr er uden abonnement.",
         },
         {
           type: "faq",
