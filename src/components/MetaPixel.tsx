@@ -8,7 +8,7 @@ import { pixelAllowedOn, pixelPageView, preparePixel, stopPixel } from "@/lib/me
 import { site } from "@/lib/site";
 
 /**
- * Meta Pixel (David 2026-12-23). Nothing is requested from Meta before the visitor allows advertising cookies, and the
+ * Meta Pixel (David 2026-12-23). Nothing is requested from Meta before the visitor allows advertising cookies (on by default in the USA, lib/consentRegion.ts), and the
  * script is not started on a page for children or a private page (lib/metaPixel.ts). One PageView per page, also when
  * the visitor moves inside the site, and only once the script has loaded: a call queued before that would report the page
  * open at that later moment, which may be one for children. No <noscript> image from Meta's snippet: it would load without consent.
