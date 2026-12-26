@@ -1,6 +1,6 @@
 /**
  * Meta Pixel (David 2026-12-23): measures our ads on Facebook and Instagram. Loaded only after the visitor allows
- * advertising cookies (src/components/MetaPixel.tsx) and silent on pages for children and on private pages.
+ * advertising cookies, in the USA by default (lib/consentRegion.ts) (src/components/MetaPixel.tsx) and silent on pages for children and on private pages.
  * Events carry no e-mail, name or anything about a child. Automatic events are off (`autoConfig` false).
  */
 import { isChildPath } from "./consentRegion.ts";

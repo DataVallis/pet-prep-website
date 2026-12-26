@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
  * run before any Google tag. gtag.js itself is added in GoogleAnalytics.tsx through next/script (lazyOnload, because
  * afterInteractive puts a preload link in the HTML and the browser would contact Google before consent), after the
  * Kockica banner (src/components/Kockica.tsx) has initialised, which holds it back until the visitor allows
- * "Analytics" (googleMode "basic": nothing is requested from Google before consent). CookieYes was replaced by Kockica on 2026-11-04.
+ * "Analytics" (googleMode "basic": nothing is requested from Google before consent; in the USA analytics is on by default, lib/consentRegion.ts). CookieYes was replaced by Kockica on 2026-11-04.
  * Google Tag Manager (GTM-5JBNQD93, David 2026-11-05) has its own component (GoogleTagManager.tsx).
  */
 const consentDefault = `${consentModeDefaultsSnippet()}gtag("js",new Date());gtag("config","${site.gaMeasurementId}");dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});`;

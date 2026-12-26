@@ -9,6 +9,7 @@ import * as CookieConsent from "vanilla-cookieconsent";
 import { locales, pathFor, type Locale } from "@/i18n/config";
 import { browserConsentPolicy, googleAllowedOn, isChildPath } from "@/lib/consentRegion";
 import { site } from "@/lib/site";
+import { OPT_OUT_COOKIE, optedOut, REVISION, storedChoice, US_CATEGORIES, US_REVISION } from "@/lib/usOptOut";
 
 /**
  * Cookie banner: Kockica (@datavallis/consent), replacing CookieYes (David 2026-11-04). It blocks known
@@ -40,45 +41,72 @@ export function subscribeConsent(listener: () => void): () => void {
   };
 }
 
-/** In the stored choice: the cookies are on by the US default, the visitor has not chosen anything. */
-const US_DEFAULT = "usDefault";
 let engineReady = false;
 
-/** Turns analytics and advertising on for a US visitor who has not chosen yet; on a page for children it waits for the next page. */
+/** Turns analytics and advertising on for a US visitor, less what they switched off. On a page for children it waits for the next page. */
 function applyUsDefault(): void {
   if (!engineReady || browserConsentPolicy() !== "on" || CookieConsent.validConsent() || isChildPath(window.location.pathname)) return;
-  CookieConsent.acceptCategory(["analytics", "marketing"]);
-  CookieConsent.setCookieData({ value: { [US_DEFAULT]: true }, mode: "update" });
+  const off = optedOut(document.cookie);
+  CookieConsent.acceptCategory(US_CATEGORIES.filter((c) => !off.includes(c)));
 }
 
-/** Forgets a US default that no longer applies (now outside the USA, or Global Privacy Control is on). A real choice stays. */
-function dropStaleUsDefault(): void {
-  const raw = document.cookie.split("; ").find((c) => c.startsWith("kockica_consent="));
-  if (!raw) return;
-  try {
-    const data = (JSON.parse(decodeURIComponent(raw.slice(raw.indexOf("=") + 1))) as { data?: Record<string, unknown> | null }).data;
-    if (data?.[US_DEFAULT] === true) document.cookie = "kockica_consent=; Max-Age=0; path=/; SameSite=Lax; Secure";
-  } catch {
-    /* unreadable: the banner engine deals with it */
+/** Keeps the opt-out cookie of our server equal to the choice in force. */
+function rememberOptOut(): void {
+  const off = US_CATEGORIES.filter((c) => !CookieConsent.acceptedCategory(c)).join(".");
+  const known = document.cookie.split("; ").find((c) => c.startsWith(`${OPT_OUT_COOKIE}=`))?.split("=")[1] ?? "";
+  if (off !== known) void fetch(`/api/cookie-opt-out?off=${off}`, { method: "POST", keepalive: true }).catch(() => {});
+}
+
+/** Google's and Meta's own cookies from a US default that does not count here any more. */
+function clearTagCookies(): void {
+  const host = window.location.hostname;
+  const names = document.cookie.split("; ").map((c) => c.split("=")[0]).filter((n) => /^(_ga|_gid|_gcl|_fbp|_fbc)/.test(n));
+  for (const n of names) for (const d of ["", `; Domain=${host}`, `; Domain=${host.replace(/^www\./, "")}`]) document.cookie = `${n}=; Max-Age=0; Path=/${d}`;
+}
+
+/**
+ * USA: moving into or out of the pages for children is a full page load, so no Google or Meta script, waiting event or
+ * loader from the previous page is there. Runs before Next's own link handler; back / forward then load in full too.
+ */
+function hardLoadAtChildPages(e: MouseEvent): void {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target instanceof Element ? e.target.closest("a") : null;
+  if (!a?.href || (a.target && a.target !== "_self") || a.hasAttribute("download")) return;
+  const to = new URL(a.href);
+  const fromChild = isChildPath(window.location.pathname);
+  if (to.origin !== window.location.origin || isChildPath(to.pathname) === fromChild) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  if (fromChild) {
+    // The next page must not tell Google or Meta where the visitor came from.
+    const meta = document.createElement("meta");
+    meta.name = "referrer";
+    meta.content = "no-referrer";
+    document.head.append(meta);
   }
+  window.location.assign(a.href);
 }
 
 // Module top level, not useEffect: runs before next/script (lazyOnload) adds gtag.js.
 if (typeof window !== "undefined") {
   const lang = document.documentElement.lang.slice(0, 2);
   const policy = browserConsentPolicy();
-  if (policy !== "on") dropStaleUsDefault();
+  if (policy !== "on" && storedChoice(document.cookie)?.revision === US_REVISION) clearTagCookies();
   if (policy !== "ask") {
-    // Fires only when nothing is stored yet, just before the banner would open (never for bots). globals.css hides it.
+    // Fires only when no valid choice is stored, just before the banner would open (never for bots). globals.css hides it.
     window.addEventListener("cc:onModalReady", () => {
       document.documentElement.setAttribute("data-consent-banner", "off");
       engineReady = true;
       setTimeout(applyUsDefault, 0);
     });
-    window.addEventListener("cc:onChange", () => CookieConsent.setCookieData({ value: { [US_DEFAULT]: false }, mode: "update" }));
-    // Google's own off switch, read before every hit: silent on the pages for children after moving there inside the site.
-    Object.defineProperty(window, `ga-disable-${site.gaMeasurementId}`, { configurable: true, get: () => !googleAllowedOn(window.location.pathname, policy) });
+    window.addEventListener("click", hardLoadAtChildPages, true);
   }
+  if (policy === "on") subscribeConsent(() => setTimeout(rememberOptOut, 0));
+  // Google's own off switch, read before every hit: also stops a gtag.js that is already on the page after a withdrawal.
+  Object.defineProperty(window, `ga-disable-${site.gaMeasurementId}`, {
+    configurable: true,
+    get: () => !api?.acceptedCategory("analytics") || !googleAllowedOn(window.location.pathname, policy),
+  });
   api = initConsent({
     siteId: "petprep-si",
     controller: { name: `${site.company.legalName}, ${site.company.city}` },
@@ -88,8 +116,8 @@ if (typeof window !== "undefined") {
     services: ["ga4", "gtm", "metaPixel"],
     // No request to Google before consent. "advanced" would load the tags and send cookieless pings for everyone.
     googleMode: "basic",
-    // 1: Meta Pixel joined the advertising category on 2026-12-23, so everyone is asked again.
-    revision: 1,
+    // 1: Meta Pixel joined the advertising category on 2026-12-23, so everyone is asked again (raise both in lib/usOptOut.ts).
+    revision: policy === "on" ? US_REVISION : REVISION,
   });
 }
 
