@@ -13,6 +13,7 @@ import { site } from "@/lib/site";
  *   "intervention", "proven", and no condition names.
  * - No age range. No partner names, logos or frameworks until that partner agrees in writing.
  * - Original text only.
+ * - By invitation: never invite practitioners, schools or partners to apply (2026-12-26).
  */
 export const groupsContact = `mailto:${site.email.david}?subject=${encodeURIComponent("PetPrep for Groups pilot")}`;
 
@@ -20,12 +21,12 @@ export const groupsCopy = {
   meta: {
     title: "PetPrep for Groups: a shared pet, a weekly routine, a reason to rely on each other",
     description:
-      "A six-week pilot for practitioners who run small groups of children. The group shares one simulated pet, takes turns caring for it and looks back together each week. A learning aid, not therapy.",
+      "A six-week pilot with one small group of children. The group shares one simulated pet, takes turns caring for it and looks back together each week. A learning aid, not therapy.",
   },
   badge: "Pilot programme · 2026/27",
   title: "One pet. A small group. A reason to rely on each other.",
   lead: "PetPrep for Groups turns caring for a simulated pet into a shared weekly routine: children take turns, hand over, and work out together what to do when someone forgets.",
-  cta: "Talk to us about a pilot",
+  cta: "Ask us about the pilot",
   small: "A learning aid for responsibility and teamwork. Not therapy, and not a medical product.",
   image: {
     src: "/animals/dogs/labrador-retriever.webp",
@@ -97,7 +98,7 @@ export const groupsCopy = {
   pilot: {
     eyebrow: "The pilot",
     title: "Six weeks, one small group, no cost",
-    text: "We are looking for a few practitioners who already run small groups: learning-support teachers, school counsellors, coaches. You bring the group and your judgement. We bring the app, the guide and a consent template, and we listen to what needs to change.",
+    text: "The pilot is by invitation, and we are not taking applications. The group's adult leads the sessions and brings their judgement. We bring the app, the guide and a consent template, and we listen to what needs to change.",
   },
   faq: {
     title: "Questions",
@@ -107,7 +108,7 @@ export const groupsCopy = {
       { q: "What happens at weekends?", a: "The adult pauses the pet. Nothing is expected while it is paused." },
       { q: "What if a child forgets?", a: "The adult is alerted and can pause. The guide has a short script for turning it into a repair, not a blame." },
       { q: "What does it cost?", a: "Nothing during the pilot." },
-      { q: "Which languages?", a: "English and Slovenian today." },
+      { q: "Which languages?", a: "English, German and Slovenian today." },
     ],
   },
   /**
