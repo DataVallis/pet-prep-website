@@ -33,7 +33,11 @@ export type Block =
       intro?: string;
       items: { screen: ScreenKey; caption: string }[];
     }
-  | { type: "table"; id?: string; heading?: string; intro?: string; head: string[]; rows: string[][]; note?: string }
+  /**
+   * `priceList`: the last column is a price. On phones each row becomes a card, so the price is visible without
+   * scrolling sideways; "price · label" in the last column shows the label as a badge (e.g. "coming later").
+   */
+  | { type: "table"; id?: string; heading?: string; intro?: string; head: string[]; rows: string[][]; note?: string; priceList?: true }
   | { type: "faq"; id?: string; heading?: string; items: { q: string; a: string }[] }
   | { type: "callout"; title: string; text: string; tone?: "mint" | "dark" }
   | { type: "pricing" }

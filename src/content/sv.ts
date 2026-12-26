@@ -472,9 +472,9 @@ const sv: Dictionary = {
           id: "real-pet",
           heading: "Frågor om ”Mitt riktiga husdjur”",
           items: [
-            { q: "Måste vi göra 12-veckorsutmaningen först?", a: "Nej. ”Mitt riktiga husdjur” blir en egen produkt med abonnemang. Ni kan börja så snart den finns, även om husdjuret redan bor hos er och ni aldrig har gjort utmaningen. Hur betalningen ska fungera är inte bestämt än." },
+            { q: "Måste vi göra 12-veckorsutmaningen först?", a: "Nej. ”Mitt riktiga husdjur” blir en egen produkt med abonnemang. Ni kan börja så snart den finns, även om husdjuret redan bor hos er och ni aldrig har gjort utmaningen. Ni betalar varje månad och kan säga upp i butiken." },
             { q: "Vad händer med det virtuella husdjuret?", a: "Det finns kvar. Det virtuella husdjuret och ”Mitt riktiga husdjur” är två separata delar av appen, så en familj kan ha båda – till exempel en riktig hund medan ett yngre barn fortfarande övar med en virtuell." },
-            { q: "När kommer den och vad kommer den att kosta?", a: "Den är planerad; det finns ännu inget datum och inget pris." },
+            { q: "När kommer den och vad kommer den att kosta?", a: "Det finns inget datum än. Assistenten med chatt och påminnelser kommer att kosta 5,99 € i månaden, eller 10,99 € i månaden med 10 samtalsminuter. Alla priser finns på [prissidan](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const sv: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Önskningar – saker till ditt djur",
           intro:
             "I appen önskar sig barnet saker till sitt djur; du bestämmer och köper. Barnet ser aldrig något pris. Sakerna ändrar bara utseendet: aldrig behov, Care Score eller diplomet. Finns också under den gratis veckan och för kostnadsfria djur som familjer redan har.",
@@ -509,15 +510,31 @@ const sv: Dictionary = {
         {
           type: "table",
           id: "chapters",
+          priceList: true,
           heading: "Senare: nya kapitel",
           intro: "12-veckorsutmaningen är kapitel 1 i ert husdjurs berättelse. Vi planerar nästa kapitel med samma husdjur – vart och ett med eget mål, eget slut och ett nytt certifikat.",
-          head: ["Kapitel", "Vad barnet lär sig", "Status"],
+          head: ["Kapitel", "Vad barnet lär sig", "Pris"],
           rows: [
             ["1 – 12-veckorsutmaningen", "Daglig skötsel av en valp eller ett äldre djur: mat, vatten, städning, riktiga promenader, kommandon", "49,99 €, engångsköp"],
-            ["2 – Tonåring", "Envisa dagar och tålmodig träning, den första semestern med djurvakt, ett veterinärbesök", "Planerat"],
-            ["3 – Ålderdom", "Att ta hand om ett husdjur på ålderns höst: lugnare promenader, mer vila, fler kontroller hos veterinären", "Planerat"],
+            ["2 – Tonåring (8 veckor)", "Envisa dagar och tålmodig träning, den första semestern med djurvakt, ett veterinärbesök", "19,99 €, engångsköp · kommer senare"],
+            ["3 – Ålderdom (6 veckor)", "Att ta hand om ett husdjur på ålderns höst: lugnare promenader, mer vila, fler kontroller hos veterinären", "14,99 €, engångsköp · kommer senare"],
+            ["2 + 3 tillsammans", "Båda kapitlen i ett köp", "29,99 € (i stället för 34,98 €) · kommer senare"],
           ],
-          note: "Varje kapitel blir ett engångsköp, inte ett abonnemang. Priserna för kapitel 2 och 3 är inte fastställda än. Kapitlen gäller det virtuella husdjuret; ”Mitt riktiga husdjur” är en separat produkt.",
+          note: "Kapitel 2 och 3 säljs inte än. De kommer först för hundar som flyttade in som valpar; kapitel 3 följer efter kapitel 2. Varje kapitel blir ett engångsköp, inte ett abonnemang. Priserna gäller i Slovenien; butiken visar priset för ditt land. Kapitlen gäller det virtuella husdjuret; ”Mitt riktiga husdjur” är en separat produkt.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Senare: ”Mitt riktiga husdjur”",
+          intro: "För familjer med en riktig hund eller katt, även utan 12-veckorsutmaningen. AI-assistenten ersätter inte en veterinär och ställer aldrig diagnos. [Mer om ”Mitt riktiga husdjur”](page:afterAdoption)",
+          head: ["Paket", "Vad ni får", "Pris"],
+          rows: [
+            ["Assistent", "En skötseldagbok, påminnelser om vaccinationer och veterinären och en chatt med AI-assistenten", "5,99 € i månaden · kommer senare"],
+            ["Assistent med samtal", "Allt i paketet Assistent plus 10 samtalsminuter i månaden: ni ringer, AI-assistenten svarar", "10,99 € i månaden · kommer senare"],
+            ["10 extra samtalsminuter", "Engångsköp; oanvända minuter förfaller inte", "4,99 €, engångsköp · kommer senare"],
+          ],
+          note: "Säljs inte än, och det finns inget datum än. Det blir ett månadsabonnemang som ni kan säga upp i App Store eller Google Play. Priserna gäller i Slovenien; butiken visar priset för ditt land. Det virtuella husdjuret har inget abonnemang.",
         },
         {
           type: "faq",

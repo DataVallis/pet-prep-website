@@ -472,9 +472,9 @@ const hr: Dictionary = {
           id: "real-pet",
           heading: "Pitanja o „Mom pravom ljubimcu“",
           items: [
-            { q: "Moramo li prvo odraditi 12-tjedni izazov?", a: "Ne. „Moj pravi ljubimac“ bit će zaseban proizvod s pretplatom. Možete početi čim bude dostupan, čak i ako ljubimac već živi s vama, a izazov nikad niste radili. Način naplate još nije određen." },
+            { q: "Moramo li prvo odraditi 12-tjedni izazov?", a: "Ne. „Moj pravi ljubimac“ bit će zaseban proizvod s pretplatom. Možete početi čim bude dostupan, čak i ako ljubimac već živi s vama, a izazov nikad niste radili. Plaća se mjesečno, a otkazati možete u trgovini." },
             { q: "Što se događa s virtualnim ljubimcem?", a: "Ostaje. Virtualni ljubimac i „Moj pravi ljubimac“ dva su odvojena dijela aplikacije, pa obitelj može imati oboje — primjerice pravog psa, dok mlađe dijete još vježba s virtualnim." },
-            { q: "Kada će biti dostupan i koliko će koštati?", a: "U planu je; datuma ni cijene još nema." },
+            { q: "Kada će biti dostupan i koliko će koštati?", a: "Datuma još nema. Asistent s chatom i podsjetnicima stajat će 5,99 € mjesečno, a s dodatnih 10 minuta poziva 10,99 € mjesečno. Sve su cijene na stranici [Cijene](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const hr: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Želje – stvari za tvog ljubimca",
           intro:
             "U aplikaciji dijete traži stvari za svog ljubimca; ti odlučuješ i kupuješ. Dijete nikad ne vidi cijenu. Stvari mijenjaju samo izgled: nikad potrebe, Care Score ni certifikat. Dostupno i u besplatnom tjednu te za besplatne ljubimce koje obitelji već imaju.",
@@ -509,15 +510,31 @@ const hr: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "U planu: nova poglavlja",
+          priceList: true,
+          heading: "Dolazi kasnije: nova poglavlja",
           intro: "12-tjedni izazov prvo je poglavlje priče vašeg ljubimca. Pripremamo sljedeća poglavlja s istim ljubimcem — svako sa svojim ciljem, svojim krajem i novim certifikatom.",
-          head: ["Poglavlje", "Što dijete uči", "Status"],
+          head: ["Poglavlje", "Što dijete uči", "Cijena"],
           rows: [
             ["1 — 12-tjedni izazov", "Svakodnevna briga za štene ili starijeg ljubimca: obroci, voda, čišćenje, prave šetnje, naredbe", "49,99 €, jednokratno"],
-            ["2 — Tinejdžer", "Tvrdoglavi dani i strpljiva dresura, prvi odmor uz čuvanje, posjet veterinaru", "U planu"],
-            ["3 — Starost", "Briga o ljubimcu u starosti: mirnije šetnje, više odmora, češći pregledi kod veterinara", "U planu"],
+            ["2 — Tinejdžer (8 tjedana)", "Tvrdoglavi dani i strpljiva dresura, prvi odmor uz čuvanje, posjet veterinaru", "19,99 €, jednokratno · dolazi kasnije"],
+            ["3 — Starost (6 tjedana)", "Briga o ljubimcu u starosti: mirnije šetnje, više odmora, češći pregledi kod veterinara", "14,99 €, jednokratno · dolazi kasnije"],
+            ["2 + 3 zajedno", "Oba poglavlja u jednoj kupnji", "29,99 € (umjesto 34,98 €) · dolazi kasnije"],
           ],
-          note: "Svako poglavlje bit će jednokratna kupnja, a ne pretplata. Cijene 2. i 3. poglavlja još nisu konačne. Poglavlja su za virtualnog ljubimca; „Moj pravi ljubimac“ zaseban je proizvod.",
+          note: "2. i 3. poglavlje još nisu u prodaji. Najprije stižu za pse koji su došli kao štenci; 3. poglavlje slijedi nakon 2. Svako poglavlje bit će jednokratna kupnja, a ne pretplata. Cijene vrijede za Sloveniju; trgovina prikazuje cijenu za tvoju zemlju. Poglavlja su za virtualnog ljubimca; „Moj pravi ljubimac“ zaseban je proizvod.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Dolazi kasnije: „Moj pravi ljubimac“",
+          intro: "Za obitelji s pravim psom ili mačkom, i bez 12-tjednog izazova. AI asistent ne zamjenjuje veterinara i nikad ne postavlja dijagnozu. [Više o dijelu „Moj pravi ljubimac“](page:afterAdoption)",
+          head: ["Paket", "Što dobivate", "Cijena"],
+          rows: [
+            ["Asistent", "Dnevnik brige, podsjetnici za cijepljenja i veterinara te razgovor s AI asistentom u chatu", "5,99 € mjesečno · dolazi kasnije"],
+            ["Asistent s pozivima", "Sve iz paketa Asistent i 10 minuta poziva mjesečno: vi nazovete, a AI asistent se javi", "10,99 € mjesečno · dolazi kasnije"],
+            ["Dodatnih 10 minuta poziva", "Jednokratna kupnja; neiskorištene minute ne istječu", "4,99 €, jednokratno · dolazi kasnije"],
+          ],
+          note: "Još nije u prodaji, a datuma još nema. Bit će to mjesečna pretplata koju možete otkazati u trgovini App Store ili Google Play. Cijene vrijede za Sloveniju; trgovina prikazuje cijenu za tvoju zemlju. Za virtualnog ljubimca nema pretplate.",
         },
         {
           type: "faq",

@@ -472,9 +472,9 @@ const pt: Dictionary = {
           id: "real-pet",
           heading: "Perguntas sobre «O meu animal a sério»",
           items: [
-            { q: "Temos de fazer primeiro o desafio de 12 semanas?", a: "Não. «O meu animal a sério» vai ser um produto próprio, com subscrição. Podem começar assim que estiver disponível, mesmo que o vosso animal já viva convosco e nunca tenham feito o desafio. A forma de pagamento ainda não está decidida." },
+            { q: "Temos de fazer primeiro o desafio de 12 semanas?", a: "Não. «O meu animal a sério» vai ser um produto próprio, com subscrição. Podem começar assim que estiver disponível, mesmo que o vosso animal já viva convosco e nunca tenham feito o desafio. Paga-se todos os meses e pode cancelar-se na loja." },
             { q: "O que acontece ao animal virtual?", a: "Fica. O animal virtual e «O meu animal a sério» são duas partes separadas da app, por isso uma família pode ter as duas — por exemplo, um cão a sério e um filho mais novo que ainda treina com um virtual." },
-            { q: "Quando vai estar disponível e quanto vai custar?", a: "Está planeado; ainda não há data nem preço." },
+            { q: "Quando vai estar disponível e quanto vai custar?", a: "Ainda não há data. O assistente com chat e lembretes vai custar 5,99\u00a0€ por mês, ou 10,99\u00a0€ por mês com 10 minutos de chamadas. Todos os preços estão na [página de preços](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const pt: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Desejos – coisas para o teu animal",
           intro:
             "Na app, o teu filho pede coisas para o seu animal; tu decides e compras. O teu filho nunca vê um preço. Os artigos só mudam o aspeto: nunca alteram as necessidades, o Care Score nem o certificado. Também disponível durante a semana grátis e para os animais gratuitos que as famílias já têm.",
@@ -509,15 +510,31 @@ const pt: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "Mais tarde: novos capítulos",
+          priceList: true,
+          heading: "Em breve: novos capítulos",
           intro: "O desafio de 12 semanas é o capítulo 1 da história do vosso animal. Estamos a preparar os capítulos seguintes com o mesmo animal, cada um com o seu objetivo, o seu final e um novo certificado.",
-          head: ["Capítulo", "O que o vosso filho aprende", "Estado"],
+          head: ["Capítulo", "O que o vosso filho aprende", "Preço"],
           rows: [
             ["1 — O desafio de 12 semanas", "Cuidados diários com um cachorro ou um animal mais velho: refeições, água, limpeza, passeios a sério, comandos", "49,99\u00a0€, pagamento único"],
-            ["2 — Adolescente", "Dias de teimosia e treino com paciência, as primeiras férias com um pet sitter, uma ida ao veterinário", "Previsto"],
-            ["3 — Velhice", "Cuidar de um animal na velhice: passeios mais calmos, mais descanso, mais consultas no veterinário", "Previsto"],
+            ["2 — Adolescente (8 semanas)", "Dias de teimosia e treino com paciência, as primeiras férias com um pet sitter, uma ida ao veterinário", "19,99\u00a0€, pagamento único · em breve"],
+            ["3 — Velhice (6 semanas)", "Cuidar de um animal na velhice: passeios mais calmos, mais descanso, mais consultas no veterinário", "14,99\u00a0€, pagamento único · em breve"],
+            ["2 + 3 juntos", "Os dois capítulos numa só compra", "29,99\u00a0€ (em vez de 34,98\u00a0€) · em breve"],
           ],
-          note: "Cada capítulo vai ser um pagamento único, não uma subscrição. Os preços dos capítulos 2 e 3 ainda não são finais. Os capítulos são para o animal virtual; «O meu animal a sério» é um produto à parte.",
+          note: "Os capítulos 2 e 3 ainda não estão à venda. Chegam primeiro para os cães que vieram em cachorros; o capítulo 3 vem depois do capítulo 2. Cada capítulo vai ser um pagamento único, não uma subscrição. Os preços são os da Eslovénia; a loja mostra o preço do teu país. Os capítulos são para o animal virtual; «O meu animal a sério» é um produto à parte.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Em breve: «O meu animal a sério»",
+          intro: "Para famílias com um cão ou um gato a sério, também sem o desafio de 12 semanas. O assistente de IA não substitui o veterinário e nunca faz diagnósticos. [Mais sobre «O meu animal a sério»](page:afterAdoption)",
+          head: ["Pacote", "O que inclui", "Preço"],
+          rows: [
+            ["Assistente", "Um diário de cuidados, lembretes de vacinas e veterinário e um chat com o assistente de IA", "5,99\u00a0€ por mês · em breve"],
+            ["Assistente com chamadas", "Tudo o que inclui o pacote Assistente, mais 10 minutos de chamadas por mês: tu ligas, o assistente de IA atende", "10,99\u00a0€ por mês · em breve"],
+            ["Mais 10 minutos de chamadas", "Pagamento único; os minutos não usados não expiram", "4,99\u00a0€, pagamento único · em breve"],
+          ],
+          note: "Ainda não está à venda e ainda não há data. Vai ser uma subscrição mensal que podes cancelar na App Store ou no Google Play. Os preços são os da Eslovénia; a loja mostra o preço do teu país. O animal virtual não tem subscrição.",
         },
         {
           type: "faq",

@@ -120,7 +120,7 @@ export const investorsCopy = {
         items: [
           { name: "12-week challenge", price: "€49.99 per pet, one-time", status: "live" as Status, label: "Built" },
           { name: "Wishes (items for the pet)", price: "€2.99–€15.99, looks only", status: "live" as Status, label: "Built" },
-          { name: "Chapters 2 and 3: teenager, senior years", price: "One-time per chapter, new certificate; price not final", status: "planned" as Status, label: "Planned" },
+          { name: "Chapters 2 and 3: teenager, senior years", price: "One-time: €19.99 and €14.99, or €29.99 for both; new certificates", status: "building" as Status, label: "Built, not on sale yet" },
           { name: "Partner handbook at the certificate", price: "Referrals: shelters and adoption, puppy schools, starter kits", status: "planned" as Status, label: "Planned" },
           { name: "Series sponsorship", price: "Season packages", status: "building" as Status, label: "In progress" },
           { name: "Shop: colouring books, Curio plush, puzzles", price: "Physical and digital", status: "planned" as Status, label: "Planned" },
@@ -130,7 +130,7 @@ export const investorsCopy = {
         tag: "Phase 2 · With a real pet",
         name: "The business",
         items: [
-          { name: "“My real pet” — care assistant", price: "Subscription, also without the challenge (any pet owner); price not final", status: "planned" as Status, label: "Planned" },
+          { name: "“My real pet” — care assistant", price: "€5.99 a month, or €10.99 with 10 call minutes (10 more: €4.99); also without the challenge", status: "building" as Status, label: "In progress" },
           { name: "Pet insurance partners", price: "Offers parents choose to see, per referral", status: "planned" as Status, label: "Planned" },
           { name: "Vet partner network", price: "Bookings and tele-consults", status: "planned" as Status, label: "Planned" },
           { name: "DNA tests and pet-store partners", price: "Affiliate, later own kit", status: "planned" as Status, label: "Planned" },

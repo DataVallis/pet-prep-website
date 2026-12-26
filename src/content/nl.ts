@@ -472,9 +472,9 @@ const nl: Dictionary = {
           id: "real-pet",
           heading: "Vragen over “Mijn echte huisdier”",
           items: [
-            { q: "Moeten we eerst de 12-wekenchallenge doen?", a: "Nee. “Mijn echte huisdier” wordt een eigen product met een abonnement. Je kunt beginnen zodra het beschikbaar is, ook als je huisdier al bij je woont en je de challenge nooit hebt gedaan. Hoe het wordt afgerekend, is nog niet besloten." },
+            { q: "Moeten we eerst de 12-wekenchallenge doen?", a: "Nee. “Mijn echte huisdier” wordt een eigen product met een abonnement. Je kunt beginnen zodra het beschikbaar is, ook als je huisdier al bij je woont en je de challenge nooit hebt gedaan. Je betaalt per maand en zegt op in de store." },
             { q: "Wat gebeurt er met het virtuele huisdier?", a: "Dat blijft. Het virtuele huisdier en “Mijn echte huisdier” zijn twee aparte delen van de app, dus een gezin kan allebei hebben – bijvoorbeeld een echte hond, terwijl een jonger kind nog oefent met een virtuele." },
-            { q: "Wanneer komt het en wat gaat het kosten?", a: "Het is gepland; er is nog geen datum en geen prijs." },
+            { q: "Wanneer komt het en wat gaat het kosten?", a: "Er is nog geen datum. De assistent met chat en herinneringen gaat € 5,99 per maand kosten, of € 10,99 per maand met 10 belminuten erbij. Alle prijzen staan op de [prijzenpagina](page:pricing)." },
           ],
         },
       ],
@@ -493,6 +493,7 @@ const nl: Dictionary = {
         {
           type: "table",
           id: "wishes",
+          priceList: true,
           heading: "Wensen – spullen voor je huisdier",
           intro:
             "In de app vraagt je kind om spullen voor het huisdier; jij beslist en koopt. Je kind ziet nooit een prijs. Spullen veranderen alleen het uiterlijk: nooit de behoeften, de Care Score of het certificaat. Ook beschikbaar in de gratis week en voor gratis huisdieren die gezinnen al hebben.",
@@ -509,15 +510,31 @@ const nl: Dictionary = {
         {
           type: "table",
           id: "chapters",
+          priceList: true,
           heading: "Later: nieuwe hoofdstukken",
           intro: "De 12-wekenchallenge is hoofdstuk 1 van het verhaal van je huisdier. We plannen de volgende hoofdstukken met hetzelfde huisdier – elk met een eigen doel, een eigen einde en een nieuw certificaat.",
-          head: ["Hoofdstuk", "Wat je kind leert", "Status"],
+          head: ["Hoofdstuk", "Wat je kind leert", "Prijs"],
           rows: [
             ["1 – De 12-wekenchallenge", "Dagelijkse zorg voor een puppy of een ouder dier: eten, water, schoonmaken, echte wandelingen, commando’s", "€ 49,99, eenmalig"],
-            ["2 – Puber", "Koppige dagen en geduldig trainen, de eerste vakantie met een oppas, een bezoek aan de dierenarts", "Gepland"],
-            ["3 – Oude dag", "Zorgen voor een huisdier op leeftijd: rustigere wandelingen, meer rust, vaker naar de dierenarts voor controle", "Gepland"],
+            ["2 – Puber (8 weken)", "Koppige dagen en geduldig trainen, de eerste vakantie met een oppas, een bezoek aan de dierenarts", "€ 19,99, eenmalig · komt later"],
+            ["3 – Oude dag (6 weken)", "Zorgen voor een huisdier op leeftijd: rustigere wandelingen, meer rust, vaker naar de dierenarts voor controle", "€ 14,99, eenmalig · komt later"],
+            ["2 + 3 samen", "Beide hoofdstukken in één aankoop", "€ 29,99 (in plaats van € 34,98) · komt later"],
           ],
-          note: "Elk hoofdstuk wordt een eenmalige aankoop, geen abonnement. De prijzen voor hoofdstuk 2 en 3 liggen nog niet vast. Hoofdstukken zijn voor het virtuele huisdier; “Mijn echte huisdier” is een apart product.",
+          note: "Hoofdstuk 2 en 3 zijn nog niet te koop. Ze komen eerst voor honden die als puppy zijn gekomen; hoofdstuk 3 volgt op hoofdstuk 2. Elk hoofdstuk wordt een eenmalige aankoop, geen abonnement. De prijzen gelden voor Slovenië; in de store zie je de prijs voor jouw land. Hoofdstukken zijn voor het virtuele huisdier; “Mijn echte huisdier” is een apart product.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Later: “Mijn echte huisdier”",
+          intro: "Voor gezinnen met een echte hond of kat, ook zonder de 12-wekenchallenge. De AI-assistent vervangt geen dierenarts en stelt nooit een diagnose. [Meer over “Mijn echte huisdier”](page:afterAdoption)",
+          head: ["Pakket", "Wat je krijgt", "Prijs"],
+          rows: [
+            ["Assistent", "Een verzorgingsdagboek, herinneringen voor vaccinaties en de dierenarts, en een chat met de AI-assistent", "€ 5,99 per maand · komt later"],
+            ["Assistent met bellen", "Alles uit het pakket Assistent, plus 10 belminuten per maand: jij belt, de AI-assistent neemt op", "€ 10,99 per maand · komt later"],
+            ["10 extra belminuten", "Eenmalige aankoop; ongebruikte minuten verlopen niet", "€ 4,99, eenmalig · komt later"],
+          ],
+          note: "Nog niet te koop en er is nog geen datum. Het wordt een maandabonnement dat je opzegt in de App Store of Google Play. De prijzen gelden voor Slovenië; in de store zie je de prijs voor jouw land. Voor het virtuele huisdier is er geen abonnement.",
         },
         {
           type: "faq",

@@ -471,9 +471,9 @@ const sl: Dictionary = {
           id: "real-pet",
           heading: "Vprašanja o „Mojem pravem ljubljenčku“",
           items: [
-            { q: "Ali moramo najprej narediti 12-tedenski izziv?", a: "Ne. „Moj pravi ljubljenček“ bo samostojen izdelek z naročnino. Začeli boste lahko takoj, ko bo na voljo, tudi če ljubljenček že živi z vami in izziva niste nikoli naredili. Način plačevanja še ni določen." },
+            { q: "Ali moramo najprej narediti 12-tedenski izziv?", a: "Ne. „Moj pravi ljubljenček“ bo samostojen izdelek z naročnino. Začeli boste lahko takoj, ko bo na voljo, tudi če ljubljenček že živi z vami in izziva niste nikoli naredili. Plačuje se mesečno, prekličete lahko v trgovini." },
             { q: "Kaj se zgodi z virtualnim ljubljenčkom?", a: "Ostane. Virtualni ljubljenček in „Moj pravi ljubljenček“ sta dva ločena dela aplikacije, zato ima družina lahko oboje — na primer pravega psa, mlajši otrok pa še vadi z virtualnim." },
-            { q: "Kdaj bo na voljo in koliko bo stal?", a: "Je v načrtu; datuma in cene še ni." },
+            { q: "Kdaj bo na voljo in koliko bo stal?", a: "Datuma še ni. Cena bo 5,99 € na mesec za asistenta s klepetom in opomniki ali 10,99 € na mesec, če želite še 10 minut klicev. Vse cene so na strani [Cenik](page:pricing)." },
           ],
         },
       ],
@@ -492,6 +492,7 @@ const sl: Dictionary = {
         {
           type: "table",
           id: "zelje",
+          priceList: true,
           heading: "„Želje“ – stvari za ljubljenčka",
           intro:
             "Otrok v aplikaciji prosi za stvari za ljubljenčka; vi odločite in kupite. Otrok nikoli ne vidi cene. Stvari so samo videz: nikoli ne spremenijo potreb, Care Scora ali certifikata. Na voljo tudi v brezplačnem tednu in za brezplačne ljubljenčke, ki jih družine že imajo.",
@@ -508,15 +509,31 @@ const sl: Dictionary = {
         {
           type: "table",
           id: "chapters",
-          heading: "V načrtu: nova poglavja",
+          priceList: true,
+          heading: "Prihaja: nova poglavja",
           intro: "12-tedenski izziv je prvo poglavje zgodbe vašega ljubljenčka. Pripravljamo naslednja poglavja z istim ljubljenčkom — vsako s svojim ciljem, svojim koncem in novim certifikatom.",
-          head: ["Poglavje", "Kaj se otrok nauči", "Stanje"],
+          head: ["Poglavje", "Kaj se otrok nauči", "Cena"],
           rows: [
             ["1 — 12-tedenski izziv", "Vsakodnevna skrb za mladička ali starejšega ljubljenčka: obroki, voda, čiščenje, pravi sprehodi, ukazi", "49,99 €, enkratno"],
-            ["2 — Najstnik", "Trmasti dnevi in potrpežljivo šolanje, prvi dopust z varstvom, obisk pri veterinarju", "V načrtu"],
-            ["3 — Starost", "Skrb za ljubljenčka v starosti: nežnejši sprehodi, več počitka, pogostejši pregledi pri veterinarju", "V načrtu"],
+            ["2 — Najstnik (8 tednov)", "Trmasti dnevi in potrpežljivo šolanje, prvi dopust z varstvom, obisk pri veterinarju", "19,99 €, enkratno · prihaja"],
+            ["3 — Starost (6 tednov)", "Skrb za ljubljenčka v starosti: nežnejši sprehodi, več počitka, pogostejši pregledi pri veterinarju", "14,99 €, enkratno · prihaja"],
+            ["2 + 3 skupaj", "Obe poglavji v enem nakupu", "29,99 € (namesto 34,98 €) · prihaja"],
           ],
-          note: "Vsako poglavje bo enkraten nakup, ne naročnina. Cene poglavij 2 in 3 še niso dokončne. Poglavja so za virtualnega ljubljenčka; „Moj pravi ljubljenček“ je ločen izdelek.",
+          note: "Poglavji 2 in 3 še nista v prodaji. Najprej bosta na voljo za pse, ki so prišli kot mladički; poglavje 3 sledi poglavju 2. Vsako poglavje bo enkraten nakup, ne naročnina. Cene veljajo v Sloveniji, trgovina pokaže ceno za vašo državo. Poglavja so za virtualnega ljubljenčka; „Moj pravi ljubljenček“ je ločen izdelek.",
+        },
+        {
+          type: "table",
+          id: "real-pet",
+          priceList: true,
+          heading: "Prihaja: „Moj pravi ljubljenček“",
+          intro: "Za družine s pravim psom ali muco, tudi brez 12-tedenskega izziva. AI asistent ne nadomešča veterinarja in nikoli ne postavi diagnoze. [Več o delu „Moj pravi ljubljenček“](page:afterAdoption)",
+          head: ["Paket", "Kaj dobite", "Cena"],
+          rows: [
+            ["Asistent", "Dnevnik skrbi, opomniki za cepljenja in veterinarja ter klepet z AI asistentom", "5,99 € na mesec · prihaja"],
+            ["Asistent s klici", "Vse iz paketa Asistent in 10 minut klicev na mesec: vi pokličete, AI asistent se oglasi", "10,99 € na mesec · prihaja"],
+            ["Dodatnih 10 minut klicev", "Enkraten nakup; neporabljene minute ne potečejo", "4,99 €, enkratno · prihaja"],
+          ],
+          note: "Še ni v prodaji in datuma še ni. Naročnina bo mesečna, prekličete jo lahko v trgovini App Store ali Google Play. Cene veljajo v Sloveniji, trgovina pokaže ceno za vašo državo. Za virtualnega ljubljenčka naročnine ni.",
         },
         {
           type: "faq",

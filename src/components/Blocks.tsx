@@ -66,6 +66,43 @@ function Tick() {
   );
 }
 
+/** A table whose last column is a price: cards on phones, a table from `sm` up. Roles keep the table semantics when CSS changes `display`. */
+function PriceList({ block: b, locale }: { block: Extract<Block, { type: "table" }>; locale: Locale }) {
+  return (
+    <section id={b.id} className="flex scroll-mt-24 flex-col gap-5">
+      <Heading>{b.heading}</Heading>
+      <Intro locale={locale}>{b.intro}</Intro>
+      <div className="overflow-hidden rounded-[22px] border border-line bg-white">
+        <table role="table" className="block w-full border-collapse text-left text-[15px] sm:table">
+          <thead role="rowgroup" className="sr-only sm:not-sr-only sm:table-header-group">
+            <tr role="row" className="border-b border-line bg-fog/60">
+              {b.head.map((h) => <th key={h} role="columnheader" scope="col" className="px-5 py-3.5 font-semibold">{h}</th>)}
+            </tr>
+          </thead>
+          <tbody role="rowgroup" className="block sm:table-row-group">
+            {b.rows.map((r) => {
+              const [price, label] = r[r.length - 1].split(" · ");
+              return (
+                <tr key={r[0]} role="row" className="flex flex-col gap-1.5 border-b border-line px-5 py-4 last:border-0 sm:table-row sm:p-0">
+                  <th role="rowheader" scope="row" className="font-semibold sm:w-[24%] sm:px-5 sm:py-3.5">{r[0]}</th>
+                  {r.slice(1, -1).map((c) => <td key={c} role="cell" className="text-muted sm:px-5 sm:py-3.5">{c}</td>)}
+                  <td role="cell" className="sm:w-[30%] sm:px-5 sm:py-3.5">
+                    <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                      <span className="font-semibold">{price}</span>
+                      {label ? <span className="rounded-full bg-mint-tint px-2.5 py-0.5 text-xs font-semibold text-mint-text">{label}</span> : null}
+                    </span>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      {b.note ? <p className="max-w-3xl text-sm leading-relaxed text-muted"><RichText text={b.note} locale={locale} /></p> : null}
+    </section>
+  );
+}
+
 export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Locale; dict: Dictionary }) {
   return (
     <div className="flex flex-col gap-16 sm:gap-20">
@@ -184,8 +221,9 @@ export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Loca
               </section>
             );
           case "table":
+            if (b.priceList) return <PriceList key={i} block={b} locale={locale} />;
             return (
-              <section key={i} className="flex flex-col gap-5">
+              <section key={i} id={b.id} className="flex scroll-mt-24 flex-col gap-5">
                 <Heading>{b.heading}</Heading>
                 <Intro locale={locale}>{b.intro}</Intro>
                 <div className="overflow-x-auto rounded-[22px] border border-line bg-white">
