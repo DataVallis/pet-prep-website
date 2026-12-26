@@ -1117,6 +1117,23 @@ const hr: Dictionary = {
           photo: { src: "/team/david-tacer.webp", alt: "David Tacer, osnivač PetPrepa" },
         },
         {
+          type: "memorial",
+          id: "toja",
+          heading: "U spomen na Toju",
+          paragraphs: [
+            "Draga Toja,",
+            "došla si kao mala loptica koja je zaspala na jastuku. Ostala si 16 godina. Hvala ti za svaku šetnju i svako jutro.",
+            "Pas nije za jedno ljeto, nego za cijeli život. Tome si nas naučila ti. Zbog tebe znamo što znači obećati psu da ćeš se brinuti o njemu.",
+            "Nedostaješ nam ❤️",
+          ],
+          photos: [
+            { src: "/team/toja-puppy.webp", alt: "Toja kao štene spava na jastuku", caption: "Štene" },
+            { src: "/team/toja-leaves.webp", alt: "Toja stoji u jesenskom lišću otvorenih usta", caption: "U jesenskom lišću" },
+            { src: "/team/toja-david.webp", alt: "David i Toja sjede zajedno na suncu", caption: "Zajedno", wide: true },
+            { src: "/team/toja-old.webp", alt: "Toja, posijedjeli mops, u svom krevetu", caption: "Sa 16 godina" },
+          ],
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Tvrtka",

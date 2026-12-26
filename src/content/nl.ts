@@ -1117,6 +1117,23 @@ const nl: Dictionary = {
           photo: { src: "/team/david-tacer.webp", alt: "David Tacer, oprichter van PetPrep" },
         },
         {
+          type: "memorial",
+          id: "toja",
+          heading: "Ter nagedachtenis aan Toja",
+          paragraphs: [
+            "Lieve Toja,",
+            "je kwam als een klein bolletje dat op een kussen in slaap viel. Je bleef 16 jaar. Dank je wel voor elke wandeling en elke ochtend.",
+            "Een hond is niet voor één zomer, maar voor het leven. Dat heb jij ons geleerd. Door jou weten we wat het betekent om een hond te beloven dat je voor hem zorgt.",
+            "We missen je ❤️",
+          ],
+          photos: [
+            { src: "/team/toja-puppy.webp", alt: "Toja als pup, slapend op een kussen", caption: "Als pup" },
+            { src: "/team/toja-leaves.webp", alt: "Toja staat met open bek tussen de herfstbladeren", caption: "Tussen de herfstbladeren" },
+            { src: "/team/toja-david.webp", alt: "David en Toja zitten samen in de zon", caption: "Samen", wide: true },
+            { src: "/team/toja-old.webp", alt: "Toja, een grijs geworden mopshond, in haar mand", caption: "16 jaar oud" },
+          ],
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Het bedrijf",

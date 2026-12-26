@@ -1117,6 +1117,23 @@ const fi: Dictionary = {
           photo: { src: "/team/david-tacer.webp", alt: "David Tacer, PetPrepin perustaja" },
         },
         {
+          type: "memorial",
+          id: "toja",
+          heading: "Tojan muistolle",
+          paragraphs: [
+            "Rakas Toja,",
+            "tulit meille pienenä kerönä, joka nukahti tyynylle. Jäit 16 vuodeksi. Kiitos jokaisesta lenkistä ja jokaisesta aamusta.",
+            "Koira ei ole yhtä kesää varten, vaan koko elämäksi. Sen sinä meille opetit. Sinun ansiostasi tiedämme, mitä tarkoittaa luvata koiralle, että siitä pidetään huolta.",
+            "Meillä on ikävä sinua ❤️",
+          ],
+          photos: [
+            { src: "/team/toja-puppy.webp", alt: "Toja pentuna, nukkumassa tyynyllä", caption: "Pentuna" },
+            { src: "/team/toja-leaves.webp", alt: "Toja seisoo syksyn lehdissä suu auki", caption: "Syksyn lehdissä" },
+            { src: "/team/toja-david.webp", alt: "David ja Toja istuvat yhdessä auringossa", caption: "Yhdessä", wide: true },
+            { src: "/team/toja-old.webp", alt: "Toja, harmaantunut mopsi, omassa pedissään", caption: "16-vuotiaana" },
+          ],
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Yritys",

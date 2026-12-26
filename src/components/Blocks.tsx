@@ -99,6 +99,29 @@ export function Blocks({ blocks, locale, dict }: { blocks: Block[]; locale: Loca
                 </div>
               </section>
             );
+          case "memorial":
+            return (
+              <section key={i} id={b.id} className="scroll-mt-24 px-6 sm:px-10">
+                <div className="flex flex-col gap-8">
+                  <div className="flex flex-col gap-4">
+                    <Heading>{b.heading}</Heading>
+                    <div className="flex max-w-3xl flex-col gap-3 text-[17px] leading-relaxed text-[#2a312d]">
+                      {b.paragraphs.map((p) => <p key={p}>{p}</p>)}
+                    </div>
+                  </div>
+                  {/* Phone and tablet: two small photos, then the wide and the last one large. Desktop: one row of equal height. */}
+                  <div className="grid max-w-xl grid-cols-2 gap-x-4 gap-y-6 lg:flex lg:max-w-none lg:gap-5">
+                    {b.photos.map((p) => (
+                      <figure key={p.src} className={`flex flex-col gap-2.5 last:col-span-2 lg:min-w-0 lg:basis-0 ${p.wide ? "col-span-2 lg:grow-[4]" : "lg:grow-[3]"}`}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={p.src} alt={p.alt} width={p.wide ? 747 : 560} height={560} loading="lazy" className={`w-full rounded-[22px] object-cover ${p.wide ? "aspect-[4/3]" : "aspect-square"}`} />
+                        <figcaption className="text-sm text-muted">{p.caption}</figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                </div>
+              </section>
+            );
           case "list":
             return (
               <section key={i} id={b.id} className="flex scroll-mt-24 flex-col gap-5">

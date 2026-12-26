@@ -14,6 +14,8 @@ export type Block =
   | { type: "prose"; id?: string; heading?: string; paragraphs: string[] }
   /** Founder letter (David 2026-12-09): photo, a short personal story, signature. */
   | { type: "letter"; id?: string; heading: string; paragraphs: string[]; signature: string; role: string; photo: { src: string; alt: string } }
+  /** In memory of Toja, the founder's dog (David 2026-12-26): photos from puppy to old age (square; `wide` = 4:3) and a few quiet words. */
+  | { type: "memorial"; id?: string; heading: string; paragraphs: string[]; photos: { src: string; alt: string; caption: string; wide?: boolean }[] }
   | { type: "list"; id?: string; heading?: string; intro?: string; items: string[] }
   | {
       type: "cards";
