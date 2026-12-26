@@ -1117,6 +1117,23 @@ const pt: Dictionary = {
           photo: { src: "/team/david-tacer.webp", alt: "David Tacer, fundador do PetPrep" },
         },
         {
+          type: "memorial",
+          id: "toja",
+          heading: "Em memória da Toja",
+          paragraphs: [
+            "Querida Toja,",
+            "chegaste como uma bolinha que adormeceu em cima de uma almofada. Ficaste 16 anos. Obrigado por cada passeio e por cada manhã.",
+            "Um cão não é para um verão, é para a vida toda. Foste tu que nos ensinaste isso. Graças a ti, sabemos o que significa prometer a um cão que vamos cuidar dele.",
+            "Temos saudades tuas ❤️",
+          ],
+          photos: [
+            { src: "/team/toja-puppy.webp", alt: "A Toja em cachorrinha, a dormir numa almofada", caption: "Em cachorrinha" },
+            { src: "/team/toja-leaves.webp", alt: "A Toja de pé entre folhas de outono, de boca aberta", caption: "Entre as folhas de outono" },
+            { src: "/team/toja-david.webp", alt: "O David e a Toja sentados juntos ao sol", caption: "Juntos", wide: true },
+            { src: "/team/toja-old.webp", alt: "A Toja, uma pug já grisalha, na sua cama", caption: "Aos 16 anos" },
+          ],
+        },
+        {
           type: "prose",
           id: "company",
           heading: "A empresa",

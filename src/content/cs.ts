@@ -1117,6 +1117,23 @@ const cs: Dictionary = {
           photo: { src: "/team/david-tacer.webp", alt: "David Tacer, zakladatel PetPrep" },
         },
         {
+          type: "memorial",
+          id: "toja",
+          heading: "Na památku Toji",
+          paragraphs: [
+            "Milá Tojo,",
+            "přišla jsi jako malé klubíčko, které usnulo na polštáři. Zůstala jsi 16 let. Děkujeme za každou procházku a každé ráno.",
+            "Pes není na jedno léto, je na celý život. To jsi nás naučila ty. Díky tobě víme, co znamená slíbit psovi, že se o něj postaráme.",
+            "Chybíš nám ❤️",
+          ],
+          photos: [
+            { src: "/team/toja-puppy.webp", alt: "Toja jako štěně spí na polštáři", caption: "Štěně" },
+            { src: "/team/toja-leaves.webp", alt: "Toja stojí v podzimním listí s otevřenou tlamičkou", caption: "V podzimním listí" },
+            { src: "/team/toja-david.webp", alt: "David a Toja sedí spolu na slunci", caption: "Spolu", wide: true },
+            { src: "/team/toja-old.webp", alt: "Toja, prošedivělý mops, ve svém pelíšku", caption: "V 16 letech" },
+          ],
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Společnost",

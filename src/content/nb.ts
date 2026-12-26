@@ -1117,6 +1117,23 @@ const nb: Dictionary = {
           photo: { src: "/team/david-tacer.webp", alt: "David Tacer, grunnlegger av PetPrep" },
         },
         {
+          type: "memorial",
+          id: "toja",
+          heading: "Til minne om Toja",
+          paragraphs: [
+            "Kjære Toja",
+            "Du kom til oss som et lite nøste som sovnet på en pute. Du ble i 16 år. Takk for hver tur og hver morgen.",
+            "En hund er ikke for én sommer, men for livet. Det lærte du oss. Takket være deg vet vi hva det betyr å love en hund at man skal ta vare på den.",
+            "Vi savner deg ❤️",
+          ],
+          photos: [
+            { src: "/team/toja-puppy.webp", alt: "Toja som valp, sovende på en pute", caption: "Som valp" },
+            { src: "/team/toja-leaves.webp", alt: "Toja står i høstløvet med åpen munn", caption: "I høstløvet" },
+            { src: "/team/toja-david.webp", alt: "David og Toja sitter sammen i solen", caption: "Sammen", wide: true },
+            { src: "/team/toja-old.webp", alt: "Toja, en grånet mops, i sengen sin", caption: "16 år gammel" },
+          ],
+        },
+        {
           type: "prose",
           id: "company",
           heading: "Selskapet",
