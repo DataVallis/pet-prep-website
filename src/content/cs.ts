@@ -715,7 +715,7 @@ const cs: Dictionary = {
                 "Žádné jiné údaje o zdraví z Apple Health nebo Health Connect kromě denního počtu kroků nebo záběrů vozíku.",
                 "Žádnou reklamu a v aplikaci žádné reklamní ani sledovací SDK třetích stran.",
                 "Žádný chat mezi uživateli.",
-                "Na tomto webu žádné reklamní cookies bez vašeho svolení. Analytické cookies se nastavují jen tehdy, když je povolíte (viz Cookies níže).",
+                "Na tomto webu žádné reklamní cookies bez vašeho svolení. Analytické cookies se nastavují jen tehdy, když je povolíte (viz Cookies níže). Pro návštěvníky z USA platí jiné pravidlo (oddíl 15).",
               ],
             },
             {
@@ -809,6 +809,7 @@ const cs: Dictionary = {
           heading: "15. Cookies",
           paragraphs: [
             "Nezbytné cookies zajišťují fungování webu a pamatují si vaši volbu souhlasu. Všechny ostatní cookies se nastavují jen tehdy, když je povolíte v liště, podle kategorií: funkční (další funkce), analytické (Google Analytics: které stránky lidé navštěvují) a reklamní (Meta Pixel, který měří naše reklamy na Facebooku a Instagramu, a videa z YouTube vložená na některých stránkách; na tomto webu reklamy nezobrazujeme). Google Tag Manager sám cookies nenastavuje a každý tag, který načte, se řídí vaší volbou. Svou volbu můžete kdykoli změnit nebo odvolat.",
+            "Návštěvníci z USA: všude, kde tyto zásady uvádějí, že analytické nebo reklamní cookies nastavujeme jen s vaším souhlasem, platí jiné pravidlo, pokud je časové pásmo vašeho prohlížeče v USA. Lištu tam nezobrazujeme a tyto cookies jsou zapnuté od začátku, kromě našich stránek pro děti, kde Google Analytics, Google Tag Manager ani Meta Pixel neběží. Kdykoli je můžete vypnout v nastavení cookies v dolní části každé stránky. Pokud váš prohlížeč posílá signál Global Privacy Control, bereme ho jako odmítnutí a cookies nezapneme. Časové pásmo čteme jen ve vašem prohlížeči; pro tento účel ho neukládáme a nikomu neposíláme.",
             "Tabulku níže automaticky vytváří lišta souhlasu podle toho, co na tomto webu zjistí, takže uvádí cookies, které skutečně používáme.",
             "Úložiště relace této karty prohlížeče: když přijdete, web si v úložišti relace karty (klíč petprep.utm) zapamatuje značky utm_* odkazu, přes který jste přišli, a název hostitele prvního jiného webu, odkud jste přišli. Není to cookie, zůstává ve vašem prohlížeči, po zavření karty se smaže a odešle se nám, jen pokud odešlete e-mailový formulář a udělíte souhlas, abychom viděli, z jaké kampaně přihlášení pochází.",
             "Místní úložiště tohoto prohlížeče: když zavřete lištu nebo okno pro přihlášení k aplikaci nebo zanecháte e-mail ve formuláři pro předběžný přístup, web si to poznamená do místního úložiště vašeho prohlížeče (klíč petprep.prompt: čas zavření a údaj, že došlo k přihlášení; bez e-mailové adresy a bez identifikátoru), aby se neptal znovu. Není to cookie, zůstává ve vašem prohlížeči a nikdy se nám neodesílá. Pokud v seznamu psích salonů vyberete město, web si ho zapamatuje stejným způsobem (klíč petprep.groomerTown).",

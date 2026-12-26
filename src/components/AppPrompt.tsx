@@ -31,8 +31,11 @@ function readHint(): PageHint {
   return { variant, breed };
 }
 
-/** The cookie banner or its settings window is open (classes the banner sets on <html>): one question at a time. */
-const cookieBannerOpen = () => /(^|\s)show--(consent|preferences)(\s|$)/.test(document.documentElement.className);
+/** The cookie banner or its settings window is open (classes the banner sets on <html>): one question at a time. In the USA the banner is hidden (globals.css) and does not count. */
+const cookieBannerOpen = () => {
+  const { classList, dataset } = document.documentElement;
+  return classList.contains("show--preferences") || (classList.contains("show--consent") && dataset.consentBanner !== "off");
+};
 const typing = () => /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName ?? "");
 /** One of the page's own e-mail forms is on screen: the bar would only repeat it. */
 function ownFormVisible(): boolean {

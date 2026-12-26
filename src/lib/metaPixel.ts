@@ -3,7 +3,7 @@
  * advertising cookies (src/components/MetaPixel.tsx) and silent on pages for children and on private pages.
  * Events carry no e-mail, name or anything about a child. Automatic events are off (`autoConfig` false).
  */
-import { locales, pathFor } from "../i18n/config.ts";
+import { isChildPath } from "./consentRegion.ts";
 import { isGiftPrivatePath } from "./gift.ts";
 
 type Fbq = ((...args: unknown[]) => void) & {
@@ -16,13 +16,9 @@ type Fbq = ((...args: unknown[]) => void) & {
 };
 type PixelWindow = { fbq?: Fbq; _fbq?: Fbq };
 
-const childPaths: readonly string[] = locales.flatMap((l) => (["kids", "coloring", "curio"] as const).map((k) => pathFor(l, k)));
-
 /** False on the children's section (hub, colouring pages, Curio) and on the pages that show a voucher code or a sign-in. */
 export function pixelAllowedOn(pathname: string | null | undefined): boolean {
-  if (!pathname || isGiftPrivatePath(pathname)) return false;
-  const p = pathname.replace(/^\/en(?=\/)/, "").replace(/\/+$/, "");
-  return !childPaths.some((c) => p === c || p.startsWith(`${c}/`));
+  return !!pathname && !isGiftPrivatePath(pathname) && !isChildPath(pathname);
 }
 
 /** Our GA4 event → Meta event. `standard` = one of Meta's own names, which ads can optimise for without extra set-up. */

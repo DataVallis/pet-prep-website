@@ -715,7 +715,7 @@ const da: Dictionary = {
                 "Ingen andre sundhedsdata fra Apple Sundhed eller Health Connect end det daglige antal skridt eller kørestolsskub.",
                 "Ingen reklamer og ingen SDK’er fra tredjeparter til annoncering eller sporing i appen.",
                 "Ingen chat mellem brugere.",
-                "Ingen annoncecookies på dette websted uden din tilladelse. Analysecookies sættes kun hvis du tillader dem (se Cookies nedenfor).",
+                "Ingen annoncecookies på dette websted uden din tilladelse. Analysecookies sættes kun hvis du tillader dem (se Cookies nedenfor). For besøgende fra USA gælder en anden regel (afsnit 15).",
               ],
             },
             {
@@ -809,6 +809,7 @@ const da: Dictionary = {
           heading: "15. Cookies",
           paragraphs: [
             "Nødvendige cookies får webstedet til at fungere og husker dit samtykkevalg. Alle andre cookies sættes kun, hvis du tillader dem i banneret, efter kategori: funktionelle (ekstra funktioner), analyse (Google Analytics: hvilke sider der besøges) og markedsføring (Meta-pixlen, som måler vores annoncer på Facebook og Instagram, og YouTube-videoer indlejret på nogle sider; vi viser ikke annoncer på dette websted). Google Tag Manager sætter ikke selv cookies, og hvert tag, den indlæser, følger dit valg. Du kan til enhver tid ændre eller trække dit valg tilbage.",
+            "Besøgende fra USA: Alle steder, hvor denne politik siger, at analyse- eller markedsføringscookies kun sættes med dit samtykke, gælder en anden regel, hvis din browsers tidszone ligger i USA. Der viser vi ikke banneret, og disse cookies er slået til fra starten, undtagen på vores sider for børn, hvor Google Analytics, Google Tag Manager og Meta-pixlen ikke kører. Du kan til enhver tid slå dem fra i cookieindstillingerne nederst på hver side. Hvis din browser sender signalet Global Privacy Control, behandler vi det som et afslag og slår dem ikke til. Vi læser kun tidszonen i din browser; vi gemmer den ikke og sender den ikke til nogen til dette formål.",
             "Tabellen nedenfor genereres automatisk af samtykkebanneret ud fra det, det finder på dette websted, så den viser de cookies, vi faktisk bruger.",
             "Sessionslager for denne browserfane: når du kommer ind, husker webstedet i fanens sessionslager (nøgle petprep.utm) UTM-mærkerne (utm_*) i det link, du kom via, og værtsnavnet på det første andet websted, du kom fra. Det er ikke en cookie, det bliver i din browser, slettes, når du lukker fanen, og sendes kun til os, hvis du indsender en e-mailformular og giver dit samtykke, så vi kan se, hvilken kampagne tilmeldingen kommer fra.",
             "Lokalt lager i denne browser: når du lukker bjælken eller vinduet med tilmelding til appen, eller efterlader din e-mail i en formular til tidlig adgang, noterer webstedet det i din browsers lokale lager (nøgle petprep.prompt: tidspunktet for lukningen, og at der er foretaget en tilmelding; ingen e-mailadresse og ingen identifikator), så det ikke spørger igen. Det er ikke en cookie, det bliver i din browser og sendes aldrig til os. Hvis du vælger en by på listen over hundesaloner, husker webstedet den på samme måde (nøgle petprep.groomerTown).",

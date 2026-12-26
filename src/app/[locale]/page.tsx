@@ -67,17 +67,17 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       {/* FAQPage markup lives on /faq only; the home page shows a few of the same questions. */}
       <JsonLd data={graph(webPageLd(locale, "home", h.meta.title, h.meta.description), appLd(locale, dict))} />
 
-      {/* Hero */}
-      <section className="container-page grid items-center gap-12 pb-20 pt-10 lg:grid-cols-[1fr_1.05fr]">
-        <div className="flex flex-col gap-5">
+      {/* Hero. On phones the store button comes right after the headline (order-*): the cookie banner covers the lower part of the first screen. */}
+      <section className="container-page grid items-center gap-12 pb-20 pt-10 max-sm:pt-5 lg:grid-cols-[1fr_1.05fr]">
+        <div className="flex flex-col gap-5 max-sm:gap-4">
           <p className="inline-flex items-center gap-2 self-start rounded-full bg-mint-tint py-1.5 pl-2 pr-3 text-[13px] font-semibold">
             <span className="h-2 w-2 rounded-full bg-ok" aria-hidden="true" />
             {h.hero.eyebrow}
           </p>
           <h1 className="h-display text-[clamp(40px,5vw,64px)]">{h.hero.title}</h1>
-          <p className="max-w-[540px] text-[19px] leading-relaxed text-muted sm:text-xl">{h.hero.lead}</p>
+          <p className="max-w-[540px] text-[19px] leading-relaxed text-muted max-sm:order-1 sm:text-xl">{h.hero.lead}</p>
           {liveStores ? (
-            <div className="flex flex-col gap-4">
+            <div className="flex flex-col gap-4 max-sm:gap-3">
               <p className="text-xl font-bold">{dict.cta.primary}</p>
               <StoreButtons locale={locale} dict={dict} section="hero" size="lg" />
               <Link href={pathFor(locale, "howItWorks")} className="inline-flex items-center gap-2 self-start font-semibold text-mint-text hover:underline">
@@ -92,7 +92,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
               </Link>
             </div>
           )}
-          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-muted max-sm:order-2">
             {h.hero.trust.map((t) => (
               <li key={t} className="flex items-center gap-1.5"><Check className="text-mint-text" />{t}</li>
             ))}
