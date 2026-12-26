@@ -1,0 +1,61 @@
+Dežurni veterinarji v Sloveniji za pse in mačke, po krajih. Številko preberi natanko tako, kot piše. Če kraja ni na seznamu, povej najbližjega s seznama. Pred obiskom je treba poklicati. Vir: seznam veterinarjev na petprep.si.
+Ljubljana: Dežurni veterinar Ljubljana (skupno dežurstvo več ambulant): nič štiri ena, dva štiri ena, dva štiri ena
+Ljubljana: Klinika za male živali Veterinarske fakultete, nujni primeri: nič tri nič, sedem ena šest, ena devet nič
+Ljubljana: Center za živali Moste: nič tri ena, tri tri tri, sedem nič sedem
+Ljubljana: Veterinarska ambulanta Ljubljana, Polje: nič tri ena, dva devet sedem, ena štiri sedem
+Maribor: Veterinarstvo Eisner, nujni primeri: nič pet ena, štiri osem devet, štiri ena šest
+Pesnica pri Mariboru: Veterinarska klinika Pesnica: nič tri ena, šest nič šest, šest dva sedem
+Celje: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Šmarje pri Jelšah: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Podčetrtek: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Rogaška Slatina: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Šentjur: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Trbovlje: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Zagorje ob Savi: Tačka, dežurna za male živali: nič štiri ena, šest ena tri, tri nič ena
+Brežice: Veterinarska bolnica Brežice: nič sedem štiri, devet šest ena, ena pet šest
+Leskovec pri Krškem: Veterinarski center Krško: nič sedem štiri, devet nič pet, tri nič tri
+Sevnica: Veterinarska postaja Sevnica: nič sedem osem, ena šest nič, dva ena nič
+Novo mesto: A+VET, male živali: nič pet ena, šest nič osem, nič sedem nič
+Novo mesto: Veterinarska ambulanta Buba: nič pet ena, tri šest tri, devet devet sedem
+Grosuplje: Veterina Buba: nič pet ena, tri šest tri, devet devet sedem
+Grosuplje: Veterina Dobro: nič štiri ena, tri dva sedem, sedem ena šest
+Grosuplje: Dr.Vet: nič sedem nič, ena štiri devet, ena štiri tri
+Ivančna Gorica: Veterina Dobro: nič štiri ena, tri dva sedem, sedem ena šest
+Škofljica: Veterina Max, Lavrica: nič štiri nič, sedem dva štiri, šest sedem sedem
+Kamnik: Veterina Max: nič štiri nič, sedem dva štiri, šest sedem sedem
+Domžale: Veterinarski dom Domžale: nič pet ena, dva tri tri, ena nič štiri
+Litija: Veterinarska postaja Litija: nič štiri ena, šest štiri osem, nič tri štiri
+Brezovica pri Ljubljani: Veterina Barje: nič šest štiri, ena pet šest, ena šest tri
+Vrhnika: Veterina Vrhnika: nič ena, sedem pet nič, dva pet, pet dva
+Logatec: Veterinarski center Plevnik: nič štiri nič, dva tri pet, dva nič šest
+Postojna: Prima veterina: nič šest osem, ena sedem pet, štiri nič tri
+Kranj: Medicovet: nič pet ena, šest štiri pet, štiri nič devet
+Kranj: Kranjski veterinarski center: nič pet devet, tri štiri nič, šest nič ena
+Golnik: Veterinarska praksa Tenetiše, hišni ljubljenčki: nič štiri dva, pet šest šest, ena šest ena
+Škofja Loka: Etvetera, dežurstvo z ljubljanskimi ambulantami: nič štiri ena, dva štiri ena, dva štiri ena
+Lesce: Dežurna služba za male živali Gorenjska: nič pet ena, šest štiri pet, štiri nič devet
+Lesce: Veterinarska ambulanta Vinko Pristov: nič štiri ena, šest devet ena, dva štiri tri
+Jesenice: Tačka Veterinarski center Gorenjska: nič štiri pet, osem šest nič, dva dva dva
+Koper: Tačka Veterinarski center Obala: nič štiri ena, tri pet pet, tri pet ena
+Koper: Veterinarska ambulanta Koper: nič pet, šest šest tri, štiri štiri, nič nič
+Piran: dežurna Veterinarska ambulanta Koper: nič pet, šest šest tri, štiri štiri, nič nič
+Kozina: Veterinarska ambulanta Hrpelje: nič pet, šest osem nič, nič ena, devet devet
+Sežana: A-vet Sežana: nič pet ena, šest šest osem, pet nič nič
+Vipava: Veterinarska bolnica Vipava: nič pet, tri šest štiri, štiri tri, devet nič
+Nova Gorica: nujno dežurstvo v Vipavi: nič pet, tri šest štiri, štiri tri, devet nič
+Šempeter pri Gorici: Veterinarska ambulanta Leonvet: nič šest štiri, ena ena dva, dva sedem sedem
+Velenje: Šaleška veterina, male živali: nič pet ena, dva nič nič, nič štiri nič
+Slovenj Gradec: Veterinarska postaja Slovenj Gradec: nič dva, osem osem ena, dva tri, nič nič
+Prevalje: VP Prevalje: nič dva, osem dva štiri, nič sedem, štiri šest
+Muta: Ambulanta Golob: nič štiri ena, pet ena osem, devet tri devet
+Slovenska Bistrica: Veterinarska bolnica Slovenska Bistrica, male živali: nič dva, osem nič pet, nič nič, tri šest
+Slovenske Konjice: Veterinarska postaja Slovenske Konjice: nič tri sedem, pet devet tri, nič pet nič
+Rače: Primavet: nič štiri ena, tri štiri dva, tri dva tri
+Ptuj: Veterinarska bolnica Ptuj: nič štiri ena, šest tri nič, sedem štiri tri
+Ptuj: Veterinarski center Mlakar, nočno dežurstvo 19–8: nič dva, sedem osem sedem, ena nič, tri tri
+Ormož: Veterinarska postaja Ormož: nič dva, sedem štiri nič, štiri tri, nič nič
+Lenart v Slovenskih goricah: Veterinarska bolnica Lenart: nič štiri ena, šest tri štiri, devet pet šest
+Gornja Radgona: Veterinarska postaja Radgona: nič dva, pet šest štiri, osem pet, devet nič
+Sveti Jurij ob Ščavnici: Šantl veterinarska ambulanta: nič pet ena, tri ena ena, tri ena nič
+Ljutomer: Veterinarska ambulanta Ljutomer: nič tri ena, tri sedem sedem, štiri nič nič
+Lendava: Veterinarska postaja Lendava, male živali: nič štiri ena, šest ena ena, dva sedem tri
